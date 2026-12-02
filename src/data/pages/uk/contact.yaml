@@ -51,6 +51,12 @@ contact_form:
           label: Виберіть приблизний обсяг...
         - value: sample
           label: Лише зразки/прототипи
+        - value: 1-20
+          label: 1–20 одиниць
+        - value: 20-50
+          label: 20–50 одиниць
+        - value: 50-100
+          label: 50–100 одиниць
         - value: 100-500
           label: 100–500 одиниць
         - value: 500-plus

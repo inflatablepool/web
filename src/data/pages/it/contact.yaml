@@ -51,6 +51,12 @@ contact_form:
           label: Seleziona il volume stimato...
         - value: sample
           label: Solo campioni/prototipi
+        - value: 1-20
+          label: 1-20 unità
+        - value: 20-50
+          label: 20-50 unità
+        - value: 50-100
+          label: 50-100 unità
         - value: 100-500
           label: 100-500 unità
         - value: 500-plus

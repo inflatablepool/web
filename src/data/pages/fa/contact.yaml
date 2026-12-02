@@ -51,6 +51,12 @@ contact_form:
           label: حجم تخمینی خود را انتخاب کنید...
         - value: sample
           label: فقط نمونه ها / نمونه های اولیه
+        - value: 1-20
+          label: 1-20 واحد
+        - value: 20-50
+          label: 20-50 واحد
+        - value: 50-100
+          label: 50-100 واحد
         - value: 100-500
           label: 100-500 واحد
         - value: 500-plus

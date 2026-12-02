@@ -51,6 +51,12 @@ contact_form:
           label: Select your estimated volume...
         - value: sample
           label: Samples / Prototypes only
+        - value: '1-20'
+          label: 1–20 units
+        - value: '20-50'
+          label: 20–50 units
+        - value: '50-100'
+          label: 50–100 units
         - value: '100-500'
           label: 100–500 units
         - value: '500-plus'

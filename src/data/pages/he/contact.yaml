@@ -51,6 +51,12 @@ contact_form:
           label: בחר את הנפח המשוער שלך...
         - value: sample
           label: דוגמאות / אבות טיפוס בלבד
+        - value: 1-20
+          label: 1-20 יחידות
+        - value: 20-50
+          label: 20-50 יחידות
+        - value: 50-100
+          label: 50-100 יחידות
         - value: 100-500
           label: 100-500 יחידות
         - value: 500-plus

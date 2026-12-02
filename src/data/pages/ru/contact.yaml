@@ -51,6 +51,12 @@ contact_form:
           label: Выберите предполагаемый объем...
         - value: sample
           label: Только образцы/прототипы
+        - value: 1-20
+          label: 1–20 единиц
+        - value: 20-50
+          label: 20–50 единиц
+        - value: 50-100
+          label: 50–100 единиц
         - value: 100-500
           label: 100–500 единиц
         - value: 500-plus

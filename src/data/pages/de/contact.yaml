@@ -51,6 +51,12 @@ contact_form:
           label: Wählen Sie Ihr geschätztes Volumen...
         - value: sample
           label: Nur Muster/Prototypen
+        - value: 1-20
+          label: 1–20 Einheiten
+        - value: 20-50
+          label: 20–50 Einheiten
+        - value: 50-100
+          label: 50–100 Einheiten
         - value: 100-500
           label: 100–500 Einheiten
         - value: 500-plus

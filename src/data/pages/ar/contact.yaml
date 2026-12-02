@@ -51,6 +51,12 @@ contact_form:
           label: حدد الحجم المقدر...
         - value: sample
           label: عينات/نماذج أولية فقط
+        - value: 1-20
+          label: 1-20 وحدة
+        - value: 20-50
+          label: 20-50 وحدة
+        - value: 50-100
+          label: 50-100 وحدة
         - value: 100-500
           label: 100-500 وحدة
         - value: 500-plus

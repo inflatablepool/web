@@ -51,6 +51,12 @@ contact_form:
           label: Piliin ang iyong tinantyang dami...
         - value: sample
           label: Mga Sample / Prototype lamang
+        - value: 1-20
+          label: 1–20 unit
+        - value: 20-50
+          label: 20–50 unit
+        - value: 50-100
+          label: 50–100 unit
         - value: 100-500
           label: 100–500 unit
         - value: 500-plus

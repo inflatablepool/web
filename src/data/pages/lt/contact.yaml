@@ -51,6 +51,12 @@ contact_form:
           label: Pasirinkite numatomą garsumą...
         - value: sample
           label: Tik pavyzdžiai / prototipai
+        - value: 1-20
+          label: 1–20 vienetų
+        - value: 20-50
+          label: 20–50 vienetų
+        - value: 50-100
+          label: 50–100 vienetų
         - value: 100-500
           label: 100–500 vienetų
         - value: 500-plus

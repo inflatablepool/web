@@ -51,6 +51,12 @@ contact_form:
           label: เลือกปริมาณโดยประมาณของคุณ...
         - value: sample
           label: ตัวอย่าง/ต้นแบบเท่านั้น
+        - value: 1-20
+          label: 1–20 หน่วย
+        - value: 20-50
+          label: 20–50 หน่วย
+        - value: 50-100
+          label: 50–100 หน่วย
         - value: 100-500
           label: 100–500 หน่วย
         - value: 500-plus

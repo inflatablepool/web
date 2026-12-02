@@ -51,6 +51,12 @@ contact_form:
           label: Válassza ki a becsült mennyiséget...
         - value: sample
           label: Csak minták / prototípusok
+        - value: 1-20
+          label: 1-20 egység
+        - value: 20-50
+          label: 20-50 egység
+        - value: 50-100
+          label: 50-100 egység
         - value: 100-500
           label: 100-500 egység
         - value: 500-plus

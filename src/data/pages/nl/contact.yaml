@@ -51,6 +51,12 @@ contact_form:
           label: Selecteer uw geschatte volume...
         - value: sample
           label: Alleen monsters/prototypes
+        - value: 1-20
+          label: 1–20 eenheden
+        - value: 20-50
+          label: 20–50 eenheden
+        - value: 50-100
+          label: 50–100 eenheden
         - value: 100-500
           label: 100–500 eenheden
         - value: 500-plus

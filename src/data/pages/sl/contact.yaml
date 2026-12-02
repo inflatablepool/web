@@ -51,6 +51,12 @@ contact_form:
           label: Izberite predvideno količino ...
         - value: sample
           label: Samo vzorci / prototipi
+        - value: 1-20
+          label: 1–20 enot
+        - value: 20-50
+          label: 20–50 enot
+        - value: 50-100
+          label: 50–100 enot
         - value: 100-500
           label: 100–500 enot
         - value: 500-plus

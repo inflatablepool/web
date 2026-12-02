@@ -51,6 +51,12 @@ contact_form:
           label: Болжалды көлемді таңдаңыз...
         - value: sample
           label: Үлгілер/тек прототиптер
+        - value: 1-20
+          label: 1-20 бірлік
+        - value: 20-50
+          label: 20-50 бірлік
+        - value: 50-100
+          label: 50-100 бірлік
         - value: 100-500
           label: 100-500 бірлік
         - value: 500-plus

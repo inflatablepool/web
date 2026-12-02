@@ -51,6 +51,12 @@ contact_form:
           label: Təxmini həcminizi seçin...
         - value: sample
           label: Yalnız nümunələr / Prototiplər
+        - value: 1-20
+          label: 1-20 ədəd
+        - value: 20-50
+          label: 20-50 ədəd
+        - value: 50-100
+          label: 50-100 ədəd
         - value: 100-500
           label: 100-500 ədəd
         - value: 500-plus
