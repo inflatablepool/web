@@ -24,6 +24,7 @@
 /:lang/private-label/ /private-label/ 301
 /:lang/quality-control /quality-control/ 301
 /:lang/quality-control/ /quality-control/ 301
+/:lang/quality-control/* /quality-control/:splat 301
 /:lang/wholesale /wholesale/ 301
 /:lang/wholesale/ /wholesale/ 301
 /:lang/request-quotation /request-quotation/ 301
@@ -40,6 +41,20 @@
 /:lang/pool-ideas /pool-ideas/ 301
 /:lang/pool-ideas/ /pool-ideas/ 301
 /:lang/pool-ideas/* /pool-ideas/:splat 301
+
+# 2026-12 sweep: remaining root-only EN pages whose /:lang/ URLs previously 404'd.
+/:lang/certifications /certifications/ 301
+/:lang/certifications/ /certifications/ 301
+/:lang/drop-stitch-pool-technology /drop-stitch-pool-technology/ 301
+/:lang/drop-stitch-pool-technology/ /drop-stitch-pool-technology/ 301
+/:lang/drop-stitch-pool-materials /drop-stitch-pool-materials/ 301
+/:lang/drop-stitch-pool-materials/ /drop-stitch-pool-materials/ 301
+/:lang/inflatable-pool-packaging-shipping /inflatable-pool-packaging-shipping/ 301
+/:lang/inflatable-pool-packaging-shipping/ /inflatable-pool-packaging-shipping/ 301
+/:lang/inflatable-pool-water-capacity /inflatable-pool-water-capacity/ 301
+/:lang/inflatable-pool-water-capacity/ /inflatable-pool-water-capacity/ 301
+/:lang/sample-request /sample-request/ 301
+/:lang/sample-request/ /sample-request/ 301
 
 # P1-5: the round grey pool page was merged into the round blue pool page as a
 # colorway (same 23-size series, same dimensions). The grey SKU remains
