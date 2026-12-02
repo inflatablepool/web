@@ -1,0 +1,553 @@
+---
+import merge from 'lodash.merge';
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { SITE } from 'site:config';
+import { getCanonical } from '~/utils/permalinks';
+import { assetUrl } from '~/lib/assets';
+import type { MetaData } from '~/types';
+
+export const prerender = true;
+
+const metadata = merge(
+  {
+    title: `Factory Lab Test Evidence: Peel, Burst, Tensile & Full-Water Load | ${SITE.name}`,
+    description:
+      'Factory internal QC lab evidence from the Felizbay drop-stitch pool campaign (batch FL-RS50301T15): signed tensile & tear report FL-TRT01 (warp 3212.9 N, drop-stitch yarn 930.6 N), seam peel report FL-PST01 (HF weld 319.1 N, substrate failure with zero seam separation), burst report FL-BPT01 (18.5 PSI = 3.70x working pressure), plus the full-water static load & dynamic impact test video — all items PASS.',
+    canonical: getCanonical('/quality-control/factory-lab-tests'),
+    robots: { index: true, follow: true },
+    openGraph: { type: 'website' },
+  },
+  {}
+) as MetaData;
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Quality Control', href: '/quality-control' },
+  { name: 'Factory Lab Tests' },
+];
+
+const tests = [
+  {
+    id: 'tensile-tear',
+    tag: 'Incoming Material Lot · IQC',
+    title: 'Tensile & Tear Resistance Test',
+    reportNo: 'No. FL-TRT01',
+    date: '2026-10-20',
+    intro:
+      'Incoming-lot verification of the 2700 g/m² double-layer drop-stitch fabric (15 cm wall, 1000D, 0.9 mm outer PVC) on the 5 kN universal testing machine at a constant 100 mm/min crosshead speed (23.0 °C / 50 %RH). The suite simulates the circumferential hoop tension of several tons of water on the pool wall and quantifies three structural margins: warp/weft breaking strength of the coated wall fabric, the ultimate limit of the internal polyester drop-stitch yarns, and tear-propagation resistance of the outer PVC layer.',
+    matrix: [
+      {
+        item: 'Wall PVC tensile — warp (hoop direction)',
+        spec: '≥ 2500 N',
+        measured: 'Avg 3212.9 N (min 3185.2 N); clean mid-gauge break, no jaw slip',
+        result: 'PASS',
+      },
+      {
+        item: 'Wall PVC tensile — weft (vertical)',
+        spec: '≥ 2200 N',
+        measured: 'Avg 2917.8 N (min 2890.6 N); scrim intact, no yarn pull-out',
+        result: 'PASS',
+      },
+      {
+        item: 'Drop-stitch core yarn breaking limit',
+        spec: '≥ 700 N',
+        measured: 'Avg 930.6 N (min 918.4 N); uniform yarn snap, PVC skin intact',
+        result: 'PASS',
+      },
+      {
+        item: 'Outer PVC trapezoid tear resistance (warp / weft)',
+        spec: '≥ 300 / 280 N',
+        measured: 'Avg 399.1 / 361.1 N (peak 451.2 / 412.1 N); scrim arrests tear, no rapid split',
+        result: 'PASS',
+      },
+    ],
+    video: {
+      src: '/videos/quality/felizbay-tensile-tear-test.mp4',
+      poster: '/files/quality/photos/felizbay-tensile-01.webp',
+      label: 'Tensile and tear resistance test video of the 2700g double-layer drop-stitch fabric',
+      caption:
+        'High-density drop-stitch tensile and tear test. Simulating tons of water pressure, tens of thousands of polyester fibers lock tight — staying intact even at peak load.',
+    },
+    photos: [
+      {
+        src: '/files/quality/photos/felizbay-tensile-01.webp',
+        alt: 'Universal tensile testing machine stretching a cross-section sample of high-density drop-stitch fabric with thousands of white polyester fibers pulled taut between two thick PVC layers',
+        caption:
+          'Hoop-load simulation: the tensile machine stretches a drop-stitch cross-section — the dense white polyester yarns stay locked between the two PVC layers to the limit.',
+      },
+      {
+        src: '/files/quality/photos/felizbay-tensile-02.webp',
+        alt: 'Video still of the full tensile and tear resistance test run on the universal testing machine',
+        caption: 'Full-run video still of the tensile & tear test on the WDW-5 universal testing machine.',
+      },
+      {
+        src: '/files/quality/photos/felizbay-tensile-03.webp',
+        alt: 'Load-displacement curve and peak force display captured during the drop-stitch tensile test',
+        caption: 'Load–displacement curve with peak-force display from the test run.',
+      },
+      {
+        src: '/files/quality/photos/felizbay-tensile-04.webp',
+        alt: 'Post-test specimen break and tear-edge detail showing torn polyester fibers and arrested tear propagation',
+        caption:
+          'Post-test specimens: the break surface shows uniform fiber rupture and the tear edge shows scrim-arrested propagation.',
+      },
+    ],
+    pdf: {
+      name: 'Tensile & Tear Resistance Test Report',
+      href: '/files/quality/felizbay-tensile-tear-report-fl-trt01.pdf',
+      size: '0.7 MB',
+      pages: '5 pages',
+    },
+  },
+  {
+    id: 'seam-peel',
+    tag: 'Production Seam Coupons · IPQC',
+    title: 'Seam Peel Strength Test',
+    reportNo: 'No. FL-PST01',
+    date: '2026-10-25',
+    intro:
+      'Fifty-millimetre strips cut across the high-frequency (HF) welded seams and hot-air reinforced edge tapes of the production run, peeled at 180° (T-peel) on the calibrated WDW-5 universal testing machine (28 °C / 43 %RH). The golden acceptance criterion is "substrate failure with zero seam separation": under peel load the PVC base material itself must tear while the fused weld interface stays 100 % intact. Any clean interfacial peel-off or cold-weld separation is a FAIL.',
+    matrix: [
+      {
+        item: 'High-frequency welded seam (3 specimens)',
+        spec: 'Substrate failure, zero seam separation',
+        measured: 'Avg 319.1 N (min 312.7 N); base PVC ruptured, weld 100% intact',
+        result: 'PASS',
+      },
+      {
+        item: 'Hot-air reinforced edge tape (3 specimens)',
+        spec: 'Substrate failure, zero seam separation',
+        measured: 'Avg 286.5 N (min 279.7 N); base PVC ruptured, edge bond intact',
+        result: 'PASS',
+      },
+    ],
+    video: {
+      src: '/videos/quality/felizbay-peel-strength-test.mp4',
+      poster: '/files/quality/photos/felizbay-peel-01.webp',
+      label: 'Seam peel strength test video of high-frequency welded and hot-air seams',
+      caption:
+        'Peel testing high-frequency and hot-air seams at 90 and 180 degrees. The gold standard? The PVC base tears apart — the weld never fails.',
+    },
+    photos: [
+      {
+        src: '/files/quality/photos/felizbay-peel-01.webp',
+        alt: 'Universal tensile testing machine clamps gripping a T-shaped grey PVC strip with a high-frequency welded seam for a 180-degree peel test',
+        caption:
+          '180° T-peel setup: metal grips hold the T-shaped HF-welded strip while the coating tears at the edge — the central weld stays fused.',
+      },
+      {
+        src: '/files/quality/photos/felizbay-peel-02.webp',
+        alt: 'Continuous peel test video still showing the welded seam under sustained tensile load',
+        caption: 'Continuous peel run: the seam stays intact under sustained load.',
+      },
+      {
+        src: '/files/quality/photos/felizbay-peel-03.webp',
+        alt: 'Peak force display close-up on the digital force gauge during the seam peel test',
+        caption: 'Peak-force reading captured at the moment of substrate failure.',
+      },
+    ],
+    pdf: {
+      name: 'Seam Peel Strength Test Report',
+      href: '/files/quality/felizbay-peel-strength-report-fl-pst01.pdf',
+      size: '0.6 MB',
+      pages: '5 pages',
+    },
+  },
+  {
+    id: 'burst',
+    tag: 'Finished Pool · Safety Redundancy',
+    title: 'Burst Pressure Test',
+    reportNo: 'No. FL-BPT01',
+    date: '2026-10-26',
+    intro:
+      'A finished pool (serial FL-RS50301T15-001, rated working pressure P0 = 5.0 PSI / 0.34 bar) was pressurized in the safety isolation bay until structural rupture, with the pressure-relief valve temporarily sealed for the destructive run. Acceptance requires the ultimate burst pressure Pmax to reach at least 3.0 × P0 (safety factor K ≥ 3.0) with no seam separation, valve blowout or delamination before the threshold.',
+    matrix: [
+      {
+        item: 'Stage 1 · working pressure hold',
+        spec: '1.0 × P0',
+        measured: '5.0 PSI / 0.34 bar — 30 min; walls rigid and flat, zero leakage',
+        result: 'PASS',
+      },
+      {
+        item: 'Stage 2 · proof load hold',
+        spec: '1.5 × P0',
+        measured: '7.5 PSI / 0.52 bar — 30 min; stable, zero bulging or seam creep',
+        result: 'PASS',
+      },
+      {
+        item: 'Stage 3 · high load hold',
+        spec: '2.0 × P0',
+        measured: '10.0 PSI / 0.69 bar — 30 min; seams and valve bases intact',
+        result: 'PASS',
+      },
+      {
+        item: 'Stage 4 · 3× safety threshold',
+        spec: '3.0 × P0',
+        measured: '15.0 PSI / 1.03 bar — 10 min; walls taut, no delamination or air loss',
+        result: 'PASS',
+      },
+      {
+        item: 'Stage 5 · ultimate burst peak (Pmax)',
+        spec: '≥ 3.0 × P0',
+        measured: '18.5 PSI / 1.28 bar = 3.70 × P0; wall-fiber rupture, all seams intact',
+        result: 'PASS',
+      },
+    ],
+    video: {
+      src: '/videos/quality/felizbay-burst-pressure-test.mp4',
+      poster: '',
+      label: 'Burst pressure test video of the finished drop-stitch pool',
+      caption:
+        'Burst pressure test: continuously pressurizing until rupture to record peak strength. Built over three times working pressure — ensuring total safety even under extreme heat expansion.',
+    },
+    photos: [],
+    pdf: {
+      name: 'Burst Pressure Test Report',
+      href: '/files/quality/felizbay-burst-pressure-report-fl-bpt01.pdf',
+      size: '0.6 MB',
+      pages: '4 pages',
+    },
+  },
+  {
+    id: 'full-water',
+    tag: 'Full-Water Structural Record',
+    title: 'Full-Water Static Load & Dynamic Impact Test',
+    reportNo: 'Video record',
+    date: '2026-10-26',
+    intro:
+      'The structural counterpart of SOP Stage 3, recorded on the same batch: the pool is filled for days and checked with a laser level for wall alignment and deformation, then loaded dynamically — adults sitting on the rim and kids jumping — to prove real-world stability under full hydrostatic load. Air pressure alone cannot reproduce this: only several tons of standing water plus live loads on the rim show how the 15 cm drop-stitch wall behaves in service.',
+    matrix: [
+      {
+        item: 'Multi-day full-water static load',
+        spec: 'Wall alignment & zero deformation',
+        measured: 'Laser-level check over days of full fill — walls stay plumb with no bulging',
+        result: 'PASS',
+      },
+      {
+        item: 'Rim load — adult seating',
+        spec: 'No collapse under seated load',
+        measured: 'Adult testers seated on the wall top edge — no deformation or fold collapse',
+        result: 'PASS',
+      },
+      {
+        item: 'Dynamic impact — kids jumping',
+        spec: 'Rock-solid stability under impact',
+        measured: 'Repeated jumping against the filled wall — structure stays stable with no failure',
+        result: 'PASS',
+      },
+    ],
+    video: {
+      src: '/videos/quality/felizbay-full-water-load-impact-test.mp4',
+      poster: '/files/quality/photos/felizbay-fullwater-01.webp',
+      label: 'Full-water static load and dynamic impact test video of the filled drop-stitch pool',
+      caption:
+        'Static load and dynamic impact test. Filled for days to check wall alignment and deformation — plus adults sitting and kids jumping, proving rock-solid stability.',
+    },
+    photos: [
+      {
+        src: '/files/quality/photos/felizbay-fullwater-01.webp',
+        alt: 'Filled drop-stitch pool with a quality inspector holding a laser level against the 15 cm wall while an adult tester sits on the pool rim without deformation',
+        caption:
+          'Laser-level verticality check on the filled pool: the green line confirms zero wall bulging while an adult sits on the rim edge.',
+      },
+    ],
+    pdf: null,
+  },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        Quality Control · Factory Lab Tests
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">
+        Factory Lab Test Evidence: the Felizbay Campaign, on Video and on Record
+      </h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">
+        The <a
+          href="/quality-control/destructive-testing"
+          class="underline decoration-primary/40 hover:decoration-primary">destructive-testing SOP</a
+        >
+        defines how we break pools on purpose. This page publishes the factory QC laboratory's internal evidence from a private-label
+        production campaign for client brand Felizbay — the three signed lab reports, the raw in-lab test videos, and the
+        full-water structural record, batch by batch.
+      </p>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+            Client brand / batch
+          </div>
+          <div class="text-sm font-bold text-gray-900 dark:text-slate-100">Felizbay · PO FL-RS50301T15</div>
+        </div>
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+            Tested product
+          </div>
+          <div class="text-sm font-bold text-gray-900 dark:text-slate-100">
+            5 × 3 × 1 m drop-stitch pool · 15 cm wall · 2700 g/m²
+          </div>
+        </div>
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+            Test period
+          </div>
+          <div class="text-sm font-bold text-gray-900 dark:text-slate-100">2026-10-20 → 2026-10-26</div>
+        </div>
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+            Disposition
+          </div>
+          <div class="text-sm font-bold text-green-700 dark:text-green-400">All items PASS — lot released</div>
+        </div>
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href="#reports"
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+        >
+          <Icon name="tabler:file-download" class="w-4 h-4" /> Download the 3 Reports
+        </a>
+        <a
+          href="/quality-control/destructive-testing/results"
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:flask" class="w-4 h-4" /> DSP-400 Type-Test Results
+        </a>
+        <a
+          href="/request-quotation"
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-4 h-4" /> Request a Quote
+        </a>
+      </div>
+    </header>
+
+    {
+      tests.map((t, ti) => (
+        <section id={t.id} class="mb-16 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1">
+            <span class="text-sm font-bold text-primary dark:text-sky-400">{`${ti + 1}. ${t.title}`}</span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+              {t.tag}
+            </span>
+          </div>
+          <p class="text-sm text-gray-500 dark:text-slate-400 mb-4">
+            {`${t.reportNo} · ${t.date}`}
+            {t.pdf ? (
+              <>
+                {' · '}
+                <a
+                  href={assetUrl(t.pdf.href)}
+                  class="underline decoration-primary/40 hover:decoration-primary font-medium"
+                  download
+                >
+                  Signed report (PDF)
+                </a>
+              </>
+            ) : null}
+          </p>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-5 max-w-4xl">{t.intro}</p>
+
+          <div class="grid lg:grid-cols-2 gap-6 items-start">
+            <div>
+              <figure>
+                <video
+                  controls
+                  preload="metadata"
+                  poster={t.video.poster ? assetUrl(t.video.poster) : undefined}
+                  class="w-full aspect-video rounded-2xl bg-black border border-gray-200 dark:border-slate-700"
+                  aria-label={t.video.label}
+                >
+                  <source src={t.video.src} type="video/mp4" />
+                </video>
+                <figcaption class="px-1 pt-2 text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                  {t.video.caption}
+                </figcaption>
+              </figure>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+              <table class="w-full text-sm min-w-[420px]">
+                <thead>
+                  <tr class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
+                    <th class="px-3 py-2.5">Test item</th>
+                    <th class="px-3 py-2.5">Requirement</th>
+                    <th class="px-3 py-2.5">Measured</th>
+                    <th class="px-3 py-2.5">Outcome</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.matrix.map((row, i) => (
+                    <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                      <td class="px-3 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.item}
+                      </td>
+                      <td class="px-3 py-2.5 whitespace-nowrap text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.spec}
+                      </td>
+                      <td class="px-3 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.measured}
+                      </td>
+                      <td class="px-3 py-2.5 whitespace-nowrap border-b border-gray-100 dark:border-slate-800 align-top">
+                        <span class="inline-flex px-2 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300">
+                          {row.result}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {t.photos.length > 0 && (
+            <div class="grid sm:grid-cols-2 gap-4 mt-6">
+              {t.photos.map((p) => (
+                <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+                  <img
+                    src={assetUrl(p.src)}
+                    alt={p.alt}
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-full h-auto"
+                  />
+                  <figcaption class="px-4 py-3 text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                    {p.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+        </section>
+      ))
+    }
+
+    <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">How these lab tests fit the QC system</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+        The campaign runs the three stages of our
+        <a href="/quality-control/destructive-testing" class="underline decoration-primary/40 hover:decoration-primary"
+          >destructive-testing SOP</a
+        >
+        on a single production batch: incoming material verification (tensile &amp; tear, FL-TRT01), in-process seam qualification
+        (peel, FL-PST01) and finished-unit safety redundancy (burst, FL-BPT01), closed out by the full-water structural record.
+        Every measured value above is quoted directly from the signed reports; the videos show the tests as they were run
+        in the laboratory. The same evidence pack — reports, videos and raw-data record sheet — is available to OEM/ODM clients
+        for their own production lots.
+      </p>
+    </section>
+
+    <section class="mb-14" id="reports">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">
+        Download the signed lab reports (PDF)
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">
+        Issued by the Inflatable Pool Factory QC laboratory for client brand Felizbay, batch FL-RS50301T15 — each report
+        carries the specimen test log, calibration status of the equipment used, and the test / review / approval
+        signatures.
+      </p>
+      <div class="space-y-3">
+        {
+          tests
+            .filter((t) => t.pdf)
+            .map((t) => (
+              <a
+                href={assetUrl(t.pdf!.href)}
+                class="flex flex-wrap items-center gap-3 p-4 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors"
+                download
+              >
+                <span class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700">
+                  <Icon name="tabler:file-type-pdf" class="w-5 h-5 text-red-600 dark:text-red-400" />
+                </span>
+                <span class="flex-1 min-w-[240px]">
+                  <span class="block text-sm font-bold text-gray-900 dark:text-slate-100">
+                    {t.pdf!.name} · {t.reportNo}
+                  </span>
+                  <span class="block text-xs text-gray-500 dark:text-slate-400 mt-0.5">{`Tested ${t.date} · ${t.pdf!.pages}`}</span>
+                </span>
+                <span class="text-xs font-semibold text-gray-500 dark:text-slate-400 whitespace-nowrap">
+                  PDF · {t.pdf!.size}
+                </span>
+                <Icon name="tabler:download" class="w-4 h-4 text-gray-400 shrink-0" />
+              </a>
+            ))
+        }
+      </div>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mt-4">
+        Want the same factory-lab evidence pack for your own brand or OEM/ODM program?
+        <a href="/request-quotation" class="underline decoration-primary/40 hover:decoration-primary"
+          >Request a quotation</a
+        >
+        and ask for the campaign test records — they follow your order.
+      </p>
+    </section>
+
+    <section class="mb-6">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">Related B2B Pages</h2>
+      <div class="flex flex-wrap gap-2 text-sm">
+        <a
+          href="/quality-control"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >Quality Control Framework</a
+        >
+        <a
+          href="/quality-control/destructive-testing"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >Destructive Testing SOP</a
+        >
+        <a
+          href="/quality-control/destructive-testing/results"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >DSP-400 Type-Test Results</a
+        >
+        <a
+          href="/manufacturing"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >Manufacturing Process</a
+        >
+        <a
+          href="/oem-odm"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >OEM / ODM</a
+        >
+        <a
+          href="/request-quotation"
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >Request a Quote</a
+        >
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="factory-lab-tests" aria-hidden="true">
+    <p>
+      Inflatable Pool Factory published factory-lab test evidence for the Felizbay private-label campaign, batch
+      FL-RS50301T15, product 5 x 3 x 1 m drop-stitch inflatable pool with a 15 cm wall of 2700 g/m2 double-layer
+      drop-stitch fabric (1000D, 0.9 mm outer PVC), test period 2026-10-20 to 2026-10-26, all items passed and the lot
+      released. Three signed laboratory reports plus the raw in-lab test videos are published. Tensile and tear
+      resistance report FL-TRT01 (2026-10-20, incoming material lot, 100 mm/min, 23.0 degC / 50 %RH): wall PVC warp
+      (hoop) tensile average 3212.9 N (min 3185.2 N) against a 2500 N floor, weft average 2917.8 N (min 2890.6 N)
+      against 2200 N, internal drop-stitch core yarn breaking limit average 930.6 N (min 918.4 N) against 700 N with
+      uniform yarn snap and no PVC skin delamination, and outer PVC trapezoid tear resistance (15 mm notch) average
+      399.1 N warp / 361.1 N weft (peak 451.2 / 412.1 N) against 300 / 280 N with scrim-arrested tear propagation. Seam
+      peel strength report FL-PST01 (2026-10-25, production seam coupons, 50 mm strips, 180 deg T-peel): high-frequency
+      welded seams averaged 319.1 N (min 312.7 N) and hot-air reinforced edges 286.5 N (min 279.7 N); every specimen
+      failed in the PVC substrate while the welded interface stayed 100 percent intact — the golden pass criterion of
+      substrate failure with zero seam separation. Burst pressure report FL-BPT01 (2026-10-26, finished pool serial
+      FL-RS50301T15-001, rated working pressure P0 = 5.0 PSI / 0.34 bar, pressure-relief valve temporarily sealed for
+      the destructive run): holds at 1.0x, 1.5x, 2.0x and 3.0x P0 (15.0 PSI) passed with no seam creep, bulging or
+      delamination, and the ultimate burst peak reached 18.5 PSI / 1.28 bar = 3.70x working pressure (requirement 3.0x,
+      safety factor K = 3.70) when the side-wall drop-stitch yarns failed in tension producing an approximately 30 cm
+      linear tear while all high-frequency welded seams, hot-air reinforced corners, bottom seams and valve bases
+      remained intact. Full-water static load and dynamic impact test video record: the pool was filled for days and
+      checked with a laser level for wall alignment and deformation, plus adult seating on the rim and kids jumping,
+      proving rock-solid stability under full hydrostatic and live loads. The three PDF reports are downloadable on this
+      page together with the four in-lab test videos; OEM/ODM clients can request the same evidence pack for their own
+      production lots.
+    </p>
+  </section>
+</Layout>
