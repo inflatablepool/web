@@ -25,7 +25,7 @@ const pageTitle = q ? `Search: ${q}` : t('search.title') || 'Search';
   <section class="max-w-5xl mx-auto px-4 py-12 md:py-20">
     <div class="mb-8">
       <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2">{t('search.title') || 'Search'}</h1>
-      <form method="get" action={`/${lang}/search`} class="flex gap-2">
+      <form method="get" action={`/${lang}/search/`} class="flex gap-2">
         <input
           type="text"
           name="q"
@@ -148,9 +148,9 @@ const pageTitle = q ? `Search: ${q}` : t('search.title') || 'Search';
           escapeHtml(q) +
           '</strong>.</p><p class="text-gray-500 dark:text-gray-400 text-sm mt-2">Try a different keyword or browse <a href="/' +
           lang +
-          '/faq" class="text-sky-700 underline underline-offset-2 hover:underline">FAQ</a> or <a href="/' +
+          '/faq/" class="text-sky-700 underline underline-offset-2 hover:underline">FAQ</a> or <a href="/' +
           lang +
-          '/products" class="text-sky-700 underline underline-offset-2 hover:underline">products</a>.</p></div>';
+          '/products/" class="text-sky-700 underline underline-offset-2 hover:underline">products</a>.</p></div>';
         filterBar.classList.add('hidden');
         return;
       }

@@ -17,6 +17,14 @@ function stripHtml(html: string): string {
     .trim();
 }
 
+// All page URLs are emitted with a trailing slash: Cloudflare Pages serves the
+// directory index there directly, while the slash-less form costs every
+// search-result click an extra 308 round-trip.
+function pageUrl(path: string): string {
+  const p = path.replace(/\/+$/, '');
+  return p === '' ? '/' : `${p}/`;
+}
+
 function excerpt(s: string, n = 140): string {
   s = String(s || '').trim();
   if (s.length <= n) return s;
@@ -143,7 +151,7 @@ export const GET: APIRoute = async () => {
       const price = fm.price || {};
       items.push({
         title: fm.title || 'Untitled',
-        url: `${SITE}/products/${product.id.replace(/\.(md|mdx)$/i, '')}`,
+        url: pageUrl(`${SITE}/products/${product.id.replace(/\.(md|mdx)$/i, '')}`),
         excerpt: excerpt(fm.excerpt || fm.summary || fm.description || stripHtml(body)),
         type: 'product',
         image: toAssetUrl(fm.image) || '',
@@ -185,7 +193,7 @@ export const GET: APIRoute = async () => {
         if (typeof t === 'string') sectionTitles.push(t);
       }
 
-      const url =
+      const rawUrl =
         slug === 'home'
           ? lang === 'en'
             ? `${SITE}/`
@@ -193,6 +201,8 @@ export const GET: APIRoute = async () => {
           : lang === 'en'
             ? `${SITE}/${slug}`
             : `${SITE}/${lang}/${slug}`;
+
+      const url = pageUrl(rawUrl);
 
       const title =
         typeof hero?.title === 'string' ? stripHtml(hero.title) : slug.charAt(0).toUpperCase() + slug.slice(1);
@@ -319,7 +329,7 @@ export const GET: APIRoute = async () => {
   ] as const;
 
   for (const p of staticPages) {
-    const url = `${SITE}${p.url}`;
+    const url = pageUrl(`${SITE}${p.url}`);
     if (items.some((i) => i.url === url)) continue;
     items.push({
       title: p.title,
@@ -334,7 +344,7 @@ export const GET: APIRoute = async () => {
   // EN-only procurement guides (src/data/procurement-guides.ts) — the YAML scan
   // above never sees these.
   for (const g of procurementGuides) {
-    const url = `${SITE}/guides/${g.slug}`;
+    const url = pageUrl(`${SITE}/guides/${g.slug}`);
     if (items.some((i) => i.url === url)) continue;
     items.push({
       title: g.title,

@@ -669,18 +669,20 @@ const languageDialogTitle = headerUi?.['header.language'] || 'Language';
     input.addEventListener('input', function () {
       render(input.value);
     });
-    input.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
-        e.preventDefault();
-        const q = input.value.trim();
-        if (q) {
-          close();
-          const loc = document.querySelector('meta[name="x-locale"]')?.getAttribute('content') || 'en';
-          // English canonical lives at the root; other locales under /<lang>/.
-          window.location.href = (loc === 'en' ? '' : '/' + loc) + '/search?q=' + encodeURIComponent(q);
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const q = input.value.trim();
+          if (q) {
+            close();
+            const loc = document.querySelector('meta[name="x-locale"]')?.getAttribute('content') || 'en';
+            // English canonical lives at the root; other locales under /<lang>/.
+            // Keep the trailing slash: /search (no slash) 308s to /search/ on
+            // Cloudflare Pages, so the slash-less form wastes a request per search.
+            window.location.href = (loc === 'en' ? '' : '/' + loc) + '/search/?q=' + encodeURIComponent(q);
+          }
         }
-      }
-    });
+      });
     list.addEventListener('click', function (e) {
       const a = e.target instanceof Element ? e.target.closest('a') : null;
       if (a) {

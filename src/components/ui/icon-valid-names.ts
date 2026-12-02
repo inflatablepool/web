@@ -72,6 +72,7 @@ export const VALID_ICON_NAMES = new Set([
   "tabler:mail",
   "tabler:map-pin",
   "tabler:message-circle",
+  "tabler:moon",
   "tabler:package",
   "tabler:package-export",
   "tabler:package-import",
