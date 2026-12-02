@@ -135,7 +135,7 @@ export const BRAND: BrandIdentity = {
       icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
       title: 'Safety Tested',
       description:
-        'Residential pool safety standards and design references are reviewed only where confirmed for the specific model and market.',
+        'All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4 — safety information ships with the product documentation.',
     },
     {
       icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
