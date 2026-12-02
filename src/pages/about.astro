@@ -91,8 +91,14 @@ const crumbs = [{ name: t('nav.home') || 'Home', href: '/' }, { name: 'About' }]
             { term: 'Brand', detail: facts.brand.name },
             { term: 'Operated by', detail: facts.brand.operator },
             { term: 'Legal entity', detail: facts.brand.legalName },
-            { term: 'Location', detail: `${facts.office.city}, ${facts.office.province}, China` },
-            { term: 'Production base', detail: `${facts.factory.city}, ${facts.factory.province}, China` },
+            {
+              term: 'Location',
+              detail: `${facts.office.streetAddress}, ${facts.office.prefecture}, ${facts.office.city}, China, ${facts.office.postalCode}`,
+            },
+            {
+              term: 'Production base',
+              detail: `${facts.factory.streetAddress}, ${facts.factory.prefecture}, ${facts.factory.city}, China, ${facts.factory.postalCode}`,
+            },
             { term: 'Contracting entity', detail: 'Stated in your quotation and order documents' },
             {
               term: 'Quality & after-sales',

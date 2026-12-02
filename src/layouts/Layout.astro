@@ -129,9 +129,10 @@ const localizedHref = (locale: string) => {
               foundingDate: String(facts.brand.foundingYear),
               address: {
                 '@type': 'PostalAddress',
-                streetAddress: facts.office.label,
-                addressLocality: facts.office.city,
+                streetAddress: facts.office.streetAddress,
+                addressLocality: `${facts.office.prefecture}, ${facts.office.city}`,
                 addressRegion: facts.office.province,
+                postalCode: facts.office.postalCode,
                 addressCountry: facts.office.country,
               },
               foundingLocation: {

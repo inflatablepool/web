@@ -64,9 +64,10 @@ export function organizationNode() {
 
     address: {
       '@type': 'PostalAddress',
-      streetAddress: facts.office.label,
-      addressLocality: facts.office.city,
+      streetAddress: facts.office.streetAddress,
+      addressLocality: `${facts.office.prefecture}, ${facts.office.city}`,
       addressRegion: facts.office.province,
+      postalCode: facts.office.postalCode,
       addressCountry: facts.office.country,
     },
 
@@ -79,8 +80,10 @@ export function organizationNode() {
       name: facts.factory.label,
       address: {
         '@type': 'PostalAddress',
-        addressLocality: facts.factory.city,
+        streetAddress: facts.factory.streetAddress,
+        addressLocality: `${facts.factory.prefecture}, ${facts.factory.city}`,
         addressRegion: facts.factory.province,
+        postalCode: facts.factory.postalCode,
         addressCountry: facts.factory.country,
       },
     },
