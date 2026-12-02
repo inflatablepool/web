@@ -462,7 +462,7 @@ export async function buildSpecSheetPdf(product, company) {
   product.specs.forEach((spec, index) => {
     const labelLines = wrapText(spec.label, fonts.bold, 8.4, labelWidth - 20);
     const valueLines = wrapText(spec.value, fonts.regular, 8.8, valueWidth - 20);
-    const rowHeight = Math.max(25, Math.max(labelLines.length * 11.4, valueLines.length * 11.4) + 12);
+    const rowHeight = Math.max(23, Math.max(labelLines.length * 11.4, valueLines.length * 11.4) + 10);
 
     if (state.y - rowHeight < PORTRAIT_BOTTOM) {
       state = newPage();
