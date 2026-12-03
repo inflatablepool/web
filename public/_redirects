@@ -56,6 +56,11 @@
 /:lang/sample-request /sample-request/ 301
 /:lang/sample-request/ /sample-request/ 301
 
+# Case studies are EN-only content; give /:lang/ URLs a 301 fallback instead of 404.
+/:lang/case-studies /case-studies/ 301
+/:lang/case-studies/ /case-studies/ 301
+/:lang/case-studies/* /case-studies/:splat 301
+
 # P1-5: the round grey pool page was merged into the round blue pool page as a
 # colorway (same 23-size series, same dimensions). The grey SKU remains
 # purchasable on the merged page; only the separate page is retired.
