@@ -103,6 +103,177 @@ const STOPWORDS = {
   fi: ['ja', 'on', 'ei', 'se', 'että', 'niin', 'kuin', 'ovat', 'toi', 'hän', 'minä', 'sinä', 'tämä', 'mitä'],
   // pl 毕业清单 §16.4-4：波兰语停用词（token 正则 [a-zà-ÿ] 不含 ą/ć/ę/ł/ń/ś/ź/ż，选词避开这些字母）
   pl: ['na', 'do', 'jest', 'oraz', 'dla', 'jak', 'ale', 'czy', 'przez', 'bez', 'ten', 'tego', 'tym', 'tak', 'nie'],
+  // — 2026-12-10 毕业的 15 个拉丁字母语言停用词表（az et hr hu id lt lv ms ro sk sl sr tl tr uz）—
+  // 选词原则与 cs/pl 相同：只用 [a-zà-ÿ] + 撇号并词能完整切出的高频功能词
+  // （ə/ā/ī/š/ž/ġ/ő/ű/ı/ș/ț 等 Latin Extended-A/B 字母不在 token 正则内，含这些字母的词形被拆散，一律避开）。
+  // 非拉丁字母毕业语言（he th fa bg kk uk）不需要表：其正文 token 计数为 0 或命中
+  // 全脚本通道（Arabic/Cyrillic），det 不会是 'en'，已翻译页天然保持 self canonical。
+  // 近缘对（id/ms、hr/sr、az/tr）表内高度重叠 → 平局判 null → 保留，同样安全。
+  az: ['bir', 'bu', 'üçün', 'olan', 'kimi', 'daha', 'çox', 'sonra', 'yaxud', 'yeni', 'bütün'],
+  et: ['ja', 'on', 'ei', 'et', 'kui', 'see', 'ning', 'oma', 'või', 'ka', 'siis', 'nagu', 'seda', 'oled', 'oleme'],
+  hr: [
+    'je',
+    'su',
+    'za',
+    'na',
+    'od',
+    'do',
+    'iz',
+    'se',
+    'ne',
+    'ili',
+    'kao',
+    'ali',
+    'bez',
+    'uz',
+    'po',
+    'ima',
+    'koja',
+    'koji',
+    'koje',
+  ],
+  hu: [
+    'és',
+    'az',
+    'egy',
+    'hogy',
+    'nem',
+    'van',
+    'vannak',
+    'meg',
+    'mint',
+    'csak',
+    'még',
+    'vagy',
+    'pedig',
+    'után',
+    'nagyon',
+  ],
+  id: [
+    'dan',
+    'yang',
+    'di',
+    'ke',
+    'dari',
+    'ini',
+    'itu',
+    'dengan',
+    'untuk',
+    'tidak',
+    'adalah',
+    'pada',
+    'akan',
+    'atau',
+    'lebih',
+    'oleh',
+    'dalam',
+    'bisa',
+    'kami',
+    'kita',
+    'ada',
+  ],
+  lt: ['ir', 'yra', 'ne', 'su', 'kaip', 'kad', 'tai', 'arba', 'bet', 'galima', 'daug', 'nes', 'kada', 'tik', 'dar'],
+  lv: ['un', 'ir', 'no', 'ar', 'kas', 'par', 'tad', 'vai', 'ka', 'bet', 'nav', 'tas', 'kad'],
+  ms: [
+    'dan',
+    'yang',
+    'di',
+    'ke',
+    'dari',
+    'ini',
+    'itu',
+    'dengan',
+    'untuk',
+    'tidak',
+    'adalah',
+    'pada',
+    'akan',
+    'atau',
+    'lebih',
+    'oleh',
+    'dalam',
+    'kami',
+    'kita',
+    'ada',
+  ],
+  ro: ['de', 'la', 'un', 'cu', 'pentru', 'este', 'sunt', 'nu', 'sau', 'dar', 'pe', 'în', 'prin', 'care', 'mai'],
+  sk: ['na', 'je', 'sa', 'pre', 'alebo', 'ako', 'sú', 'nie', 'pri', 'od', 'do', 'po', 'ale', 'len', 'viac', 'takisto'],
+  sl: ['je', 'in', 'na', 'za', 'se', 'iz', 'ki', 'ali', 'ne', 'so', 'pri', 'od', 'do', 'kot', 'bil', 'bila', 'niso'],
+  sr: [
+    'je',
+    'su',
+    'za',
+    'na',
+    'od',
+    'do',
+    'iz',
+    'se',
+    'ne',
+    'ili',
+    'kao',
+    'ali',
+    'bez',
+    'uz',
+    'po',
+    'ima',
+    'koja',
+    'koji',
+    'koje',
+  ],
+  tl: [
+    'ang',
+    'ng',
+    'sa',
+    'mga',
+    'ay',
+    'para',
+    'hindi',
+    'isang',
+    'mula',
+    'dapat',
+    'kung',
+    'namin',
+    'natin',
+    'sila',
+    'may',
+    'walang',
+    'naman',
+  ],
+  tr: [
+    've',
+    'bir',
+    'bu',
+    'için',
+    'ile',
+    'olarak',
+    'çok',
+    'daha',
+    'sonra',
+    'veya',
+    'ama',
+    'göre',
+    'olan',
+    'her',
+    'yeni',
+  ],
+  uz: [
+    'va',
+    'bir',
+    'bu',
+    'uchun',
+    'bilan',
+    'sifatida',
+    'har',
+    'ham',
+    'yoki',
+    'kabi',
+    'bor',
+    'emas',
+    'edi',
+    'keyin',
+    'yana',
+    'shu',
+  ],
 };
 
 const LANGS = [
@@ -155,7 +326,9 @@ const FULL_SCRIPT = [
 // 捷克语功能词多为单字符介词（v/s/k/z/o/a/i），被 stopwordHits 的 length>1 过滤，
 // 停用词计数天然偏低（实测 cs/ap330 扩表后 cs=10:en=13 仍误折叠）；而英文页面
 // 这些字符数为 0，已翻译 cs 页面（labels：Šířka/Vnitřní/délka…）必然远超 6 个。
-// 斯洛伐克语共享部分字符，但 sk 为非毕业语言（整体 noindex，不进 fold 流程）。
+// 斯洛伐克语共享部分字符。sk 已毕业（2026-12-10）但停用词表未收录 sk：
+// 已翻译的 sk 页面会命中 cs/pl 共享词（na/je/se/to/do/od/po → det≠'en'），
+// 保持 self canonical 不被误折叠；正文仍是英文的页面 det='en' 照常折叠。
 // 注意：cs 不能用下面的脚本占比门限——正字法本身只用少量变音字母，占比天然偏低。
 const CS_DIACRITICS =
   /[\u010C\u010D\u010E\u010F\u011A\u011B\u0147\u0148\u0158\u0159\u0160\u0161\u0164\u0165\u016E\u016F\u017D\u017E]/g;
@@ -180,7 +353,11 @@ function scriptShare(text, re) {
 
 function stopwordHits(text) {
   const sample = (text || '').slice(0, 4000);
-  const words = sample.toLowerCase().match(/[a-zà-ÿ]+/g) || [];
+  // 撇号并入词元（' ’ ʻ ‘）：乌兹别克语的 to'liq / to'plami / Ko'proq 等高频
+  // 撇号词被切出孤立 "to"，全文 21 个 "to" 把纯乌兹别克语首页误判成英文
+  // （实测 /uz/ en=21 全部来自该切分）。任何停用词表都不含撇号词，
+  // 并词只会消除伪命中，不会给现有语言新增命中。
+  const words = sample.toLowerCase().match(/[a-zà-ÿ]+(?:['’ʻ‘][a-zà-ÿ]+)*/g) || [];
   const multi = words.filter((w) => w.length > 1);
   const hits = {};
   for (const [l, sw] of Object.entries(STOPWORDS)) {
@@ -238,7 +415,10 @@ function mainText(html) {
   const body = html.split('</head>')[1] || '';
   let t = (body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i) || [])[1] || body;
   t = t.replace(/<section\b[^>]*data-ai-block="tldr"[^>]*>[\s\S]*?<\/section>/gi, ' ');
-  t = t.replace(/<(script|style|nav|header|footer|template|noscript|svg)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ');
+  // select 一并剥离：联系页的 195 国英文国名下拉框是表单控件而非正文内容，
+  // 留在采样里会把已本地化的联系页误判为英文（实测 az/contact en=10 全来自
+  // 国名 "and"/"of"；sv/contact 曾因同类噪声专门建北欧变音通道来救）。
+  t = t.replace(/<(script|style|nav|header|footer|template|noscript|svg|select)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ');
   t = t
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<[^>]+>/g, ' ')

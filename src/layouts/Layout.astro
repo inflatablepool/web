@@ -25,7 +25,7 @@ import { defaultLang, setLang } from '~/i18n/config';
 import { getLangFromUrl, removeLang, localizeUseCasePath } from '~/i18n/utils';
 import { isRootOnlyRoute as isRootOnlyRouteFn } from '~/i18n/root-only';
 import facts from '~/config/facts.json';
-// P1-D：只为完整本地化并毕业的语言背书（cs 2026-09-27、sv/da/el/no/ru 2026-09-28、nl/fi/pl/ar/pt 2026-09-28、ja 2026-09-29 毕业，清单见 TECH.md §16.4），其余语言整体 noindex（见 seo-suppress.json）
+// P1-D：只为完整本地化并毕业的语言背书 hreflang（cs 2026-09-27、sv/da/el/no/ru 2026-09-28、nl/fi/pl/ar/pt 2026-09-28 毕业；ja 2026-09-29 毕业后随 63a1b18 语言下架移除；2026-12-10 az/bg/et/fa/he/hr/hu/id/kk/lt/lv/ms/ro/sk/sl/sr/th/tl/tr/uk/uz 全部毕业）。未翻译页面的 canonical 折叠见 scripts/fold-untranslated-canonical.mjs。
 const FULLY_LOCALIZED = [
   'en',
   'de',
@@ -43,6 +43,27 @@ const FULLY_LOCALIZED = [
   'pl',
   'ar',
   'pt',
+  'az',
+  'bg',
+  'et',
+  'fa',
+  'he',
+  'hr',
+  'hu',
+  'id',
+  'kk',
+  'lt',
+  'lv',
+  'ms',
+  'ro',
+  'sk',
+  'sl',
+  'sr',
+  'th',
+  'tl',
+  'tr',
+  'uk',
+  'uz',
 ];
 export interface Props {
   metadata?: MetaDataType;

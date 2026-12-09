@@ -34,10 +34,25 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from langdetect_lite import is_mismatch  # noqa: E402
 
-LOCALES = {"en", "fr", "de", "es", "pt", "it", "ar", "ru", "pl", "cs", "nl", "sv", "no", "el", "fi", "da"}
+LOCALES = {
+    "en", "fr", "de", "es", "pt", "it", "ar", "ru", "pl", "cs", "nl", "sv", "no", "el", "fi", "da",
+    # 2026-12-10 毕业的 21 语言（az bg et fa he hr hu id kk lt lv ms ro sk sl sr th tl tr uk uz）
+    "az", "bg", "et", "fa", "he", "hr", "hu", "id", "kk", "lt", "lv", "ms",
+    "ro", "sk", "sl", "sr", "th", "tl", "tr", "uk", "uz",
+}
+
+# langdetect_lite 实际能可靠判定的语言（脚本块 + 停用词表）。近缘语言对
+# （hr/sr/sl↔cs/pl、sk↔cs、et↔fi、ro↔fr、bg/kk/uk↔ru、fa↔ar、id↔ms、az↔tr）
+# 的正文会系统性命中邻近语言的停用词表（hr 正文命中 cs 表、et 命中 fi 表），
+# 对检测器不支持的 locale 做串台阻断会产生误报。这些 locale 只保留
+# lang 属性检查与 det=='en' 的未翻译告警（A-X），不做"语言串台"阻断。
+DETECT_SUPPORTED = LOCALES - {
+    "az", "bg", "et", "fa", "he", "hr", "hu", "id", "kk", "lt", "lv", "ms",
+    "ro", "sk", "sl", "sr", "th", "tl", "tr", "uk", "uz",
+} | {"ja", "zh"}
 
 # 跨语言 canonical 折叠是本站设计（本地页 → EN 根），G 检查时两边都去语言前缀比较
-STRIP_LOCALE = {"fr", "de", "es", "pt", "it", "ar", "ru", "pl", "cs", "nl", "sv", "no", "el", "fi", "da", "zh"}
+STRIP_LOCALE = LOCALES | {"zh"}
 
 
 def strip_locale(p):
@@ -65,7 +80,7 @@ GENERIC_TITLE = _load_generic_title()
 
 INTERNAL_RE = re.compile(r"(?:^|/)(?:internal|login|keystatic|api)(?:/|$)")
 
-TAG_STRIP = re.compile(r"<(script|style|nav|header|footer|template|noscript|svg)\b[^>]*>.*?</\1>", re.S | re.I)
+TAG_STRIP = re.compile(r"<(script|style|nav|header|footer|template|noscript|svg|select)\b[^>]*>.*?</\1>", re.S | re.I)
 
 # H. 事实一致性：每组正则在全站的匹配值必须唯一
 # 服务国家数：排除分销商/个人履历/客户群语境（distributors in / partnerships across / centers in），避免误报
@@ -173,7 +188,7 @@ def main():
                 # 阻断项只保留结构错误（lang 属性不符 / 语言串台）。
                 trans_gap.append(f"{rel}\t{expected}\t{title[:100]}")
                 warnings.append(f"[X] {rel} — locale={expected} 内容仍是英文（未翻译），conf={conf}　title={title[:60]!r}")
-            elif mism:
+            elif mism and expected in DETECT_SUPPORTED:
                 err("A", f"locale={expected} 但实际语种为 {det}（语言串台），conf={conf}　title={title[:60]!r}")
             # 单独校验 title 与 H1：实测到 /ar/people/ 正文是阿拉伯语但 title 是希腊语，
             # 合并样本会被正文“稀释”而漏报，因此必须单独跑一道。
@@ -183,7 +198,7 @@ def main():
                     if m2 and d2 == "en" and expected != "en":
                         trans_gap.append(f"{rel}\t{expected}\t{field}: {val[:100]}")
                         warnings.append(f"[X] {rel} — {field} 仍是英文（未翻译，conf={c2}）：{val[:70]!r}")
-                    elif m2:
+                    elif m2 and expected in DETECT_SUPPORTED:
                         err("A", f"{field} 语种为 {d2} 但 locale={expected}（conf={c2}）：{val[:70]!r}")
 
         # B. 禁用字符

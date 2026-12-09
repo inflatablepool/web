@@ -55,8 +55,47 @@ function normalizePath(p) {
   return t === '/' ? '/' : t + '/';
 }
 
-// P1-D：降级语言整体 noindex + 移出 sitemap/hreflang；hreflang alternates 只为背书语言输出（cs/sv/da/el/no/ru/nl/fi/pl/ar/pt 已毕业，清单见 TECH.md §16.4）
-const LANGS = ['fr', 'de', 'es', 'it', 'cs', 'sv', 'da', 'el', 'no', 'ru', 'nl', 'fi', 'pl', 'ar', 'pt'];
+// P1-D：降级语言整体 noindex + 移出 sitemap/hreflang；hreflang alternates 只为背书语言输出
+// （cs/sv/da/el/no/ru/nl/fi/pl/ar/pt 已毕业；2026-12-10 az/bg/et/fa/he/hr/hu/id/kk/lt/lv/ms/ro/sk/sl/sr/th/tl/tr/uk/uz 全部毕业）。
+// 未翻译页面由 fold-untranslated-canonical.mjs 折叠 canonical 后从 pages 中排除（canonical 检查），其 hreflang 亦不输出。
+const LANGS = [
+  'fr',
+  'de',
+  'es',
+  'it',
+  'cs',
+  'sv',
+  'da',
+  'el',
+  'no',
+  'ru',
+  'nl',
+  'fi',
+  'pl',
+  'ar',
+  'pt',
+  'az',
+  'bg',
+  'et',
+  'fa',
+  'he',
+  'hr',
+  'hu',
+  'id',
+  'kk',
+  'lt',
+  'lv',
+  'ms',
+  'ro',
+  'sk',
+  'sl',
+  'sr',
+  'th',
+  'tl',
+  'tr',
+  'uk',
+  'uz',
+];
 
 function hreflangLinks(urlPath, pages) {
   const m = /^\/([a-z]{2})\/(.*)$/.exec(urlPath);

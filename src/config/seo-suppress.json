@@ -1,5 +1,5 @@
 {
-  "_comment": "渲染层 noindex 判定配置。paths 为精确路径，regex 为路径前缀规则。渲染时输出 <meta name=robots content='noindex, follow'>。非毕业语言（az|bg|et|fa|he|hr|hu|id|kk|lt|lv|ms|ro|sk|sl|sr|th|tl|tr|uk|uz|zh）整体 noindex，/en/ 镜像路径 noindex。",
+  "_comment": "渲染层 noindex 判定配置。paths 为精确路径，regex 为路径前缀规则。渲染时输出 <meta name=robots content='noindex, follow'>。2026-12-10 毕业：az/bg/et/fa/he/hr/hu/id/kk/lt/lv/ms/ro/sk/sl/sr/th/tl/tr/uk/uz 内容已全量本地化，移除整体 noindex；/zh/ /ko/ 重定向壳页与 /en/ 镜像路径保持 noindex。",
   "regex": [
     "^/(?:[a-z]{2}/)?internal/",
     "^/(?:[a-z]{2}/)?login/?$",
@@ -9,7 +9,7 @@
     "^/(?:[a-z]{2}/)?internal/seo/",
     "^/(?:[a-z]{2}/)?register/?$",
     "^/(?:[a-z]{2}/)?thank-you/?$",
-    "^/(?:az|bg|et|fa|he|hr|hu|id|kk|lt|lv|ms|ro|sk|sl|sr|th|tl|tr|uk|uz|zh)(?:/|$)",
+    "^/zh(?:/|$)",
     "^/en/"
   ],
   "compareAllowlist": [],
