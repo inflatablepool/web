@@ -27,6 +27,27 @@ import DisclaimerFi from '~/components/legal/disclaimer.fi.astro';
 import DisclaimerPl from '~/components/legal/disclaimer.pl.astro';
 import DisclaimerAr from '~/components/legal/disclaimer.ar.astro';
 import DisclaimerPt from '~/components/legal/disclaimer.pt.astro';
+import DisclaimerAz from '~/components/legal/disclaimer.az.astro';
+import DisclaimerBg from '~/components/legal/disclaimer.bg.astro';
+import DisclaimerEt from '~/components/legal/disclaimer.et.astro';
+import DisclaimerFa from '~/components/legal/disclaimer.fa.astro';
+import DisclaimerHe from '~/components/legal/disclaimer.he.astro';
+import DisclaimerHr from '~/components/legal/disclaimer.hr.astro';
+import DisclaimerHu from '~/components/legal/disclaimer.hu.astro';
+import DisclaimerId from '~/components/legal/disclaimer.id.astro';
+import DisclaimerKk from '~/components/legal/disclaimer.kk.astro';
+import DisclaimerLt from '~/components/legal/disclaimer.lt.astro';
+import DisclaimerLv from '~/components/legal/disclaimer.lv.astro';
+import DisclaimerMs from '~/components/legal/disclaimer.ms.astro';
+import DisclaimerRo from '~/components/legal/disclaimer.ro.astro';
+import DisclaimerSk from '~/components/legal/disclaimer.sk.astro';
+import DisclaimerSl from '~/components/legal/disclaimer.sl.astro';
+import DisclaimerSr from '~/components/legal/disclaimer.sr.astro';
+import DisclaimerTh from '~/components/legal/disclaimer.th.astro';
+import DisclaimerTl from '~/components/legal/disclaimer.tl.astro';
+import DisclaimerTr from '~/components/legal/disclaimer.tr.astro';
+import DisclaimerUk from '~/components/legal/disclaimer.uk.astro';
+import DisclaimerUz from '~/components/legal/disclaimer.uz.astro';
 const Body: any =
   (
     {
@@ -45,6 +66,27 @@ const Body: any =
       pl: DisclaimerPl,
       ar: DisclaimerAr,
       pt: DisclaimerPt,
+      az: DisclaimerAz,
+      bg: DisclaimerBg,
+      et: DisclaimerEt,
+      fa: DisclaimerFa,
+      he: DisclaimerHe,
+      hr: DisclaimerHr,
+      hu: DisclaimerHu,
+      id: DisclaimerId,
+      kk: DisclaimerKk,
+      lt: DisclaimerLt,
+      lv: DisclaimerLv,
+      ms: DisclaimerMs,
+      ro: DisclaimerRo,
+      sk: DisclaimerSk,
+      sl: DisclaimerSl,
+      sr: DisclaimerSr,
+      th: DisclaimerTh,
+      tl: DisclaimerTl,
+      tr: DisclaimerTr,
+      uk: DisclaimerUk,
+      uz: DisclaimerUz,
     } as Record<string, any>
   )[lang] || null;
 
@@ -126,6 +168,111 @@ const META: Record<string, { title: string; description: string }> = {
     title: `Isenção de responsabilidade médica — ${SITE.name}`,
     description:
       'Isenção de responsabilidade médica para produtos e serviços Inflatable Pool Factory. Informações apenas para fins informativos e educacionais.',
+  },
+  az: {
+    title: 'Tibbi bildiriş — Inflatable Pool Factory',
+    description:
+      'Inflatable Pool Factory məhsul və xidmətlərinə dair tibbi bildiriş. Məlumatlar yalnız informasiya və təhsil məqsədləri üçündür.',
+  },
+  bg: {
+    title: 'Медицинска декларация — Inflatable Pool Factory',
+    description:
+      'Медицинска декларация относно продуктите и услугите на Inflatable Pool Factory. Информацията е само с информационна и образователна цел.',
+  },
+  et: {
+    title: 'Meditsiiniline vastutusest loobumine — Inflatable Pool Factory',
+    description:
+      'Inflatable Pool Factory toodete ja teenuste meditsiiniline vastutusest loobumine. Teave on mõeldud ainult teabe- ja hariduslikel eesmärkidel.',
+  },
+  fa: {
+    title: 'سلب مسئولیت پزشکی — Inflatable Pool Factory',
+    description:
+      'سلب مسئولیت پزشکی محصولات و خدمات Inflatable Pool Factory. اطلاعات فقط برای اهداف اطلاع‌رسانی و آموزشی است.',
+  },
+  he: {
+    title: 'כתב ויתור רפואי — Inflatable Pool Factory',
+    description:
+      'כתב ויתור רפואי לגבי המוצרים והשירותים של Inflatable Pool Factory. המידע מיועד למטרות מידע וחינוך בלבד.',
+  },
+  hr: {
+    title: 'Medicinska izjava — Inflatable Pool Factory',
+    description:
+      'Medicinska izjava o proizvodima i uslugama Inflatable Pool Factory. Informacije su namijenjene samo u informativne i obrazovne svrhe.',
+  },
+  hu: {
+    title: 'Orvosi nyilatkozat — Inflatable Pool Factory',
+    description:
+      'Orvosi nyilatkozat az Inflatable Pool Factory termékeivel és szolgáltatásaival kapcsolatban. Az információk kizárólag tájékoztatási és oktatási célokat szolgálnak.',
+  },
+  id: {
+    title: 'Penafian Medis — Inflatable Pool Factory',
+    description:
+      'Penafian medis mengenai produk dan layanan Inflatable Pool Factory. Informasi hanya untuk tujuan informasi dan pendidikan.',
+  },
+  kk: {
+    title: 'Медициналық жауапкершіліктен бас тарту — Inflatable Pool Factory',
+    description:
+      'Inflatable Pool Factory өнімдері мен қызметтеріне қатысты медициналық жауапкершіліктен бас тарту. Ақпарат тек ақпараттандыру және білім беру мақсаттарында.',
+  },
+  lt: {
+    title: 'Medicininis atsakomybės neigimas — Inflatable Pool Factory',
+    description:
+      'Medicininis atsakomybės neigimas dėl Inflatable Pool Factory produktų ir paslaugų. Informacija skirta tik informaciniais ir švietimo tikslais.',
+  },
+  lv: {
+    title: 'Medicīniskā atruna — Inflatable Pool Factory',
+    description:
+      'Medicīniskā atruna par Inflatable Pool Factory produktiem un pakalpojumiem. Informācija ir paredzēta tikai informēšanas un izglītības nolūkiem.',
+  },
+  ms: {
+    title: 'Penafian perubatan — Inflatable Pool Factory',
+    description:
+      'Penafian perubatan bagi produk dan perkhidmatan Inflatable Pool Factory. Maklumat adalah untuk tujuan maklumat dan pendidikan sahaja.',
+  },
+  ro: {
+    title: 'Avertisment medical — Inflatable Pool Factory',
+    description:
+      'Avertisment medical privind produsele și serviciile Inflatable Pool Factory. Informațiile sunt doar în scopuri informative și educative.',
+  },
+  sk: {
+    title: 'Lekárske vyhlásenie — Inflatable Pool Factory',
+    description:
+      'Lekárske vyhlásenie k výrobkom a službám spoločnosti Inflatable Pool Factory. Informácie slúžia výhradne na informačné a vzdelávacie účely.',
+  },
+  sl: {
+    title: 'Medicinsko obvestilo — Inflatable Pool Factory',
+    description:
+      'Medicinsko obvestilo o izdelkih in storitvah podjetja Inflatable Pool Factory. Informacije so namenjene izključno informativnim in izobraževalnim namenom.',
+  },
+  sr: {
+    title: 'Medicinsko obaveštenje — Inflatable Pool Factory',
+    description:
+      'Medicinsko obaveštenje o proizvodima i uslugama kompanije Inflatable Pool Factory. Informacije služe isključivo informativne i obrazovne svrhe.',
+  },
+  th: {
+    title: 'คำชี้แจงทางการแพทย์ — Inflatable Pool Factory',
+    description:
+      'คำชี้แจงทางการแพทย์สำหรับผลิตภัณฑ์และบริการของ Inflatable Pool Factory ข้อมูลมีวัตถุประสงค์เพื่อให้ข้อมูลและการศึกษาเท่านั้น',
+  },
+  tl: {
+    title: 'Medikal na pagtatatuwa — Inflatable Pool Factory',
+    description:
+      'Medikal na pagtatatuwa para sa mga produkto at serbisyo ng Inflatable Pool Factory. Ang impormasyon ay para sa mga layuning pang-impormasyon at pang-edukasyon lamang.',
+  },
+  tr: {
+    title: 'Tıbbi uyarı — Inflatable Pool Factory',
+    description:
+      'Inflatable Pool Factory ürün ve hizmetlerine ilişkin tıbbi uyarı. Bilgiler yalnızca bilgilendirme ve eğitim amaçlıdır.',
+  },
+  uk: {
+    title: 'Медичне застереження — Inflatable Pool Factory',
+    description:
+      'Медичне застереження щодо продукції та сервісів Inflatable Pool Factory. Інформація призначена лише для інформаційних та освітніх цілей.',
+  },
+  uz: {
+    title: 'Tibbiy bayonot — Inflatable Pool Factory',
+    description:
+      "Inflatable Pool Factory mahsulotlari va xizmatlariga oid tibbiy bayonot. Ma'lumotlar faqat ma'lumot berish va ta'lim maqsadlarida berilgan.",
   },
 };
 const meta = META[lang] || META.en;

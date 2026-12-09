@@ -27,6 +27,27 @@ import TermsFi from '~/components/legal/terms.fi.astro';
 import TermsPl from '~/components/legal/terms.pl.astro';
 import TermsAr from '~/components/legal/terms.ar.astro';
 import TermsPt from '~/components/legal/terms.pt.astro';
+import TermsAz from '~/components/legal/terms.az.astro';
+import TermsBg from '~/components/legal/terms.bg.astro';
+import TermsEt from '~/components/legal/terms.et.astro';
+import TermsFa from '~/components/legal/terms.fa.astro';
+import TermsHe from '~/components/legal/terms.he.astro';
+import TermsHr from '~/components/legal/terms.hr.astro';
+import TermsHu from '~/components/legal/terms.hu.astro';
+import TermsId from '~/components/legal/terms.id.astro';
+import TermsKk from '~/components/legal/terms.kk.astro';
+import TermsLt from '~/components/legal/terms.lt.astro';
+import TermsLv from '~/components/legal/terms.lv.astro';
+import TermsMs from '~/components/legal/terms.ms.astro';
+import TermsRo from '~/components/legal/terms.ro.astro';
+import TermsSk from '~/components/legal/terms.sk.astro';
+import TermsSl from '~/components/legal/terms.sl.astro';
+import TermsSr from '~/components/legal/terms.sr.astro';
+import TermsTh from '~/components/legal/terms.th.astro';
+import TermsTl from '~/components/legal/terms.tl.astro';
+import TermsTr from '~/components/legal/terms.tr.astro';
+import TermsUk from '~/components/legal/terms.uk.astro';
+import TermsUz from '~/components/legal/terms.uz.astro';
 const Body: any =
   (
     {
@@ -45,6 +66,27 @@ const Body: any =
       pl: TermsPl,
       ar: TermsAr,
       pt: TermsPt,
+      az: TermsAz,
+      bg: TermsBg,
+      et: TermsEt,
+      fa: TermsFa,
+      he: TermsHe,
+      hr: TermsHr,
+      hu: TermsHu,
+      id: TermsId,
+      kk: TermsKk,
+      lt: TermsLt,
+      lv: TermsLv,
+      ms: TermsMs,
+      ro: TermsRo,
+      sk: TermsSk,
+      sl: TermsSl,
+      sr: TermsSr,
+      th: TermsTh,
+      tl: TermsTl,
+      tr: TermsTr,
+      uk: TermsUk,
+      uz: TermsUz,
     } as Record<string, any>
   )[lang] || null;
 
@@ -116,6 +158,102 @@ const META: Record<string, { title: string; description: string }> = {
   pt: {
     title: `Termos e Condições — ${SITE.name}`,
     description: 'Inflatable Pool Factory termos e condições que regem o uso de nosso site e serviços.',
+  },
+  az: {
+    title: 'Şərtlər və qaydalar — Inflatable Pool Factory',
+    description:
+      'Vebsaytımızın və xidmətlərimizin istifadəsini tənzimləyən Inflatable Pool Factory şərtləri və qaydaları.',
+  },
+  bg: {
+    title: 'Общи условия — Inflatable Pool Factory',
+    description: 'Общи условия на Inflatable Pool Factory, уреждащи използването на нашия уебсайт и услуги.',
+  },
+  et: {
+    title: 'Tingimused — Inflatable Pool Factory',
+    description: 'Inflatable Pool Factory tingimused, mis reguleerivad meie veebisaidi ja teenuste kasutamist.',
+  },
+  fa: {
+    title: 'شرایط و مقررات — Inflatable Pool Factory',
+    description: 'شرایط و مقررات Inflatable Pool Factory که استفاده از وب‌سایت و خدمات ما را تنظیم می‌کند.',
+  },
+  he: {
+    title: 'תנאים והגבלות — Inflatable Pool Factory',
+    description: 'התנאים וההגבלות של Inflatable Pool Factory המסדירים את השימוש באתר ובשירותים שלנו.',
+  },
+  hr: {
+    title: 'Uvjeti korištenja — Inflatable Pool Factory',
+    description: 'Uvjeti korištenja Inflatable Pool Factory koji uređuju korištenje našeg web-mjesta i usluga.',
+  },
+  hu: {
+    title: 'Felhasználási feltételek — Inflatable Pool Factory',
+    description:
+      'Az Inflatable Pool Factory felhasználási feltételei, amelyek weboldalunk és szolgáltatásaink használatát szabályozzák.',
+  },
+  id: {
+    title: 'Syarat dan Ketentuan — Inflatable Pool Factory',
+    description: 'Syarat dan Ketentuan Inflatable Pool Factory yang mengatur penggunaan situs web dan layanan kami.',
+  },
+  kk: {
+    title: 'Шарттар мен ережелер — Inflatable Pool Factory',
+    description:
+      'Біздің веб-сайт пен қызметтерді пайдалануды реттейтін Inflatable Pool Factory шарттары мен ережелері.',
+  },
+  lt: {
+    title: 'Naudojimo sąlygos — Inflatable Pool Factory',
+    description: 'Inflatable Pool Factory naudojimo sąlygos, reglamentuojančios mūsų svetainės ir paslaugų naudojimą.',
+  },
+  lv: {
+    title: 'Noteikumi un nosacījumi — Inflatable Pool Factory',
+    description:
+      'Inflatable Pool Factory noteikumi un nosacījumi, kas regulē mūsu tīmekļa vietnes un pakalpojumu izmantošanu.',
+  },
+  ms: {
+    title: 'Terma dan syarat — Inflatable Pool Factory',
+    description: 'Terma dan syarat Inflatable Pool Factory yang mengawal penggunaan tapak web dan perkhidmatan kami.',
+  },
+  ro: {
+    title: 'Termeni și condiții — Inflatable Pool Factory',
+    description:
+      'Termenii și condițiile Inflatable Pool Factory care reglementează utilizarea site-ului nostru web și a serviciilor noastre.',
+  },
+  sk: {
+    title: 'Podmienky používania — Inflatable Pool Factory',
+    description:
+      'Podmienky používania spoločnosti Inflatable Pool Factory, ktorými sa riadi používanie nášho webu a našich služieb.',
+  },
+  sl: {
+    title: 'Pogoji uporabe — Inflatable Pool Factory',
+    description:
+      'Pogoji uporabe podjetja Inflatable Pool Factory, ki urejajo uporabo našega spletnega mesta in naših storitev.',
+  },
+  sr: {
+    title: 'Uslovi korišćenja — Inflatable Pool Factory',
+    description:
+      'Uslovi korišćenja kompanije Inflatable Pool Factory kojima se uređuje korišćenje našeg veb-sajta i naših usluga.',
+  },
+  th: {
+    title: 'ข้อกำหนดและเงื่อนไข — Inflatable Pool Factory',
+    description: 'ข้อกำหนดและเงื่อนไขของ Inflatable Pool Factory ที่ใช้บังคับการใช้เว็บไซต์และบริการของเรา',
+  },
+  tl: {
+    title: 'Mga tuntunin at kondisyon — Inflatable Pool Factory',
+    description:
+      'Ang mga tuntunin at kondisyon ng Inflatable Pool Factory na namamahala sa paggamit ng aming website at mga serbisyo.',
+  },
+  tr: {
+    title: 'Şartlar ve koşullar — Inflatable Pool Factory',
+    description:
+      'Web sitemizin ve hizmetlerimizin kullanımını düzenleyen Inflatable Pool Factory şartları ve koşulları.',
+  },
+  uk: {
+    title: 'Умови та положення — Inflatable Pool Factory',
+    description:
+      'Умови та положення Inflatable Pool Factory, які регулюють використання нашого веб-сайту та наших сервісів.',
+  },
+  uz: {
+    title: 'Shartlar va qoidalar — Inflatable Pool Factory',
+    description:
+      'Veb-saytimiz va xizmatlarimizdan foydalanishni tartibga soluvchi Inflatable Pool Factory shartlari va qoidalari.',
   },
 };
 const meta = META[lang] || META.en;
