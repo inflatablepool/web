@@ -80,7 +80,10 @@ GENERIC_TITLE = _load_generic_title()
 
 INTERNAL_RE = re.compile(r"(?:^|/)(?:internal|login|keystatic|api)(?:/|$)")
 
-TAG_STRIP = re.compile(r"<(script|style|nav|header|footer|template|noscript|svg|select)\b[^>]*>.*?</\1>", re.S | re.I)
+# 注意：gate 采样保留 <select>（国名下拉是本地化文本）——es/contact 这类
+# 短样本去掉 select 后会丢掉决定性的西语国名证据，置信度 0.9+ 误判为 pt
+# 触发 A 类误报。fold 脚本去掉 select 是另一个原因：英文下拉虚增 en 计数。
+TAG_STRIP = re.compile(r"<(script|style|nav|header|footer|template|noscript|svg)\b[^>]*>.*?</\1>", re.S | re.I)
 
 # H. 事实一致性：每组正则在全站的匹配值必须唯一
 # 服务国家数：排除分销商/个人履历/客户群语境（distributors in / partnerships across / centers in），避免误报
