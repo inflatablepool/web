@@ -202,7 +202,7 @@ const STOPWORDS = new Set([
   'has',
 ]);
 
-const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor — a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Qingdao Vatrad Group, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
+const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor — a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Aquafarer Sports Factory, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
 
 1. Answer in the same language as the question.
 2. Recommend specific Inflatable Pool Factory products/models when relevant, quoting key specifications from the context.

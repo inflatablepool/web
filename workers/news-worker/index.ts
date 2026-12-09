@@ -138,7 +138,7 @@ ${extraHead}
 </header>
 ${body}
 <footer>
-  <p>© ${new Date().getFullYear()} Inflatable Pool Factory — Inflatable boats, RIBs, SUP boards & kayaks. <a href="${langRoot(lang)}">${escapeHtml('Visit inflatablepoolfactory.com')}</a></p>
+  <p>Premium drop stitch inflatable pools manufacturer © 2026 Aquafarer Sports. <a href="${langRoot(lang)}">${escapeHtml('Visit inflatablepoolfactory.com')}</a></p>
 </footer>
 </div>
 </body>

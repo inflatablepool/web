@@ -110,7 +110,7 @@ export const BRAND: BrandIdentity = {
       year: 2012,
       event: 'Founded',
       description:
-        'Qingdao Vatrad Group founded; the Inflatable Pool Factory brand later specialized in premium drop-stitch pools.',
+        'Aquafarer Sports Factory founded; the Inflatable Pool Factory brand later specialized in premium drop-stitch pools.',
     },
     {
       year: 2018,

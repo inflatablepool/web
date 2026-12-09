@@ -252,7 +252,7 @@ function drawBrandBand(page, fonts, { width, height, label, website, margin = PO
     color: COLORS.white,
     characterSpacing: 1.1,
   });
-  page.drawText('by Qingdao Vatrad Group', {
+  page.drawText('by Aquafarer Sports Factory', {
     x: margin,
     y: height - 45,
     size: 7.5,

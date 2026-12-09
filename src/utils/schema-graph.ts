@@ -72,7 +72,7 @@ export function organizationNode() {
     },
 
     // 品牌与生产团队位于青岛。
-    // address 是法律实体（Qingdao Vatrad Group）的注册地址，
+    // address 是法律实体（Aquafarer Sports Factory）的注册地址，
     // location 单独声明青岛生产基地。
     location: {
       '@type': 'Place',
