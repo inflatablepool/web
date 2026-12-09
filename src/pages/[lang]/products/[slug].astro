@@ -66,6 +66,13 @@ const rec = recRaw ? localizeProduct(recRaw, lang) : undefined;
 // UI dictionary has no localized title for this language.
 if (rec && recRaw && rec.name && rec.name !== recRaw.name && product.title === rawProduct.title) {
   product.title = rec.name;
+  // The MDX frontmatter carries an English metadata.title/description that
+  // would override the localized defaults in the merge below. lodash merge
+  // skips undefined sources, so clear them the same way localizeProductData
+  // does.
+  if (product.metadata) {
+    product.metadata = { ...product.metadata, title: undefined, description: undefined };
+  }
 }
 
 // Content-collection entries can carry empty defaults ([] / {}) for the AI
