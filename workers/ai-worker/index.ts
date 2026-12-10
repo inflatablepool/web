@@ -128,7 +128,14 @@ const MAX_QUESTION = 500;
 const EMBED_BATCH = 48;
 const UPSERT_BATCH = 100;
 const EMBED_ATTEMPTS = 4;
-const REINDEX_SLICE_CHUNKS = 1200;
+// Per-request slice size for /api/reindex. Must stay small enough that one
+// HTTP request (corpus fetch + embed batches + upserts) finishes well inside
+// the ~70s zone request-duration limit — the cursor/meta/quota state is only
+// committed at the END of a request, so an oversized slice that gets killed
+// mid-flight never makes progress and the caller retries it forever. 96
+// chunks = 2 embed batches ≈ 10s per request; larger rebuilds resume across
+// calls via the saved cursor (CI polls / cron sweeps the remainder).
+const REINDEX_SLICE_CHUNKS = 96;
 const CRON_MAX_SLICES = 20;
 const CRON_MAX_MS = 10 * 60 * 1000;
 // --- Abuse damping + cost guard (reference: KV-based; local: R2-backed) ---
