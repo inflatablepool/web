@@ -13,7 +13,46 @@ const PAGES_MAX_BYTES = 25 * 1024 * 1024;
 
 const MODEL = '@cf/baai/bge-m3';
 const DIMENSIONS = 1024;
-const LANGS = ['en', 'fr', 'de', 'es', 'pt', 'it', 'ar', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da', 'cs'];
+const LANGS = [
+  'en',
+  'fr',
+  'de',
+  'es',
+  'pt',
+  'it',
+  'ar',
+  'ru',
+  'pl',
+  'nl',
+  'sv',
+  'no',
+  'el',
+  'fi',
+  'da',
+  'cs',
+  // 2026-12-10 毕业的 21 语言（az bg et fa he hr hu id kk lt lv ms ro sk sl sr th tl tr uk uz）
+  'az',
+  'bg',
+  'et',
+  'fa',
+  'he',
+  'hr',
+  'hu',
+  'id',
+  'kk',
+  'lt',
+  'lv',
+  'ms',
+  'ro',
+  'sk',
+  'sl',
+  'sr',
+  'th',
+  'tl',
+  'tr',
+  'uk',
+  'uz',
+];
 const SKIP_PREFIXES = ['en/', 'llms/', 'internal/', 'keystatic/', 'admin/', 'login/'];
 const THIN_TEXT = 400;
 const CHUNK_TARGET = 1600;
@@ -147,25 +186,8 @@ function main() {
   files.sort();
 
   const byLocale = new Map(LANGS.map((l) => [l, []]));
+  const pagesIndexed = Object.fromEntries(LANGS.map((l) => [l, 0]));
   const skipped = { enMirror: 0, prefix: 0, redirect: 0, noindex: 0, folded: 0, thin: 0 };
-  const pagesIndexed = {
-    en: 0,
-    fr: 0,
-    de: 0,
-    es: 0,
-    pt: 0,
-    it: 0,
-    ar: 0,
-    ru: 0,
-    pl: 0,
-    nl: 0,
-    sv: 0,
-    no: 0,
-    el: 0,
-    fi: 0,
-    da: 0,
-    cs: 0,
-  };
 
   for (const file of files) {
     const rel = path.relative(DIST, file).replaceAll('\\', '/');

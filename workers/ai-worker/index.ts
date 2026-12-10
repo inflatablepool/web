@@ -151,7 +151,13 @@ const META_KEY = 'ai/corpus-meta.json';
 const STATE_KEY = 'ai/reindex-state.json';
 const LOG_KEY = 'ai/reindex-log.json';
 const LOG_KEEP = 90;
-const LOCALES = ['en', 'fr', 'de', 'es', 'pt', 'it', 'ar', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da'];
+// Keep in sync with the corpus generator (scripts/generate-ai-corpus.mjs LANGS).
+// Unknown locale values fall back to 'en' in normalizeLocale.
+const LOCALES = [
+  'en', 'fr', 'de', 'es', 'pt', 'it', 'ar', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da', 'cs',
+  'az', 'bg', 'et', 'fa', 'he', 'hr', 'hu', 'id', 'kk', 'lt', 'lv', 'ms', 'ro', 'sk', 'sl', 'sr',
+  'th', 'tl', 'tr', 'uk', 'uz',
+];
 const STOPWORDS = new Set([
   'the',
   'and',
