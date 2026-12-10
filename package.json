@@ -42,7 +42,7 @@
     "check:content": "node scripts/check-ai-content.mjs",
     "test:assets": "node --test scripts/asset-ledger.test.mjs workers/admin-worker/asset-ledger.test.mjs",
     "test:content": "node --test scripts/ai-content.test.mjs workers/admin-worker/content-review.test.mjs",
-    "test:ai": "node --test workers/ai-worker/rfq-assistant.test.mjs",
+    "test:ai": "node --test workers/ai-worker/rfq-assistant.test.mjs workers/ai-worker/index.test.mjs",
     "test:pdf": "node --test scripts/product-pdf.test.mjs",
     "test:oem": "node --test src/lib/oem-brief.test.mjs",
     "test:prices": "node --test src/data/price-consistency.test.mjs",

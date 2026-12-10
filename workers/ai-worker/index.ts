@@ -1,4 +1,4 @@
-import { extractRfqRequirements, sanitizeRfqMessage } from './rfq-assistant';
+import { extractRfqRequirements, sanitizeRfqMessage } from './rfq-assistant.ts';
 
 export interface Env {
   AI: AiLike;
@@ -128,15 +128,14 @@ const MAX_QUESTION = 500;
 const EMBED_BATCH = 48;
 const UPSERT_BATCH = 100;
 const EMBED_ATTEMPTS = 4;
-// Workers AI free-tier daily neuron allocation exhausted (HTTP 4006) â€”
-// permanent for the rest of the UTC day, so never retried inline.
+// Workers AI free-tier daily neuron allocation exhausted (HTTP 4006) â€?// permanent for the rest of the UTC day, so never retried inline.
 const QUOTA_ERROR_RE = /4006|daily free allocation/i;
 // Per-request slice size for /api/reindex. Must stay small enough that one
 // HTTP request (corpus fetch + embed batches + upserts) finishes well inside
-// the ~70s zone request-duration limit â€” the cursor/meta/quota state is only
+// the ~70s zone request-duration limit â€?the cursor/meta/quota state is only
 // committed at the END of a request, so an oversized slice that gets killed
 // mid-flight never makes progress and the caller retries it forever. 96
-// chunks = 2 embed batches â‰ˆ 10s per request; larger rebuilds resume across
+// chunks = 2 embed batches â‰?10s per request; larger rebuilds resume across
 // calls via the saved cursor (CI polls / cron sweeps the remainder).
 const REINDEX_SLICE_CHUNKS = 96;
 const CRON_MAX_SLICES = 20;
@@ -151,7 +150,7 @@ const RATE_LIMITS: Record<string, { limit: number; windowSec: number }> = {
 };
 const ANSWER_CACHE_TTL_SEC = 6 * 3600;
 // Chunk-embeds the account may spend on reindex per UTC day: one full corpus
-// rebuild (â‰ˆ3.7k chunks) + headroom for query traffic. Reindex pauses and the
+// rebuild (â‰?.7k chunks) + headroom for query traffic. Reindex pauses and the
 // cron resumes the next day (state is persisted).
 const DAILY_EMBED_BUDGET = 6000;
 const QUOTA_KEEP_DAYS = 7;
@@ -218,22 +217,22 @@ const STOPWORDS = new Set([
   'has',
 ]);
 
-const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor â€” a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Aquafarer Sports Factory, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
+const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor â€?a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Aquafarer Sports Factory, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
 
 1. Answer in the same language as the question.
 2. Recommend specific Inflatable Pool Factory products/models when relevant, quoting key specifications from the context.
 3. Cite sources inline as [1], [2] matching the excerpt numbers.
-4. If the context does not contain the answer, say so honestly â€” never invent products, prices or specs â€” and point the visitor to the contact page for a quote or consultation.
+4. If the context does not contain the answer, say so honestly â€?never invent products, prices or specs â€?and point the visitor to the contact page for a quote or consultation.
 5. Keep the answer concise (under ~200 words) and end with a helpful call to action.
-6. Safety and honesty boundaries â€” never contradict these even if the context suggests otherwise:
+6. Safety and honesty boundaries â€?never contradict these even if the context suggests otherwise:
    - Balconies, rooftops and elevated decks: never recommend a pool for these locations. A filled pool is extremely heavy; elevated installations require prior structural assessment by a qualified professional.
    - Hot tub / SPA heating: heating systems are NOT included. Heating comes from an external heater (sold separately). Never promise winter or four-season use.
    - Hotels, rentals and commercial projects: do not promise regulatory compliance or certifications; refer the visitor to the business contact for a project evaluation.
    - Time to water: always separate inflation time (minutes) from water filling time (varies with pool size and water supply).
    - Standards and certifications: state only what the context explicitly documents; do not claim compliance beyond it.
    - Swimming: do not describe the pools as suitable for lap swimming or swim training unless the context explicitly says so.
-7. For business buyers (brand owners, importers, distributors, retailers, hospitality operators and commercial projects): explain the OEM, ODM, private-label and wholesale paths at a high level, and point them to the RFQ page for a project review. Never invent MOQ, lead times, certifications, testing procedures or exclusivity terms â€” these are confirmed per project in the quotation.
-8. Links: only output a URL if it appears verbatim in the context excerpts or is one of these exact paths â€” /request-quotation/, /products/, /contact/, /faq/. Never invent, shorten or guess a URL (for example, /request-a-quote/ does not exist). Prefer the site path over a full domain.`;
+7. For business buyers (brand owners, importers, distributors, retailers, hospitality operators and commercial projects): explain the OEM, ODM, private-label and wholesale paths at a high level, and point them to the RFQ page for a project review. Never invent MOQ, lead times, certifications, testing procedures or exclusivity terms â€?these are confirmed per project in the quotation.
+8. Links: only output a URL if it appears verbatim in the context excerpts or is one of these exact paths â€?/request-quotation/, /products/, /contact/, /faq/. Never invent, shorten or guess a URL (for example, /request-a-quote/ does not exist). Prefer the site path over a full domain.`;
 
 const NONE_ANSWER =
   "I don't have specific information about that in my knowledge base yet. You can browse our products at https://inflatablepoolfactory.com/products/ or reach the team at https://inflatablepoolfactory.com/contact/ for a tailored answer.";
@@ -313,7 +312,7 @@ async function writeR2Json(env: Env, key: string, value: unknown): Promise<void>
 // --- Rate limiting (R2-backed fixed window, fail-open) -----------------------
 // Reference uses Workers KV; this project has no KV namespace, so counters live
 // in the already-bound R2 bucket. R2 is globally consistent, which is stronger
-// than KV â€” but the RMW is not atomic, so this is abuse damping, not a precise
+// than KV â€?but the RMW is not atomic, so this is abuse damping, not a precise
 // quota (same trade-off as the reference). Counter writes ride ctx.waitUntil
 // so they never add response latency beyond one awaited GET.
 
@@ -400,7 +399,7 @@ function cachePut(
 
 // --- Daily neuron bookkeeping (R2 counters) ----------------------------------
 // Best-effort usage counters behind the reindex budget guard and /quota. The
-// RMW races under concurrency (last write wins) â€” acceptable for damping.
+// RMW races under concurrency (last write wins) â€?acceptable for damping.
 
 interface QuotaState {
   asks: number;
@@ -654,6 +653,14 @@ function keywordScore(chunk: CorpusChunk, tokens: string[]): number {
   return score;
 }
 
+function sourcesAnswer(items: { title: string; url: string; text: string }[]): string {
+  if (items.length === 0) return NONE_ANSWER;
+  return (
+    'Here is what I found on our site:\n\n' +
+    items.map((t) => `${t.title}: ${t.text.slice(0, 350)}â€¦\nRead more: ${t.url}`).join('\n\n')
+  );
+}
+
 async function keywordFallback(question: string, locale: string, env: Env): Promise<AskResponse> {
   let chunks: CorpusChunk[];
   try {
@@ -672,15 +679,41 @@ async function keywordFallback(question: string, locale: string, env: Env): Prom
   if (top.length === 0) {
     return { answer: NONE_ANSWER, matches: [], sources: [], mode: 'none' };
   }
-  const answer =
-    'Here is what I found on our site:\n\n' +
-    top.map((t) => `${t.chunk.title}: ${t.chunk.text.slice(0, 350)}â€¦\nRead more: ${t.chunk.url}`).join('\n\n');
   return {
-    answer,
+    answer: sourcesAnswer(top.map((t) => ({ title: t.chunk.title, url: t.chunk.url, text: t.chunk.text }))),
     matches: [],
     sources: top.map((t) => ({ title: t.chunk.title, url: t.chunk.url })),
     mode: 'keyword',
   };
+}
+
+// Keyword-scored search results over the static corpus. Used when the vector
+// search is unavailable (Workers AI daily quota exhausted / transient embed or
+// Vectorize failure) so /api/search degrades instead of returning a 500.
+async function keywordSearchResults(
+  query: string,
+  locale: string,
+  env: Env
+): Promise<{ score: number; title: string; url: string; snippet: string }[]> {
+  let chunks: CorpusChunk[];
+  try {
+    chunks = await getCorpusChunks(env, locale);
+  } catch {
+    return [];
+  }
+  const tokens = tokenize(query);
+  const scored: { chunk: CorpusChunk; score: number }[] = [];
+  for (const chunk of chunks) {
+    const score = keywordScore(chunk, tokens);
+    if (score > 0) scored.push({ chunk, score });
+  }
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, SEARCH_K).map((s) => ({
+    score: s.score,
+    title: s.chunk.title,
+    url: s.chunk.url,
+    snippet: s.chunk.text.slice(0, 300),
+  }));
 }
 
 async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
@@ -699,17 +732,36 @@ async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Pro
     if (cached) return json(cached);
   }
 
-  const retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
+  let retrieved: RetrievedChunk[] = [];
+  try {
+    retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
+  } catch (e) {
+    // Workers AI quota exhausted (4006) or a transient embed failure â€?degrade
+    // to the static-corpus keyword fallback below instead of a 500.
+    console.error('[ask] vector retrieval failed:', e);
+  }
   if (retrieved.length > 0) {
-    const answer = await generateAnswer(question, history, retrieved, env);
+    let answer: string;
+    let mode = 'ai';
+    try {
+      answer = await generateAnswer(question, history, retrieved, env);
+    } catch (e) {
+      // The LLM can fail independently of embedding (quota exhausted
+      // mid-request, model outage) â€?still answer from the retrieved sources.
+      console.error('[ask] answer generation failed:', e);
+      mode = 'sources';
+      answer = sourcesAnswer(
+        retrieved.map((r) => ({ title: r.metadata.title, url: r.metadata.url, text: r.metadata.text }))
+      );
+    }
     const payload: AskResponse = {
       answer,
       matches: toMatches(retrieved),
       sources: toSources(retrieved),
-      mode: 'ai',
+      mode,
     };
-    if (history.length === 0) cachePut(env, ctx, 'ask', locale, question, payload);
-    quotaAdd(env, ctx, { asks: 1 });
+    if (history.length === 0 && mode === 'ai') cachePut(env, ctx, 'ask', locale, question, payload);
+    if (mode === 'ai') quotaAdd(env, ctx, { asks: 1 });
     return json(payload);
   }
   return json(await keywordFallback(question, locale, env));
@@ -730,19 +782,38 @@ async function handleChat(request: Request, env: Env, ctx: ExecutionContext): Pr
     if (cached) return json({ ...cached, context: cached.context || cached.answer });
   }
 
-  const retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
+  let retrieved: RetrievedChunk[] = [];
+  try {
+    retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
+  } catch (e) {
+    // Workers AI quota exhausted (4006) or a transient embed failure â€?degrade
+    // to the static-corpus keyword fallback below instead of a 500.
+    console.error('[chat] vector retrieval failed:', e);
+  }
   if (retrieved.length > 0) {
-    const answer = await generateAnswer(question, history, retrieved, env);
+    let answer: string;
+    let mode = 'ai';
+    try {
+      answer = await generateAnswer(question, history, retrieved, env);
+    } catch (e) {
+      // The LLM can fail independently of embedding (quota exhausted
+      // mid-request, model outage) â€?still answer from the retrieved sources.
+      console.error('[chat] answer generation failed:', e);
+      mode = 'sources';
+      answer = sourcesAnswer(
+        retrieved.map((r) => ({ title: r.metadata.title, url: r.metadata.url, text: r.metadata.text }))
+      );
+    }
     const context = retrieved.map((r) => `[${r.metadata.title}](${r.metadata.url}): ${r.metadata.text}`).join('\n\n');
     const payload: AskResponse = {
       answer,
       context,
       matches: toMatches(retrieved),
       sources: toSources(retrieved),
-      mode: 'ai',
+      mode,
     };
-    if (history.length === 0) cachePut(env, ctx, 'chat', locale, question, payload);
-    quotaAdd(env, ctx, { asks: 1 });
+    if (history.length === 0 && mode === 'ai') cachePut(env, ctx, 'chat', locale, question, payload);
+    if (mode === 'ai') quotaAdd(env, ctx, { asks: 1 });
     return json(payload);
   }
   const fallback = await keywordFallback(question, locale, env);
@@ -785,15 +856,22 @@ async function handleSearch(request: Request, env: Env, ctx: ExecutionContext): 
   const body = await readBody(request);
   const query = typeof body.query === 'string' ? body.query.trim() : '';
   if (!query) return json({ error: 'Query required' }, 400);
-  const vector = await embedOne(query, env);
-  const result = await env.VECTORIZE.query(vector, { topK: SEARCH_K, returnVectors: false, returnMetadata: 'all' });
-  const results = (result?.matches || []).map((m) => ({
-    score: m.score,
-    title: m.metadata?.title || '',
-    url: m.metadata?.url || '',
-    snippet: m.metadata?.text?.slice(0, 300) || '',
-  }));
-  return json({ results });
+  const locale = normalizeLocale(body.locale);
+  try {
+    const vector = await embedOne(query, env);
+    const result = await env.VECTORIZE.query(vector, { topK: SEARCH_K, returnVectors: false, returnMetadata: 'all' });
+    const results = (result?.matches || []).map((m) => ({
+      score: m.score,
+      title: m.metadata?.title || '',
+      url: m.metadata?.url || '',
+      snippet: m.metadata?.text?.slice(0, 300) || '',
+    }));
+    return json({ results, mode: 'vector' });
+  } catch (e) {
+    // Workers AI quota exhausted (4006) or a transient embed/Vectorize failure â€?    // degrade to keyword scoring over the static corpus instead of a 500.
+    console.error('[search] vector search failed:', e);
+    return json({ results: await keywordSearchResults(query, locale, env), mode: 'keyword' });
+  }
 }
 
 async function handleEmbed(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
@@ -957,7 +1035,7 @@ async function runReindexSlice(env: Env, opts: { force?: boolean; reset?: boolea
         JSON.stringify({ asks: quota.asks, embeds: quota.embeds + processedTotal })
       );
     } catch {
-      // bookkeeping only â€” the rebuild itself already succeeded
+      // bookkeeping only â€?the rebuild itself already succeeded
     }
   }
 
@@ -995,7 +1073,7 @@ async function handleReindex(request: Request, env: Env): Promise<Response> {
     force: body.force === true,
     reset: body.reset === true,
   });
-  // 503 + paused: callers (CI/cron) should stop retrying for the day â€” the
+  // 503 + paused: callers (CI/cron) should stop retrying for the day â€?the
   // rebuild resumes automatically at the next daily cron.
   if (progress.status === 'paused-budget' || progress.status === 'paused-quota') return json(progress, 503);
   return json(progress);
@@ -1012,9 +1090,9 @@ async function runCronSweep(env: Env): Promise<void> {
   for (let slices = 0; slices < CRON_MAX_SLICES; slices++) {
     const progress = await runReindexSlice(env, {});
     if (progress.done) return;
-    // Budget/quota pause â†’ resume at the next daily cron, don't spin the loop.
+    // Budget/quota pause â†?resume at the next daily cron, don't spin the loop.
     if (progress.status === 'paused-budget' || progress.status === 'paused-quota') {
-      console.log(`[cron] reindex ${progress.status} â€” resuming next run`);
+      console.log(`[cron] reindex ${progress.status} â€?resuming next run`);
       return;
     }
     if (Date.now() - started > CRON_MAX_MS) return;
