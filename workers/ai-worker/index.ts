@@ -128,6 +128,9 @@ const MAX_QUESTION = 500;
 const EMBED_BATCH = 48;
 const UPSERT_BATCH = 100;
 const EMBED_ATTEMPTS = 4;
+// Workers AI free-tier daily neuron allocation exhausted (HTTP 4006) —
+// permanent for the rest of the UTC day, so never retried inline.
+const QUOTA_ERROR_RE = /4006|daily free allocation/i;
 // Per-request slice size for /api/reindex. Must stay small enough that one
 // HTTP request (corpus fetch + embed batches + upserts) finishes well inside
 // the ~70s zone request-duration limit — the cursor/meta/quota state is only
@@ -508,6 +511,7 @@ async function embedBatch(texts: string[], env: Env): Promise<number[][]> {
       }
       lastError = new Error(`embedding shape mismatch: got ${vectors.length}/${texts.length}`);
     } catch (e) {
+      if (e instanceof Error && QUOTA_ERROR_RE.test(e.message)) throw e;
       lastError = e;
     }
     await sleep(300 * 2 ** attempt);
@@ -885,41 +889,59 @@ async function runReindexSlice(env: Env, opts: { force?: boolean; reset?: boolea
   const processed: Record<string, number> = {};
   let deletes = 0;
 
-  while (queue.length > 0 && budget > 0) {
-    const head = queue[0];
-    const corpus = await fetchJson<CorpusFile>(`${origin}${head.file}`);
-    const slice = corpus.chunks.slice(head.cursor, head.cursor + budget);
-    if (slice.length > 0) {
-      for (let i = 0; i < slice.length; i += EMBED_BATCH) {
-        const part = slice.slice(i, i + EMBED_BATCH);
-        const vectors = await embedBatch(
-          part.map((c) => c.text),
-          env
-        );
-        const toUpsert: VectorizeVector[] = part.map((c, j) => ({
-          id: c.id,
-          values: vectors[j],
-          metadata: chunkMetadata(c),
-        }));
-        for (let u = 0; u < toUpsert.length; u += UPSERT_BATCH) {
-          await env.VECTORIZE.upsert(toUpsert.slice(u, u + UPSERT_BATCH));
+  try {
+    while (queue.length > 0 && budget > 0) {
+      const head = queue[0];
+      const corpus = await fetchJson<CorpusFile>(`${origin}${head.file}`);
+      const slice = corpus.chunks.slice(head.cursor, head.cursor + budget);
+      if (slice.length > 0) {
+        for (let i = 0; i < slice.length; i += EMBED_BATCH) {
+          const part = slice.slice(i, i + EMBED_BATCH);
+          const vectors = await embedBatch(
+            part.map((c) => c.text),
+            env
+          );
+          const toUpsert: VectorizeVector[] = part.map((c, j) => ({
+            id: c.id,
+            values: vectors[j],
+            metadata: chunkMetadata(c),
+          }));
+          for (let u = 0; u < toUpsert.length; u += UPSERT_BATCH) {
+            await env.VECTORIZE.upsert(toUpsert.slice(u, u + UPSERT_BATCH));
+          }
         }
+        head.cursor += slice.length;
+        budget -= slice.length;
+        processed[head.locale] = (processed[head.locale] || 0) + slice.length;
       }
-      head.cursor += slice.length;
-      budget -= slice.length;
-      processed[head.locale] = (processed[head.locale] || 0) + slice.length;
-    }
-    if (head.cursor >= head.total || head.cursor >= corpus.chunks.length) {
-      const newIds = corpus.chunks.map((c) => c.id);
-      const newIdSet = new Set(newIds);
-      const staleIds = (meta[head.locale]?.ids || []).filter((id) => !newIdSet.has(id));
-      for (let d = 0; d < staleIds.length; d += UPSERT_BATCH) {
-        await env.VECTORIZE.deleteByIds(staleIds.slice(d, d + UPSERT_BATCH));
-        deletes += staleIds.slice(d, d + UPSERT_BATCH).length;
+      if (head.cursor >= head.total || head.cursor >= corpus.chunks.length) {
+        const newIds = corpus.chunks.map((c) => c.id);
+        const newIdSet = new Set(newIds);
+        const staleIds = (meta[head.locale]?.ids || []).filter((id) => !newIdSet.has(id));
+        for (let d = 0; d < staleIds.length; d += UPSERT_BATCH) {
+          await env.VECTORIZE.deleteByIds(staleIds.slice(d, d + UPSERT_BATCH));
+          deletes += staleIds.slice(d, d + UPSERT_BATCH).length;
+        }
+        meta[head.locale] = { hash: head.hash, count: newIds.length, ids: newIds };
+        queue.shift();
       }
-      meta[head.locale] = { hash: head.hash, count: newIds.length, ids: newIds };
-      queue.shift();
     }
+  } catch (e) {
+    // 4006 (daily neuron allocation exhausted) is a resumable pause, not a
+    // failure: committed slices stay committed (state/meta/quota are only
+    // written below on success), the caller stops retrying for the day and
+    // the daily cron finishes the queue after the UTC-midnight reset.
+    if (e instanceof Error && QUOTA_ERROR_RE.test(e.message)) {
+      return {
+        done: false,
+        status: 'paused-quota',
+        paused: 'quota',
+        resumeAt: `${new Date(Date.now() + 24 * 3600 * 1000).toISOString().slice(0, 10)}T00:05:00Z`,
+        processed,
+        remaining: queue.map((q) => ({ locale: q.locale, remaining: Math.max(0, q.total - q.cursor) })),
+      };
+    }
+    throw e;
   }
 
   const done = queue.length === 0;
@@ -975,7 +997,7 @@ async function handleReindex(request: Request, env: Env): Promise<Response> {
   });
   // 503 + paused: callers (CI/cron) should stop retrying for the day — the
   // rebuild resumes automatically at the next daily cron.
-  if (progress.status === 'paused-budget') return json(progress, 503);
+  if (progress.status === 'paused-budget' || progress.status === 'paused-quota') return json(progress, 503);
   return json(progress);
 }
 
@@ -990,9 +1012,9 @@ async function runCronSweep(env: Env): Promise<void> {
   for (let slices = 0; slices < CRON_MAX_SLICES; slices++) {
     const progress = await runReindexSlice(env, {});
     if (progress.done) return;
-    // Budget pause → resume at the next daily cron, don't spin the loop.
-    if (progress.status === 'paused-budget') {
-      console.log('[cron] reindex paused (daily embed budget) — resuming next run');
+    // Budget/quota pause → resume at the next daily cron, don't spin the loop.
+    if (progress.status === 'paused-budget' || progress.status === 'paused-quota') {
+      console.log(`[cron] reindex ${progress.status} — resuming next run`);
       return;
     }
     if (Date.now() - started > CRON_MAX_MS) return;

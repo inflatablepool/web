@@ -80,8 +80,8 @@ jobs:
             fi
             if [ "$code" = "503" ]; then
               paused=$(jq -r '.paused // empty' /tmp/reindex.json)
-              if [ "$paused" = "budget" ]; then
-                echo "::notice::Rebuild paused by the daily embed budget — the 03:00 UTC cron resumes it automatically."
+              if [ "$paused" = "budget" ] || [ "$paused" = "quota" ]; then
+                echo "::notice::Rebuild paused ($paused) — committed slices are kept and the 03:00 UTC cron resumes it automatically after the daily allocation resets."
                 exit 0
               fi
               sleep 5
@@ -109,6 +109,10 @@ jobs:
             -H "Content-Type: application/json" \
             -d '{"question":"What boats does Inflatable Pool Factory manufacture?"}')
           echo "[ask] HTTP $code: $(head -c 500 /tmp/ask.json)"
+          if grep -q "4006\|daily free allocation" /tmp/ask.json; then
+            echo "::notice::/api/ask hit the daily Workers AI neuron allocation — smoke test deferred to the next deploy (after the UTC-midnight reset)."
+            exit 0
+          fi
           answer=$(jq -r '.answer // empty' /tmp/ask.json)
           if [ "$code" != "200" ] || [ -z "$answer" ]; then
             echo "::error::/api/ask smoke test failed"
