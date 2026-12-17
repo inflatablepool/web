@@ -41,11 +41,41 @@ import { UI } from 'site:config';
       }
     }
 
+    const closeHeaderDropdowns = function () {
+      document.querySelectorAll('#header nav .dropdown.open').forEach(function (dropdown) {
+        dropdown.classList.remove('open');
+        const btn = dropdown.querySelector('[data-dropdown-toggle]');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+    };
+
     const onLoad = function () {
       let lastKnownScrollPosition = window.scrollY;
       let ticking = true;
 
-      attachEvent('#header nav', 'click', function () {
+      attachEvent('#header nav', 'click', function (e) {
+        // Sub-menu toggles (Pool Ideas, For Businesses, ...) must expand/collapse
+        // in place. Closing the whole mobile menu here made every dropdown link
+        // unreachable on touch devices (they were hidden together with the nav).
+        const target = e.target instanceof Element ? e.target : null;
+        const toggle = target ? target.closest('[data-dropdown-toggle]') : null;
+        if (toggle) {
+          const dropdown = toggle.closest('.dropdown');
+          const wasOpen = dropdown ? dropdown.classList.contains('open') : false;
+          document.querySelectorAll('#header nav .dropdown.open').forEach(function (other) {
+            other.classList.remove('open');
+            const btn = other.querySelector('[data-dropdown-toggle]');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          });
+          if (dropdown) {
+            dropdown.classList.toggle('open', !wasOpen);
+            toggle.setAttribute('aria-expanded', wasOpen ? 'false' : 'true');
+          }
+          return;
+        }
+
+        // A real navigation link (or a click outside the sub-menu) closes the menu.
+        closeHeaderDropdowns();
         document.querySelector('[data-aw-toggle-menu]')?.classList.remove('expanded');
         document.body.classList.remove('overflow-hidden');
         document.getElementById('header')?.classList.remove('h-screen');
@@ -63,6 +93,9 @@ import { UI } from 'site:config';
         document.getElementById('header')?.classList.toggle('bg-page');
         document.querySelector('#header nav')?.classList.toggle('hidden');
         document.querySelector('#header > div > div:last-child')?.classList.toggle('hidden');
+        if (!elem.classList.contains('expanded')) {
+          closeHeaderDropdowns();
+        }
       });
 
       document.addEventListener('keydown', function (e) {
@@ -76,6 +109,7 @@ import { UI } from 'site:config';
             document.getElementById('header')?.classList.remove('bg-page');
             document.querySelector('#header nav')?.classList.add('hidden');
             document.querySelector('#header > div > div:last-child')?.classList.add('hidden');
+            closeHeaderDropdowns();
           }
         }
       });
@@ -124,7 +158,7 @@ import { UI } from 'site:config';
         newlink.click();
       });
 
-      const screenSize = window.matchMedia('(max-width: 767px)');
+      const screenSize = window.matchMedia('(max-width: 1279px)');
       screenSize.addEventListener('change', function () {
         document.querySelector('[data-aw-toggle-menu]')?.classList.remove('expanded');
         document.body.classList.remove('overflow-hidden');
@@ -133,6 +167,7 @@ import { UI } from 'site:config';
         document.getElementById('header')?.classList.remove('bg-page');
         document.querySelector('#header nav')?.classList.add('hidden');
         document.querySelector('#header > div > div:last-child')?.classList.add('hidden');
+        closeHeaderDropdowns();
       });
 
       function applyHeaderStylesOnScroll() {
@@ -168,6 +203,7 @@ import { UI } from 'site:config';
       document.getElementById('header')?.classList.remove('h-screen');
       document.getElementById('header')?.classList.remove('expanded');
       document.querySelector('#header nav')?.classList.add('hidden');
+      closeHeaderDropdowns();
     };
 
     window.onload = onLoad;

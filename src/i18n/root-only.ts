@@ -21,7 +21,6 @@ export const ROOT_ONLY_ROUTES = [
   '/news',
   '/oem-odm',
   '/pool-ideas',
-  '/private-label',
   '/quality-control',
   '/sample-request',
   '/wholesale',

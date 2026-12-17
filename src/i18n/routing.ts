@@ -10,6 +10,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/about',
   '/contact',
   '/search',
+  '/private-label',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

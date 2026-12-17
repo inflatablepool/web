@@ -20,8 +20,6 @@
 /:lang/manufacturing/ /manufacturing/ 301
 /:lang/oem-odm /oem-odm/ 301
 /:lang/oem-odm/ /oem-odm/ 301
-/:lang/private-label /private-label/ 301
-/:lang/private-label/ /private-label/ 301
 /:lang/quality-control /quality-control/ 301
 /:lang/quality-control/ /quality-control/ 301
 /:lang/quality-control/* /quality-control/:splat 301
@@ -60,6 +58,16 @@
 /:lang/case-studies /case-studies/ 301
 /:lang/case-studies/ /case-studies/ 301
 /:lang/case-studies/* /case-studies/:splat 301
+
+# Private label is localized for the 36 enabled languages (real /<lang>/private-label/
+# pages). The retired locales ja/ko/zh have no such page, so deep links from old
+# hreflang/index entries fall back to the English page instead of 404ing.
+/ja/private-label /private-label/ 301
+/ja/private-label/ /private-label/ 301
+/ko/private-label /private-label/ 301
+/ko/private-label/ /private-label/ 301
+/zh/private-label /private-label/ 301
+/zh/private-label/ /private-label/ 301
 
 # P1-5: the round grey pool page was merged into the round blue pool page as a
 # colorway (same 23-size series, same dimensions). The grey SKU remains

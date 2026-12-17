@@ -133,6 +133,27 @@
   display: block;
 }
 
+/* Below the desktop (xl) breakpoint the header collapses into the burger menu.
+   There, hover/focus can no longer be relied on: sub-menus stay collapsed and
+   are toggled by the JS in BasicScripts.astro via the `.open` class. */
+@media (max-width: 1279px) {
+  #header nav .dropdown > .dropdown-menu {
+    display: none;
+  }
+
+  #header nav .dropdown.open > .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown > [data-dropdown-toggle] .dropdown-chevron {
+    transition: transform 0.2s ease;
+  }
+
+  .dropdown.open > [data-dropdown-toggle] .dropdown-chevron {
+    transform: rotate(180deg);
+  }
+}
+
 [astro-icon].icon-light > * {
   stroke-width: 1.2;
 }

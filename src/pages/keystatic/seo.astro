@@ -536,7 +536,7 @@ const PLATFORM_ICONS: Record<string, string> = {
       const saveBtn = document.getElementById('save-draft-btn');
       const publishBtn = document.getElementById('publish-btn');
       const file = form.dataset.file;
-      const sha = form.dataset.sha;
+      let sha = form.dataset.sha;
 
       const localeSelect = document.getElementById('locale-select');
       localeSelect?.addEventListener('change', () => {
