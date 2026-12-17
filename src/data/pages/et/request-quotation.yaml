@@ -1,0 +1,418 @@
+meta:
+  title: Küsi täispuhutava basseini OEM/ODMi pakkumist
+  description: Jagage oma toote spetsifikatsioone, kohandamisnõudeid ja hinnangulist tellimuse kogust, et alustada täispuhutava basseini OEM-i või ODM-i päringut.
+breadcrumb: Küsi pakkumist
+hero_text:
+  tagline: OEM-i / ODM-i tsitaat
+  title: Küsi täispuhutavat basseini<br />OEM/ODMi pakkumist
+  subtitle: |-
+    Jagage oma tootenõudeid, hinnangulist tellimuste kogust ja sihtturgu. Meie meeskond vaatab teabe üle ja määrab toote valiku, kohandamise või tootmispakkumise järgmised sammud.<br />
+    Kui teil on tehnilisi jooniseid, viitefotosid või pakendinõudeid, lisage need oma päringule.
+steps2_process:
+  title: Kuidas see töötab
+  subtitle: Neli lihtsat sammu päringust hinnapakkumiseni.
+  items:
+    - title: '1. samm: esitage oma nõuded'
+      description: Täitke allolev vorm oma ostja tüübi, tootetüübi, koguse, kohandamistaseme ja sihtturuga. Mida rohkem üksikasju esitate, seda täpsem on teie pakkumine.
+      icon: tabler:file-text
+    - title: '2. samm: vaatame üle ja anname nõu'
+      description: Meie tiim vaatab teie nõuded üle ja võib teiega selgituste saamiseks ühendust võtta. Pakume soovitusi suuruste, värvide, tarvikute ja sobiva OEM- või ODM-tee kohta.
+      icon: tabler:users
+    - title: '3. samm: saate oma hinnapakkumise'
+      description: Saate üksikasjaliku pakkumise, mis hõlmab kokkulepitud ulatust, ühikuhinda, tarneaega, maksetingimusi ja tarnevõimalusi. Vaatame nõuded üle ja vastame järgmiste sammudega; keerulised projektid võivad vajada tehnilist selgitust.
+      icon: tabler:currency-dollar
+    - title: '4. samm: tellimine ja kohaletoimetamine'
+      description: Pärast hinnapakkumise vastuvõtmist korraldame tootmise ja saatmise. Regulaarsed värskendused kogu protsessi vältel.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Projekti pakkumine
+  title: Rääkige meile oma täispuhutava basseini projektist
+  subtitle: '*-ga tähistatud väljad on kohustuslikud. Kui detaili pole veel kinnitatud, sisestage "TBD" ja meie meeskond võtab teiega ühendust.'
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Esita projekti pakkumine
+  success_message: Täname! Teie projekti lühikirjeldus on kätte saadud. Meie meeskond vaatab nõuded üle ja vastab 48 töötunni jooksul. Kui mõni detail puudub, võime enne pakkumise tegemist küsida selgitust sihtsuuruste, koguste, turu või pakendi kohta.
+  error_message: Teie pakkumise saatmisel läks midagi valesti. Proovige uuesti või saatke meile otse e-kiri aadressil info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Eesnimi
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Perekonnanimi
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: E-post
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Ettevõtte nimi
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Ostja tüüp
+      row: 3
+      type: select
+      required: true
+      placeholder: Valige ostja tüüp
+      options:
+        - value: Brand Owner / Private Label
+          label: Brändi omanik / privaatne kaubamärk
+        - value: Importer / Distributor
+          label: Importija / turustaja
+        - value: Retailer / E-commerce
+          label: Jaemüüja / e-kaubandus
+        - value: Hotel / Resort / Hospitality
+          label: Hotell / kuurort / külalislahkus
+        - value: Commercial Project
+          label: Äriprojekt
+        - value: Other
+          label: Muu
+    - name: productType
+      label: Toote tüüp
+      row: 3
+      type: select
+      required: true
+      placeholder: Valige toote tüüp
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Ristkülikukujuline Drop-Stitchbassein
+        - value: Round Pool (Blue)
+          label: Ümara bassein (sinine)
+        - value: Round Pool (Grey)
+          label: Round Pool (hall)
+        - value: SPA / Hot Tub
+          label: SPA / mullivann
+        - value: Custom OEM / ODM
+          label: Kohandatud OEM / ODM
+        - value: Not Sure Yet
+          label: Pole veel kindel
+    - name: quantity
+      label: Hinnanguline kogus
+      row: 4
+      type: text
+      required: true
+      placeholder: nt sihtkogus või TBD
+    - name: customizationLevel
+      label: Kohandamise tase
+      row: 4
+      type: select
+      required: true
+      placeholder: Valige kohandamistase
+      options:
+        - value: Standard Product
+          label: Standardtoode
+        - value: Logo / Branding Only
+          label: Ainult logo/bränding
+        - value: Custom Sizes, Colors or Packaging
+          label: Kohandatud suurused, värvid või pakend
+        - value: ODM / Product Development
+          label: ODM / tootearendus
+        - value: Not Sure Yet
+          label: Pole veel kindel
+    - name: country
+      label: Riik / sihtturg
+      row: 5
+      type: text
+      required: true
+      placeholder: nt. Saksamaa, AÜE, USA
+    - name: targetDelivery
+      label: Tarnekuupäev
+      row: 5
+      type: text
+      required: false
+      placeholder: nt. 2027. aasta II kvartal või TBD
+    - name: message
+      label: Projekti lühikirjeldus
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Toote mõõtmed, materjalid, kaubamärk, pakend ja muud nõuded...
+content_rfq_types:
+  tagline: Kolmetasandiline RFQ süsteem
+  title: Valige õige<br />päringu tase
+  subtitle: Erinevad tellimused vajavad erinevat detailsuse taset. Valige oma ostuetapile sobiv vorm.
+  items:
+    - title: Kiirepäring
+      description: 5-6 välja, 30 sekundit. Esmase kontakti, üldiste küsimuste või basseini saadavuse korral. Meie meeskond vaatab iga päringu üle ja jätkab järgmiste sammudega.
+      icon: tabler:bolt
+    - title: Standardne pakkumine
+      description: 8-10 välja, 2 minutit. Konkreetsete basseinipakkumiste jaoks koos mudelivaliku, koguse ja tarnenõuetega. Kinnitatud nõuete alusel koostatud detailne hinnapakkumine.
+      icon: tabler:file-text
+    - title: Projekti pakkumine
+      description: 10–14 välja, 5 minutit. Kohandatud konfiguratsiooni nõudvate kuurordiparkide, glamping-projektide, jaemüügiprogrammide või OEM/ODMi tootmise jaoks. Määratud pühendunud projektijuht.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Kiirepäring
+  subtitle: Kiire kontakt üldiste küsimuste ja esmaste teabepäringute korral.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+      placeholder: Teie täisnimi
+    - name: businessEmail
+      label: E-post
+      type: email
+      required: true
+      placeholder: sina@example.com
+    - name: companyName
+      label: Ettevõtte nimi (valikuline)
+      type: text
+      required: false
+      placeholder: Teie ettevõte
+    - name: buyerType
+      label: Ma olen...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Perekond / üksikklient
+        - value: Distributor / Importer
+          label: Turustaja/importija
+        - value: Brand Owner / Private Label
+          label: Brändi omanik / privaatne kaubamärk
+        - value: Hotel / Resort / Glamping
+          label: Hotell/kuurort/Glamping
+        - value: Retailer
+          label: Jaemüüja
+        - value: Other
+          label: Muu
+    - name: productInterest
+      label: Huvibassein
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Ristkülikukujuline Drop-Stitchbassein
+        - value: Round Drop Stitch Pool (Blue)
+          label: Drop-Stitchbassein (sinine)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Drop-Stitchbassein (hall)
+        - value: Pool with Cover
+          label: Kattega bassein
+        - value: OEM/ODM Custom
+          label: OEM/ODMi kohandatud
+    - name: message
+      label: Mida sa vajad?
+      type: textarea
+      required: false
+      placeholder: Teie nõuete lühikirjeldus...
+form_standard:
+  title: Standardne pakkumine
+  subtitle: Konkreetsete kogumite ja koguste üksikasjalik hinnapakkumise taotlus.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-post
+      type: email
+      required: true
+    - name: companyName
+      label: Ettevõtte nimi
+      type: text
+      required: false
+    - name: buyerType
+      label: Ostja tüüp
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Perekond / üksikklient
+        - value: Distributor / Importer
+          label: Turustaja/importija
+        - value: Brand Owner / Private Label
+          label: Brändi omanik / privaatne kaubamärk
+        - value: Hotel / Resort / Glamping
+          label: Hotell/kuurort/Glamping
+        - value: Retailer
+          label: Jaemüüja
+        - value: Other
+          label: Muu
+    - name: productModel
+      label: Basseini mudel/tüüp
+      type: text
+      required: true
+      placeholder: nt ristkülikukujuline bassein, ümmargune hall kattega bassein
+    - name: quantity
+      label: Hinnanguline kogus
+      type: text
+      required: true
+      placeholder: nt sihtkogus või proovitellimus
+    - name: targetMarket
+      label: Sihtturg/regioon
+      type: text
+      required: true
+      placeholder: nt EL, Põhja-Ameerika, Lähis-Ida
+    - name: deliveryTimeline
+      label: Soovitav kohaletoimetamine
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: 30 päeva jooksul
+        - value: 30-60 days
+          label: 30–60 päeva
+        - value: 60-90 days
+          label: 60–90 päeva
+        - value: Planning ahead (90+ days)
+          label: Ette planeerimine (90+ päeva)
+        - value: Just researching
+          label: Lihtsalt uurin
+    - name: message
+      label: Täiendavad üksikasjad
+      type: textarea
+      required: false
+form_project:
+  title: Projekti pakkumine
+  subtitle: Põhjalik projektipäring kuurordi-, jaemüügi- või OEM/ODMi programmide kohta.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-post
+      type: email
+      required: true
+    - name: companyName
+      label: Ettevõtte nimi
+      type: text
+      required: true
+    - name: buyerType
+      label: Ostja tüüp
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Turustaja/importija
+        - value: Brand Owner / Private Label
+          label: Brändi omanik / privaatne kaubamärk
+        - value: Hotel / Resort / Glamping
+          label: Hotell/kuurort/Glamping
+        - value: Retail Chain
+          label: Jaemüügikett
+        - value: Other
+          label: Muu
+    - name: projectType
+      label: Projekti tüüp
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Kuurortide/hotellide basseinid
+        - value: Glamping / Holiday Park
+          label: Glamping / Puhkepark
+        - value: Retail Program
+          label: Jaemüügiprogramm
+        - value: Private Label / OEM
+          label: Private Label / OEM
+        - value: Dealer Stock Order
+          label: Edasimüüja laotellimus
+        - value: Other
+          label: Muu
+    - name: poolTypes
+      label: Vajalikud on basseinitüübid
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Ristkülikukujulised Drop-Stitchbasseinid
+        - value: Round Blue Pools
+          label: Round Blue Pools
+        - value: Round Grey Pools
+          label: Ümarad hallid basseinid
+        - value: Pools with Covers
+          label: Kattega basseinid
+        - value: Custom Sizes
+          label: Kohandatud suurused
+    - name: fleetSize
+      label: Koguste vahemik
+      type: text
+      required: true
+      placeholder: nt aastane sihtmaht
+    - name: customRequirements
+      label: Kohandatud konfiguratsiooni vajadused
+      type: textarea
+      required: false
+      placeholder: Suurused, värvid, kaaned, kaubamärginõuded...
+    - name: targetMarket
+      label: Sihtturg
+      type: text
+      required: true
+    - name: budgetRange
+      label: Eelarve vahemik
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Alla 10 000 dollarit
+        - value: $10,000 - $50,000
+          label: 10 000–50 000 dollarit
+        - value: $50,000 - $200,000
+          label: 50 000–200 000 dollarit
+        - value: $200,000+
+          label: 200 000+ dollarit
+        - value: Prefer not to say
+          label: Eelistan mitte öelda
+    - name: deliveryTimeline
+      label: Projekti ajaskaala
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Kiireloomuline (30 päeva jooksul)
+        - value: Standard (45–60 days)
+          label: Standard (45–60 päeva)
+        - value: Planned (60–90 days)
+          label: Plaanitud (60–90 päeva)
+        - value: Future planning (90+ days)
+          label: Tuleviku planeerimine (90+ päeva)
+    - name: message
+      label: Projekti üksikasjad ja nõuded
+      type: textarea
+      required: false
+      placeholder: Kirjeldage oma projekti ja konkreetseid nõudeid...
+faq:
+  title: tsitaadi KKK
+  subtitle: Mida oodata enne ja pärast projekti lühikokkuvõtte esitamist?
+  columns: 2
+  items:
+    - title: Millist teavet on vaja täpse tsitaadi jaoks?
+      description: Toote tüüp või võrdlustoode, sihtmõõtmed, materjalid või toimivusnõuded, kaubamärgi- ja pakendivajadused, hinnanguline kogus, sihtturg ja tarnekuupäev. Kui detail on endiselt avatud, sisestage "TBD".
+      icon: tabler:file-invoice
+    - title: Kui kaua kulub hinnapakkumise saamine aega?
+      description: Enamikele päringutele vastatakse ühe tööpäeva jooksul ja täielik pakkumine saadetakse 48 töötunni jooksul. Keerulised või täielikult kohandatud konfiguratsioonid võivad enne lõpliku hinna määramist vajada tehnilist selgitust.
+      icon: tabler:clock
+    - title: Kas ma saan üles laadida jooniseid või viitepilte?
+      description: Jah. Spetsifikatsioonilehe, joonise, viitepildi või pakendi kunstiteose üleslaadimiseks kasutage valikulist manusevälja. Aktsepteeritavate vormingute hulka kuuluvad PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF ja ZIP, kuni 20 MB.
+      icon: tabler:paperclip
+    - title: Kas pakkumise esitamine loob tellimuse?
+      description: Ei. RFQ alustab projekti arutelu. Kaubandustingimused, näidised, tööriistad ja tootmine kinnitatakse alles pärast mõlema poole kirjalikku nõusolekut.
+      icon: tabler:checklist
+    - title: Millised on tüüpilised tootmise teostusajad?
+      description: Standardtootmine kestab 45 päeva väljaspool hooaega ja kuni 60 päeva jaanuari-aprilli kõrghooajal, arvestatakse hoiust ja kinnitatud kunstiteostest. Planeerige kõrghooaja tellimused varakult.
+      icon: tabler:calendar-stats
+cta:
+  title: Kas eelistate arutada meili teel?
+  subtitle: Saatke oma päring otse meie meeskonnale aadressil info@inflatablepoolfactory.com ja me vaatame selle üle ja vastame järgmiste sammudega.
+  actions:
+    - variant: primary
+      text: Saatke meile otse meilisõnum
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Joonis/viite üleslaadimine (valikuline)
+  file_hint: Spetsifikatsioonileht, joonis, viitekujutis või pakendamise kunstiteos – PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF või ZIP, kuni 20 MB.
+  consent_text: Nõustun oma isikuandmete töötlemisega kooskõlas
+  consent_link_text: Privaatsuspoliitika
+  consent_error: Enne esitamist kinnitage, et nõustute privaatsuspoliitikaga.

@@ -1,0 +1,418 @@
+meta:
+  title: Humiling ng Inflatable Pool OEM/ODM Quote
+  description: Ibahagi ang iyong mga detalye ng produkto, mga kinakailangan sa pag-customize at tinantyang dami ng order para magsimula ng inflatable pool na OEM o ODM na pagtatanong.
+breadcrumb: Humiling ng Sipi
+hero_text:
+  tagline: Sipi ng OEM / ODM
+  title: Humiling ng Inflatable Pool<br />OEM/ODM Quote
+  subtitle: |-
+    Ibahagi ang iyong mga kinakailangan sa produkto, tinantyang dami ng order at target na market. Susuriin ng aming team ang impormasyon at tutukuyin ang mga susunod na hakbang para sa pagpili ng produkto, pagpapasadya o panipi sa pagmamanupaktura.<br />
+    Kung mayroon kang mga teknikal na guhit, reference na larawan o mga kinakailangan sa packaging, isama ang mga ito sa iyong pagtatanong.
+steps2_process:
+  title: Paano Ito Gumagana
+  subtitle: Apat na simpleng hakbang mula sa pagtatanong hanggang sa panipi.
+  items:
+    - title: 'Hakbang 1: Isumite ang Iyong Mga Kinakailangan'
+      description: Punan ang form sa ibaba ng iyong uri ng mamimili, uri ng produkto, dami, antas ng pagpapasadya at target na merkado. Kung mas maraming detalye ang ibibigay mo, mas tumpak ang iyong quotation.
+      icon: tabler:file-text
+    - title: 'Hakbang 2: Nagsusuri at Nagpapayo Kami'
+      description: Sinusuri ng aming team ang iyong mga kinakailangan at maaaring makipag-ugnayan sa iyo para sa paglilinaw. Nagbibigay kami ng mga rekomendasyon sa mga laki, kulay, accessory at naaangkop na OEM o ODM path.
+      icon: tabler:users
+    - title: 'Hakbang 3: Tanggapin ang Iyong Sipi'
+      description: Nakatanggap ka ng detalyadong quotation na sumasaklaw sa napagkasunduang saklaw, pagpepresyo ng unit, lead time, mga tuntunin sa pagbabayad at mga opsyon sa pagpapadala. Sinusuri namin ang mga kinakailangan at tumugon sa mga susunod na hakbang; ang mga kumplikadong proyekto ay maaaring mangailangan ng teknikal na paglilinaw.
+      icon: tabler:currency-dollar
+    - title: 'Hakbang 4: Order at Delivery'
+      description: Pagkatapos ng pagtanggap ng quote, inaayos namin ang produksyon at pagpapadala. Regular na mga update sa buong proseso.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Project RFQ
+  title: Sabihin sa Amin ang Tungkol sa Iyong Inflatable Pool Project
+  subtitle: Kinakailangan ang mga field na may markang *. Kung hindi pa nakumpirma ang isang detalye, ilagay ang "TBD" at mag-follow up ang aming team.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Isumite ang Project RFQ
+  success_message: Salamat — natanggap na ang iyong project brief. Susuriin ng aming team ang mga kinakailangan at tutugon sa loob ng 48 oras ng negosyo. Kung may nawawalang detalye, maaari kaming humingi ng paglilinaw sa mga target na laki, dami, market o packaging bago mag-quote.
+  error_message: Nagkaroon ng problema sa pagpapadala ng iyong RFQ. Pakisubukang muli o direktang mag-email sa amin sa info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Unang Pangalan
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Apelyido
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Email ng Negosyo
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Pangalan ng Kumpanya
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Uri ng Mamimili
+      row: 3
+      type: select
+      required: true
+      placeholder: Pumili ng uri ng mamimili
+      options:
+        - value: Brand Owner / Private Label
+          label: May-ari ng Brand / Pribadong Label
+        - value: Importer / Distributor
+          label: Importer / Distributor
+        - value: Retailer / E-commerce
+          label: Retailer / E-commerce
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / Hospitality
+        - value: Commercial Project
+          label: Komersyal na Proyekto
+        - value: Other
+          label: Iba pa
+    - name: productType
+      label: Uri ng Produkto
+      row: 3
+      type: select
+      required: true
+      placeholder: Pumili ng uri ng produkto
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Pahabang Drop-StitchPool
+        - value: Round Pool (Blue)
+          label: Bilog na Pool (Asul)
+        - value: Round Pool (Grey)
+          label: Paikot na Pool (Grey)
+        - value: SPA / Hot Tub
+          label: SPA / Hot Tub
+        - value: Custom OEM / ODM
+          label: Custom na OEM / ODM
+        - value: Not Sure Yet
+          label: Hindi pa Sigurado
+    - name: quantity
+      label: Tinantyang Dami
+      row: 4
+      type: text
+      required: true
+      placeholder: hal., target na dami o TBD
+    - name: customizationLevel
+      label: Antas ng Pag-customize
+      row: 4
+      type: select
+      required: true
+      placeholder: Pumili ng antas ng pag-customize
+      options:
+        - value: Standard Product
+          label: Karaniwang Produkto
+        - value: Logo / Branding Only
+          label: Logo / Branding Lang
+        - value: Custom Sizes, Colors or Packaging
+          label: Mga Custom na Sukat, Kulay o Packaging
+        - value: ODM / Product Development
+          label: ODM / Pag-develop ng Produkto
+        - value: Not Sure Yet
+          label: Hindi pa Sigurado
+    - name: country
+      label: Bansa / Target Market
+      row: 5
+      type: text
+      required: true
+      placeholder: hal. Germany, UAE, USA
+    - name: targetDelivery
+      label: Target na Petsa ng Paghahatid
+      row: 5
+      type: text
+      required: false
+      placeholder: hal. Q2 2027, o TBD
+    - name: message
+      label: Dali ng Proyekto
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Mga sukat ng produkto, materyales, pagba-brand, packaging at anumang iba pang kinakailangan...
+content_rfq_types:
+  tagline: 3-Tier na RFQ System
+  title: Piliin ang Tama<br />Antas ng Pagtatanong
+  subtitle: Ang iba't ibang order ay nangangailangan ng iba't ibang antas ng detalye. Piliin ang form na tumutugma sa iyong yugto ng pagbili.
+  items:
+    - title: Mabilis na Pagtatanong
+      description: 5-6 na field, 30 segundo. Para sa paunang pakikipag-ugnayan, pangkalahatang mga katanungan, o pagkakaroon ng pool. Sinusuri ng aming koponan ang bawat pagtatanong at sinusubaybayan ang mga susunod na hakbang.
+      icon: tabler:bolt
+    - title: Karaniwang RFQ
+      description: 8-10 field, 2 minuto. Para sa mga partikular na panipi sa pool na may pagpili ng modelo, dami, at mga kinakailangan sa paghahatid. Inihanda ang detalyadong panipi laban sa nakumpirma na mga kinakailangan.
+      icon: tabler:file-text
+    - title: Project RFQ
+      description: 10-14 na field, 5 minuto. Para sa mga resort fleet, glamping project, retail program, o OEM/ODM manufacturing na nangangailangan ng custom na configuration. Nakatalagang manager ng proyekto.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Mabilis na Pagtatanong
+  subtitle: Mabilis na pakikipag-ugnayan para sa mga pangkalahatang tanong at mga kahilingan sa paunang impormasyon.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+      placeholder: Ang iyong buong pangalan
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Pangalan ng Kumpanya (opsyonal)
+      type: text
+      required: false
+      placeholder: Ang iyong kumpanya
+    - name: buyerType
+      label: Ako ay isang...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Pamilya / Indibidwal na Customer
+        - value: Distributor / Importer
+          label: Distributor / Importer
+        - value: Brand Owner / Private Label
+          label: May-ari ng Brand / Pribadong Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Retailer
+        - value: Other
+          label: Iba pa
+    - name: productInterest
+      label: Pool of Interest
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Pahabang Drop-StitchPool
+        - value: Round Drop Stitch Pool (Blue)
+          label: Pabilog na Drop-StitchPool (Asul)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Paikot na Drop-StitchPool (Grey)
+        - value: Pool with Cover
+          label: Pool na may Cover
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
+    - name: message
+      label: Ano ang kailangan mo?
+      type: textarea
+      required: false
+      placeholder: Maikling paglalarawan ng iyong mga kinakailangan...
+form_standard:
+  title: Karaniwang RFQ
+  subtitle: Detalyadong kahilingan sa panipi para sa mga partikular na pool at dami.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Pangalan ng Kumpanya
+      type: text
+      required: false
+    - name: buyerType
+      label: Uri ng Mamimili
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Pamilya / Indibidwal na Customer
+        - value: Distributor / Importer
+          label: Distributor / Importer
+        - value: Brand Owner / Private Label
+          label: May-ari ng Brand / Pribadong Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Retailer
+        - value: Other
+          label: Iba pa
+    - name: productModel
+      label: Modelo / Uri ng Pool
+      type: text
+      required: true
+      placeholder: hal., Parihabang pool, bilog na kulay abong pool na may takip
+    - name: quantity
+      label: Tinantyang Dami
+      type: text
+      required: true
+      placeholder: hal., target na dami o trial order
+    - name: targetMarket
+      label: Target na Market / Rehiyon
+      type: text
+      required: true
+      placeholder: hal., EU, North America, Middle East
+    - name: deliveryTimeline
+      label: Nais na Paghahatid
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Sa loob ng 30 araw
+        - value: 30-60 days
+          label: 30-60 araw
+        - value: 60-90 days
+          label: 60-90 araw
+        - value: Planning ahead (90+ days)
+          label: Pagpaplano nang maaga (90+ araw)
+        - value: Just researching
+          label: Nagre-research lang
+    - name: message
+      label: Mga Karagdagang Detalye
+      type: textarea
+      required: false
+form_project:
+  title: Project RFQ
+  subtitle: Komprehensibong pagtatanong ng proyekto para sa mga programa sa resort, retail, o OEM/ODM.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Pangalan ng Kumpanya
+      type: text
+      required: true
+    - name: buyerType
+      label: Uri ng Mamimili
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributor / Importer
+        - value: Brand Owner / Private Label
+          label: May-ari ng Brand / Pribadong Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Retail Chain
+        - value: Other
+          label: Iba pa
+    - name: projectType
+      label: Uri ng Proyekto
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Resort / Hotel Pool
+        - value: Glamping / Holiday Park
+          label: Glamping / Holiday Park
+        - value: Retail Program
+          label: Retail Program
+        - value: Private Label / OEM
+          label: Pribadong Label / OEM
+        - value: Dealer Stock Order
+          label: Order ng Stock ng Dealer
+        - value: Other
+          label: Iba pa
+    - name: poolTypes
+      label: Kinakailangan ang Mga Uri ng Pool
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Mga Rectangular Drop-StitchPool
+        - value: Round Blue Pools
+          label: Mga Round Blue Pool
+        - value: Round Grey Pools
+          label: Mga Round Grey na Pool
+        - value: Pools with Covers
+          label: Mga Pool na may Mga Cover
+        - value: Custom Sizes
+          label: Mga Custom na Laki
+    - name: fleetSize
+      label: Saklaw ng Dami
+      type: text
+      required: true
+      placeholder: hal., target na taunang volume
+    - name: customRequirements
+      label: Mga Pangangailangan ng Custom na Configuration
+      type: textarea
+      required: false
+      placeholder: Mga sukat, kulay, takip, kinakailangan sa pagba-brand...
+    - name: targetMarket
+      label: Target na Market
+      type: text
+      required: true
+    - name: budgetRange
+      label: Saklaw ng Badyet
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Wala pang $10,000
+        - value: $10,000 - $50,000
+          label: $10,000 - $50,000
+        - value: $50,000 - $200,000
+          label: $50,000 - $200,000
+        - value: $200,000+
+          label: $200,000+
+        - value: Prefer not to say
+          label: Mas gusto na huwag sabihin
+    - name: deliveryTimeline
+      label: Timeline ng Proyekto
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Apurahan (sa loob ng 30 araw)
+        - value: Standard (45–60 days)
+          label: Karaniwan (45–60 araw)
+        - value: Planned (60–90 days)
+          label: Pinaplano (60–90 araw)
+        - value: Future planning (90+ days)
+          label: Pagpaplano sa hinaharap (90+ araw)
+    - name: message
+      label: Mga Detalye at Kinakailangan ng Proyekto
+      type: textarea
+      required: false
+      placeholder: Ilarawan ang iyong proyekto at anumang partikular na kinakailangan...
+faq:
+  title: FAQ ng Sipi
+  subtitle: Ano ang aasahan bago at pagkatapos mong isumite ang iyong maikling proyekto.
+  columns: 2
+  items:
+    - title: Anong impormasyon ang kailangan para sa isang tumpak na panipi?
+      description: Uri ng produkto o reference na produkto, target na dimensyon, materyales o mga kinakailangan sa pagganap, branding at packaging na pangangailangan, tinantyang dami, target na market at petsa ng paghahatid. Kung bukas pa rin ang isang detalye, ilagay ang “TBD”.
+      icon: tabler:file-invoice
+    - title: Gaano katagal bago makatanggap ng quote?
+      description: Karamihan sa mga katanungan ay nakakakuha ng tugon sa loob ng isang araw ng negosyo, at isang kumpletong quotation ang ipapadala sa loob ng 48 oras ng negosyo. Ang mga kumplikado o ganap na custom na configuration ay maaaring mangailangan ng teknikal na paglilinaw bago ang huling pagpepresyo.
+      icon: tabler:clock
+    - title: Maaari ba akong mag-upload ng mga drawing o reference na larawan?
+      description: Oo. Gamitin ang opsyonal na attachment field para mag-upload ng spec sheet, drawing, reference na larawan o packaging artwork. Kasama sa mga tinatanggap na format ang PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF at ZIP, hanggang 20 MB.
+      icon: tabler:paperclip
+    - title: Nakagagawa ba ng order ang pagsusumite ng RFQ?
+      description: Hindi. Nagsisimula ang RFQ ng talakayan sa proyekto. Ang mga komersyal na termino, sample, tooling at produksyon ay nakumpirma lamang pagkatapos magkasundo ang magkabilang panig sa pamamagitan ng pagsulat.
+      icon: tabler:checklist
+    - title: Ano ang mga karaniwang oras ng lead ng produksyon?
+      description: Ang karaniwang produksyon ay tumatakbo nang 45 araw off-season at hanggang 60 araw sa panahon ng peak season ng Enero–Abril, na binibilang mula sa deposito at nakumpirmang likhang sining. Magplano ng mga order ng peak-season nang maaga.
+      icon: tabler:calendar-stats
+cta:
+  title: Gustong talakayin sa pamamagitan ng email?
+  subtitle: Ipadala ang iyong katanungan nang direkta sa aming team sa info@inflatablepoolfactory.com at susuriin namin ito at tutugon sa mga susunod na hakbang.
+  actions:
+    - variant: primary
+      text: Direktang mag-email sa amin
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Pag-upload ng drawing / reference (opsyonal)
+  file_hint: Spec sheet, drawing, reference na larawan o packaging artwork — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF o ZIP, hanggang 20 MB.
+  consent_text: Sumasang-ayon ako sa pagproseso ng aking personal na data alinsunod sa
+  consent_link_text: Patakaran sa Privacy
+  consent_error: Pakikumpirma na tinatanggap mo ang Patakaran sa Privacy bago isumite.

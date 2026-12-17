@@ -1,0 +1,418 @@
+meta:
+  title: Zatražite ponudu za bazen na napuhavanje OEM/ODM
+  description: Podijelite svoje specifikacije proizvoda, zahtjeve za prilagodbu i procijenjenu količinu narudžbe kako biste pokrenuli OEM ili ODM upit za bazen na napuhavanje.
+breadcrumb: Zahtjev za ponudu
+hero_text:
+  tagline: OEM/ODM ponuda
+  title: Zatražite bazen na napuhavanje<br />OEM/ODM ponuda
+  subtitle: |-
+    Podijelite svoje zahtjeve za proizvod, procijenjenu količinu narudžbe i ciljno tržište. Naš tim će pregledati informacije i odrediti sljedeće korake za odabir proizvoda, prilagodbu ili ponudu proizvodnje.<br />
+    Ako imate tehničke nacrte, referentne fotografije ili zahtjeve za pakiranje, uključite ih u svoj upit.
+steps2_process:
+  title: Kako to radi
+  subtitle: Četiri jednostavna koraka od upita do ponude.
+  items:
+    - title: 'Korak 1: Pošaljite svoje zahtjeve'
+      description: Ispunite obrazac u nastavku s vrstom kupca, vrstom proizvoda, količinom, razinom prilagodbe i ciljnim tržištem. Što više detalja navedete, točnija je vaša ponuda.
+      icon: tabler:file-text
+    - title: '2. korak: pregledavamo i savjetujemo'
+      description: Naš tim pregledava vaše zahtjeve i može vas kontaktirati radi pojašnjenja. Dajemo preporuke o veličinama, bojama, dodacima i odgovarajućem OEM ili ODM putu.
+      icon: tabler:users
+    - title: '3. korak: primite svoju ponudu'
+      description: Primate detaljnu ponudu koja pokriva dogovoreni opseg, jediničnu cijenu, vrijeme isporuke, uvjete plaćanja i opcije dostave. Pregledavamo zahtjeve i odgovaramo sa sljedećim koracima; složeni projekti mogu zahtijevati tehničko pojašnjenje.
+      icon: tabler:currency-dollar
+    - title: 'Korak 4: Narudžba i dostava'
+      description: Nakon prihvaćanja ponude, dogovaramo proizvodnju i otpremu. Redovita ažuriranja tijekom cijelog procesa.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Zahtjev za ponudu projekta
+  title: Recite nam nešto o svom projektu bazena na napuhavanje
+  subtitle: Polja označena * su obavezna. Ako pojedinost još nije potvrđena, unesite "TBD" i naš će tim odgovoriti.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Pošalji Zahtjev za ponudu projekta
+  success_message: Hvala — Vaš sažetak projekta je primljen. Naš tim će pregledati zahtjeve i odgovoriti u roku od 48 radnih sati. Ako neki detalj nedostaje, prije ponude možemo zatražiti pojašnjenje ciljnih veličina, količina, tržišta ili pakiranja.
+  error_message: Nešto je pošlo po zlu prilikom slanja vašeg Zahtjeva za ponudu. Pokušajte ponovno ili nam pošaljite e-poruku izravno na info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Ime
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Prezime
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Poslovna e-pošta
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Naziv tvrtke
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Vrsta kupca
+      row: 3
+      type: select
+      required: true
+      placeholder: Odaberite vrstu kupca
+      options:
+        - value: Brand Owner / Private Label
+          label: Vlasnik robne marke / Privatna robna marka
+        - value: Importer / Distributor
+          label: Uvoznik / Distributer
+        - value: Retailer / E-commerce
+          label: Trgovina na malo / E-trgovina
+        - value: Hotel / Resort / Hospitality
+          label: Hotel/odmaralište/ugostiteljstvo
+        - value: Commercial Project
+          label: Komercijalni projekt
+        - value: Other
+          label: Ostalo
+    - name: productType
+      label: Vrsta proizvoda
+      row: 3
+      type: select
+      required: true
+      placeholder: Odaberite vrstu proizvoda
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Pravokutni Drop-Stitchbazen
+        - value: Round Pool (Blue)
+          label: Okrugli bazen (plavi)
+        - value: Round Pool (Grey)
+          label: Okrugli bazen (siva)
+        - value: SPA / Hot Tub
+          label: SPA / hidromasažna kada
+        - value: Custom OEM / ODM
+          label: Prilagođeni OEM / ODM
+        - value: Not Sure Yet
+          label: Nisam još siguran
+    - name: quantity
+      label: Procijenjena količina
+      row: 4
+      type: text
+      required: true
+      placeholder: npr. ciljana količina ili TBD
+    - name: customizationLevel
+      label: Razina prilagodbe
+      row: 4
+      type: select
+      required: true
+      placeholder: Odaberite razinu prilagodbe
+      options:
+        - value: Standard Product
+          label: Standardni proizvod
+        - value: Logo / Branding Only
+          label: Samo logotip / robna marka
+        - value: Custom Sizes, Colors or Packaging
+          label: Prilagođene veličine, boje ili pakiranja
+        - value: ODM / Product Development
+          label: ODM / Razvoj proizvoda
+        - value: Not Sure Yet
+          label: Nisam još siguran
+    - name: country
+      label: Država/ciljano tržište
+      row: 5
+      type: text
+      required: true
+      placeholder: npr. Njemačka, UAE, SAD
+    - name: targetDelivery
+      label: Ciljni datum isporuke
+      row: 5
+      type: text
+      required: false
+      placeholder: npr. 2. tromjesečje 2027. ili će se utvrditi
+    - name: message
+      label: Sažetak projekta
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Dimenzije proizvoda, materijali, robna marka, pakiranje i svi drugi zahtjevi...
+content_rfq_types:
+  tagline: 3-slojni RFQ sustav
+  title: Odaberite pravu<br />razinu upita
+  subtitle: Različite narudžbe zahtijevaju različite razine detalja. Odaberite obrazac koji odgovara vašoj fazi kupnje.
+  items:
+    - title: Brzi upit
+      description: 5-6 polja, 30 sekundi. Za prvi kontakt, opća pitanja ili dostupnost bazena. Naš tim pregledava svaki upit i prati sljedeće korake.
+      icon: tabler:bolt
+    - title: Standardni zahtjev za ponudu
+      description: 8-10 polja, 2 minute. Za posebne skupne ponude s odabirom modela, količinom i zahtjevima za isporuku. Detaljna ponuda pripremljena prema potvrđenim zahtjevima.
+      icon: tabler:file-text
+    - title: Zahtjev za ponudu projekta
+      description: 10-14 polja, 5 minuta. Za flote odmarališta, glamping projekte, maloprodajne programe ili OEM/ODM proizvodnju koja zahtijeva prilagođenu konfiguraciju. Dodijeljen namjenski voditelj projekta.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Brzi upit
+  subtitle: Brzi kontakt za opća pitanja i početne zahtjeve za informacijama.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+      placeholder: Vaše puno ime
+    - name: businessEmail
+      label: E-pošta
+      type: email
+      required: true
+      placeholder: vi@example.com
+    - name: companyName
+      label: Naziv tvrtke (nije obavezno)
+      type: text
+      required: false
+      placeholder: Vaša tvrtka
+    - name: buyerType
+      label: Ja sam...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Obitelj / Individualni kupac
+        - value: Distributor / Importer
+          label: Distributer / uvoznik
+        - value: Brand Owner / Private Label
+          label: Vlasnik robne marke / Privatna robna marka
+        - value: Hotel / Resort / Glamping
+          label: Hotel/odmaralište/glamping
+        - value: Retailer
+          label: Trgovac na malo
+        - value: Other
+          label: Ostalo
+    - name: productInterest
+      label: Skup interesa
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Pravokutni Drop-Stitchbazen
+        - value: Round Drop Stitch Pool (Blue)
+          label: Okrugli Drop-Stitchbazen (plavi)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Okrugli Drop-Stitchbazen (siva)
+        - value: Pool with Cover
+          label: Bazen s pokrivačem
+        - value: OEM/ODM Custom
+          label: OEM/ODM prilagođeno
+    - name: message
+      label: Što ti treba?
+      type: textarea
+      required: false
+      placeholder: Kratak opis vaših zahtjeva...
+form_standard:
+  title: Standardni zahtjev za ponudu
+  subtitle: Detaljni zahtjev za ponudu za određene grupe i količine.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pošta
+      type: email
+      required: true
+    - name: companyName
+      label: Naziv tvrtke
+      type: text
+      required: false
+    - name: buyerType
+      label: Vrsta kupca
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Obitelj / Individualni kupac
+        - value: Distributor / Importer
+          label: Distributer / uvoznik
+        - value: Brand Owner / Private Label
+          label: Vlasnik robne marke / Privatna robna marka
+        - value: Hotel / Resort / Glamping
+          label: Hotel/odmaralište/glamping
+        - value: Retailer
+          label: Trgovac na malo
+        - value: Other
+          label: Ostalo
+    - name: productModel
+      label: Model/vrsta bazena
+      type: text
+      required: true
+      placeholder: npr. pravokutni bazen, okrugli sivi bazen s poklopcem
+    - name: quantity
+      label: Procijenjena količina
+      type: text
+      required: true
+      placeholder: npr. ciljana količina ili probna narudžba
+    - name: targetMarket
+      label: Ciljno tržište/regija
+      type: text
+      required: true
+      placeholder: npr. EU, Sjeverna Amerika, Bliski istok
+    - name: deliveryTimeline
+      label: Željena dostava
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Unutar 30 dana
+        - value: 30-60 days
+          label: 30-60 dana
+        - value: 60-90 days
+          label: 60-90 dana
+        - value: Planning ahead (90+ days)
+          label: Planiranje unaprijed (90+ dana)
+        - value: Just researching
+          label: Samo istražujem
+    - name: message
+      label: Dodatni detalji
+      type: textarea
+      required: false
+form_project:
+  title: Zahtjev za ponudu projekta
+  subtitle: Sveobuhvatni projektni upit za odmarališta, maloprodaju ili OEM/ODM programe.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pošta
+      type: email
+      required: true
+    - name: companyName
+      label: Naziv tvrtke
+      type: text
+      required: true
+    - name: buyerType
+      label: Vrsta kupca
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributer / uvoznik
+        - value: Brand Owner / Private Label
+          label: Vlasnik robne marke / Privatna robna marka
+        - value: Hotel / Resort / Glamping
+          label: Hotel/odmaralište/glamping
+        - value: Retail Chain
+          label: Maloprodajni lanac
+        - value: Other
+          label: Ostalo
+    - name: projectType
+      label: Vrsta projekta
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Odmaralište/hotelski bazeni
+        - value: Glamping / Holiday Park
+          label: Glamping/park za odmor
+        - value: Retail Program
+          label: Maloprodajni program
+        - value: Private Label / OEM
+          label: Privatna marka / OEM
+        - value: Dealer Stock Order
+          label: Narudžba dionica trgovca
+        - value: Other
+          label: Ostalo
+    - name: poolTypes
+      label: Potrebne su vrste bazena
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Pravokutni Drop-Stitchbazeni
+        - value: Round Blue Pools
+          label: Okrugli plavi bazeni
+        - value: Round Grey Pools
+          label: Okrugli sivi bazeni
+        - value: Pools with Covers
+          label: Bazeni s pokrivačima
+        - value: Custom Sizes
+          label: Prilagođene veličine
+    - name: fleetSize
+      label: Raspon količine
+      type: text
+      required: true
+      placeholder: npr. ciljani godišnji volumen
+    - name: customRequirements
+      label: Potrebe prilagođene konfiguracije
+      type: textarea
+      required: false
+      placeholder: Veličine, boje, korice, zahtjevi za brendiranje...
+    - name: targetMarket
+      label: Ciljno tržište
+      type: text
+      required: true
+    - name: budgetRange
+      label: Raspon proračuna
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Ispod 10.000 USD
+        - value: $10,000 - $50,000
+          label: 10 000 - 50 000 USD
+        - value: $50,000 - $200,000
+          label: $50,000 - $200,000
+        - value: $200,000+
+          label: $200,000+
+        - value: Prefer not to say
+          label: Radije neću reći
+    - name: deliveryTimeline
+      label: Vremenska traka projekta
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Hitno (unutar 30 dana)
+        - value: Standard (45–60 days)
+          label: Standardno (45–60 dana)
+        - value: Planned (60–90 days)
+          label: Planirano (60–90 dana)
+        - value: Future planning (90+ days)
+          label: Planiranje budućnosti (90+ dana)
+    - name: message
+      label: Detalji i zahtjevi projekta
+      type: textarea
+      required: false
+      placeholder: Opišite svoj projekt i sve posebne zahtjeve...
+faq:
+  title: FAQ o citatima
+  subtitle: Što možete očekivati prije i nakon što pošaljete sažetak projekta.
+  columns: 2
+  items:
+    - title: Koji su podaci potrebni za točnu ponudu?
+      description: Vrsta proizvoda ili referentni proizvod, ciljne dimenzije, materijali ili zahtjevi za izvedbom, potrebe za brendiranjem i pakiranjem, procijenjena količina, ciljno tržište i datum isporuke. Ako je detalj još otvoren, unesite “TBD”.
+      icon: tabler:file-invoice
+    - title: Koliko vremena je potrebno da dobijete ponudu?
+      description: Na većinu upita odgovorimo u roku od jednog radnog dana, a potpuna ponuda šalje se u roku od 48 radnih sati. Složene ili potpuno prilagođene konfiguracije mogu zahtijevati tehničko pojašnjenje prije konačne cijene.
+      icon: tabler:clock
+    - title: Mogu li učitati crteže ili referentne slike?
+      description: Da. Upotrijebite neobavezno polje za privitak za prijenos specifikacije, crteža, referentne slike ili umjetničkog djela pakiranja. Prihvaćeni formati uključuju PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF i ZIP, do 20 MB.
+      icon: tabler:paperclip
+    - title: Stvara li se podnošenjem Zahtjeva za ponudu narudžbu?
+      description: Ne. Zahtjev za ponudu započinje raspravu o projektu. Komercijalni uvjeti, uzorci, alati i proizvodnja potvrđuju se tek nakon pismenog dogovora obje strane.
+      icon: tabler:checklist
+    - title: Koja su tipična vremena proizvodnje?
+      description: Standardna proizvodnja traje 45 dana izvan sezone i do 60 dana tijekom vrhunca sezone od siječnja do travnja, računajući od depozita i potvrđenog umjetničkog djela. Rano planirajte narudžbe u vrhuncu sezone.
+      icon: tabler:calendar-stats
+cta:
+  title: Radije biste razgovarali putem e-pošte?
+  subtitle: Pošaljite svoj upit izravno našem timu na info@inflatablepoolfactory.com, a mi ćemo ga pregledati i odgovoriti sa sljedećim koracima.
+  actions:
+    - variant: primary
+      text: Pošaljite nam e-poštu izravno
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Učitavanje crteža/referenca (nije obavezno)
+  file_hint: Tehnički list, crtež, referentna slika ili umjetničko djelo pakiranja — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ili ZIP, do 20 MB.
+  consent_text: Slažem se s obradom mojih osobnih podataka u skladu s
+  consent_link_text: Pravila o privatnosti
+  consent_error: Prije slanja potvrdite da prihvaćate Politiku privatnosti.

@@ -20,23 +20,26 @@ const process = page.steps2_process ?? {};
 const form = page.content_form ?? {};
 const faq = page.faq ?? {};
 const cta = page.cta ?? {};
+const meta = page.meta ?? {};
+const formExtras = page.form_extras ?? {};
 const ctaActions = cta.actions?.map((a: any) => ({ ...a, href: a.href }));
 
 const metadata = {
-  title: 'Request an Inflatable Pool OEM/ODM Quote',
+  title: meta.title || 'Request an Inflatable Pool OEM/ODM Quote',
   description:
+    meta.description ||
     'Share your product specifications, customization requirements and estimated order quantity to start an inflatable pool OEM or ODM inquiry.',
   canonical: getCanonical('/request-quotation'),
   openGraph: { type: 'website' },
 } as MetaData;
-const crumbs = [{ name: 'Home', href: '/' }, { name: 'Request Quotation' }];
+const crumbs = [{ name: 'Home', href: '/' }, { name: page.breadcrumb || 'Request Quotation' }];
 
 const consent = {
   required: true,
-  text: 'I agree to the processing of my personal data in accordance with the',
-  link_text: 'Privacy Policy',
+  text: formExtras.consent_text || 'I agree to the processing of my personal data in accordance with the',
+  link_text: formExtras.consent_link_text || 'Privacy Policy',
   link_href: '/privacy',
-  error_message: 'Please confirm that you accept the Privacy Policy before submitting.',
+  error_message: formExtras.consent_error || 'Please confirm that you accept the Privacy Policy before submitting.',
 };
 ---
 
@@ -64,8 +67,9 @@ const consent = {
     consent={consent}
     defaultCountryCode={form.default_country_code || '+86'}
     enableFileUpload={true}
-    fileLabel="Drawing / reference upload (optional)"
-    fileHint="Spec sheet, drawing, reference image or packaging artwork — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF or ZIP, up to 20 MB."
+    fileLabel={formExtras.file_label || 'Drawing / reference upload (optional)'}
+    fileHint={formExtras.file_hint ||
+      'Spec sheet, drawing, reference image or packaging artwork — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF or ZIP, up to 20 MB.'}
   />
   <FAQs title={faq.title} subtitle={faq.subtitle} columns={faq.columns} items={faq.items} />
   <CallToAction title={cta.title} subtitle={cta.subtitle} actions={ctaActions} />

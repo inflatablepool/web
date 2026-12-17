@@ -1,285 +1,418 @@
+meta:
+  title: Solicite um orçamento de piscina inflável OEM/ODM
+  description: Compartilhe as especificações do seu produto, requisitos de personalização e quantidade estimada do pedido para iniciar uma consulta OEM ou ODM de piscina inflável.
+breadcrumb: Solicitar cotação
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: Cotação OEM/ODM
+  title: Solicite uma piscina inflável<br />Cotação OEM/ODM
+  subtitle: |-
+    Compartilhe os requisitos do seu produto, a quantidade estimada do pedido e o mercado-alvo. Nossa equipe analisará as informações e determinará os próximos passos para seleção do produto, customização ou cotação de fabricação.<br />
+    Se você tiver desenhos técnicos, fotos de referência ou requisitos de embalagem, inclua-os em sua consulta.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Como funciona
+  subtitle: Quatro etapas simples, da consulta à cotação.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Etapa 1: envie seus requisitos'
+      description: Preencha o formulário abaixo com seu tipo de comprador, tipo de produto, quantidade, nível de personalização e mercado alvo. Quanto mais detalhes você fornecer, mais precisa será sua cotação.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Etapa 2: revisamos e aconselhamos'
+      description: Nossa equipe analisa suas necessidades e pode entrar em contato com você para esclarecimentos. Fornecemos recomendações sobre tamanhos, cores, acessórios e o caminho OEM ou ODM apropriado.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Etapa 3: Receba sua cotação'
+      description: Você recebe uma cotação detalhada cobrindo o escopo acordado, preço unitário, prazo de entrega, condições de pagamento e opções de envio. Analisamos os requisitos e respondemos com os próximos passos; projetos complexos podem exigir esclarecimentos técnicos.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Etapa 4: pedido e entrega'
+      description: Após a aceitação do orçamento, organizamos a produção e o envio. Atualizações regulares ao longo do processo.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: RFQ do projeto
+  title: Conte-nos sobre seu projeto de piscina inflável
+  subtitle: Os campos marcados com * são obrigatórios. Caso algum detalhe ainda não esteja confirmado, digite “TBD” e nossa equipe fará o acompanhamento.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Enviar solicitação de cotação do projeto
+  success_message: Obrigado — o resumo do seu projeto foi recebido. Nossa equipe analisará os requisitos e responderá em até 48 horas úteis. Se faltar algum detalhe, poderemos solicitar esclarecimentos sobre tamanhos, quantidades, mercado ou embalagem alvo antes de fazer a cotação.
+  error_message: Algo deu errado ao enviar sua RFQ. Tente novamente ou envie-nos um e-mail diretamente para info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Nome
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
-    - name: businessEmail
-      label: Email
-      type: email
-      required: true
-      placeholder: you@example.com
-    - name: companyName
-      label: Company Name (optional)
-      type: text
-      required: false
-      placeholder: Your company
-    - name: buyerType
-      label: I am a...
-      type: select
-      required: true
-      options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productInterest
-      label: Pool of Interest
-      type: multiselect
-      required: true
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
-    - name: message
-      label: What do you need?
-      type: textarea
-      required: false
-      placeholder: Brief description of your requirements...
-
-form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: lastName
+      label: Sobrenome
+      row: 1
       type: text
       required: true
-    - name: businessEmail
-      label: Email
+    - name: email
+      label: E-mail comercial
+      row: 2
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Nome da empresa
+      row: 2
       type: text
-      required: false
+      required: true
     - name: buyerType
-      label: Buyer Type
+      label: Tipo de comprador
+      row: 3
       type: select
       required: true
+      placeholder: Selecione o tipo de comprador
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productModel
-      label: Pool Model / Type
-      type: text
+        - value: Brand Owner / Private Label
+          label: Proprietário da marca / marca própria
+        - value: Importer / Distributor
+          label: Importador / Distribuidor
+        - value: Retailer / E-commerce
+          label: Varejista / E-commerce
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / Hospitalidade
+        - value: Commercial Project
+          label: Projeto Comercial
+        - value: Other
+          label: Outro
+    - name: productType
+      label: Tipo de produto
+      row: 3
+      type: select
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: Selecione o tipo de produto
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Piscina Drop-Stitchretangular
+        - value: Round Pool (Blue)
+          label: Piscina Redonda (Azul)
+        - value: Round Pool (Grey)
+          label: Piscina Redonda (Cinza)
+        - value: SPA / Hot Tub
+          label: SPA/banheira de hidromassagem
+        - value: Custom OEM / ODM
+          label: OEM/ODM personalizados
+        - value: Not Sure Yet
+          label: Ainda não tenho certeza
     - name: quantity
-      label: Estimated Quantity
+      label: Quantidade estimada
+      row: 4
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
-    - name: targetMarket
-      label: Target Market / Region
-      type: text
-      required: true
-      placeholder: e.g., EU, North America, Middle East
-    - name: deliveryTimeline
-      label: Desired Delivery
+      placeholder: por exemplo, quantidade alvo ou TBD
+    - name: customizationLevel
+      label: Nível de personalização
+      row: 4
       type: select
       required: true
+      placeholder: Selecione o nível de personalização
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Standard Product
+          label: Produto padrão
+        - value: Logo / Branding Only
+          label: Somente logotipo/branding
+        - value: Custom Sizes, Colors or Packaging
+          label: Tamanhos, cores ou embalagens personalizadas
+        - value: ODM / Product Development
+          label: ODM / Desenvolvimento de Produto
+        - value: Not Sure Yet
+          label: Ainda não tenho certeza
+    - name: country
+      label: País / Mercado-alvo
+      row: 5
+      type: text
+      required: true
+      placeholder: por exemplo Alemanha, Emirados Árabes Unidos, EUA
+    - name: targetDelivery
+      label: Data prevista de entrega
+      row: 5
+      type: text
+      required: false
+      placeholder: por exemplo 2º trimestre de 2027 ou TBD
     - name: message
-      label: Additional Details
+      label: Resumo do projeto
+      row: 6
       type: textarea
       required: false
-
-form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+      rows: 5
+      placeholder: Dimensões do produto, materiais, marca, embalagem e quaisquer outros requisitos...
+content_rfq_types:
+  tagline: Sistema de RFQ de 3 níveis
+  title: Escolha o<br />nível de consulta correto
+  subtitle: Pedidos diferentes precisam de diferentes níveis de detalhe. Selecione o formulário que corresponde ao seu estágio de compra.
+  items:
+    - title: Consulta Rápida
+      description: 5-6 campos, 30 segundos. Para contato inicial, dúvidas gerais ou disponibilidade de piscina. Nossa equipe analisa cada consulta e acompanha as próximas etapas.
+      icon: tabler:bolt
+    - title: RFQ padrão
+      description: 8 a 10 campos, 2 minutos. Para cotações de pool específicas com requisitos de seleção de modelo, quantidade e entrega. Cotação detalhada preparada de acordo com os requisitos confirmados.
+      icon: tabler:file-text
+    - title: RFQ do projeto
+      description: 10-14 campos, 5 minutos. Para frotas de resorts, projetos de glamping, programas de varejo ou fabricação OEM/ODM que exigem configuração personalizada. Gerente de projeto dedicado designado.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Consulta Rápida
+  subtitle: Contato rápido para dúvidas gerais e solicitações de informações iniciais.
   fields:
     - name: fullName
-      label: Full Name
+      label: Nome completo
       type: text
       required: true
+      placeholder: Seu nome completo
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
+      placeholder: você@exemplo.com
     - name: companyName
-      label: Company Name
+      label: Nome da empresa (opcional)
       type: text
-      required: true
+      required: false
+      placeholder: Sua empresa
     - name: buyerType
-      label: Buyer Type
+      label: Eu sou um...
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
-    - name: projectType
-      label: Project Type
-      type: select
-      required: true
-      options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
-    - name: poolTypes
-      label: Pool Types Required
+        - value: Family / Individual Customer
+          label: Cliente Família/Pessoa Física
+        - value: Distributor / Importer
+          label: Distribuidor / Importador
+        - value: Brand Owner / Private Label
+          label: Proprietário da marca / marca própria
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Varejista
+        - value: Other
+          label: Outro
+    - name: productInterest
+      label: Pool de interesse
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
-    - name: fleetSize
-      label: Quantity Range
-      type: text
-      required: true
-      placeholder: e.g., target annual volume
-    - name: customRequirements
-      label: Custom Configuration Needs
+        - value: Rectangular Drop Stitch Pool
+          label: Piscina Drop-Stitchretangular
+        - value: Round Drop Stitch Pool (Blue)
+          label: Piscina Drop-Stitchredonda (azul)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Piscina Drop-Stitchredonda (cinza)
+        - value: Pool with Cover
+          label: Piscina com Cobertura
+        - value: OEM/ODM Custom
+          label: OEM/ODM personalizado
+    - name: message
+      label: O que você precisa?
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Breve descrição de seus requisitos...
+form_standard:
+  title: RFQ padrão
+  subtitle: Solicitação de cotação detalhada para pools e quantidades específicas.
+  fields:
+    - name: fullName
+      label: Nome completo
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Nome da empresa
+      type: text
+      required: false
+    - name: buyerType
+      label: Tipo de comprador
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Cliente Família/Pessoa Física
+        - value: Distributor / Importer
+          label: Distribuidor / Importador
+        - value: Brand Owner / Private Label
+          label: Proprietário da marca / marca própria
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Varejista
+        - value: Other
+          label: Outro
+    - name: productModel
+      label: Modelo/Tipo do Conjunto
+      type: text
+      required: true
+      placeholder: por exemplo, piscina retangular, piscina redonda cinza com cobertura
+    - name: quantity
+      label: Quantidade estimada
+      type: text
+      required: true
+      placeholder: por exemplo, quantidade alvo ou pedido experimental
     - name: targetMarket
-      label: Target Market
+      label: Mercado/região alvo
+      type: text
+      required: true
+      placeholder: por exemplo, UE, América do Norte, Oriente Médio
+    - name: deliveryTimeline
+      label: Entrega desejada
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Em 30 dias
+        - value: 30-60 days
+          label: 30-60 dias
+        - value: 60-90 days
+          label: 60-90 dias
+        - value: Planning ahead (90+ days)
+          label: Planejando com antecedência (mais de 90 dias)
+        - value: Just researching
+          label: Só pesquisando
+    - name: message
+      label: Detalhes adicionais
+      type: textarea
+      required: false
+form_project:
+  title: RFQ do projeto
+  subtitle: Investigação abrangente de projetos para programas de resort, varejo ou OEM/ODM.
+  fields:
+    - name: fullName
+      label: Nome completo
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Nome da empresa
+      type: text
+      required: true
+    - name: buyerType
+      label: Tipo de comprador
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distribuidor / Importador
+        - value: Brand Owner / Private Label
+          label: Proprietário da marca / marca própria
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Rede de Varejo
+        - value: Other
+          label: Outro
+    - name: projectType
+      label: Tipo de projeto
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Piscinas de resorts/hotéis
+        - value: Glamping / Holiday Park
+          label: Glamping / Parque de férias
+        - value: Retail Program
+          label: Programa de varejo
+        - value: Private Label / OEM
+          label: Marca Própria / OEM
+        - value: Dealer Stock Order
+          label: Pedido de estoque do revendedor
+        - value: Other
+          label: Outro
+    - name: poolTypes
+      label: Tipos de pool obrigatórios
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Piscinas Drop-Stitchretangulares
+        - value: Round Blue Pools
+          label: Piscinas Azuis Redondas
+        - value: Round Grey Pools
+          label: Piscinas redondas cinza
+        - value: Pools with Covers
+          label: Piscinas com Coberturas
+        - value: Custom Sizes
+          label: Tamanhos personalizados
+    - name: fleetSize
+      label: Faixa de quantidade
+      type: text
+      required: true
+      placeholder: por exemplo, volume anual alvo
+    - name: customRequirements
+      label: Necessidades de configuração personalizada
+      type: textarea
+      required: false
+      placeholder: Tamanhos, cores, capas, requisitos de marca...
+    - name: targetMarket
+      label: Mercado-alvo
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Intervalo de orçamento
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Menos de US$ 10.000
+        - value: $10,000 - $50,000
+          label: US$ 10.000 - US$ 50.000
+        - value: $50,000 - $200,000
+          label: US$ 50.000 - US$ 200.000
+        - value: $200,000+
+          label: US$ 200.000 ou mais
+        - value: Prefer not to say
+          label: Prefiro não dizer
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Cronograma do projeto
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Urgente (dentro de 30 dias)
+        - value: Standard (45–60 days)
+          label: Padrão (45–60 dias)
+        - value: Planned (60–90 days)
+          label: Planejado (60–90 dias)
+        - value: Future planning (90+ days)
+          label: Planejamento futuro (mais de 90 dias)
     - name: message
-      label: Project Details & Requirements
+      label: Detalhes e requisitos do projeto
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Descreva seu projeto e quaisquer requisitos específicos...
+faq:
+  title: Perguntas frequentes sobre cotações
+  subtitle: O que esperar antes e depois de enviar o resumo do seu projeto.
+  columns: 2
+  items:
+    - title: Quais informações são necessárias para uma cotação precisa?
+      description: Tipo de produto ou produto de referência, dimensões alvo, requisitos de materiais ou desempenho, necessidades de marca e embalagem, quantidade estimada, mercado alvo e data de entrega. Se um detalhe ainda estiver aberto, insira “TBD”.
+      icon: tabler:file-invoice
+    - title: Quanto tempo leva para receber uma cotação?
+      description: A maioria das perguntas é respondida em um dia útil, e um orçamento completo é enviado em até 48 horas úteis. Configurações complexas ou totalmente personalizadas podem exigir esclarecimentos técnicos antes do preço final.
+      icon: tabler:clock
+    - title: Posso enviar desenhos ou imagens de referência?
+      description: Sim. Use o campo de anexo opcional para fazer upload de uma folha de especificações, desenho, imagem de referência ou arte da embalagem. Os formatos aceitos incluem PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF e ZIP, até 20 MB.
+      icon: tabler:paperclip
+    - title: O envio de uma RFQ cria um pedido?
+      description: Não. A RFQ inicia uma discussão do projeto. Os termos comerciais, amostras, ferramentas e produção só são confirmados após ambas as partes concordarem por escrito.
+      icon: tabler:checklist
+    - title: Quais são os prazos de produção típicos?
+      description: A produção padrão dura 45 dias fora da temporada e até 60 dias durante a alta temporada de janeiro a abril, contados a partir do depósito e da arte confirmada. Planeje os pedidos da alta temporada com antecedência.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Prefere discutir por e-mail?
+  subtitle: Envie sua pergunta diretamente para nossa equipe em info@inflatablepoolfactory.com e nós a analisaremos e responderemos com as próximas etapas.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Envie-nos um e-mail diretamente
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Carregamento de desenho/referência (opcional)
+  file_hint: Folha de especificações, desenho, imagem de referência ou arte da embalagem — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ou ZIP, até 20 MB.
+  consent_text: Concordo com o processamento dos meus dados pessoais de acordo com o
+  consent_link_text: Política de Privacidade
+  consent_error: Confirme que você aceita a Política de Privacidade antes de enviar.

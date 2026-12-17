@@ -1,0 +1,418 @@
+meta:
+  title: Kérjen felfújható medence OEM/ODM árajánlatot
+  description: Ossza meg termékspecifikációit, testreszabási követelményeit és becsült rendelési mennyiségét, és indítsa el a felfújható medence OEM- vagy ODM-kérdését.
+breadcrumb: Kérjen árajánlatot
+hero_text:
+  tagline: OEM / ODM árajánlat
+  title: Kérjen felfújható medencét<br />OEM/ODM árajánlatot
+  subtitle: |-
+    Ossza meg termékigényeit, becsült rendelési mennyiségét és célpiacát. Csapatunk áttekinti az információkat, és meghatározza a termék kiválasztásának, testreszabásának vagy gyártási árajánlatának következő lépéseit.<br />
+    Ha műszaki rajzai, referenciafotói vagy csomagolási követelményei vannak, mellékelje azokat a megkereséséhez.
+steps2_process:
+  title: Hogyan működik
+  subtitle: Négy egyszerű lépés a megkereséstől az árajánlatig.
+  items:
+    - title: '1. lépés: Nyújtsa be követelményeit'
+      description: Töltse ki az alábbi űrlapot a vásárló típusával, terméktípusával, mennyiségével, testreszabási szintjével és célpiacával. Minél részletesebben ad meg, annál pontosabb az árajánlat.
+      icon: tabler:file-text
+    - title: '2. lépés: Felülvizsgáljuk és tanácsot adunk'
+      description: Csapatunk áttekinti az Ön igényeit, és felveheti Önnel a kapcsolatot a pontosításért. Javaslatokat adunk a méretekre, színekre, tartozékokra és a megfelelő OEM vagy ODM útvonalra vonatkozóan.
+      icon: tabler:users
+    - title: '3. lépés: Kérje meg árajánlatát'
+      description: Részletes árajánlatot kap a megállapodás szerinti hatókörről, az egységárról, az átfutási időről, a fizetési feltételekről és a szállítási lehetőségekről. Áttekintjük a követelményeket, és válaszolunk a következő lépésekre; összetett projektek technikai tisztázást igényelhetnek.
+      icon: tabler:currency-dollar
+    - title: '4. lépés: Megrendelés és kézbesítés'
+      description: Az árajánlat elfogadása után gondoskodunk a gyártásról és a szállításról. Rendszeres frissítések a folyamat során.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: A projekt ajánlatkérése
+  title: Meséljen nekünk felfújható medence projektjéről
+  subtitle: A *-gal jelölt mezők kitöltése kötelező. Ha egy részletet még nem erősítettek meg, írja be a „TBD”-t, és csapatunk követni fogja.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Projekt ajánlattételi ajánlat benyújtása
+  success_message: Köszönjük, projektje megérkezett. Csapatunk felülvizsgálja a követelményeket, és 48 órán belül válaszol. Ha egy részlet hiányzik, árajánlattétel előtt pontosítást kérhetünk a célméretekről, mennyiségekről, piacról vagy csomagolásról.
+  error_message: Hiba történt az ajánlatkérés elküldésekor. Kérjük, próbálja újra, vagy írjon nekünk közvetlenül az info@inflatablepoolfactory.com címre.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Utónév
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Vezetéknév
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Üzleti e-mail
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Cég neve
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Vevő típusa
+      row: 3
+      type: select
+      required: true
+      placeholder: Válassza ki a vevő típusát
+      options:
+        - value: Brand Owner / Private Label
+          label: Márkatulajdonos / Saját kiadó
+        - value: Importer / Distributor
+          label: Importőr/forgalmazó
+        - value: Retailer / E-commerce
+          label: Kiskereskedő / e-kereskedelem
+        - value: Hotel / Resort / Hospitality
+          label: Szálloda/üdülőhely/vendéglátás
+        - value: Commercial Project
+          label: Kereskedelmi projekt
+        - value: Other
+          label: Egyéb
+    - name: productType
+      label: Terméktípus
+      row: 3
+      type: select
+      required: true
+      placeholder: Válassza ki a termék típusát
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Téglalap alakú Drop-Stitchmedence
+        - value: Round Pool (Blue)
+          label: Kerek medence (kék)
+        - value: Round Pool (Grey)
+          label: Kerek medence (szürke)
+        - value: SPA / Hot Tub
+          label: SPA / pezsgőfürdő
+        - value: Custom OEM / ODM
+          label: Egyéni OEM / ODM
+        - value: Not Sure Yet
+          label: Még nem biztos
+    - name: quantity
+      label: Becsült mennyiség
+      row: 4
+      type: text
+      required: true
+      placeholder: pl. célmennyiség vagy TBD
+    - name: customizationLevel
+      label: Testreszabási szint
+      row: 4
+      type: select
+      required: true
+      placeholder: Válassza ki a testreszabási szintet
+      options:
+        - value: Standard Product
+          label: Szabványos termék
+        - value: Logo / Branding Only
+          label: Csak logó / márkajelzés
+        - value: Custom Sizes, Colors or Packaging
+          label: Egyedi méretek, színek vagy csomagolás
+        - value: ODM / Product Development
+          label: ODM / Termékfejlesztés
+        - value: Not Sure Yet
+          label: Még nem biztos
+    - name: country
+      label: Ország / Célpiac
+      row: 5
+      type: text
+      required: true
+      placeholder: pl. Németország, Egyesült Arab Emírségek, USA
+    - name: targetDelivery
+      label: Kézbesítés céldátuma
+      row: 5
+      type: text
+      required: false
+      placeholder: pl. Q2 2027, vagy TBD
+    - name: message
+      label: Project Brief
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: A termék méretei, anyagok, márkajelzés, csomagolás és egyéb követelmények...
+content_rfq_types:
+  tagline: 3-szintű RFQ rendszer
+  title: Válassza ki a megfelelő<br />kérdezési szintet
+  subtitle: A különböző rendelésekhez különböző részletezési szintek szükségesek. Válassza ki a vásárlási szakasznak megfelelő űrlapot.
+  items:
+    - title: Gyors érdeklődés
+      description: 5-6 mező, 30 másodperc. Első kapcsolatfelvételhez, általános kérdésekhez vagy a medence elérhetőségéhez. Csapatunk minden megkeresést felülvizsgál, és megteszi a következő lépéseket.
+      icon: tabler:bolt
+    - title: Szabványos ajánlatkérés
+      description: 8-10 mező, 2 perc. Konkrét medenceajánlatokhoz, modellválasztással, mennyiséggel és szállítási követelményekkel. Részletes árajánlat a megerősített igények alapján készült.
+      icon: tabler:file-text
+    - title: A projekt ajánlatkérése
+      description: 10-14 mező, 5 perc. Üdülőflottákhoz, glamping projektekhez, kiskereskedelmi programokhoz vagy egyedi konfigurációt igénylő OEM/ODM gyártáshoz. Kijelölt projektmenedzser.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Gyors érdeklődés
+  subtitle: Gyors kapcsolatfelvétel általános kérdésekkel és első információkérésekkel kapcsolatban.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+      placeholder: Az Ön teljes neve
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: te@example.com
+    - name: companyName
+      label: Cég neve (nem kötelező)
+      type: text
+      required: false
+      placeholder: Az Ön cége
+    - name: buyerType
+      label: Én egy...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Család / Egyéni ügyfél
+        - value: Distributor / Importer
+          label: Forgalmazó/importőr
+        - value: Brand Owner / Private Label
+          label: Márkatulajdonos / Saját kiadó
+        - value: Hotel / Resort / Glamping
+          label: Szálloda / Üdülőhely / Glamping
+        - value: Retailer
+          label: Kiskereskedő
+        - value: Other
+          label: Egyéb
+    - name: productInterest
+      label: Érdeklődési kör
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Téglalap alakú Drop-Stitchmedence
+        - value: Round Drop Stitch Pool (Blue)
+          label: Kerek Drop-Stitchmedence (kék)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Kerek Drop-Stitchmedence (szürke)
+        - value: Pool with Cover
+          label: Medence burkolattal
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
+    - name: message
+      label: Mire van szüksége?
+      type: textarea
+      required: false
+      placeholder: Az Ön igényeinek rövid leírása...
+form_standard:
+  title: Szabványos ajánlatkérés
+  subtitle: Részletes árajánlatkérés meghatározott készletekre és mennyiségekre.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Cég neve
+      type: text
+      required: false
+    - name: buyerType
+      label: Vevő típusa
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Család / Egyéni ügyfél
+        - value: Distributor / Importer
+          label: Forgalmazó/importőr
+        - value: Brand Owner / Private Label
+          label: Márkatulajdonos / Saját kiadó
+        - value: Hotel / Resort / Glamping
+          label: Szálloda / Üdülőhely / Glamping
+        - value: Retailer
+          label: Kiskereskedő
+        - value: Other
+          label: Egyéb
+    - name: productModel
+      label: Medence modell/típus
+      type: text
+      required: true
+      placeholder: pl. Négyszögletű medence, kerek szürke medence fedéllel
+    - name: quantity
+      label: Becsült mennyiség
+      type: text
+      required: true
+      placeholder: pl. célmennyiség vagy próbarendelés
+    - name: targetMarket
+      label: Célpiac/régió
+      type: text
+      required: true
+      placeholder: pl. EU, Észak-Amerika, Közel-Kelet
+    - name: deliveryTimeline
+      label: Kívánt kézbesítés
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: 30 napon belül
+        - value: 30-60 days
+          label: 30-60 nap
+        - value: 60-90 days
+          label: 60-90 nap
+        - value: Planning ahead (90+ days)
+          label: Előre tervezés (90+ nap)
+        - value: Just researching
+          label: Csak kutat
+    - name: message
+      label: További részletek
+      type: textarea
+      required: false
+form_project:
+  title: A projekt ajánlatkérése
+  subtitle: Átfogó projekt lekérdezés üdülőhelyi, kiskereskedelmi vagy OEM/ODM-programokhoz.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Cég neve
+      type: text
+      required: true
+    - name: buyerType
+      label: Vevő típusa
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Forgalmazó/importőr
+        - value: Brand Owner / Private Label
+          label: Márkatulajdonos / Saját kiadó
+        - value: Hotel / Resort / Glamping
+          label: Szálloda / Üdülőhely / Glamping
+        - value: Retail Chain
+          label: Kiskereskedelmi lánc
+        - value: Other
+          label: Egyéb
+    - name: projectType
+      label: Projekt típusa
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Üdülőhely/Szállodamedencék
+        - value: Glamping / Holiday Park
+          label: Glamping / Üdülőpark
+        - value: Retail Program
+          label: Kiskereskedelmi program
+        - value: Private Label / OEM
+          label: Saját márka / OEM
+        - value: Dealer Stock Order
+          label: Kereskedői készletrendelés
+        - value: Other
+          label: Egyéb
+    - name: poolTypes
+      label: Medencetípusok szükségesek
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Téglalap alakú Drop-Stitchmedencék
+        - value: Round Blue Pools
+          label: Round Blue Pools
+        - value: Round Grey Pools
+          label: Kerek szürke medencék
+        - value: Pools with Covers
+          label: Medencék burkolattal
+        - value: Custom Sizes
+          label: Egyedi méretek
+    - name: fleetSize
+      label: Mennyiségi tartomány
+      type: text
+      required: true
+      placeholder: pl. éves célmennyiség
+    - name: customRequirements
+      label: Egyéni konfigurációs igények
+      type: textarea
+      required: false
+      placeholder: Méretek, színek, borítók, márkajelzési követelmények...
+    - name: targetMarket
+      label: Célpiac
+      type: text
+      required: true
+    - name: budgetRange
+      label: Költségkeret-tartomány
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: 10 000 dollár alatt
+        - value: $10,000 - $50,000
+          label: 10 000–50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000–200 000 USD
+        - value: $200,000+
+          label: +200 000 USD
+        - value: Prefer not to say
+          label: Inkább ne mondjam
+    - name: deliveryTimeline
+      label: A projekt idővonala
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Sürgős (30 napon belül)
+        - value: Standard (45–60 days)
+          label: Normál (45–60 nap)
+        - value: Planned (60–90 days)
+          label: Tervezett (60–90 nap)
+        - value: Future planning (90+ days)
+          label: Jövő tervezése (90+ nap)
+    - name: message
+      label: A projekt részletei és követelményei
+      type: textarea
+      required: false
+      placeholder: Írja le projektjét és az esetleges konkrét követelményeket...
+faq:
+  title: Idézet GYIK
+  subtitle: Mire számíthat a projekttájékoztató benyújtása előtt és után?
+  columns: 2
+  items:
+    - title: Milyen információkra van szükség a pontos árajánlathoz?
+      description: Terméktípus vagy referenciatermék, célméretek, anyag- vagy teljesítménykövetelmények, márkajelzési és csomagolási igények, becsült mennyiség, célpiac és szállítási dátum. Ha egy részlet még nyitva van, írja be a „TBD” kifejezést.
+      icon: tabler:file-invoice
+    - title: Mennyi idő alatt érkezik meg az árajánlat?
+      description: A legtöbb megkeresésre egy munkanapon belül megérkezik a válasz, a teljes árajánlatot pedig 48 munkaórán belül elküldjük. Az összetett vagy teljesen egyedi konfigurációk műszaki tisztázást igényelhetnek a végső ár meghatározása előtt.
+      icon: tabler:clock
+    - title: Tölthetek fel rajzokat vagy referenciaképeket?
+      description: Igen. Használja az opcionális melléklet mezőt specifikációs lap, rajz, referenciakép vagy csomagolási grafikák feltöltéséhez. Az elfogadott formátumok közé tartozik a PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF és ZIP, 20 MB-ig.
+      icon: tabler:paperclip
+    - title: Létrehoz egy ajánlatot egy rendelést?
+      description: Nem. Az RFQ elindítja a projekt megbeszélését. A kereskedelmi feltételeket, a mintákat, a szerszámokat és a gyártást csak mindkét fél írásbeli megállapodása után erősítik meg.
+      icon: tabler:checklist
+    - title: Melyek a tipikus gyártási átfutási idők?
+      description: A normál gyártás a szezonon kívül 45 napig, a január–április csúcsszezonban pedig legfeljebb 60 napig tart, a letéttől és a visszaigazolt műalkotástól számítva. Korán tervezze meg a főszezoni rendeléseket.
+      icon: tabler:calendar-stats
+cta:
+  title: E-mailben szeretne megbeszélni?
+  subtitle: Küldje el kérdését közvetlenül csapatunknak az info@inflatablepoolfactory.com e-mail címen, mi pedig megvizsgáljuk, és válaszolunk a következő lépésekre.
+  actions:
+    - variant: primary
+      text: Küldjön e-mailt közvetlenül
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Rajz / referencia feltöltése (opcionális)
+  file_hint: Speciális adatlap, rajz, referenciakép vagy csomagolási műalkotás – PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF vagy ZIP, legfeljebb 20 MB.
+  consent_text: Hozzájárulok személyes adataim kezeléséhez a
+  consent_link_text: Adatvédelmi szabályzat
+  consent_error: Kérjük, erősítse meg, hogy elfogadja az adatvédelmi szabályzatot, mielőtt elküldi.

@@ -1,285 +1,418 @@
+meta:
+  title: Požádejte o cenovou nabídku OEM/ODM na nafukovací bazén
+  description: Podělte se o své specifikace produktu, požadavky na přizpůsobení a odhadované množství objednávky, abyste mohli zahájit dotaz na OEM nebo ODM nafukovacího bazénu.
+breadcrumb: Vyžádejte si cenovou nabídku
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: Citace OEM / ODM
+  title: Požádejte o nafukovací bazén<br />OEM/ODM cenovou nabídku
+  subtitle: |-
+    Podělte se o své požadavky na produkt, odhadované množství objednávky a cílový trh. Náš tým zkontroluje informace a určí další kroky pro výběr produktu, přizpůsobení nebo nabídku výroby.<br />
+    Máte-li technické výkresy, referenční fotografie nebo požadavky na balení, přiložte je ke své poptávce.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Jak to funguje
+  subtitle: Čtyři jednoduché kroky od dotazu k nabídce.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Krok 1: Odešlete své požadavky'
+      description: Vyplňte níže uvedený formulář a uveďte svůj typ kupujícího, typ produktu, množství, úroveň přizpůsobení a cílový trh. Čím více podrobností uvedete, tím přesnější bude vaše nabídka.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Krok 2: Zkontrolujeme a poradíme'
+      description: Náš tým zkontroluje vaše požadavky a může vás kontaktovat s žádostí o vysvětlení. Poskytujeme doporučení ohledně velikostí, barev, příslušenství a vhodné cesty OEM nebo ODM.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Krok 3: Získejte svou cenovou nabídku'
+      description: Obdržíte podrobnou nabídku zahrnující dohodnutý rozsah, jednotkovou cenu, dodací lhůtu, platební podmínky a možnosti dopravy. Zkontrolujeme požadavky a odpovíme na další kroky; složité projekty mohou vyžadovat technické vyjasnění.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Krok 4: Objednávka a doručení'
+      description: Po přijetí nabídky zajistíme výrobu a expedici. Pravidelné aktualizace v průběhu celého procesu.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Projekt RFQ
+  title: Řekněte nám o svém projektu nafukovacího bazénu
+  subtitle: Pole označená * jsou povinná. Pokud detail ještě není potvrzen, zadejte „TBD“ a náš tým vás bude sledovat.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Odeslat žádost o projekt
+  success_message: Děkujeme – váš projekt byl přijat. Náš tým zkontroluje požadavky a odpoví do 48 pracovních hodin. Pokud nějaký detail chybí, můžeme před cenovou nabídkou požádat o objasnění cílových velikostí, množství, trhu nebo balení.
+  error_message: Při odesílání vaší RFQ se něco pokazilo. Zkuste to prosím znovu nebo nám napište přímo na adresu info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Křestní jméno
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
-    - name: businessEmail
-      label: Email
-      type: email
-      required: true
-      placeholder: you@example.com
-    - name: companyName
-      label: Company Name (optional)
-      type: text
-      required: false
-      placeholder: Your company
-    - name: buyerType
-      label: I am a...
-      type: select
-      required: true
-      options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productInterest
-      label: Pool of Interest
-      type: multiselect
-      required: true
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
-    - name: message
-      label: What do you need?
-      type: textarea
-      required: false
-      placeholder: Brief description of your requirements...
-
-form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: lastName
+      label: Příjmení
+      row: 1
       type: text
       required: true
-    - name: businessEmail
-      label: Email
+    - name: email
+      label: Obchodní e-mail
+      row: 2
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Název společnosti
+      row: 2
       type: text
-      required: false
+      required: true
     - name: buyerType
-      label: Buyer Type
+      label: Typ kupujícího
+      row: 3
       type: select
       required: true
+      placeholder: Vyberte typ kupujícího
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productModel
-      label: Pool Model / Type
-      type: text
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / Private Label
+        - value: Importer / Distributor
+          label: Dovozce / Distributor
+        - value: Retailer / E-commerce
+          label: Maloobchod / Elektronický obchod
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / pohostinství
+        - value: Commercial Project
+          label: Komerční projekt
+        - value: Other
+          label: Jiné
+    - name: productType
+      label: Typ produktu
+      row: 3
+      type: select
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: Vyberte typ produktu
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Obdélníkový bazén Drop-Stitch
+        - value: Round Pool (Blue)
+          label: Kulatý bazén (modrý)
+        - value: Round Pool (Grey)
+          label: Kulatý bazén (šedá)
+        - value: SPA / Hot Tub
+          label: SPA / vířivka
+        - value: Custom OEM / ODM
+          label: Vlastní OEM / ODM
+        - value: Not Sure Yet
+          label: Zatím si nejsem jistý
     - name: quantity
-      label: Estimated Quantity
+      label: Odhadované množství
+      row: 4
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
-    - name: targetMarket
-      label: Target Market / Region
-      type: text
-      required: true
-      placeholder: e.g., EU, North America, Middle East
-    - name: deliveryTimeline
-      label: Desired Delivery
+      placeholder: např. cílové množství nebo TBD
+    - name: customizationLevel
+      label: Úroveň přizpůsobení
+      row: 4
       type: select
       required: true
+      placeholder: Vyberte úroveň přizpůsobení
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Standard Product
+          label: Standardní produkt
+        - value: Logo / Branding Only
+          label: Pouze logo / branding
+        - value: Custom Sizes, Colors or Packaging
+          label: Vlastní velikosti, barvy nebo balení
+        - value: ODM / Product Development
+          label: ODM / Vývoj produktu
+        - value: Not Sure Yet
+          label: Zatím si nejsem jistý
+    - name: country
+      label: Země / Cílový trh
+      row: 5
+      type: text
+      required: true
+      placeholder: např. Německo, Spojené arabské emiráty, USA
+    - name: targetDelivery
+      label: Cílové datum dodání
+      row: 5
+      type: text
+      required: false
+      placeholder: např. 2. čtvrtletí 2027 nebo TBD
     - name: message
-      label: Additional Details
+      label: Shrnutí projektu
+      row: 6
       type: textarea
       required: false
-
-form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+      rows: 5
+      placeholder: Rozměry produktu, materiály, značka, balení a jakékoli další požadavky...
+content_rfq_types:
+  tagline: 3vrstvý systém RFQ
+  title: Vyberte správnou<br />úroveň dotazu
+  subtitle: Různé zakázky vyžadují různé úrovně detailů. Vyberte formulář, který odpovídá fázi nákupu.
+  items:
+    - title: Rychlý dotaz
+      description: 5-6 polí, 30 sekund. Pro první kontakt, obecné dotazy nebo dostupnost bazénu. Náš tým posoudí každý dotaz a provede další kroky.
+      icon: tabler:bolt
+    - title: Standardní RFQ
+      description: 8-10 polí, 2 minuty. Pro konkrétní nabídky bazénů s výběrem modelu, množstvím a požadavky na dodání. Podrobná nabídka připravená na základě potvrzených požadavků.
+      icon: tabler:file-text
+    - title: Projekt RFQ
+      description: 10-14 polí, 5 minut. Pro rekreační flotily, glampingové projekty, maloobchodní programy nebo výrobu OEM/ODM vyžadující vlastní konfiguraci. Přidělen specializovaný projektový manažer.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Rychlý dotaz
+  subtitle: Rychlý kontakt pro obecné dotazy a žádosti o prvotní informace.
   fields:
     - name: fullName
-      label: Full Name
+      label: Celé jméno
       type: text
       required: true
+      placeholder: Vaše celé jméno
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
+      placeholder: vy@example.com
     - name: companyName
-      label: Company Name
+      label: Název společnosti (volitelné)
       type: text
-      required: true
+      required: false
+      placeholder: Vaše společnost
     - name: buyerType
-      label: Buyer Type
+      label: Jsem...
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
-    - name: projectType
-      label: Project Type
-      type: select
-      required: true
-      options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
-    - name: poolTypes
-      label: Pool Types Required
+        - value: Family / Individual Customer
+          label: Rodinný / individuální zákazník
+        - value: Distributor / Importer
+          label: Distributor / dovozce
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / Private Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Maloobchodník
+        - value: Other
+          label: Jiné
+    - name: productInterest
+      label: Soubor zájmů
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
-    - name: fleetSize
-      label: Quantity Range
-      type: text
-      required: true
-      placeholder: e.g., target annual volume
-    - name: customRequirements
-      label: Custom Configuration Needs
+        - value: Rectangular Drop Stitch Pool
+          label: Obdélníkový bazén Drop-Stitch
+        - value: Round Drop Stitch Pool (Blue)
+          label: Kulatý bazén Drop-Stitch(modrý)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Kulatý bazén Drop-Stitch(šedá)
+        - value: Pool with Cover
+          label: Bazén s krytem
+        - value: OEM/ODM Custom
+          label: Vlastní OEM/ODM
+    - name: message
+      label: Co potřebujete?
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Stručný popis vašich požadavků...
+form_standard:
+  title: Standardní RFQ
+  subtitle: Požadavek na podrobnou cenovou nabídku pro konkrétní fondy a množství.
+  fields:
+    - name: fullName
+      label: Celé jméno
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Název společnosti
+      type: text
+      required: false
+    - name: buyerType
+      label: Typ kupujícího
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Rodinný / individuální zákazník
+        - value: Distributor / Importer
+          label: Distributor / dovozce
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / Private Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Maloobchodník
+        - value: Other
+          label: Jiné
+    - name: productModel
+      label: Model / typ bazénu
+      type: text
+      required: true
+      placeholder: např. Obdélníkový bazén, kulatý šedý bazén s krytem
+    - name: quantity
+      label: Odhadované množství
+      type: text
+      required: true
+      placeholder: např. cílové množství nebo zkušební objednávka
     - name: targetMarket
-      label: Target Market
+      label: Cílový trh / region
+      type: text
+      required: true
+      placeholder: např. EU, Severní Amerika, Střední východ
+    - name: deliveryTimeline
+      label: Požadované doručení
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Do 30 dnů
+        - value: 30-60 days
+          label: 30–60 dní
+        - value: 60-90 days
+          label: 60–90 dní
+        - value: Planning ahead (90+ days)
+          label: Plánování dopředu (více než 90 dní)
+        - value: Just researching
+          label: Jen zkoumám
+    - name: message
+      label: Další podrobnosti
+      type: textarea
+      required: false
+form_project:
+  title: Projekt RFQ
+  subtitle: Komplexní projektový dotaz pro resort, maloobchod nebo programy OEM/ODM.
+  fields:
+    - name: fullName
+      label: Celé jméno
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Název společnosti
+      type: text
+      required: true
+    - name: buyerType
+      label: Typ kupujícího
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributor / dovozce
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / Private Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Maloobchodní řetězec
+        - value: Other
+          label: Jiné
+    - name: projectType
+      label: Typ projektu
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Rezort / Hotelové bazény
+        - value: Glamping / Holiday Park
+          label: Glamping / Rekreační park
+        - value: Retail Program
+          label: Program maloobchodu
+        - value: Private Label / OEM
+          label: Soukromá značka / OEM
+        - value: Dealer Stock Order
+          label: Skladová objednávka prodejce
+        - value: Other
+          label: Jiné
+    - name: poolTypes
+      label: Požadované typy bazénů
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Obdélníkové bazény Drop-Stitch
+        - value: Round Blue Pools
+          label: Kulaté modré bazény
+        - value: Round Grey Pools
+          label: Kulaté šedé bazény
+        - value: Pools with Covers
+          label: Bazény s kryty
+        - value: Custom Sizes
+          label: Vlastní velikosti
+    - name: fleetSize
+      label: Rozsah množství
+      type: text
+      required: true
+      placeholder: např. cílový roční objem
+    - name: customRequirements
+      label: Potřeby vlastní konfigurace
+      type: textarea
+      required: false
+      placeholder: Velikosti, barvy, kryty, požadavky na značku...
+    - name: targetMarket
+      label: Cílový trh
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Rozsah rozpočtu
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Pod 10 000 $
+        - value: $10,000 - $50,000
+          label: 10 000 – 50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000 $ – 200 000 $
+        - value: $200,000+
+          label: 200 000 $ a více
+        - value: Prefer not to say
+          label: Raději neříkat
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Časová osa projektu
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Urgentní (do 30 dnů)
+        - value: Standard (45–60 days)
+          label: Standardní (45–60 dní)
+        - value: Planned (60–90 days)
+          label: Plánované (60–90 dní)
+        - value: Future planning (90+ days)
+          label: Plánování do budoucna (více než 90 dní)
     - name: message
-      label: Project Details & Requirements
+      label: Podrobnosti a požadavky projektu
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Popište svůj projekt a případné specifické požadavky...
+faq:
+  title: Časté dotazy ohledně nabídky
+  subtitle: Co můžete očekávat před a po odeslání zadání projektu.
+  columns: 2
+  items:
+    - title: Jaké informace jsou potřebné pro přesnou cenovou nabídku?
+      description: Typ produktu nebo referenční produkt, cílové rozměry, požadavky na materiály nebo výkon, potřeby značky a balení, odhadované množství, cílový trh a datum dodání. Pokud je detail stále otevřený, zadejte „TBD“.
+      icon: tabler:file-invoice
+    - title: Jak dlouho trvá obdržení nabídky?
+      description: Většina dotazů obdrží odpověď do jednoho pracovního dne a kompletní nabídka je odeslána do 48 pracovních hodin. Složité nebo plně vlastní konfigurace mohou vyžadovat technické vyjasnění před konečnou cenou.
+      icon: tabler:clock
+    - title: Mohu nahrát výkresy nebo referenční obrázky?
+      description: Ano. Pomocí volitelného pole přílohy nahrajte list se specifikacemi, kresbu, referenční obrázek nebo obal. Přijímané formáty zahrnují PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF a ZIP, až do velikosti 20 MB.
+      icon: tabler:paperclip
+    - title: Vytváří odeslání RFQ objednávku?
+      description: Ne. RFQ zahajuje diskuzi o projektu. Obchodní podmínky, vzorky, nástroje a výroba jsou potvrzeny pouze po písemném odsouhlasení obou stran.
+      icon: tabler:checklist
+    - title: Jaké jsou typické dodací lhůty výroby?
+      description: Standardní produkce běží 45 dní mimo sezónu a až 60 dní během hlavní sezóny leden–duben, počítáno z vkladu a potvrzených uměleckých děl. Plánujte objednávky na hlavní sezónu včas.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Chcete diskutovat e-mailem?
+  subtitle: Zašlete svůj dotaz přímo našemu týmu na adresu info@inflatablepoolfactory.com a my jej zkontrolujeme a odpovíme s dalšími kroky.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Napište nám přímo e-mail
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Nahrání výkresu / reference (volitelné)
+  file_hint: Specifikační list, kresba, referenční obrázek nebo obal – PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF nebo ZIP, až 20 MB.
+  consent_text: Souhlasím se zpracováním mých osobních údajů v souladu s
+  consent_link_text: Zásady ochrany osobních údajů
+  consent_error: Před odesláním potvrďte, že přijímáte Zásady ochrany osobních údajů.

@@ -1,0 +1,418 @@
+meta:
+  title: Pieprasiet piepūšamā baseina OEM/ODM piedāvājumu
+  description: Kopīgojiet savas produkta specifikācijas, pielāgošanas prasības un aptuveno pasūtījuma daudzumu, lai sāktu piepūšamā baseina OEM vai ODM pieprasījumu.
+breadcrumb: Pieprasīt citātu
+hero_text:
+  tagline: OEM/ODM citāts
+  title: Pieprasiet piepūšamo baseinu<br />OEM/ODM piedāvājumu
+  subtitle: |-
+    Kopīgojiet savas preces prasības, aptuveno pasūtījumu daudzumu un mērķa tirgu. Mūsu komanda izskatīs informāciju un noteiks turpmākās darbības produktu atlasei, pielāgošanai vai ražošanas piedāvājumam.<br />
+    Ja jums ir tehniskie rasējumi, atsauces fotoattēli vai prasības attiecībā uz iepakojumu, iekļaujiet tos kopā ar savu pieprasījumu.
+steps2_process:
+  title: Kā tas darbojas
+  subtitle: Četri vienkārši soļi no pieprasījuma līdz piedāvājumam.
+  items:
+    - title: '1. darbība: iesniedziet savas prasības'
+      description: Aizpildiet tālāk esošo veidlapu, norādot pircēja veidu, produkta veidu, daudzumu, pielāgošanas līmeni un mērķa tirgu. Jo sīkāk jūs sniedzat, jo precīzāks ir jūsu citāts.
+      icon: tabler:file-text
+    - title: 2. darbība. Mēs pārskatām un sniedzam padomu
+      description: Mūsu komanda izskata jūsu prasības un var sazināties ar jums, lai saņemtu skaidrojumu. Mēs sniedzam ieteikumus par izmēriem, krāsām, piederumiem un atbilstošu OEM vai ODM ceļu.
+      icon: tabler:users
+    - title: '3. darbība: saņemiet piedāvājumu'
+      description: Jūs saņemat detalizētu piedāvājumu par saskaņoto apjomu, vienības cenu, izpildes laiku, maksājuma noteikumiem un piegādes iespējām. Mēs izskatām prasības un atbildam ar turpmākajām darbībām; sarežģītiem projektiem var būt nepieciešams tehnisks precizējums.
+      icon: tabler:currency-dollar
+    - title: '4. darbība: pasūtīšana un piegāde'
+      description: Pēc piedāvājuma pieņemšanas mēs organizējam ražošanu un piegādi. Regulāri atjauninājumi visa procesa laikā.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Projekta piedāvājums
+  title: Pastāstiet par savu piepūšamā baseina projektu
+  subtitle: Lai, kas atzīmēti ar *, ir obligāti. Ja informācija vēl nav apstiprināta, ievadiet “TBD”, un mūsu komanda sekos līdzi.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Iesniedziet projekta piedāvājumu
+  success_message: Paldies! Jūsu projekta apraksts ir saņemts. Mūsu komanda izskatīs prasības un atbildēs 48 darba stundu laikā. Ja trūkst kādas detaļas, mēs varam lūgt paskaidrojumus par mērķa izmēriem, daudzumiem, tirgu vai iepakojumu pirms piedāvāšanas.
+  error_message: Nosūtot jūsu piedāvājumu, radās problēma. Lūdzu, mēģiniet vēlreiz vai rakstiet mums tieši uz info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Vārds
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Uzvārds
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Darba e-pasts
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Uzņēmuma nosaukums
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Pircēja veids
+      row: 3
+      type: select
+      required: true
+      placeholder: Atlasiet pircēja veidu
+      options:
+        - value: Brand Owner / Private Label
+          label: Zīmola īpašnieks/privāts zīmols
+        - value: Importer / Distributor
+          label: Importētājs/izplatītājs
+        - value: Retailer / E-commerce
+          label: Mazumtirgotājs/e-komercija
+        - value: Hotel / Resort / Hospitality
+          label: Viesnīca/kūrorts/viesmīlība
+        - value: Commercial Project
+          label: Komerciāls projekts
+        - value: Other
+          label: Cits
+    - name: productType
+      label: Produkta veids
+      row: 3
+      type: select
+      required: true
+      placeholder: Atlasiet produkta veidu
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Taisnstūra Drop-Stitchbaseins
+        - value: Round Pool (Blue)
+          label: Apaļais baseins (zils)
+        - value: Round Pool (Grey)
+          label: Apaļais baseins (pelēks)
+        - value: SPA / Hot Tub
+          label: SPA / burbuļvanna
+        - value: Custom OEM / ODM
+          label: Pielāgots OEM/ODM
+        - value: Not Sure Yet
+          label: Vēl neesmu pārliecināts
+    - name: quantity
+      label: Paredzamais daudzums
+      row: 4
+      type: text
+      required: true
+      placeholder: piem., mērķa daudzums vai TBD
+    - name: customizationLevel
+      label: Pielāgošanas līmenis
+      row: 4
+      type: select
+      required: true
+      placeholder: Atlasiet pielāgošanas līmeni
+      options:
+        - value: Standard Product
+          label: Standarta produkts
+        - value: Logo / Branding Only
+          label: Tikai logotips/zīmols
+        - value: Custom Sizes, Colors or Packaging
+          label: Pielāgoti izmēri, krāsas vai iepakojums
+        - value: ODM / Product Development
+          label: ODM / produktu izstrāde
+        - value: Not Sure Yet
+          label: Vēl neesmu pārliecināts
+    - name: country
+      label: Valsts/mērķtirgus
+      row: 5
+      type: text
+      required: true
+      placeholder: piem. Vācija, AAE, ASV
+    - name: targetDelivery
+      label: Mērķa piegādes datums
+      row: 5
+      type: text
+      required: false
+      placeholder: piem. 2027. gada 2. ceturksnis vai TBD
+    - name: message
+      label: Projekta īss apraksts
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Produkta izmēri, materiāli, zīmols, iepakojums un citas prasības...
+content_rfq_types:
+  tagline: 3 līmeņu RFQ sistēma
+  title: Izvēlieties pareizo<br />pieprasījuma līmeni
+  subtitle: Dažādiem pasūtījumiem ir nepieciešams atšķirīgs detalizācijas līmenis. Izvēlieties veidlapu, kas atbilst jūsu pirkšanas stadijai.
+  items:
+    - title: Ātrā izmeklēšana
+      description: 5-6 lauki, 30 sekundes. Sākotnējai saziņai, vispārīgiem jautājumiem vai baseina pieejamībai. Mūsu komanda izskata katru pieprasījumu un veic turpmākās darbības.
+      icon: tabler:bolt
+    - title: Standarta piedāvājums
+      description: 8-10 lauki, 2 minūtes. Konkrētiem baseinu piedāvājumiem ar modeļa izvēli, daudzumu un piegādes prasībām. Detalizēts piedāvājums sagatavots atbilstoši apstiprinātajām prasībām.
+      icon: tabler:file-text
+    - title: Projekta piedāvājums
+      description: 10-14 lauki, 5 minūtes. Kūrorta autoparkiem, glancēšanas projektiem, mazumtirdzniecības programmām vai OEM/ODM ražošanai, kam nepieciešama pielāgota konfigurācija. Norīkots īpašs projektu vadītājs.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Ātrā izmeklēšana
+  subtitle: Ātra saziņa vispārīgiem jautājumiem un sākotnējās informācijas pieprasījumiem.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+      placeholder: Jūsu pilnais vārds
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+      placeholder: jūs@example.com
+    - name: companyName
+      label: Uzņēmuma nosaukums (pēc izvēles)
+      type: text
+      required: false
+      placeholder: Jūsu uzņēmums
+    - name: buyerType
+      label: Es esmu...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Ģimene/individuāls klients
+        - value: Distributor / Importer
+          label: Izplatītājs/importētājs
+        - value: Brand Owner / Private Label
+          label: Zīmola īpašnieks/privāts zīmols
+        - value: Hotel / Resort / Glamping
+          label: Viesnīca/kūrorts/glampings
+        - value: Retailer
+          label: Mazumtirgotājs
+        - value: Other
+          label: Cits
+    - name: productInterest
+      label: Interešu kopums
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Taisnstūra Drop-Stitchbaseins
+        - value: Round Drop Stitch Pool (Blue)
+          label: Drop-Stitchbaseins (zils)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Drop-Stitchbaseins (pelēks)
+        - value: Pool with Cover
+          label: Baseins ar pārsegu
+        - value: OEM/ODM Custom
+          label: OEM/ODM pielāgots
+    - name: message
+      label: Kas tev vajadzīgs?
+      type: textarea
+      required: false
+      placeholder: Īss jūsu prasību apraksts...
+form_standard:
+  title: Standarta piedāvājums
+  subtitle: Detalizēts piedāvājuma pieprasījums par konkrētiem pūliem un daudzumiem.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+    - name: companyName
+      label: Uzņēmuma nosaukums
+      type: text
+      required: false
+    - name: buyerType
+      label: Pircēja veids
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Ģimene/individuāls klients
+        - value: Distributor / Importer
+          label: Izplatītājs/importētājs
+        - value: Brand Owner / Private Label
+          label: Zīmola īpašnieks/privāts zīmols
+        - value: Hotel / Resort / Glamping
+          label: Viesnīca/kūrorts/glampings
+        - value: Retailer
+          label: Mazumtirgotājs
+        - value: Other
+          label: Cits
+    - name: productModel
+      label: Baseina modelis/tips
+      type: text
+      required: true
+      placeholder: piem., taisnstūra baseins, apaļš pelēks baseins ar segumu
+    - name: quantity
+      label: Paredzamais daudzums
+      type: text
+      required: true
+      placeholder: piem., mērķa daudzums vai izmēģinājuma pasūtījums
+    - name: targetMarket
+      label: Mērķa tirgus/reģions
+      type: text
+      required: true
+      placeholder: piem., ES, Ziemeļamerika, Tuvie Austrumi
+    - name: deliveryTimeline
+      label: Vēlamā piegāde
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: 30 dienu laikā
+        - value: 30-60 days
+          label: 30–60 dienas
+        - value: 60-90 days
+          label: 60–90 dienas
+        - value: Planning ahead (90+ days)
+          label: Plānošana uz priekšu (90+ dienas)
+        - value: Just researching
+          label: Tikko pētu
+    - name: message
+      label: Papildu informācija
+      type: textarea
+      required: false
+form_project:
+  title: Projekta piedāvājums
+  subtitle: Visaptveroša projekta aptauja par kūrorta, mazumtirdzniecības vai OEM/ODM programmām.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+    - name: companyName
+      label: Uzņēmuma nosaukums
+      type: text
+      required: true
+    - name: buyerType
+      label: Pircēja veids
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Izplatītājs/importētājs
+        - value: Brand Owner / Private Label
+          label: Zīmola īpašnieks/privāts zīmols
+        - value: Hotel / Resort / Glamping
+          label: Viesnīca/kūrorts/glampings
+        - value: Retail Chain
+          label: Mazumtirdzniecības ķēde
+        - value: Other
+          label: Cits
+    - name: projectType
+      label: Projekta veids
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Kūrorta/viesnīcu baseini
+        - value: Glamping / Holiday Park
+          label: Glampings / atpūtas parks
+        - value: Retail Program
+          label: Mazumtirdzniecības programma
+        - value: Private Label / OEM
+          label: Privāts zīmols / OEM
+        - value: Dealer Stock Order
+          label: Tirgotāja krājumu pasūtījums
+        - value: Other
+          label: Cits
+    - name: poolTypes
+      label: Nepieciešami baseinu veidi
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Taisnstūrveida Drop-Stitchbaseini
+        - value: Round Blue Pools
+          label: Round Blue Pools
+        - value: Round Grey Pools
+          label: Apaļi pelēkie baseini
+        - value: Pools with Covers
+          label: Baseini ar pārsegumiem
+        - value: Custom Sizes
+          label: Pielāgoti izmēri
+    - name: fleetSize
+      label: Daudzuma diapazons
+      type: text
+      required: true
+      placeholder: piem., mērķa gada apjoms
+    - name: customRequirements
+      label: Pielāgotas konfigurācijas vajadzības
+      type: textarea
+      required: false
+      placeholder: Izmēri, krāsas, vāki, zīmola prasības...
+    - name: targetMarket
+      label: Mērķtirgus
+      type: text
+      required: true
+    - name: budgetRange
+      label: Budžeta diapazons
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Mazāk par 10 000 USD
+        - value: $10,000 - $50,000
+          label: 10 000–50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000–200 000 USD
+        - value: $200,000+
+          label: 200 000+
+        - value: Prefer not to say
+          label: Labāk neteikt
+    - name: deliveryTimeline
+      label: Projekta laika skala
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Steidzami (30 dienu laikā)
+        - value: Standard (45–60 days)
+          label: Standarta (45–60 dienas)
+        - value: Planned (60–90 days)
+          label: Plānots (60–90 dienas)
+        - value: Future planning (90+ days)
+          label: Nākotnes plānošana (90+ dienas)
+    - name: message
+      label: Projekta informācija un prasības
+      type: textarea
+      required: false
+      placeholder: Aprakstiet savu projektu un visas īpašās prasības...
+faq:
+  title: Bieži uzdotie jautājumi par citātu
+  subtitle: Ko sagaidīt pirms un pēc projekta īsuma iesniegšanas.
+  columns: 2
+  items:
+    - title: Kāda informācija ir nepieciešama precīzam citātam?
+      description: Produkta veids vai atsauces produkts, mērķa izmēri, materiālu vai veiktspējas prasības, zīmola un iepakojuma vajadzības, paredzamais daudzums, mērķa tirgus un piegādes datums. Ja detaļa joprojām ir atvērta, ievadiet “TBD”.
+      icon: tabler:file-invoice
+    - title: Cik ilgs laiks nepieciešams, lai saņemtu piedāvājumu?
+      description: Lielākā daļa pieprasījumu saņem atbildi vienas darba dienas laikā, un pilns piedāvājums tiek nosūtīts 48 darba stundu laikā. Sarežģītām vai pilnībā pielāgotām konfigurācijām pirms galīgās cenas var būt nepieciešams tehnisks skaidrojums.
+      icon: tabler:clock
+    - title: Vai varu augšupielādēt zīmējumus vai atsauces attēlus?
+      description: Jā. Izmantojiet izvēles pielikuma lauku, lai augšupielādētu specifikācijas lapu, zīmējumu, atsauces attēlu vai iepakojuma mākslas darbu. Pieņemamie formāti ir PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF un ZIP, līdz 20 MB.
+      icon: tabler:paperclip
+    - title: Vai, iesniedzot piedāvājumu, tiek izveidots pasūtījums?
+      description: Nē. RFQ sāk projekta diskusiju. Tirdzniecības noteikumi, paraugi, instrumenti un ražošana tiek apstiprināti tikai pēc tam, kad abas puses vienojas rakstiski.
+      icon: tabler:checklist
+    - title: Kādi ir tipiskie ražošanas izpildes laiki?
+      description: Standarta ražošana notiek 45 dienas starpsezonā un līdz 60 dienām janvāra–aprīļa maksimālās sezonas laikā, skaitot no depozīta un apstiprinātajiem mākslas darbiem. Plānojiet sezonas sezonas pasūtījumus laicīgi.
+      icon: tabler:calendar-stats
+cta:
+  title: Vai vēlaties apspriesties pa e-pastu?
+  subtitle: Nosūtiet savu pieprasījumu tieši mūsu komandai uz info@inflatablepoolfactory.com, un mēs to izskatīsim un atbildēsim, norādot turpmākās darbības.
+  actions:
+    - variant: primary
+      text: Sazinieties ar mums tieši
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Zīmējums/atsauces augšupielāde (neobligāti)
+  file_hint: Specifikācijas lapa, zīmējums, atsauces attēls vai iepakojuma mākslas darbi — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF vai ZIP, līdz 20 MB.
+  consent_text: Es piekrītu savu personas datu apstrādei saskaņā ar
+  consent_link_text: Privātuma politika
+  consent_error: Lūdzu, pirms iesniegšanas apstipriniet, ka piekrītat konfidencialitātes politikai.

@@ -1,0 +1,418 @@
+meta:
+  title: Minta Penawaran OEM/ODM Kolam Tiup
+  description: Bagikan spesifikasi produk Anda, persyaratan penyesuaian, dan perkiraan jumlah pesanan untuk memulai penyelidikan OEM atau ODM kolam tiup.
+breadcrumb: Minta Penawaran
+hero_text:
+  tagline: Penawaran OEM / ODM
+  title: Minta Kolam Tiup<br />Penawaran OEM/ODM
+  subtitle: |-
+    Bagikan kebutuhan produk Anda, perkiraan jumlah pesanan, dan target pasar. Tim kami akan meninjau informasi dan menentukan langkah selanjutnya untuk pemilihan produk, penyesuaian, atau penawaran produksi.<br />
+    Jika Anda memiliki gambar teknis, foto referensi, atau persyaratan pengemasan, sertakan semuanya dalam pertanyaan Anda.
+steps2_process:
+  title: Cara Kerjanya
+  subtitle: Empat langkah sederhana dari penyelidikan hingga penawaran.
+  items:
+    - title: 'Langkah 1: Kirimkan Persyaratan Anda'
+      description: Isi formulir di bawah ini dengan jenis pembeli, jenis produk, jumlah, tingkat penyesuaian, dan target pasar Anda. Semakin banyak detail yang Anda berikan, semakin akurat kutipan Anda.
+      icon: tabler:file-text
+    - title: 'Langkah 2: Kami Meninjau & Memberi Saran'
+      description: Tim kami meninjau kebutuhan Anda dan mungkin menghubungi Anda untuk klarifikasi. Kami memberikan rekomendasi ukuran, warna, aksesori, dan jalur OEM atau ODM yang sesuai.
+      icon: tabler:users
+    - title: 'Langkah 3: Terima Penawaran Anda'
+      description: Anda menerima penawaran harga terperinci yang mencakup cakupan yang disepakati, harga unit, waktu tunggu, syarat pembayaran, dan opsi pengiriman. Kami meninjau persyaratan dan membalas dengan langkah selanjutnya; proyek yang kompleks mungkin memerlukan klarifikasi teknis.
+      icon: tabler:currency-dollar
+    - title: 'Langkah 4: Pemesanan & Pengiriman'
+      description: Setelah penerimaan penawaran, kami mengatur produksi dan pengiriman. Pembaruan rutin sepanjang proses.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Proyek RFQ
+  title: Beri Tahu Kami Tentang Proyek Kolam Tiup Anda
+  subtitle: Kolom yang ditandai * wajib diisi. Jika detailnya belum dikonfirmasi, masukkan “TBD” dan tim kami akan menindaklanjutinya.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Kirimkan Proyek RFQ
+  success_message: Terima kasih — ringkasan proyek Anda telah diterima. Tim kami akan meninjau persyaratan dan membalas dalam waktu 48 jam kerja. Jika ada detail yang hilang, kami mungkin meminta klarifikasi mengenai ukuran target, jumlah, pasar atau kemasan sebelum mengutip.
+  error_message: Terjadi masalah saat mengirimkan RFQ Anda. Silakan coba lagi atau kirim email langsung kepada kami di info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Nama Depan
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Nama Belakang
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Email Bisnis
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Perusahaan
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Jenis Pembeli
+      row: 3
+      type: select
+      required: true
+      placeholder: Pilih jenis pembeli
+      options:
+        - value: Brand Owner / Private Label
+          label: Pemilik Merek / Label Pribadi
+        - value: Importer / Distributor
+          label: Importir/Distributor
+        - value: Retailer / E-commerce
+          label: Pengecer / E-niaga
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resor / Perhotelan
+        - value: Commercial Project
+          label: Proyek Komersial
+        - value: Other
+          label: Lainnya
+    - name: productType
+      label: Jenis Produk
+      row: 3
+      type: select
+      required: true
+      placeholder: Pilih jenis produk
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Kolam Drop-StitchPersegi Panjang
+        - value: Round Pool (Blue)
+          label: Kolam Bulat (Biru)
+        - value: Round Pool (Grey)
+          label: Kolam Bulat (Abu-abu)
+        - value: SPA / Hot Tub
+          label: SPA / Bak Mandi Air Panas
+        - value: Custom OEM / ODM
+          label: OEM / ODM Kustom
+        - value: Not Sure Yet
+          label: Belum yakin
+    - name: quantity
+      label: Perkiraan Jumlah
+      row: 4
+      type: text
+      required: true
+      placeholder: misalnya, kuantitas target atau TBD
+    - name: customizationLevel
+      label: Tingkat Kustomisasi
+      row: 4
+      type: select
+      required: true
+      placeholder: Pilih tingkat penyesuaian
+      options:
+        - value: Standard Product
+          label: Produk Standar
+        - value: Logo / Branding Only
+          label: Logo / Branding Saja
+        - value: Custom Sizes, Colors or Packaging
+          label: Ukuran, Warna, atau Kemasan Khusus
+        - value: ODM / Product Development
+          label: ODM / Pengembangan Produk
+        - value: Not Sure Yet
+          label: Belum yakin
+    - name: country
+      label: Negara / Target Pasar
+      row: 5
+      type: text
+      required: true
+      placeholder: mis. Jerman, UEA, AS
+    - name: targetDelivery
+      label: Target Tanggal Pengiriman
+      row: 5
+      type: text
+      required: false
+      placeholder: mis. Q2 2027, atau TBD
+    - name: message
+      label: Ringkasan Proyek
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Dimensi produk, bahan, merek, kemasan, dan persyaratan lainnya...
+content_rfq_types:
+  tagline: Sistem RFQ 3 Tingkat
+  title: Pilih<br />Tingkat Permintaan yang Tepat
+  subtitle: Pesanan yang berbeda memerlukan tingkat detail yang berbeda pula. Pilih formulir yang sesuai dengan tahap pembelian Anda.
+  items:
+    - title: Pertanyaan Cepat
+      description: 5-6 bidang, 30 detik. Untuk kontak awal, pertanyaan umum, atau ketersediaan kolam renang. Tim kami meninjau setiap pertanyaan dan menindaklanjuti dengan langkah berikutnya.
+      icon: tabler:bolt
+    - title: RFQ Standar
+      description: 8-10 bidang, 2 menit. Untuk kutipan kumpulan tertentu dengan pemilihan model, kuantitas, dan persyaratan pengiriman. Kutipan terperinci disiapkan berdasarkan persyaratan yang dikonfirmasi.
+      icon: tabler:file-text
+    - title: Proyek RFQ
+      description: 10-14 bidang, 5 menit. Untuk armada resor, proyek glamping, program ritel, atau manufaktur OEM/ODM yang memerlukan konfigurasi khusus. Manajer proyek khusus ditugaskan.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Pertanyaan Cepat
+  subtitle: Kontak cepat untuk pertanyaan umum dan permintaan informasi awal.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+      placeholder: Nama lengkap Anda
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+      placeholder: Anda@example.com
+    - name: companyName
+      label: Nama Perusahaan (opsional)
+      type: text
+      required: false
+      placeholder: Perusahaan Anda
+    - name: buyerType
+      label: Saya adalah...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Pelanggan Keluarga/Perorangan
+        - value: Distributor / Importer
+          label: Distributor / Importir
+        - value: Brand Owner / Private Label
+          label: Pemilik Merek / Label Pribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resor / Glamping
+        - value: Retailer
+          label: Pengecer
+        - value: Other
+          label: Lainnya
+    - name: productInterest
+      label: Kumpulan Minat
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Kolam Drop-StitchPersegi Panjang
+        - value: Round Drop Stitch Pool (Blue)
+          label: Kolam Drop-StitchBulat (Biru)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Kolam Drop-StitchBulat (Abu-abu)
+        - value: Pool with Cover
+          label: Kolam Renang dengan Penutup
+        - value: OEM/ODM Custom
+          label: OEM/ODM Kustom
+    - name: message
+      label: Apa yang Anda butuhkan?
+      type: textarea
+      required: false
+      placeholder: Deskripsi singkat tentang kebutuhan Anda...
+form_standard:
+  title: RFQ Standar
+  subtitle: Permintaan kutipan terperinci untuk kumpulan dan jumlah tertentu.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Perusahaan
+      type: text
+      required: false
+    - name: buyerType
+      label: Jenis Pembeli
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Pelanggan Keluarga/Perorangan
+        - value: Distributor / Importer
+          label: Distributor / Importir
+        - value: Brand Owner / Private Label
+          label: Pemilik Merek / Label Pribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resor / Glamping
+        - value: Retailer
+          label: Pengecer
+        - value: Other
+          label: Lainnya
+    - name: productModel
+      label: Model/Jenis Kolam Renang
+      type: text
+      required: true
+      placeholder: misalnya kolam persegi panjang, kolam abu-abu bulat dengan penutup
+    - name: quantity
+      label: Perkiraan Jumlah
+      type: text
+      required: true
+      placeholder: misalnya, jumlah target atau perintah percobaan
+    - name: targetMarket
+      label: Target Pasar/Wilayah
+      type: text
+      required: true
+      placeholder: misalnya, UE, Amerika Utara, Timur Tengah
+    - name: deliveryTimeline
+      label: Pengiriman yang Diinginkan
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Dalam 30 hari
+        - value: 30-60 days
+          label: 30-60 hari
+        - value: 60-90 days
+          label: 60-90 hari
+        - value: Planning ahead (90+ days)
+          label: Perencanaan ke depan (90+ hari)
+        - value: Just researching
+          label: Hanya meneliti
+    - name: message
+      label: Detail Tambahan
+      type: textarea
+      required: false
+form_project:
+  title: Proyek RFQ
+  subtitle: Penyelidikan proyek komprehensif untuk program resor, ritel, atau OEM/ODM.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Perusahaan
+      type: text
+      required: true
+    - name: buyerType
+      label: Jenis Pembeli
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributor / Importir
+        - value: Brand Owner / Private Label
+          label: Pemilik Merek / Label Pribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resor / Glamping
+        - value: Retail Chain
+          label: Rantai Ritel
+        - value: Other
+          label: Lainnya
+    - name: projectType
+      label: Jenis Proyek
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Kolam Resor / Hotel
+        - value: Glamping / Holiday Park
+          label: Glamping / Taman Liburan
+        - value: Retail Program
+          label: Program Ritel
+        - value: Private Label / OEM
+          label: Label Pribadi / OEM
+        - value: Dealer Stock Order
+          label: Pesanan Stok Dealer
+        - value: Other
+          label: Lainnya
+    - name: poolTypes
+      label: Jenis Kolam Diperlukan
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Kolam Drop-StitchPersegi Panjang
+        - value: Round Blue Pools
+          label: Kolam Biru Bulat
+        - value: Round Grey Pools
+          label: Kolam Abu-Abu Bulat
+        - value: Pools with Covers
+          label: Kolam dengan Penutup
+        - value: Custom Sizes
+          label: Ukuran Khusus
+    - name: fleetSize
+      label: Rentang Kuantitas
+      type: text
+      required: true
+      placeholder: misalnya, target volume tahunan
+    - name: customRequirements
+      label: Kebutuhan Konfigurasi Kustom
+      type: textarea
+      required: false
+      placeholder: Ukuran, warna, sampul, persyaratan merek...
+    - name: targetMarket
+      label: Target Pasar
+      type: text
+      required: true
+    - name: budgetRange
+      label: Rentang Anggaran
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Di bawah $10.000
+        - value: $10,000 - $50,000
+          label: $10.000 - $50.000
+        - value: $50,000 - $200,000
+          label: $50.000 - $200.000
+        - value: $200,000+
+          label: $200.000+
+        - value: Prefer not to say
+          label: Memilih untuk tidak mengatakannya
+    - name: deliveryTimeline
+      label: Jalur Waktu Proyek
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Mendesak (dalam 30 hari)
+        - value: Standard (45–60 days)
+          label: Standar (45–60 hari)
+        - value: Planned (60–90 days)
+          label: Direncanakan (60–90 hari)
+        - value: Future planning (90+ days)
+          label: Perencanaan masa depan (90+ hari)
+    - name: message
+      label: Rincian & Persyaratan Proyek
+      type: textarea
+      required: false
+      placeholder: Jelaskan proyek Anda dan persyaratan spesifiknya...
+faq:
+  title: FAQ Kutipan
+  subtitle: Apa yang diharapkan sebelum dan sesudah Anda mengirimkan ringkasan proyek Anda.
+  columns: 2
+  items:
+    - title: Informasi apa yang diperlukan untuk mendapatkan kutipan yang akurat?
+      description: Jenis produk atau produk referensi, dimensi target, persyaratan bahan atau kinerja, kebutuhan merek dan pengemasan, perkiraan kuantitas, target pasar, dan tanggal pengiriman. Jika detailnya masih terbuka, masukkan “TBD”.
+      icon: tabler:file-invoice
+    - title: Berapa lama waktu yang dibutuhkan untuk menerima penawaran?
+      description: Sebagian besar pertanyaan mendapat balasan dalam satu hari kerja, dan penawaran harga lengkap dikirimkan dalam waktu 48 jam kerja. Konfigurasi yang rumit atau sepenuhnya khusus mungkin memerlukan klarifikasi teknis sebelum penetapan harga akhir.
+      icon: tabler:clock
+    - title: Dapatkah saya mengunggah gambar atau gambar referensi?
+      description: Ya. Gunakan kolom lampiran opsional untuk mengunggah lembar spesifikasi, gambar, gambar referensi, atau karya seni kemasan. Format yang diterima meliputi PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF dan ZIP, hingga 20 MB.
+      icon: tabler:paperclip
+    - title: Apakah mengirimkan RFQ akan menghasilkan pesanan?
+      description: Tidak. RFQ memulai diskusi proyek. Persyaratan komersial, sampel, perkakas, dan produksi hanya dikonfirmasi setelah kedua belah pihak menyetujui secara tertulis.
+      icon: tabler:checklist
+    - title: Berapa waktu tunggu produksi pada umumnya?
+      description: Produksi standar berlangsung selama 45 hari di luar musim dan hingga 60 hari selama musim puncak Januari–April, dihitung dari deposit dan karya seni yang dikonfirmasi. Rencanakan pesanan musim puncak lebih awal.
+      icon: tabler:calendar-stats
+cta:
+  title: Lebih suka berdiskusi melalui email?
+  subtitle: Kirim pertanyaan Anda langsung ke tim kami di info@inflatablepoolfactory.com dan kami akan meninjaunya dan membalas dengan langkah selanjutnya.
+  actions:
+    - variant: primary
+      text: Email kami secara langsung
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Unggahan gambar/referensi (opsional)
+  file_hint: Lembar spesifikasi, gambar, gambar referensi, atau karya seni kemasan — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF atau ZIP, hingga 20 MB.
+  consent_text: Saya menyetujui pemrosesan data pribadi saya sesuai dengan
+  consent_link_text: Kebijakan Privasi
+  consent_error: Harap konfirmasikan bahwa Anda menerima Kebijakan Privasi sebelum mengirimkan.

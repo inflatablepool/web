@@ -1,285 +1,418 @@
+meta:
+  title: Anmod om et OEM/ODM-tilbud til oppustelig pool
+  description: Del dine produktspecifikationer, tilpasningskrav og anslået ordremængde for at starte en OEM- eller ODM-forespørgsel til oppustelig pool.
+breadcrumb: Anmod om tilbud
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM / ODM tilbud
+  title: Anmod om en oppustelig pool<br />OEM/ODM-tilbud
+  subtitle: |-
+    Del dine produktkrav, anslået ordremængde og målmarked. Vores team vil gennemgå oplysningerne og bestemme de næste trin for produktvalg, tilpasning eller fremstillingstilbud.<br />
+    Hvis du har tekniske tegninger, referencefotos eller emballagekrav, skal du vedlægge dem med din forespørgsel.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Sådan virker det
+  subtitle: Fire enkle trin fra forespørgsel til tilbud.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Trin 1: Indsend dine krav'
+      description: Udfyld formularen nedenfor med din købertype, produkttype, antal, tilpasningsniveau og målmarked. Jo flere detaljer du angiver, jo mere præcist er dit tilbud.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Trin 2: Vi gennemgår og rådgiver'
+      description: Vores team gennemgår dine krav og kontakter dig muligvis for at få en afklaring. Vi giver anbefalinger om størrelser, farver, tilbehør og den passende OEM- eller ODM-sti.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Trin 3: Modtag dit tilbud'
+      description: Du modtager et detaljeret tilbud, der dækker det aftalte omfang, enhedspriser, leveringstid, betalingsbetingelser og forsendelsesmuligheder. Vi gennemgår kravene og svarer med de næste trin; komplekse projekter kan kræve teknisk afklaring.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Trin 4: Ordre og levering'
+      description: Efter tilbudsaccept arrangerer vi produktion og forsendelse. Regelmæssige opdateringer gennem hele processen.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Projekt RFQ
+  title: Fortæl os om dit oppustelige poolprojekt
+  subtitle: Felter markeret med * er obligatoriske. Hvis en detalje ikke er bekræftet endnu, skal du indtaste "TBD", og vores team vil følge op.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Indsend projektanbud
+  success_message: Tak – din projektoversigt er modtaget. Vores team vil gennemgå kravene og svare inden for 48 arbejdstimer. Hvis en detalje mangler, kan vi bede om afklaring af målstørrelser, mængder, marked eller emballage før tilbud.
+  error_message: Der gik noget galt med at sende din anmodning. Prøv venligst igen eller e-mail os direkte på info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
+    - name: firstName
+      label: Fornavn
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Efternavn
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Erhvervsmail
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Virksomhedsnavn
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Købertype
+      row: 3
       type: select
+      required: true
+      placeholder: Vælg købertype
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+        - value: Brand Owner / Private Label
+          label: Mærkeejer/Privat Label
+        - value: Importer / Distributor
+          label: Importør/distributør
+        - value: Retailer / E-commerce
+          label: Detailhandler/e-handel
+        - value: Hotel / Resort / Hospitality
+          label: Hotel/resort/gæstfrihed
+        - value: Commercial Project
+          label: Kommercielt projekt
+        - value: Other
+          label: Andet
+    - name: productType
+      label: Produkttype
+      row: 3
       type: select
+      required: true
+      placeholder: Vælg produkttype
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - value: Rectangular Drop-Stitch Pool
+          label: Rektangulær Drop-Stitch-pool
+        - value: Round Pool (Blue)
+          label: Rund pool (blå)
+        - value: Round Pool (Grey)
+          label: Rund pulje (grå)
+        - value: SPA / Hot Tub
+          label: SPA / boblebad
+        - value: Custom OEM / ODM
+          label: Tilpasset OEM/ODM
+        - value: Not Sure Yet
+          label: Ikke sikker endnu
+    - name: quantity
+      label: Anslået mængde
+      row: 4
+      type: text
+      required: true
+      placeholder: f.eks. målmængde eller TBD
+    - name: customizationLevel
+      label: Tilpasningsniveau
+      row: 4
       type: select
+      required: true
+      placeholder: Vælg tilpasningsniveau
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - value: Standard Product
+          label: Standardprodukt
+        - value: Logo / Branding Only
+          label: Logo / Kun branding
+        - value: Custom Sizes, Colors or Packaging
+          label: Tilpassede størrelser, farver eller emballage
+        - value: ODM / Product Development
+          label: ODM / Produktudvikling
+        - value: Not Sure Yet
+          label: Ikke sikker endnu
+    - name: country
+      label: Land/målmarked
+      row: 5
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      required: true
+      placeholder: f.eks. Tyskland, UAE, USA
+    - name: targetDelivery
+      label: Målleveringsdato
+      row: 5
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      required: false
+      placeholder: f.eks. Q2 2027, eller TBD
+    - name: message
+      label: Projektoversigt
+      row: 6
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      required: false
+      rows: 5
+      placeholder: Produktdimensioner, materialer, branding, emballage og andre krav...
 content_rfq_types:
   tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  title: Vælg det rigtige<br />Forespørgselsniveau
+  subtitle: Forskellige ordrer kræver forskellige detaljeringsniveauer. Vælg den formular, der matcher dit købsstadium.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
+    - title: Hurtig forespørgsel
+      description: 5-6 felter, 30 sekunder. For indledende kontakt, generelle spørgsmål eller pool tilgængelighed. Vores team gennemgår hver forespørgsel og følger op med de næste trin.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
+    - title: Standard RFQ
+      description: 8-10 felter, 2 minutter. Til specifikke puljetilbud med modelvalg, mængde og leveringskrav. Detaljeret tilbud udarbejdet i forhold til de bekræftede krav.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: Projekt RFQ
+      description: 10-14 felter, 5 minutter. Til resortflåder, glamping-projekter, detailprogrammer eller OEM/ODM-fremstilling, der kræver brugerdefineret konfiguration. Dedikeret projektleder tildelt.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: Hurtig forespørgsel
+  subtitle: Hurtig kontakt for generelle spørgsmål og indledende informationsanmodninger.
   fields:
     - name: fullName
-      label: Full Name
+      label: Fuldt navn
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: Dit fulde navn
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
-      placeholder: you@example.com
+      placeholder: dig@eksempel.com
     - name: companyName
-      label: Company Name (optional)
+      label: Virksomhedsnavn (valgfrit)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Din virksomhed
     - name: buyerType
-      label: I am a...
+      label: Jeg er en...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Familie/individuel kunde
+        - value: Distributor / Importer
+          label: Distributør/importør
+        - value: Brand Owner / Private Label
+          label: Mærkeejer/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Forhandler
+        - value: Other
+          label: Andet
     - name: productInterest
-      label: Pool of Interest
+      label: Interessepool
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: Rektangulær Drop-Stitch-pool
+        - value: Round Drop Stitch Pool (Blue)
+          label: Runde Drop-Stitch-pulje (blå)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Runde Drop-Stitch-pulje (grå)
+        - value: Pool with Cover
+          label: Pool med låg
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
     - name: message
-      label: What do you need?
+      label: Hvad har du brug for?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Kort beskrivelse af dine krav...
 form_standard:
   title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  subtitle: Detaljeret tilbudsanmodning for specifikke puljer og mængder.
   fields:
     - name: fullName
-      label: Full Name
+      label: Fuldt navn
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Virksomhedsnavn
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Købertype
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Familie/individuel kunde
+        - value: Distributor / Importer
+          label: Distributør/importør
+        - value: Brand Owner / Private Label
+          label: Mærkeejer/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Forhandler
+        - value: Other
+          label: Andet
     - name: productModel
-      label: Pool Model / Type
+      label: Pool model/type
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: f.eks. rektangulær pool, rund grå pool med overdækning
     - name: quantity
-      label: Estimated Quantity
+      label: Anslået mængde
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: f.eks. målmængde eller prøveordre
     - name: targetMarket
-      label: Target Market / Region
+      label: Målmarked/region
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: f.eks. EU, Nordamerika, Mellemøsten
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Ønsket levering
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: Inden for 30 dage
+        - value: 30-60 days
+          label: 30-60 dage
+        - value: 60-90 days
+          label: 60-90 dage
+        - value: Planning ahead (90+ days)
+          label: Planlægning fremad (90+ dage)
+        - value: Just researching
+          label: Bare research
     - name: message
-      label: Additional Details
+      label: Yderligere detaljer
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Projekt RFQ
+  subtitle: Omfattende projektforespørgsel for resort-, detail- eller OEM/ODM-programmer.
   fields:
     - name: fullName
-      label: Full Name
+      label: Fuldt navn
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Virksomhedsnavn
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Købertype
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: Distributør/importør
+        - value: Brand Owner / Private Label
+          label: Mærkeejer/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Detailkæde
+        - value: Other
+          label: Andet
     - name: projectType
-      label: Project Type
+      label: Projekttype
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: Resort/hotelpools
+        - value: Glamping / Holiday Park
+          label: Glamping / Feriepark
+        - value: Retail Program
+          label: Detailprogram
+        - value: Private Label / OEM
+          label: Privat Label / OEM
+        - value: Dealer Stock Order
+          label: Forhandler lagerordre
+        - value: Other
+          label: Andet
     - name: poolTypes
-      label: Pool Types Required
+      label: Pooltyper påkrævet
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: Rektangulære Drop-Stitch-puljer
+        - value: Round Blue Pools
+          label: Runde blå puljer
+        - value: Round Grey Pools
+          label: Runde grå puljer
+        - value: Pools with Covers
+          label: Pools med overtræk
+        - value: Custom Sizes
+          label: Tilpassede størrelser
     - name: fleetSize
-      label: Quantity Range
+      label: Mængdeinterval
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: f.eks. mål årlig volumen
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Tilpasset konfigurationsbehov
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Størrelser, farver, covers, brandingkrav...
     - name: targetMarket
-      label: Target Market
+      label: Målmarked
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Budgetinterval
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Under $10.000
+        - value: $10,000 - $50,000
+          label: $10.000 - $50.000
+        - value: $50,000 - $200,000
+          label: $50.000 - $200.000
+        - value: $200,000+
+          label: $200.000+
+        - value: Prefer not to say
+          label: Foretrækker ikke at sige
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Projektets tidslinje
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Haster (inden for 30 dage)
+        - value: Standard (45–60 days)
+          label: Standard (45-60 dage)
+        - value: Planned (60–90 days)
+          label: Planlagt (60-90 dage)
+        - value: Future planning (90+ days)
+          label: Fremtidig planlægning (90+ dage)
     - name: message
-      label: Project Details & Requirements
+      label: Projektdetaljer og krav
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Beskriv dit projekt og eventuelle specifikke krav...
+faq:
+  title: Ofte stillede spørgsmål om tilbud
+  subtitle: Hvad kan du forvente før og efter du har indsendt dit projektkort.
+  columns: 2
+  items:
+    - title: Hvilke oplysninger er nødvendige for et præcist tilbud?
+      description: Produkttype eller referenceprodukt, måldimensioner, materialer eller ydeevnekrav, branding og emballagebehov, anslået mængde, målmarked og leveringsdato. Hvis en detalje stadig er åben, skal du indtaste "TBD".
+      icon: tabler:file-invoice
+    - title: Hvor lang tid tager det at modtage et tilbud?
+      description: De fleste henvendelser får svar inden for en hverdag, og et komplet tilbud sendes inden for 48 arbejdstimer. Komplekse eller helt tilpassede konfigurationer kan kræve teknisk afklaring før endelig prissætning.
+      icon: tabler:clock
+    - title: Kan jeg uploade tegninger eller referencebilleder?
+      description: Ja. Brug det valgfri vedhæftede felt til at uploade et specifikationsark, tegning, referencebillede eller emballagegrafik. Accepterede formater inkluderer PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF og ZIP, op til 20 MB.
+      icon: tabler:paperclip
+    - title: Opretter indsendelse af en tilbudsanmodning en ordre?
+      description: Nej. RFQ starter en projektdiskussion. Kommercielle vilkår, prøver, værktøj og produktion bekræftes kun, efter at begge parter er enige skriftligt.
+      icon: tabler:checklist
+    - title: Hvad er de typiske produktionstider?
+      description: Standardproduktion kører 45 dage uden for sæsonen og op til 60 dage i højsæsonen januar-april, regnet fra depositum og bekræftet kunst. Planlæg bestillinger i højsæsonen tidligt.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Foretrækker du at diskutere via e-mail?
+  subtitle: Send din forespørgsel direkte til vores team på info@inflatablepoolfactory.com, og vi vil gennemgå den og svare med de næste trin.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Send os en e-mail direkte
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Tegning/referenceupload (valgfrit)
+  file_hint: Specifikationsark, tegning, referencebillede eller emballagegrafik — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF eller ZIP, op til 20 MB.
+  consent_text: Jeg accepterer behandlingen af mine personlige data i overensstemmelse med
+  consent_link_text: Privatlivspolitik
+  consent_error: Bekræft venligst, at du accepterer fortrolighedspolitikken, før du indsender.

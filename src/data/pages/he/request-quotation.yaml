@@ -1,0 +1,418 @@
+meta:
+  title: בקש הצעת מחיר לבריכה מתנפחת OEM/ODM
+  description: שתף את מפרטי המוצר, דרישות ההתאמה האישית וכמות ההזמנה המשוערת שלך כדי להתחיל בירור OEM או ODM לבריכה מתנפחת.
+breadcrumb: בקש הצעת מחיר
+hero_text:
+  tagline: הצעת מחיר OEM / ODM
+  title: בקש הצעת מחיר לבריכה מתנפחת<br />OEM/ODM
+  subtitle: |-
+    שתף את דרישות המוצר שלך, כמות הזמנה משוערת ושוק היעד. הצוות שלנו יבדוק את המידע ויקבע את השלבים הבאים לבחירת מוצר, התאמה אישית או הצעת מחיר לייצור.<br />
+    אם יש לך שרטוטים טכניים, תמונות עזר או דרישות אריזה, כלול אותם עם שאלתך.
+steps2_process:
+  title: איך זה עובד
+  subtitle: ארבעה שלבים פשוטים מחקירה להצעת מחיר.
+  items:
+    - title: 'שלב 1: שלח את הדרישות שלך'
+      description: מלא את הטופס למטה עם סוג הקונה, סוג המוצר, הכמות, רמת ההתאמה האישית ושוק היעד שלך. ככל שתספק יותר פרטים, כך הצעת המחיר שלך מדויקת יותר.
+      icon: tabler:file-text
+    - title: 'שלב 2: אנו בודקים ומייעצים'
+      description: הצוות שלנו סוקר את הדרישות שלך וייתכן שייצור איתך קשר לבירור. אנו מספקים המלצות על גדלים, צבעים, אביזרים ונתיב OEM או ODM המתאים.
+      icon: tabler:users
+    - title: 'שלב 3: קבל את הצעת המחיר שלך'
+      description: אתה מקבל הצעת מחיר מפורטת המכסה את ההיקף המוסכם, תמחור יחידה, זמן אספקה, תנאי תשלום ואפשרויות משלוח. אנו בודקים את הדרישות ומשיבים עם השלבים הבאים; פרויקטים מורכבים עשויים לדרוש בירור טכני.
+      icon: tabler:currency-dollar
+    - title: 'שלב 4: הזמנה ומשלוח'
+      description: לאחר קבלת הצעת המחיר, אנו מארגנים ייצור ומשלוח. עדכונים שוטפים לאורך כל התהליך.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: הצעה לפרויקט
+  title: ספר לנו על פרויקט הבריכה המתנפחת שלך
+  subtitle: נדרשים שדות המסומנים ב-*. אם פרט לא אושר עדיין, הזן "TBD" והצוות שלנו יבצע מעקב.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: שלח בקשה לפרויקט
+  success_message: תודה - תקציר הפרויקט שלך התקבל. הצוות שלנו יבדוק את הדרישות ויענה תוך 48 שעות עבודה. אם חסר פרט, אנו עשויים לבקש הבהרות לגבי גדלי יעד, כמויות, שוק או אריזה לפני הצעת המחיר.
+  error_message: משהו השתבש בשליחת הצעת המחיר שלך. אנא נסה שוב או שלח לנו דוא"ל ישירות בכתובת info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: שם פרטי
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: שם משפחה
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: אימייל עסקי
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: שם החברה
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: סוג קונה
+      row: 3
+      type: select
+      required: true
+      placeholder: בחר סוג קונה
+      options:
+        - value: Brand Owner / Private Label
+          label: בעלים של מותג / תווית פרטית
+        - value: Importer / Distributor
+          label: יבואן / מפיץ
+        - value: Retailer / E-commerce
+          label: קמעונאי / מסחר אלקטרוני
+        - value: Hotel / Resort / Hospitality
+          label: מלון / אתר נופש / אירוח
+        - value: Commercial Project
+          label: פרויקט מסחרי
+        - value: Other
+          label: אחר
+    - name: productType
+      label: סוג מוצר
+      row: 3
+      type: select
+      required: true
+      placeholder: בחר סוג מוצר
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: בריכה Drop-Stitchמלבנית
+        - value: Round Pool (Blue)
+          label: בריכה עגולה (כחול)
+        - value: Round Pool (Grey)
+          label: בריכה עגולה (אפור)
+        - value: SPA / Hot Tub
+          label: ספא / ג'קוזי
+        - value: Custom OEM / ODM
+          label: OEM / ODM מותאם אישית
+        - value: Not Sure Yet
+          label: עוד לא בטוח
+    - name: quantity
+      label: כמות משוערת
+      row: 4
+      type: text
+      required: true
+      placeholder: לדוגמה, כמות יעד או TBD
+    - name: customizationLevel
+      label: רמת התאמה אישית
+      row: 4
+      type: select
+      required: true
+      placeholder: בחר רמת התאמה אישית
+      options:
+        - value: Standard Product
+          label: מוצר סטנדרטי
+        - value: Logo / Branding Only
+          label: לוגו / מיתוג בלבד
+        - value: Custom Sizes, Colors or Packaging
+          label: גדלים, צבעים או אריזה מותאמים אישית
+        - value: ODM / Product Development
+          label: ODM / פיתוח מוצר
+        - value: Not Sure Yet
+          label: עוד לא בטוח
+    - name: country
+      label: ארץ/שוק יעד
+      row: 5
+      type: text
+      required: true
+      placeholder: למשל גרמניה, איחוד האמירויות, ארה"ב
+    - name: targetDelivery
+      label: תאריך יעד אספקה
+      row: 5
+      type: text
+      required: false
+      placeholder: למשל Q2 2027, או TBD
+    - name: message
+      label: קיצור פרויקט
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: מידות מוצר, חומרים, מיתוג, אריזה וכל דרישה אחרת...
+content_rfq_types:
+  tagline: מערכת RFQ תלת שכבתית
+  title: בחר את רמת החקירה הנכונה
+  subtitle: סדרים שונים זקוקים לרמות שונות של פירוט. בחר את הטופס המתאים לשלב הקנייה שלך.
+  items:
+    - title: בירור מהיר
+      description: 5-6 שדות, 30 שניות. ליצירת קשר ראשוני, שאלות כלליות או זמינות בריכה. הצוות שלנו סוקר כל פנייה ועוקב אחר הצעדים הבאים.
+      icon: tabler:bolt
+    - title: הצעה סטנדרטית
+      description: 8-10 שדות, 2 דקות. להצעות מחיר ספציפיות לבריכה עם בחירת דגם, כמות ודרישות אספקה. הצעת מחיר מפורטת שהוכנה על פי הדרישות שאושרו.
+      icon: tabler:file-text
+    - title: הצעה לפרויקט
+      description: 10-14 שדות, 5 דקות. עבור ציי נופש, פרויקטי גלמפינג, תוכניות קמעונאות או ייצור OEM/ODM הדורשים תצורה מותאמת אישית. הוקצה מנהל פרויקט מסור.
+      icon: tabler:clipboard-list
+form_quick:
+  title: בירור מהיר
+  subtitle: צור קשר מהיר לשאלות כלליות ובקשות מידע ראשוניות.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+      placeholder: שמך המלא
+    - name: businessEmail
+      label: אימייל
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: שם חברה (אופציונלי)
+      type: text
+      required: false
+      placeholder: החברה שלך
+    - name: buyerType
+      label: אני...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: לקוח משפחתי / פרטי
+        - value: Distributor / Importer
+          label: מפיץ / יבואן
+        - value: Brand Owner / Private Label
+          label: בעלים של מותג / תווית פרטית
+        - value: Hotel / Resort / Glamping
+          label: מלון / אתר נופש / גלמפינג
+        - value: Retailer
+          label: קמעונאי
+        - value: Other
+          label: אחר
+    - name: productInterest
+      label: מאגרי עניין
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: בריכה Drop-Stitchמלבנית
+        - value: Round Drop Stitch Pool (Blue)
+          label: בריכת Drop-Stitchעגולה (כחול)
+        - value: Round Drop Stitch Pool (Grey)
+          label: בריכת Drop-Stitchעגולה (אפור)
+        - value: Pool with Cover
+          label: בריכה עם כיסוי
+        - value: OEM/ODM Custom
+          label: OEM/ODM מותאם אישית
+    - name: message
+      label: מה אתה צריך?
+      type: textarea
+      required: false
+      placeholder: תיאור קצר של הדרישות שלך...
+form_standard:
+  title: הצעה סטנדרטית
+  subtitle: בקשת הצעת מחיר מפורטת עבור מאגר וכמויות ספציפיות.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+    - name: businessEmail
+      label: אימייל
+      type: email
+      required: true
+    - name: companyName
+      label: שם החברה
+      type: text
+      required: false
+    - name: buyerType
+      label: סוג קונה
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: לקוח משפחתי / פרטי
+        - value: Distributor / Importer
+          label: מפיץ / יבואן
+        - value: Brand Owner / Private Label
+          label: בעלים של מותג / תווית פרטית
+        - value: Hotel / Resort / Glamping
+          label: מלון / אתר נופש / גלמפינג
+        - value: Retailer
+          label: קמעונאי
+        - value: Other
+          label: אחר
+    - name: productModel
+      label: דגם/סוג בריכה
+      type: text
+      required: true
+      placeholder: לדוגמה, בריכה מלבנית, בריכה אפורה עגולה עם כיסוי
+    - name: quantity
+      label: כמות משוערת
+      type: text
+      required: true
+      placeholder: לדוגמה, כמות יעד או הזמנת ניסיון
+    - name: targetMarket
+      label: שוק יעד/אזור
+      type: text
+      required: true
+      placeholder: לדוגמה, האיחוד האירופי, צפון אמריקה, המזרח התיכון
+    - name: deliveryTimeline
+      label: משלוח רצוי
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: תוך 30 יום
+        - value: 30-60 days
+          label: 30-60 ימים
+        - value: 60-90 days
+          label: 60-90 ימים
+        - value: Planning ahead (90+ days)
+          label: תכנון קדימה (90+ ימים)
+        - value: Just researching
+          label: רק חוקרת
+    - name: message
+      label: פרטים נוספים
+      type: textarea
+      required: false
+form_project:
+  title: הצעה לפרויקט
+  subtitle: חקירת פרויקטים מקיפה עבור תוכניות נופש, קמעונאות או OEM/ODM.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+    - name: businessEmail
+      label: אימייל
+      type: email
+      required: true
+    - name: companyName
+      label: שם החברה
+      type: text
+      required: true
+    - name: buyerType
+      label: סוג קונה
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: מפיץ / יבואן
+        - value: Brand Owner / Private Label
+          label: בעלים של מותג / תווית פרטית
+        - value: Hotel / Resort / Glamping
+          label: מלון / אתר נופש / גלמפינג
+        - value: Retail Chain
+          label: רשת קמעונאית
+        - value: Other
+          label: אחר
+    - name: projectType
+      label: סוג פרויקט
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: בריכות נופש/מלונות
+        - value: Glamping / Holiday Park
+          label: פארק גלמפינג / נופש
+        - value: Retail Program
+          label: תוכנית קמעונאות
+        - value: Private Label / OEM
+          label: תווית פרטית / OEM
+        - value: Dealer Stock Order
+          label: הזמנת מלאי סוחר
+        - value: Other
+          label: אחר
+    - name: poolTypes
+      label: נדרשים סוגי בריכות
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: בריכות Drop-Stitchמלבניות
+        - value: Round Blue Pools
+          label: בריכות כחולות עגולות
+        - value: Round Grey Pools
+          label: בריכות אפורות עגולות
+        - value: Pools with Covers
+          label: בריכות עם כיסויים
+        - value: Custom Sizes
+          label: גדלים מותאמים אישית
+    - name: fleetSize
+      label: טווח כמויות
+      type: text
+      required: true
+      placeholder: לדוגמה, יעד נפח שנתי
+    - name: customRequirements
+      label: צרכי תצורה מותאמת אישית
+      type: textarea
+      required: false
+      placeholder: מידות, צבעים, כריכות, דרישות מיתוג...
+    - name: targetMarket
+      label: שוק היעד
+      type: text
+      required: true
+    - name: budgetRange
+      label: טווח תקציב
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: מתחת ל-$10,000
+        - value: $10,000 - $50,000
+          label: $10,000 - $50,000
+        - value: $50,000 - $200,000
+          label: $50,000 - $200,000
+        - value: $200,000+
+          label: $200,000+
+        - value: Prefer not to say
+          label: מעדיף לא להגיד
+    - name: deliveryTimeline
+      label: ציר הזמן של הפרויקט
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: דחוף (תוך 30 יום)
+        - value: Standard (45–60 days)
+          label: סטנדרטי (45–60 ימים)
+        - value: Planned (60–90 days)
+          label: מתוכנן (60-90 ימים)
+        - value: Future planning (90+ days)
+          label: תכנון עתידי (90+ ימים)
+    - name: message
+      label: פרטי פרויקט ודרישות
+      type: textarea
+      required: false
+      placeholder: תאר את הפרויקט שלך וכל דרישות ספציפיות...
+faq:
+  title: שאלות נפוצות בנושא הצעת מחיר
+  subtitle: למה לצפות לפני ואחרי הגשת תקציר הפרויקט.
+  columns: 2
+  items:
+    - title: איזה מידע דרוש להצעת מחיר מדויקת?
+      description: סוג מוצר או מוצר ייחוס, מידות יעד, חומרים או דרישות ביצועים, צרכי מיתוג ואריזה, כמות משוערת, שוק יעד ותאריך אספקה. אם פרט עדיין פתוח, הזן "TBD".
+      icon: tabler:file-invoice
+    - title: כמה זמן לוקח לקבל הצעת מחיר?
+      description: רוב הפניות מקבלות תשובה תוך יום עסקים אחד, והצעת מחיר מלאה נשלחת תוך 48 שעות עבודה. תצורות מורכבות או מותאמות אישית לחלוטין עשויות לדרוש בירור טכני לפני התמחור הסופי.
+      icon: tabler:clock
+    - title: האם אני יכול להעלות ציורים או תמונות עיון?
+      description: כן. השתמש בשדה המצורף האופציונלי כדי להעלות גיליון מפרט, ציור, תמונת הפניה או גרפיקה של אריזה. הפורמטים המקובלים כוללים PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF ו-ZIP, עד 20 MB.
+      icon: tabler:paperclip
+    - title: האם שליחת הצעת מחיר יוצרת הזמנה?
+      description: לא. ההצעה מתחילה דיון בפרויקט. תנאים מסחריים, דוגמאות, כלי עבודה וייצור מאושרים רק לאחר ששני הצדדים הסכימו בכתב.
+      icon: tabler:checklist
+    - title: מהם זמני ההובלה האופייניים לייצור?
+      description: ייצור סטנדרטי נמשך 45 ימים מחוץ לעונה ועד 60 ימים במהלך עונת השיא של ינואר-אפריל, נספר מההפקדה ומיצירות אמנות מאושרות. תכנן מוקדם הזמנות בעונת השיא.
+      icon: tabler:calendar-stats
+cta:
+  title: מעדיף לדון באימייל?
+  subtitle: שלח את שאלתך ישירות לצוות שלנו בכתובת info@inflatablepoolfactory.com ואנו נסקור אותה ונשיב עם השלבים הבאים.
+  actions:
+    - variant: primary
+      text: שלח לנו דוא"ל ישירות
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: העלאת ציור / הפניה (אופציונלי)
+  file_hint: גיליון מפרט, ציור, תמונת הפניה או גרפיקה של אריזה - PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF או ZIP, עד 20 מגה-בייט.
+  consent_text: אני מסכים לעיבוד הנתונים האישיים שלי בהתאם ל
+  consent_link_text: מדיניות פרטיות
+  consent_error: אנא אשר שאתה מקבל את מדיניות הפרטיות לפני השליחה.

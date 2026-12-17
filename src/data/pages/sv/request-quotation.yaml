@@ -1,285 +1,418 @@
+meta:
+  title: Begär en offert för OEM/ODM för uppblåsbar pool
+  description: Dela dina produktspecifikationer, anpassningskrav och uppskattad orderkvantitet för att starta en OEM- eller ODM-förfrågan för uppblåsbar pool.
+breadcrumb: Begär offert
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM / ODM offert
+  title: Begär en uppblåsbar pool<br />OEM/ODM offert
+  subtitle: |-
+    Dela dina produktkrav, uppskattad orderkvantitet och målmarknad. Vårt team kommer att granska informationen och bestämma nästa steg för produktval, anpassning eller tillverkningsoffert.<br />
+    Om du har tekniska ritningar, referensfoton eller förpackningskrav, inkludera dem med din förfrågan.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Hur det fungerar
+  subtitle: Fyra enkla steg från förfrågan till offert.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Steg 1: Skicka in dina krav'
+      description: Fyll i formuläret nedan med din köpartyp, produkttyp, kvantitet, anpassningsnivå och målmarknad. Ju mer detaljer du anger, desto mer exakt är din offert.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Steg 2: Vi granskar och ger råd'
+      description: Vårt team granskar dina krav och kan kontakta dig för ett förtydligande. Vi ger rekommendationer om storlekar, färger, tillbehör och lämplig OEM- eller ODM-väg.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Steg 3: Ta emot din offert'
+      description: Du får en detaljerad offert som täcker överenskommet omfattning, enhetspris, ledtid, betalningsvillkor och fraktalternativ. Vi granskar kraven och svarar med nästa steg; komplexa projekt kan kräva tekniskt förtydligande.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Steg 4: Beställning och leverans'
+      description: Efter offertacceptans ordnar vi produktion och frakt. Regelbundna uppdateringar under hela processen.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Projektförfrågan
+  title: Berätta om ditt uppblåsbara poolprojekt
+  subtitle: Fält markerade med * är obligatoriska. Om en detalj inte är bekräftad än, ange "TBD" så kommer vårt team att följa upp.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Skicka in projektansökan
+  success_message: Tack – din projektbeskrivning har tagits emot. Vårt team kommer att granska kraven och svara inom 48 arbetstimmar. Om en detalj saknas kan vi be om förtydligande om målstorlekar, kvantiteter, marknad eller förpackning innan offert.
+  error_message: Något gick fel när din anbudsförfrågan skickades. Försök igen eller maila oss direkt på info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Förnamn
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
-    - name: businessEmail
-      label: Email
+    - name: lastName
+      label: Efternamn
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: E-post för företag
+      row: 2
       type: email
       required: true
-      placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Företagets namn
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Köpartyp
+      row: 3
+      type: select
+      required: true
+      placeholder: Välj köpartyp
+      options:
+        - value: Brand Owner / Private Label
+          label: Varumärkesägare/Privat Label
+        - value: Importer / Distributor
+          label: Importör/distributör
+        - value: Retailer / E-commerce
+          label: Återförsäljare/e-handel
+        - value: Hotel / Resort / Hospitality
+          label: Hotell / Resort / Gästfrihet
+        - value: Commercial Project
+          label: Kommersiellt projekt
+        - value: Other
+          label: Övrigt
+    - name: productType
+      label: Produkttyp
+      row: 3
+      type: select
+      required: true
+      placeholder: Välj produkttyp
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Rektangulär Drop-Stitch-pool
+        - value: Round Pool (Blue)
+          label: Rund pool (blå)
+        - value: Round Pool (Grey)
+          label: Rund pool (grå)
+        - value: SPA / Hot Tub
+          label: SPA/badtunna
+        - value: Custom OEM / ODM
+          label: Anpassad OEM/ODM
+        - value: Not Sure Yet
+          label: Inte säker än
+    - name: quantity
+      label: Uppskattad kvantitet
+      row: 4
+      type: text
+      required: true
+      placeholder: t.ex. målkvantitet eller TBD
+    - name: customizationLevel
+      label: Anpassningsnivå
+      row: 4
+      type: select
+      required: true
+      placeholder: Välj anpassningsnivå
+      options:
+        - value: Standard Product
+          label: Standardprodukt
+        - value: Logo / Branding Only
+          label: Endast logotyp/varumärke
+        - value: Custom Sizes, Colors or Packaging
+          label: Anpassade storlekar, färger eller förpackningar
+        - value: ODM / Product Development
+          label: ODM / Produktutveckling
+        - value: Not Sure Yet
+          label: Inte säker än
+    - name: country
+      label: Land/målmarknad
+      row: 5
+      type: text
+      required: true
+      placeholder: t.ex. Tyskland, UAE, USA
+    - name: targetDelivery
+      label: Målleveransdatum
+      row: 5
       type: text
       required: false
-      placeholder: Your company
+      placeholder: t.ex. Q2 2027, eller TBD
+    - name: message
+      label: Projektkort
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Produktdimensioner, material, varumärke, förpackning och andra krav...
+content_rfq_types:
+  tagline: 3-nivå RFQ-system
+  title: Välj rätt<br />Förfrågningsnivå
+  subtitle: Olika beställningar behöver olika detaljnivåer. Välj det formulär som matchar ditt köpstadium.
+  items:
+    - title: Snabb förfrågan
+      description: 5-6 fält, 30 sekunder. För första kontakt, allmänna frågor eller pooltillgänglighet. Vårt team granskar varje förfrågan och följer upp med nästa steg.
+      icon: tabler:bolt
+    - title: Standard RFQ
+      description: 8-10 fält, 2 minuter. För specifika poolofferter med modellval, kvantitet och leveranskrav. Detaljerad offert upprättad mot de bekräftade kraven.
+      icon: tabler:file-text
+    - title: Projektförfrågan
+      description: 10-14 fält, 5 minuter. För resortflottor, glampingprojekt, detaljhandelsprogram eller OEM/ODM-tillverkning som kräver anpassad konfiguration. Dedikerad projektledare tilldelas.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Snabb förfrågan
+  subtitle: Snabb kontakt för allmänna frågor och första informationsförfrågningar.
+  fields:
+    - name: fullName
+      label: Fullständigt namn
+      type: text
+      required: true
+      placeholder: Ditt fullständiga namn
+    - name: businessEmail
+      label: E-post
+      type: email
+      required: true
+      placeholder: du@example.com
+    - name: companyName
+      label: Företagsnamn (valfritt)
+      type: text
+      required: false
+      placeholder: Ditt företag
     - name: buyerType
-      label: I am a...
+      label: Jag är en...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Familj/enskild kund
+        - value: Distributor / Importer
+          label: Distributör/importör
+        - value: Brand Owner / Private Label
+          label: Varumärkesägare/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotell / Resort / Glamping
+        - value: Retailer
+          label: Återförsäljare
+        - value: Other
+          label: Övrigt
     - name: productInterest
-      label: Pool of Interest
+      label: Intressepool
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: Rektangulär Drop-Stitch-pool
+        - value: Round Drop Stitch Pool (Blue)
+          label: Runda Drop-StitchPool (blå)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Runda Drop-StitchPool (grå)
+        - value: Pool with Cover
+          label: Pool med lock
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
     - name: message
-      label: What do you need?
+      label: Vad behöver du?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Kort beskrivning av dina krav...
 form_standard:
   title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  subtitle: Detaljerad offertförfrågan för specifika pooler och kvantiteter.
   fields:
     - name: fullName
-      label: Full Name
+      label: Fullständigt namn
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-post
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Företagets namn
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Köpartyp
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Familj/enskild kund
+        - value: Distributor / Importer
+          label: Distributör/importör
+        - value: Brand Owner / Private Label
+          label: Varumärkesägare/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotell / Resort / Glamping
+        - value: Retailer
+          label: Återförsäljare
+        - value: Other
+          label: Övrigt
     - name: productModel
-      label: Pool Model / Type
+      label: Poolmodell/typ
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: t.ex. rektangulär pool, rund grå pool med lock
     - name: quantity
-      label: Estimated Quantity
+      label: Uppskattad kvantitet
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: t.ex. målkvantitet eller provorder
     - name: targetMarket
-      label: Target Market / Region
+      label: Målmarknad/region
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: t.ex. EU, Nordamerika, Mellanöstern
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Önskad leverans
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: Inom 30 dagar
+        - value: 30-60 days
+          label: 30-60 dagar
+        - value: 60-90 days
+          label: 60-90 dagar
+        - value: Planning ahead (90+ days)
+          label: Planerar framåt (90+ dagar)
+        - value: Just researching
+          label: Forskar bara
     - name: message
-      label: Additional Details
+      label: Ytterligare detaljer
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Projektförfrågan
+  subtitle: Omfattande projektförfrågan för resort-, detaljhandels- eller OEM/ODM-program.
   fields:
     - name: fullName
-      label: Full Name
+      label: Fullständigt namn
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-post
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Företagets namn
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Köpartyp
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: Distributör/importör
+        - value: Brand Owner / Private Label
+          label: Varumärkesägare/Privat Label
+        - value: Hotel / Resort / Glamping
+          label: Hotell / Resort / Glamping
+        - value: Retail Chain
+          label: Detaljhandelskedja
+        - value: Other
+          label: Övrigt
     - name: projectType
-      label: Project Type
+      label: Projekttyp
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: Resort/hotellpooler
+        - value: Glamping / Holiday Park
+          label: Glamping / Holiday Park
+        - value: Retail Program
+          label: Detaljhandelsprogram
+        - value: Private Label / OEM
+          label: Privat etikett / OEM
+        - value: Dealer Stock Order
+          label: Återförsäljares lagerorder
+        - value: Other
+          label: Övrigt
     - name: poolTypes
-      label: Pool Types Required
+      label: Pooltyper krävs
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: Rektangulära Drop-Stitch-pooler
+        - value: Round Blue Pools
+          label: Runda blå pooler
+        - value: Round Grey Pools
+          label: Runda grå pooler
+        - value: Pools with Covers
+          label: Pooler med lock
+        - value: Custom Sizes
+          label: Anpassade storlekar
     - name: fleetSize
-      label: Quantity Range
+      label: Mängdintervall
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: t.ex. mål årlig volym
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Anpassad konfigurationsbehov
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Storlekar, färger, omslag, varumärkeskrav...
     - name: targetMarket
-      label: Target Market
+      label: Målmarknad
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Budgetintervall
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Under $10 000
+        - value: $10,000 - $50,000
+          label: 10 000–50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000–200 000 USD
+        - value: $200,000+
+          label: 200 000 USD+
+        - value: Prefer not to say
+          label: Säger helst inte
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Projektets tidslinje
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Brådskande (inom 30 dagar)
+        - value: Standard (45–60 days)
+          label: Standard (45–60 dagar)
+        - value: Planned (60–90 days)
+          label: Planerad (60–90 dagar)
+        - value: Future planning (90+ days)
+          label: Framtidsplanering (90+ dagar)
     - name: message
-      label: Project Details & Requirements
+      label: Projektdetaljer och krav
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Beskriv ditt projekt och eventuella specifika krav...
+faq:
+  title: Vanliga frågor om offert
+  subtitle: Vad du kan förvänta dig före och efter att du skickar in din projektrapport.
+  columns: 2
+  items:
+    - title: Vilken information behövs för en korrekt offert?
+      description: Produkttyp eller referensprodukt, måldimensioner, material eller prestandakrav, varumärkes- och förpackningsbehov, uppskattad kvantitet, målmarknad och leveransdatum. Om en detalj fortfarande är öppen anger du "TBD".
+      icon: tabler:file-invoice
+    - title: Hur lång tid tar det att få en offert?
+      description: De flesta förfrågningar får svar inom en arbetsdag, och en fullständig offert skickas inom 48 arbetstimmar. Komplexa eller helt anpassade konfigurationer kan kräva tekniskt förtydligande innan slutlig prissättning.
+      icon: tabler:clock
+    - title: Kan jag ladda upp ritningar eller referensbilder?
+      description: Ja. Använd det valfria bifogade fältet för att ladda upp ett specifikationsblad, ritning, referensbild eller förpackningskonst. Accepterade format inkluderar PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF och ZIP, upp till 20 MB.
+      icon: tabler:paperclip
+    - title: Gör det en beställning när du skickar in en offertförfrågan?
+      description: Nej. Anbudsförfrågan startar en projektdiskussion. Kommersiella villkor, prover, verktyg och produktion bekräftas endast efter att båda sidor skriftligen kommit överens.
+      icon: tabler:checklist
+    - title: Vilka är de typiska produktionsledtiderna?
+      description: Standardproduktion pågår 45 dagar under lågsäsong och upp till 60 dagar under högsäsongen januari–april, räknat från insättning och bekräftade konstverk. Planera beställningar under högsäsong tidigt.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Föredrar du att diskutera via e-post?
+  subtitle: Skicka din förfrågan direkt till vårt team på info@inflatablepoolfactory.com så kommer vi att granska den och svara med nästa steg.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Mejla oss direkt
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Ritning/referensuppladdning (valfritt)
+  file_hint: Specifikationsblad, ritning, referensbild eller förpackningskonstverk — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF eller ZIP, upp till 20 MB.
+  consent_text: Jag samtycker till behandlingen av mina personuppgifter i enlighet med
+  consent_link_text: Sekretesspolicy
+  consent_error: Bekräfta att du accepterar integritetspolicyn innan du skickar in.

@@ -1,0 +1,418 @@
+meta:
+  title: Prašykite pripučiamo baseino OEM/ODM pasiūlymo
+  description: Pasidalinkite savo produkto specifikacijomis, tinkinimo reikalavimais ir numatomu užsakymo kiekiu, kad pradėtumėte pripučiamo baseino OEM arba ODM užklausą.
+breadcrumb: Prašyti citatos
+hero_text:
+  tagline: OEM / ODM citata
+  title: Pateikite užklausą dėl pripučiamo baseino<br />OEM/ODM pasiūlymo
+  subtitle: |-
+    Pasidalinkite savo produktų reikalavimais, numatomu užsakymų kiekiu ir tiksline rinka. Mūsų komanda peržiūrės informaciją ir nustatys tolesnius produkto pasirinkimo, pritaikymo arba gamybos pasiūlymo veiksmus.<br />
+    Jei turite techninių brėžinių, nuorodų nuotraukų ar pakuotės reikalavimų, įtraukite juos į savo užklausą.
+steps2_process:
+  title: Kaip tai veikia
+  subtitle: Keturi paprasti žingsniai nuo užklausos iki citatos.
+  items:
+    - title: '1 veiksmas: pateikite savo reikalavimus'
+      description: Užpildykite toliau pateiktą formą, nurodydami pirkėjo tipą, produkto tipą, kiekį, tinkinimo lygį ir tikslinę rinką. Kuo daugiau informacijos pateiksite, tuo tikslesnė citata.
+      icon: tabler:file-text
+    - title: '2 veiksmas: peržiūrime ir patariame'
+      description: Mūsų komanda peržiūri jūsų reikalavimus ir gali susisiekti su jumis dėl paaiškinimų. Pateikiame rekomendacijas dėl dydžių, spalvų, priedų ir atitinkamo OEM arba ODM kelio.
+      icon: tabler:users
+    - title: '3 veiksmas: gaukite savo pasiūlymą'
+      description: Gausite išsamią citatą, apimančią sutartą apimtį, vieneto kainą, pristatymo laiką, mokėjimo sąlygas ir pristatymo parinktis. Peržiūrime reikalavimus ir atsakome nurodydami tolesnius veiksmus; sudėtingiems projektams gali prireikti techninio paaiškinimo.
+      icon: tabler:currency-dollar
+    - title: '4 veiksmas: užsakymas ir pristatymas'
+      description: Priėmę pasiūlymą, organizuojame gamybą ir pristatymą. Reguliarūs atnaujinimai viso proceso metu.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Projekto pasiūlymas
+  title: Papasakokite apie savo pripučiamo baseino projektą
+  subtitle: '* pažymėtus laukus būtina užpildyti. Jei detalė dar nepatvirtinta, įveskite „TBD“ ir mūsų komanda susisieks.'
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Pateikite projekto RFQ
+  success_message: Dėkojame, jūsų projekto aprašymas buvo gautas. Mūsų komanda peržiūrės reikalavimus ir atsakys per 48 darbo valandas. Jei trūksta informacijos, prieš pateikdami kainą galime paprašyti paaiškinimo dėl tikslinių dydžių, kiekių, rinkos ar pakuotės.
+  error_message: Kažkas nepavyko siunčiant jūsų užklausą. Bandykite dar kartą arba atsiųskite mums el. laišką adresu info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Vardas
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Pavardė
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Verslo el. paštas
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Įmonės pavadinimas
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Pirkėjo tipas
+      row: 3
+      type: select
+      required: true
+      placeholder: Pasirinkite pirkėjo tipą
+      options:
+        - value: Brand Owner / Private Label
+          label: Prekės ženklo savininkas / privatus prekės ženklas
+        - value: Importer / Distributor
+          label: Importuotojas / platintojas
+        - value: Retailer / E-commerce
+          label: Mažmenininkas / el. prekyba
+        - value: Hotel / Resort / Hospitality
+          label: Viešbutis / kurortas / svetingumas
+        - value: Commercial Project
+          label: Komercinis projektas
+        - value: Other
+          label: Kita
+    - name: productType
+      label: Produkto tipas
+      row: 3
+      type: select
+      required: true
+      placeholder: Pasirinkite produkto tipą
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Stačiakampis Drop-Stitchbaseinas
+        - value: Round Pool (Blue)
+          label: Apvalus baseinas (mėlynas)
+        - value: Round Pool (Grey)
+          label: Apvalus baseinas (pilkas)
+        - value: SPA / Hot Tub
+          label: SPA / sūkurinė vonia
+        - value: Custom OEM / ODM
+          label: Tinkintas OĮG / ODM
+        - value: Not Sure Yet
+          label: Dar nesu tikras
+    - name: quantity
+      label: Numatomas kiekis
+      row: 4
+      type: text
+      required: true
+      placeholder: pvz., tikslinis kiekis arba TBD
+    - name: customizationLevel
+      label: Tinkinimo lygis
+      row: 4
+      type: select
+      required: true
+      placeholder: Pasirinkite tinkinimo lygį
+      options:
+        - value: Standard Product
+          label: Standartinis produktas
+        - value: Logo / Branding Only
+          label: Tik logotipas / prekės ženklas
+        - value: Custom Sizes, Colors or Packaging
+          label: Tinkinti dydžiai, spalvos arba pakuotė
+        - value: ODM / Product Development
+          label: ODM / Produktų kūrimas
+        - value: Not Sure Yet
+          label: Dar nesu tikras
+    - name: country
+      label: Šalis / tikslinė rinka
+      row: 5
+      type: text
+      required: true
+      placeholder: pvz. Vokietija, JAE, JAV
+    - name: targetDelivery
+      label: Tikslinė pristatymo data
+      row: 5
+      type: text
+      required: false
+      placeholder: pvz. 2027 m. II ketvirtis arba TBD
+    - name: message
+      label: Projekto aprašymas
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Gaminio matmenys, medžiagos, prekės ženklas, pakuotė ir kiti reikalavimai...
+content_rfq_types:
+  tagline: 3 pakopų RFQ sistema
+  title: Pasirinkite tinkamą<br />užklausos lygį
+  subtitle: Skirtingiems užsakymams reikia skirtingo detalumo. Pasirinkite formą, atitinkančią jūsų pirkimo etapą.
+  items:
+    - title: Greita užklausa
+      description: 5–6 laukai, 30 sekundžių. Dėl pradinio susisiekimo, bendrų klausimų ar baseino prieinamumo. Mūsų komanda peržiūri kiekvieną užklausą ir imasi tolesnių veiksmų.
+      icon: tabler:bolt
+    - title: Standartinis RFQ
+      description: 8–10 laukų, 2 minutės. Dėl konkrečių baseinų pasiūlymų su modelio pasirinkimu, kiekiu ir pristatymo reikalavimais. Išsami citata parengta pagal patvirtintus reikalavimus.
+      icon: tabler:file-text
+    - title: Projekto pasiūlymas
+      description: 10–14 laukų, 5 minutės. Kurortų parkams, glamping projektams, mažmeninės prekybos programoms arba OEM/ODM gamybai, kuriai reikalinga individuali konfigūracija. Paskirtas projektų vadovas.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Greita užklausa
+  subtitle: Greitai susisiekite bendraisiais klausimais ir pradinės informacijos užklausomis.
+  fields:
+    - name: fullName
+      label: Vardas ir pavardė
+      type: text
+      required: true
+      placeholder: Jūsų pilnas vardas
+    - name: businessEmail
+      label: El
+      type: email
+      required: true
+      placeholder: jūs@example.com
+    - name: companyName
+      label: Įmonės pavadinimas (neprivaloma)
+      type: text
+      required: false
+      placeholder: Jūsų įmonė
+    - name: buyerType
+      label: Aš esu...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Šeima / individualus klientas
+        - value: Distributor / Importer
+          label: Platintojas / importuotojas
+        - value: Brand Owner / Private Label
+          label: Prekės ženklo savininkas / privatus prekės ženklas
+        - value: Hotel / Resort / Glamping
+          label: Viešbutis / kurortas / Glamping
+        - value: Retailer
+          label: Mažmenininkas
+        - value: Other
+          label: Kita
+    - name: productInterest
+      label: Interesų telkinys
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Stačiakampis Drop-Stitchbaseinas
+        - value: Round Drop Stitch Pool (Blue)
+          label: Apvalus Drop-Stitchbaseinas (mėlynas)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Apvalus Drop-Stitchbaseinas (pilkas)
+        - value: Pool with Cover
+          label: Baseinas su dangteliu
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
+    - name: message
+      label: Ko tau reikia?
+      type: textarea
+      required: false
+      placeholder: Trumpas jūsų reikalavimų aprašymas...
+form_standard:
+  title: Standartinis RFQ
+  subtitle: Išsami kainos pasiūlymo užklausa dėl konkrečių fondų ir kiekių.
+  fields:
+    - name: fullName
+      label: Vardas ir pavardė
+      type: text
+      required: true
+    - name: businessEmail
+      label: El
+      type: email
+      required: true
+    - name: companyName
+      label: Įmonės pavadinimas
+      type: text
+      required: false
+    - name: buyerType
+      label: Pirkėjo tipas
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Šeima / individualus klientas
+        - value: Distributor / Importer
+          label: Platintojas / importuotojas
+        - value: Brand Owner / Private Label
+          label: Prekės ženklo savininkas / privatus prekės ženklas
+        - value: Hotel / Resort / Glamping
+          label: Viešbutis / kurortas / Glamping
+        - value: Retailer
+          label: Mažmenininkas
+        - value: Other
+          label: Kita
+    - name: productModel
+      label: Baseino modelis / tipas
+      type: text
+      required: true
+      placeholder: pvz., stačiakampis baseinas, apvalus pilkas baseinas su dangteliu
+    - name: quantity
+      label: Numatomas kiekis
+      type: text
+      required: true
+      placeholder: pvz., tikslinis kiekis arba bandomasis užsakymas
+    - name: targetMarket
+      label: Tikslinė rinka / regionas
+      type: text
+      required: true
+      placeholder: pvz., ES, Šiaurės Amerika, Viduriniai Rytai
+    - name: deliveryTimeline
+      label: Norimas pristatymas
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Per 30 dienų
+        - value: 30-60 days
+          label: 30–60 dienų
+        - value: 60-90 days
+          label: 60–90 dienų
+        - value: Planning ahead (90+ days)
+          label: Planavimas į priekį (90 ir daugiau dienų)
+        - value: Just researching
+          label: Tiesiog tyrinėju
+    - name: message
+      label: Papildoma informacija
+      type: textarea
+      required: false
+form_project:
+  title: Projekto pasiūlymas
+  subtitle: Išsami kurorto, mažmeninės prekybos ar OEM/ODM programų projekto užklausa.
+  fields:
+    - name: fullName
+      label: Vardas ir pavardė
+      type: text
+      required: true
+    - name: businessEmail
+      label: El
+      type: email
+      required: true
+    - name: companyName
+      label: Įmonės pavadinimas
+      type: text
+      required: true
+    - name: buyerType
+      label: Pirkėjo tipas
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Platintojas / importuotojas
+        - value: Brand Owner / Private Label
+          label: Prekės ženklo savininkas / privatus prekės ženklas
+        - value: Hotel / Resort / Glamping
+          label: Viešbutis / kurortas / Glamping
+        - value: Retail Chain
+          label: Mažmeninės prekybos tinklas
+        - value: Other
+          label: Kita
+    - name: projectType
+      label: Projekto tipas
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Kurorto / viešbučių baseinai
+        - value: Glamping / Holiday Park
+          label: Glamping / Atostogų parkas
+        - value: Retail Program
+          label: Mažmeninės prekybos programa
+        - value: Private Label / OEM
+          label: Privatus prekės ženklas / OĮG
+        - value: Dealer Stock Order
+          label: Prekiautojo atsargų užsakymas
+        - value: Other
+          label: Kita
+    - name: poolTypes
+      label: Reikalingi baseino tipai
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Stačiakampiai Drop-Stitchbaseinai
+        - value: Round Blue Pools
+          label: Round Blue Pools
+        - value: Round Grey Pools
+          label: Apvalūs pilki baseinai
+        - value: Pools with Covers
+          label: Baseinai su dangčiais
+        - value: Custom Sizes
+          label: Tinkinti dydžiai
+    - name: fleetSize
+      label: Kiekybės diapazonas
+      type: text
+      required: true
+      placeholder: pvz., tikslinė metinė apimtis
+    - name: customRequirements
+      label: Tinkintos konfigūracijos poreikiai
+      type: textarea
+      required: false
+      placeholder: Dydžiai, spalvos, viršeliai, prekės ženklo reikalavimai...
+    - name: targetMarket
+      label: Tikslinė rinka
+      type: text
+      required: true
+    - name: budgetRange
+      label: Biudžeto diapazonas
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Mažiau nei 10 000 USD
+        - value: $10,000 - $50,000
+          label: 10 000–50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000–200 000 USD
+        - value: $200,000+
+          label: Daugiau nei 200 000 USD
+        - value: Prefer not to say
+          label: Nenorėčiau pasakyti
+    - name: deliveryTimeline
+      label: Projekto laiko juosta
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Skubus (per 30 dienų)
+        - value: Standard (45–60 days)
+          label: Standartinis (45–60 dienų)
+        - value: Planned (60–90 days)
+          label: Planuojama (60–90 dienų)
+        - value: Future planning (90+ days)
+          label: Ateities planavimas (90 ir daugiau dienų)
+    - name: message
+      label: Išsami projekto informacija ir reikalavimai
+      type: textarea
+      required: false
+      placeholder: Apibūdinkite savo projektą ir visus konkrečius reikalavimus...
+faq:
+  title: Citatos DUK
+  subtitle: Ko tikėtis prieš ir po to, kai pateiksite projekto santrauką.
+  columns: 2
+  items:
+    - title: Kokios informacijos reikia norint pateikti tikslią citatą?
+      description: Produkto tipas arba etaloninis produktas, tiksliniai matmenys, medžiagų arba eksploatacinių savybių reikalavimai, prekės ženklo ir pakuotės poreikiai, numatomas kiekis, tikslinė rinka ir pristatymo data. Jei detalė vis dar atvira, įveskite „TBD“.
+      icon: tabler:file-invoice
+    - title: Kiek laiko užtrunka gauti pasiūlymą?
+      description: Dauguma užklausų atsakoma per vieną darbo dieną, o visa citata išsiunčiama per 48 darbo valandas. Dėl sudėtingų arba visiškai pritaikytų konfigūracijų prieš nustatant galutinę kainą gali prireikti techninio paaiškinimo.
+      icon: tabler:clock
+    - title: Ar galiu įkelti brėžinius ar nuorodų vaizdus?
+      description: 'Taip. Naudokite pasirenkamą priedo lauką, kad įkeltumėte specifikacijų lapą, piešinį, nuorodos vaizdą arba pakuotės meno kūrinius. Priimami formatai: PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF ir ZIP, iki 20 MB.'
+      icon: tabler:paperclip
+    - title: Ar pateikus užklausą sukuriamas užsakymas?
+      description: Ne. RFQ pradeda projekto diskusiją. Komercinės sąlygos, pavyzdžiai, įrankiai ir gamyba patvirtinami tik tada, kai abi šalys susitaria raštu.
+      icon: tabler:checklist
+    - title: Koks yra tipiškas gamybos laikas?
+      description: Standartinė gamyba vyksta 45 dienas ne sezono metu ir iki 60 dienų sausio–balandžio mėnesio sezono metu, skaičiuojant nuo depozito ir patvirtintų meno kūrinių. Suplanuokite sezono užsakymus anksti.
+      icon: tabler:calendar-stats
+cta:
+  title: Norite diskutuoti el. paštu?
+  subtitle: Nusiųskite užklausą tiesiogiai mūsų komandai adresu info@inflatablepoolfactory.com ir mes jį peržiūrėsime bei atsakysime, nurodydami tolesnius veiksmus.
+  actions:
+    - variant: primary
+      text: Atsiųskite mums el. laišką tiesiogiai
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Brėžinys / nuorodų įkėlimas (neprivaloma)
+  file_hint: Specifikacijos lapas, brėžinys, nuorodos vaizdas arba pakuotės meno kūriniai – PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF arba ZIP, iki 20 MB.
+  consent_text: Sutinku, kad mano asmens duomenys būtų tvarkomi pagal
+  consent_link_text: Privatumo politika
+  consent_error: Prieš pateikdami patvirtinkite, kad sutinkate su privatumo politika.

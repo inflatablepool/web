@@ -1,285 +1,418 @@
+meta:
+  title: Şişmə Hovuz OEM/ODM Sitatını Sorğ edin
+  description: Şişmə hovuz OEM və ya ODM sorğusuna başlamaq üçün məhsulun spesifikasiyalarını, fərdiləşdirmə tələblərini və təxmin edilən sifariş miqdarını paylaşın.
+breadcrumb: Qiymət sorğusu
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM / ODM Sitat
+  title: Şişmə hovuzu tələb edin<br />OEM/ODM Sitat
+  subtitle: |-
+    Məhsul tələblərinizi, təxmini sifariş miqdarını və hədəf bazarınızı paylaşın. Komandamız məlumatları nəzərdən keçirəcək və məhsul seçimi, fərdiləşdirmə və ya istehsal kotirovkası üçün növbəti addımları müəyyən edəcək.<br />
+    Texniki təsvirlər, istinad fotoşəkilləri və ya qablaşdırma tələbləriniz varsa, onları sorğunuza əlavə edin.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Necə işləyir
+  subtitle: Sorğudan kotirovkaya qədər dörd sadə addım.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Addım 1: Tələblərinizi təqdim edin'
+      description: Aşağıdakı formanı alıcı növü, məhsul növü, miqdarı, fərdiləşdirmə səviyyəsi və hədəf bazarı ilə doldurun. Nə qədər ətraflı məlumat versəniz, təklifiniz bir o qədər dəqiqdir.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Addım 2: Nəzərdən keçiririk və Məsləhət görürük'
+      description: Komandamız tələblərinizi nəzərdən keçirir və dəqiqləşdirmə üçün sizinlə əlaqə saxlaya bilər. Ölçülər, rənglər, aksesuarlar və müvafiq OEM və ya ODM yolu ilə bağlı tövsiyələr veririk.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Addım 3: Təklifinizi alın'
+      description: Siz razılaşdırılmış əhatə dairəsi, vahid qiymətləri, çatdırılma müddəti, ödəniş şərtləri və göndərmə seçimlərini əhatə edən ətraflı kotirovka alırsınız. Biz tələbləri nəzərdən keçiririk və növbəti addımlarla cavab veririk; mürəkkəb layihələr texniki aydınlaşdırma tələb edə bilər.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Addım 4: Sifariş və Çatdırılma'
+      description: Sitat qəbul edildikdən sonra biz istehsal və göndərməni təşkil edirik. Proses boyu müntəzəm yeniləmələr.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Layihə RFQ
+  title: Şişmə Hovuz Layihəniz Haqqında Bizə Deyin
+  subtitle: '* ilə işarələnmiş sahələr tələb olunur. Təfərrüat hələ təsdiqlənməyibsə, “TBD” daxil edin və komandamız izləyəcək.'
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Layihə RFQ-nu təqdim edin
+  success_message: Təşəkkürlər — layihə haqqında qısa məlumatınız alındı. Komandamız tələbləri nəzərdən keçirəcək və 48 iş saatı ərzində cavab verəcəkdir. Təfərrüat çatışmırsa, sitat gətirməzdən əvvəl hədəf ölçülər, miqdarlar, bazar və ya qablaşdırma ilə bağlı dəqiqləşdirmə tələb edə bilərik.
+  error_message: Tövsiyə sorğunuzu göndərərkən xəta baş verdi. Yenidən cəhd edin və ya info@inflatablepoolfactory.com ünvanına birbaşa e-poçt göndərin.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Ad
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
+    - name: lastName
+      label: Soyad
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Biznes E-poçtu
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Şirkətin Adı
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Alıcı Növü
+      row: 3
+      type: select
+      required: true
+      placeholder: Alıcı növünü seçin
+      options:
+        - value: Brand Owner / Private Label
+          label: Brend Sahibi / Şəxsi Etiket
+        - value: Importer / Distributor
+          label: İdxalçı / Distribyutor
+        - value: Retailer / E-commerce
+          label: Pərakəndə satıcı / Elektron ticarət
+        - value: Hotel / Resort / Hospitality
+          label: Otel / Kurort / Qonaqpərvərlik
+        - value: Commercial Project
+          label: Kommersiya Layihəsi
+        - value: Other
+          label: Digər
+    - name: productType
+      label: Məhsul növü
+      row: 3
+      type: select
+      required: true
+      placeholder: Məhsul növünü seçin
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Dördbucaqlı Drop-StitchHovuzu
+        - value: Round Pool (Blue)
+          label: Dəyirmi Hovuz (Mavi)
+        - value: Round Pool (Grey)
+          label: Dəyirmi Hovuz (Boz)
+        - value: SPA / Hot Tub
+          label: SPA / İsti vanna
+        - value: Custom OEM / ODM
+          label: Xüsusi OEM / ODM
+        - value: Not Sure Yet
+          label: Hələ əmin deyiləm
+    - name: quantity
+      label: Təxmini Kəmiyyət
+      row: 4
+      type: text
+      required: true
+      placeholder: məsələn, hədəf miqdar və ya TBD
+    - name: customizationLevel
+      label: Fərdiləşdirmə Səviyyəsi
+      row: 4
+      type: select
+      required: true
+      placeholder: Fərdiləşdirmə səviyyəsini seçin
+      options:
+        - value: Standard Product
+          label: Standart Məhsul
+        - value: Logo / Branding Only
+          label: Loqo / Yalnız Brendinq
+        - value: Custom Sizes, Colors or Packaging
+          label: Xüsusi Ölçülər, Rənglər və ya Qablaşdırma
+        - value: ODM / Product Development
+          label: ODM / Məhsul İnkişafı
+        - value: Not Sure Yet
+          label: Hələ əmin deyiləm
+    - name: country
+      label: Ölkə / Hədəf Bazar
+      row: 5
+      type: text
+      required: true
+      placeholder: məs. Almaniya, BƏƏ, ABŞ
+    - name: targetDelivery
+      label: Hədəf Çatdırılma Tarixi
+      row: 5
+      type: text
+      required: false
+      placeholder: məs. Q2 2027 və ya TBD
+    - name: message
+      label: Layihə haqqında qısa məlumat
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Məhsulun ölçüləri, materialları, markası, qablaşdırılması və hər hansı digər tələblər...
+content_rfq_types:
+  tagline: 3 səviyyəli RFQ Sistemi
+  title: Doğru<br />Sorğu Səviyyəsini Seçin
+  subtitle: Müxtəlif sifarişlər müxtəlif səviyyəli detallara ehtiyac duyur. Satınalma mərhələnizə uyğun olan formanı seçin.
+  items:
+    - title: Tez Sorğu
+      description: 5-6 sahə, 30 saniyə. İlkin əlaqə, ümumi suallar və ya hovuzun mövcudluğu üçün. Komandamız hər bir sorğunu nəzərdən keçirir və növbəti addımları izləyir.
+      icon: tabler:bolt
+    - title: Standart RFQ
+      description: 8-10 sahə, 2 dəqiqə. Model seçimi, kəmiyyət və çatdırılma tələbləri ilə xüsusi hovuz kotirovkaları üçün. Təsdiq edilmiş tələblərə uyğun hazırlanmış ətraflı kotirovka.
+      icon: tabler:file-text
+    - title: Layihə RFQ
+      description: 10-14 sahə, 5 dəqiqə. Xüsusi konfiqurasiya tələb edən kurort parkları, glamping layihələri, pərakəndə proqramlar və ya OEM/ODM istehsalı üçün. Xüsusi layihə meneceri təyin edildi.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Tez Sorğu
+  subtitle: Ümumi suallar və ilkin məlumat sorğuları üçün sürətli əlaqə.
+  fields:
+    - name: fullName
+      label: Tam adı
+      type: text
+      required: true
+      placeholder: Tam adınız
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Şirkət Adı (istəyə görə)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Şirkətiniz
     - name: buyerType
-      label: I am a...
+      label: Mən...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Ailə / Fərdi Müştəri
+        - value: Distributor / Importer
+          label: Distribyutor / İdxalçı
+        - value: Brand Owner / Private Label
+          label: Brend Sahibi / Şəxsi Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Kurort / Glamping
+        - value: Retailer
+          label: Pərakəndə satıcı
+        - value: Other
+          label: Digər
     - name: productInterest
-      label: Pool of Interest
+      label: Maraq Hövzəsi
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: Dördbucaqlı Drop-StitchHovuzu
+        - value: Round Drop Stitch Pool (Blue)
+          label: Dəyirmi Drop-StitchHovuzu (Mavi)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Dəyirmi Drop-StitchHovuzu (Boz)
+        - value: Pool with Cover
+          label: Qapaqlı hovuz
+        - value: OEM/ODM Custom
+          label: OEM/ODM Fərdi
     - name: message
-      label: What do you need?
+      label: Sizə nə lazımdır?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Tələblərinizin qısa təsviri...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Standart RFQ
+  subtitle: Xüsusi hovuzlar və miqdarlar üçün ətraflı kotirovka sorğusu.
   fields:
     - name: fullName
-      label: Full Name
+      label: Tam adı
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Şirkətin Adı
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Alıcı Növü
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Ailə / Fərdi Müştəri
+        - value: Distributor / Importer
+          label: Distribyutor / İdxalçı
+        - value: Brand Owner / Private Label
+          label: Brend Sahibi / Şəxsi Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Kurort / Glamping
+        - value: Retailer
+          label: Pərakəndə satıcı
+        - value: Other
+          label: Digər
     - name: productModel
-      label: Pool Model / Type
+      label: Hovuz Modeli / Növü
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: məsələn, Düzbucaqlı hovuz, qapaqlı dəyirmi boz hovuz
     - name: quantity
-      label: Estimated Quantity
+      label: Təxmini Kəmiyyət
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: məsələn, hədəf miqdar və ya sınaq sifarişi
     - name: targetMarket
-      label: Target Market / Region
+      label: Hədəf Bazar / Region
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: məsələn, AB, Şimali Amerika, Yaxın Şərq
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: İstədiyiniz Çatdırılma
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: 30 gün ərzində
+        - value: 30-60 days
+          label: 30-60 gün
+        - value: 60-90 days
+          label: 60-90 gün
+        - value: Planning ahead (90+ days)
+          label: Qabaqdan planlama (90+ gün)
+        - value: Just researching
+          label: Sadəcə araşdırıram
     - name: message
-      label: Additional Details
+      label: Əlavə Təfərrüatlar
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Layihə RFQ
+  subtitle: Kurort, pərakəndə satış və ya OEM/ODM proqramları üçün hərtərəfli layihə sorğusu.
   fields:
     - name: fullName
-      label: Full Name
+      label: Tam adı
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Şirkətin Adı
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Alıcı Növü
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: Distribyutor / İdxalçı
+        - value: Brand Owner / Private Label
+          label: Brend Sahibi / Şəxsi Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Kurort / Glamping
+        - value: Retail Chain
+          label: Pərakəndə satış şəbəkəsi
+        - value: Other
+          label: Digər
     - name: projectType
-      label: Project Type
+      label: Layihə Növü
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: Kurort / Otel Hovuzları
+        - value: Glamping / Holiday Park
+          label: Glamping / İstirahət Parkı
+        - value: Retail Program
+          label: Pərakəndə Satış Proqramı
+        - value: Private Label / OEM
+          label: Şəxsi Etiket / OEM
+        - value: Dealer Stock Order
+          label: Diler Səhm Sifarişi
+        - value: Other
+          label: Digər
     - name: poolTypes
-      label: Pool Types Required
+      label: Tələb olunan hovuz növləri
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: Düzbucaqlı Drop-StitchHovuzları
+        - value: Round Blue Pools
+          label: Dəyirmi Mavi Hovuzlar
+        - value: Round Grey Pools
+          label: Dəyirmi Boz Hovuzlar
+        - value: Pools with Covers
+          label: Qapaqlı hovuzlar
+        - value: Custom Sizes
+          label: Xüsusi Ölçülər
     - name: fleetSize
-      label: Quantity Range
+      label: Kəmiyyət diapazonu
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: məsələn, hədəf illik həcm
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Xüsusi Konfiqurasiya Ehtiyacları
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Ölçülər, rənglər, örtüklər, marka tələbləri...
     - name: targetMarket
-      label: Target Market
+      label: Hədəf Bazar
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Büdcə Aralığı
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: 10.000 dollardan aşağı
+        - value: $10,000 - $50,000
+          label: 10 000 - 50 000 dollar
+        - value: $50,000 - $200,000
+          label: 50 000 - 200 000 dollar
+        - value: $200,000+
+          label: 200.000$+
+        - value: Prefer not to say
+          label: Deməməyə üstünlük verin
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Layihə Xronologiyası
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Təcili (30 gün ərzində)
+        - value: Standard (45–60 days)
+          label: Standart (45-60 gün)
+        - value: Planned (60–90 days)
+          label: Planlaşdırılmış (60-90 gün)
+        - value: Future planning (90+ days)
+          label: Gələcək planlaşdırma (90+ gün)
     - name: message
-      label: Project Details & Requirements
+      label: Layihə Təfərrüatları və Tələblər
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Layihənizi və hər hansı xüsusi tələbləri təsvir edin...
+faq:
+  title: Sitat haqqında tez-tez verilən suallar
+  subtitle: Layihə məlumatınızı təqdim etməzdən əvvəl və sonra nələri gözləmək olar.
+  columns: 2
+  items:
+    - title: Dəqiq kotirovka üçün hansı məlumat lazımdır?
+      description: Məhsul növü və ya istinad məhsulu, hədəf ölçülər, materiallar və ya performans tələbləri, brendinq və qablaşdırma ehtiyacları, təxmini miqdar, hədəf bazar və çatdırılma tarixi. Təfərrüat hələ də açıqdırsa, “TBD” daxil edin.
+      icon: tabler:file-invoice
+    - title: Sitat almaq üçün nə qədər vaxt lazımdır?
+      description: Əksər sorğular bir iş günü ərzində cavab alır və tam kotirovka 48 iş saatı ərzində göndərilir. Mürəkkəb və ya tam fərdi konfiqurasiyalar yekun qiymətdən əvvəl texniki aydınlaşdırma tələb edə bilər.
+      icon: tabler:clock
+    - title: Mən çertyojları və ya istinad şəkillərini yükləyə bilərəmmi?
+      description: Bəli. Xüsusi vərəq, çertyoj, istinad şəkli və ya qablaşdırma sənətini yükləmək üçün əlavə əlavə sahəsindən istifadə edin. Qəbul edilən formatlara PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF və ZIP daxildir, 20 MB-a qədər.
+      icon: tabler:paperclip
+    - title: TQ-nin təqdim edilməsi sifariş yaradırmı?
+      description: Xeyr. RFQ layihə müzakirəsinə başlayır. Kommersiya şərtləri, nümunələr, alətlər və istehsal yalnız hər iki tərəf yazılı razılaşdıqdan sonra təsdiqlənir.
+      icon: tabler:checklist
+    - title: Tipik istehsal müddətləri hansılardır?
+      description: Standart istehsal mövsümdənkənar 45 gün və yanvar-aprel pik mövsümündə 60 günə qədər davam edir, depozitə və təsdiq edilmiş sənət əsərinə görə hesablanır. Pik mövsüm sifarişlərini erkən planlaşdırın.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: E-poçt vasitəsilə müzakirə etməyi üstün tutursunuz?
+  subtitle: Sorğunuzu birbaşa komandamıza info@inflatablepoolfactory.com ünvanına göndərin və biz onu nəzərdən keçirib növbəti addımlarla cavablandıracağıq.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Bizə birbaşa e-poçt göndərin
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Çəkmə / istinad yükləməsi (isteğe bağlı)
+  file_hint: Xüsusi vərəq, rəsm, istinad şəkli və ya qablaşdırma sənəti — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF və ya ZIP, 20 MB-a qədər.
+  consent_text: Şəxsi məlumatlarımın aşağıdakı qaydada işlənməsinə razıyam
+  consent_link_text: Məxfilik Siyasəti
+  consent_error: Təqdim etməzdən əvvəl Məxfilik Siyasətini qəbul etdiyinizi təsdiqləyin.

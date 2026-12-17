@@ -1,0 +1,418 @@
+meta:
+  title: Solicitați o cotație OEM/ODM pentru piscină gonflabilă
+  description: Distribuiți specificațiile produsului, cerințele de personalizare și cantitatea estimată a comenzii pentru a începe o întrebare OEM sau ODM pentru piscină gonflabilă.
+breadcrumb: Solicitați o ofertă
+hero_text:
+  tagline: Ofertă OEM/ODM
+  title: Solicitați o piscină gonflabilă<br />Ofertă de preț OEM/ODM
+  subtitle: |-
+    Distribuiți cerințele pentru produse, cantitatea estimată a comenzii și piața țintă. Echipa noastră va analiza informațiile și va determina următorii pași pentru selectarea produsului, personalizarea sau cotația de producție.<br />
+    Dacă aveți desene tehnice, fotografii de referință sau cerințe de ambalare, includeți-le cu întrebarea dvs.
+steps2_process:
+  title: Cum funcționează
+  subtitle: Patru pași simpli de la cerere la ofertă.
+  items:
+    - title: 'Pasul 1: Trimiteți cerințele dvs'
+      description: Completați formularul de mai jos cu tipul dvs. de cumpărător, tipul de produs, cantitatea, nivelul de personalizare și piața țintă. Cu cât oferiți mai multe detalii, cu atât oferta dvs. este mai precisă.
+      icon: tabler:file-text
+    - title: 'Pasul 2: revizuim și consiliem'
+      description: Echipa noastră examinează cerințele dvs. și vă poate contacta pentru clarificări. Oferim recomandări cu privire la dimensiuni, culori, accesorii și calea OEM sau ODM corespunzătoare.
+      icon: tabler:users
+    - title: 'Pasul 3: Primiți cotația dvs'
+      description: Primiți o ofertă detaliată care acoperă domeniul convenit, prețul unitar, timpul de livrare, termenii de plată și opțiunile de livrare. Analizăm cerințele și răspundem cu pașii următori; proiectele complexe pot necesita clarificări tehnice.
+      icon: tabler:currency-dollar
+    - title: 'Pasul 4: Comandă și livrare'
+      description: După acceptarea ofertei, aranjam producția și livrarea. Actualizări regulate pe tot parcursul procesului.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Cerere de cerere pentru proiect
+  title: Povestiți-ne despre proiectul dvs. de piscină gonflabilă
+  subtitle: Câmpurile marcate cu * sunt obligatorii. Dacă un detaliu nu este încă confirmat, introduceți „TBD” și echipa noastră va urmări.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Trimiteți cererea de cerere pentru proiect
+  success_message: Vă mulțumim — a fost primit descrierea proiectului dvs. Echipa noastră va examina cerințele și va răspunde în termen de 48 de ore lucrătoare. Dacă lipsește un detaliu, este posibil să solicităm clarificări cu privire la dimensiunile țintă, cantitățile, piața sau ambalajul înainte de a cota.
+  error_message: A apărut o eroare la trimiterea cererii dvs. de cerere. Vă rugăm să încercați din nou sau să ne trimiteți un e-mail direct la info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Prenumele
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Nume
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: E-mail de afaceri
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Numele companiei
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Tipul de cumpărător
+      row: 3
+      type: select
+      required: true
+      placeholder: Selectați tipul de cumpărător
+      options:
+        - value: Brand Owner / Private Label
+          label: Proprietarul mărcii/Marcă privată
+        - value: Importer / Distributor
+          label: Importator / Distribuitor
+        - value: Retailer / E-commerce
+          label: Comerciant cu amănuntul / Comerț electronic
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / Ospitalitate
+        - value: Commercial Project
+          label: Proiect comercial
+        - value: Other
+          label: Altele
+    - name: productType
+      label: Tipul de produs
+      row: 3
+      type: select
+      required: true
+      placeholder: Selectați tipul de produs
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Piscină Drop-Stitchdreptunghiulară
+        - value: Round Pool (Blue)
+          label: Piscină rotundă (albastru)
+        - value: Round Pool (Grey)
+          label: Piscină rotundă (gri)
+        - value: SPA / Hot Tub
+          label: SPA / Cadă cu hidromasaj
+        - value: Custom OEM / ODM
+          label: OEM/ODM personalizat
+        - value: Not Sure Yet
+          label: Nu sunt încă sigur
+    - name: quantity
+      label: Cantitatea estimată
+      row: 4
+      type: text
+      required: true
+      placeholder: de ex., cantitatea țintă sau TBD
+    - name: customizationLevel
+      label: Nivel de personalizare
+      row: 4
+      type: select
+      required: true
+      placeholder: Selectați nivelul de personalizare
+      options:
+        - value: Standard Product
+          label: Produs standard
+        - value: Logo / Branding Only
+          label: Numai sigla/branding
+        - value: Custom Sizes, Colors or Packaging
+          label: Dimensiuni, culori sau ambalaje personalizate
+        - value: ODM / Product Development
+          label: ODM/Dezvoltare produs
+        - value: Not Sure Yet
+          label: Nu sunt încă sigur
+    - name: country
+      label: Țara/Piața țintă
+      row: 5
+      type: text
+      required: true
+      placeholder: de ex. Germania, Emiratele Arabe Unite, SUA
+    - name: targetDelivery
+      label: Data țintă de livrare
+      row: 5
+      type: text
+      required: false
+      placeholder: de ex. T2 2027 sau de stabilit
+    - name: message
+      label: Rezumatul proiectului
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Dimensiunile produsului, materialele, marca, ambalajul și orice alte cerințe...
+content_rfq_types:
+  tagline: Sistem RFQ cu trei niveluri
+  title: Alegeți<br />Nivelul de interogare potrivit
+  subtitle: Comenzile diferite necesită niveluri diferite de detaliu. Selectați formularul care se potrivește cu etapa dvs. de cumpărare.
+  items:
+    - title: Interogare rapidă
+      description: 5-6 câmpuri, 30 de secunde. Pentru contact inițial, întrebări generale sau disponibilitatea piscinei. Echipa noastră analizează fiecare întrebare și urmează pașii următori.
+      icon: tabler:bolt
+    - title: Cerere de cerere standard
+      description: 8-10 câmpuri, 2 minute. Pentru oferte specifice pentru piscine cu selecția modelului, cantitatea și cerințele de livrare. Ofertă detaliată întocmită în funcție de cerințele confirmate.
+      icon: tabler:file-text
+    - title: Cerere de cerere pentru proiect
+      description: 10-14 câmpuri, 5 minute. Pentru flote de stațiuni, proiecte de glamping, programe de vânzare cu amănuntul sau producție OEM/ODM care necesită configurație personalizată. A fost atribuit un manager de proiect dedicat.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Interogare rapidă
+  subtitle: Contact rapid pentru întrebări generale și solicitări de informații inițiale.
+  fields:
+    - name: fullName
+      label: Nume complet
+      type: text
+      required: true
+      placeholder: Numele dvs. complet
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: tu@example.com
+    - name: companyName
+      label: Numele companiei (opțional)
+      type: text
+      required: false
+      placeholder: Compania dvs
+    - name: buyerType
+      label: Sunt un...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Familie/client individual
+        - value: Distributor / Importer
+          label: Distributor/Importator
+        - value: Brand Owner / Private Label
+          label: Proprietarul mărcii/Marcă privată
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Comerciant
+        - value: Other
+          label: Altele
+    - name: productInterest
+      label: Banda de interes
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Piscină Drop-Stitchdreptunghiulară
+        - value: Round Drop Stitch Pool (Blue)
+          label: Piscină rotundă Drop-Stitch(albastru)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Piscină Drop-Stitchrotundă (gri)
+        - value: Pool with Cover
+          label: Piscina cu acoperire
+        - value: OEM/ODM Custom
+          label: OEM/ODM Personalizat
+    - name: message
+      label: De ce ai nevoie?
+      type: textarea
+      required: false
+      placeholder: Scurtă descriere a cerințelor dvs....
+form_standard:
+  title: Cerere de cerere standard
+  subtitle: Solicitare detaliată de ofertă pentru anumite grupuri și cantități.
+  fields:
+    - name: fullName
+      label: Nume complet
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Numele companiei
+      type: text
+      required: false
+    - name: buyerType
+      label: Tipul de cumpărător
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Familie/client individual
+        - value: Distributor / Importer
+          label: Distributor/Importator
+        - value: Brand Owner / Private Label
+          label: Proprietarul mărcii/Marcă privată
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Comerciant
+        - value: Other
+          label: Altele
+    - name: productModel
+      label: Model/Tip de piscină
+      type: text
+      required: true
+      placeholder: de ex., piscină dreptunghiulară, piscină rotundă gri cu acoperire
+    - name: quantity
+      label: Cantitatea estimată
+      type: text
+      required: true
+      placeholder: de ex., cantitate țintă sau comandă de probă
+    - name: targetMarket
+      label: Piață/Regiune țintă
+      type: text
+      required: true
+      placeholder: de ex., UE, America de Nord, Orientul Mijlociu
+    - name: deliveryTimeline
+      label: Livrarea dorită
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: În 30 de zile
+        - value: 30-60 days
+          label: 30-60 de zile
+        - value: 60-90 days
+          label: 60-90 de zile
+        - value: Planning ahead (90+ days)
+          label: Planificare în avans (+90 de zile)
+        - value: Just researching
+          label: Doar cercetând
+    - name: message
+      label: Detalii suplimentare
+      type: textarea
+      required: false
+form_project:
+  title: Cerere de cerere pentru proiect
+  subtitle: Solicitare cuprinzătoare de proiecte pentru programe de stațiune, retail sau OEM/ODM.
+  fields:
+    - name: fullName
+      label: Nume complet
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Numele companiei
+      type: text
+      required: true
+    - name: buyerType
+      label: Tipul de cumpărător
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributor/Importator
+        - value: Brand Owner / Private Label
+          label: Proprietarul mărcii/Marcă privată
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Lant de vânzare cu amănuntul
+        - value: Other
+          label: Altele
+    - name: projectType
+      label: Tipul de proiect
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Piscine din stațiune/hotel
+        - value: Glamping / Holiday Park
+          label: Glamping / Parc de vacanță
+        - value: Retail Program
+          label: Programul de vânzare cu amănuntul
+        - value: Private Label / OEM
+          label: Etichetă privată / OEM
+        - value: Dealer Stock Order
+          label: Comanda de stoc ale distribuitorului
+        - value: Other
+          label: Altele
+    - name: poolTypes
+      label: Tipuri de piscine obligatorii
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Piscine dreptunghiulare Drop-Stitch
+        - value: Round Blue Pools
+          label: Piscine albastre rotunde
+        - value: Round Grey Pools
+          label: Piscine rotunde gri
+        - value: Pools with Covers
+          label: Piscine cu acoperire
+        - value: Custom Sizes
+          label: Dimensiuni personalizate
+    - name: fleetSize
+      label: Interval de cantitate
+      type: text
+      required: true
+      placeholder: de ex., volumul anual țintă
+    - name: customRequirements
+      label: Nevoi de configurare personalizată
+      type: textarea
+      required: false
+      placeholder: Dimensiuni, culori, coperți, cerințe de branding...
+    - name: targetMarket
+      label: Piața țintă
+      type: text
+      required: true
+    - name: budgetRange
+      label: Interval de buget
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Sub 10.000 USD
+        - value: $10,000 - $50,000
+          label: 10.000 USD - 50.000 USD
+        - value: $50,000 - $200,000
+          label: 50.000 USD - 200.000 USD
+        - value: $200,000+
+          label: 200.000 USD+
+        - value: Prefer not to say
+          label: Prefer să nu spun
+    - name: deliveryTimeline
+      label: Cronologia proiectului
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Urgent (în termen de 30 de zile)
+        - value: Standard (45–60 days)
+          label: Standard (45–60 de zile)
+        - value: Planned (60–90 days)
+          label: Planificat (60–90 de zile)
+        - value: Future planning (90+ days)
+          label: Planificare viitoare (90+ zile)
+    - name: message
+      label: Detalii și cerințe ale proiectului
+      type: textarea
+      required: false
+      placeholder: Descrieți proiectul dvs. și orice cerințe specifice...
+faq:
+  title: Întrebări frecvente privind cotațiile
+  subtitle: La ce să te aștepți înainte și după trimiterea rezumatului proiectului.
+  columns: 2
+  items:
+    - title: Ce informații sunt necesare pentru o cotație corectă?
+      description: Tipul de produs sau produs de referință, dimensiunile țintă, materialele sau cerințele de performanță, nevoile de branding și ambalare, cantitatea estimată, piața țintă și data livrării. Dacă un detaliu este încă deschis, introduceți „TBD”.
+      icon: tabler:file-invoice
+    - title: Cât timp durează să primești o ofertă?
+      description: Majoritatea întrebărilor primesc un răspuns în termen de o zi lucrătoare, iar o ofertă completă este trimisă în 48 de ore lucrătoare. Configurațiile complexe sau complet personalizate pot necesita clarificări tehnice înainte de stabilirea prețului final.
+      icon: tabler:clock
+    - title: Pot să încarc desene sau imagini de referință?
+      description: Da. Utilizați câmpul pentru atașament opțional pentru a încărca o fișă de specificații, un desen, o imagine de referință sau o ilustrație de ambalare. Formatele acceptate includ PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF și ZIP, până la 20 MB.
+      icon: tabler:paperclip
+    - title: Trimiterea unei cereri de cerere creează o comandă?
+      description: Nu. RFQ începe o discuție despre proiect. Condițiile comerciale, mostrele, uneltele și producția sunt confirmate numai după ce ambele părți sunt de acord în scris.
+      icon: tabler:checklist
+    - title: Care sunt termenii tipici de producție?
+      description: Producția standard se desfășoară 45 de zile în afara sezonului și până la 60 de zile în timpul sezonului de vârf ianuarie-aprilie, calculate din depozit și lucrări de artă confirmate. Planificați devreme comenzile pentru sezonul de vârf.
+      icon: tabler:calendar-stats
+cta:
+  title: Preferiți să discutați prin e-mail?
+  subtitle: Trimiteți întrebarea dvs. direct echipei noastre la info@inflatablepoolfactory.com și o vom examina și vom răspunde cu următorii pași.
+  actions:
+    - variant: primary
+      text: Trimite-ne un e-mail direct
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Încărcare desen/referință (opțional)
+  file_hint: Fișă de specificații, desen, imagine de referință sau artă de ambalare — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF sau ZIP, până la 20 MB.
+  consent_text: Sunt de acord cu prelucrarea datelor mele personale în conformitate cu
+  consent_link_text: Politica de confidențialitate
+  consent_error: Vă rugăm să confirmați că acceptați Politica de confidențialitate înainte de a trimite.

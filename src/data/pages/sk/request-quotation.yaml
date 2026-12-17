@@ -1,0 +1,418 @@
+meta:
+  title: Požiadajte o cenovú ponuku OEM/ODM na nafukovací bazén
+  description: Podeľte sa o svoje špecifikácie produktu, požiadavky na prispôsobenie a odhadované množstvo objednávky, aby ste mohli začať dopyt po OEM alebo ODM nafukovacom bazéne.
+breadcrumb: Požiadajte o cenovú ponuku
+hero_text:
+  tagline: Cenová ponuka OEM / ODM
+  title: Požiadajte o nafukovací bazén<br />OEM/ODM cenovú ponuku
+  subtitle: |-
+    Podeľte sa o svoje požiadavky na produkt, odhadované množstvo objednávky a cieľový trh. Náš tím skontroluje informácie a určí ďalšie kroky pre výber produktu, prispôsobenie alebo cenovú ponuku výroby.<br />
+    Ak máte technické výkresy, referenčné fotografie alebo požiadavky na balenie, zahrňte ich do vašej požiadavky.
+steps2_process:
+  title: Ako to funguje
+  subtitle: Štyri jednoduché kroky od dopytu po cenovú ponuku.
+  items:
+    - title: '1. krok: Odošlite svoje požiadavky'
+      description: Vyplňte nižšie uvedený formulár a uveďte svoj typ kupujúceho, typ produktu, množstvo, úroveň prispôsobenia a cieľový trh. Čím viac podrobností uvediete, tým presnejšia bude vaša cenová ponuka.
+      icon: tabler:file-text
+    - title: 'Krok 2: Posúdime a poradíme'
+      description: Náš tím posúdi vaše požiadavky a môže vás kontaktovať so žiadosťou o vysvetlenie. Poskytujeme odporúčania týkajúce sa veľkostí, farieb, príslušenstva a vhodnej cesty OEM alebo ODM.
+      icon: tabler:users
+    - title: 'Krok 3: Prijmite cenovú ponuku'
+      description: Dostanete podrobnú cenovú ponuku zahŕňajúcu dohodnutý rozsah, jednotkovú cenu, dodaciu lehotu, platobné podmienky a možnosti dopravy. Posúdime požiadavky a odpovieme s ďalšími krokmi; zložité projekty si môžu vyžadovať technické objasnenie.
+      icon: tabler:currency-dollar
+    - title: 'Krok 4: Objednávka a doručenie'
+      description: Po prijatí cenovej ponuky zabezpečíme výrobu a odoslanie. Pravidelné aktualizácie počas celého procesu.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Projekt RFQ
+  title: Povedzte nám o svojom projekte nafukovacieho bazéna
+  subtitle: Polia označené * sú povinné. Ak detail ešte nie je potvrdený, zadajte „TBD“ a náš tím vás bude nasledovať.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Odošlite žiadosť o projekt
+  success_message: Ďakujeme – váš projekt bol prijatý. Náš tím skontroluje požiadavky a odpovie do 48 pracovných hodín. Ak nejaký detail chýba, môžeme požiadať o objasnenie cieľových veľkostí, množstiev, trhu alebo balenia pred uvedením cenovej ponuky.
+  error_message: Pri odosielaní vašej RFQ sa vyskytla chyba. Skúste to znova alebo nám pošlite e-mail priamo na adresu info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Krstné meno
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Priezvisko
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Firemný e-mail
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Názov spoločnosti
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Typ kupujúceho
+      row: 3
+      type: select
+      required: true
+      placeholder: Vyberte typ kupujúceho
+      options:
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / súkromná značka
+        - value: Importer / Distributor
+          label: Dovozca / distribútor
+        - value: Retailer / E-commerce
+          label: Maloobchod / Elektronický obchod
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / rezort / pohostinstvo
+        - value: Commercial Project
+          label: Komerčný projekt
+        - value: Other
+          label: Iné
+    - name: productType
+      label: Typ produktu
+      row: 3
+      type: select
+      required: true
+      placeholder: Vyberte typ produktu
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Obdĺžnikový bazén Drop-Stitch
+        - value: Round Pool (Blue)
+          label: okrúhly bazén (modrý)
+        - value: Round Pool (Grey)
+          label: okrúhly bazén (sivý)
+        - value: SPA / Hot Tub
+          label: SPA / vírivka
+        - value: Custom OEM / ODM
+          label: Vlastné OEM / ODM
+        - value: Not Sure Yet
+          label: Zatiaľ nie som si istý
+    - name: quantity
+      label: Odhadované množstvo
+      row: 4
+      type: text
+      required: true
+      placeholder: napr. cieľové množstvo alebo TBD
+    - name: customizationLevel
+      label: Úroveň prispôsobenia
+      row: 4
+      type: select
+      required: true
+      placeholder: Vyberte úroveň prispôsobenia
+      options:
+        - value: Standard Product
+          label: Štandardný produkt
+        - value: Logo / Branding Only
+          label: Len logo / budovanie značky
+        - value: Custom Sizes, Colors or Packaging
+          label: Vlastné veľkosti, farby alebo balenie
+        - value: ODM / Product Development
+          label: ODM / Vývoj produktov
+        - value: Not Sure Yet
+          label: Zatiaľ nie som si istý
+    - name: country
+      label: Krajina/cieľový trh
+      row: 5
+      type: text
+      required: true
+      placeholder: napr. Nemecko, Spojené arabské emiráty, USA
+    - name: targetDelivery
+      label: Cieľový dátum doručenia
+      row: 5
+      type: text
+      required: false
+      placeholder: napr. 2. štvrťrok 2027 alebo TBD
+    - name: message
+      label: Stručný prehľad projektu
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Rozmery produktu, materiály, značka, balenie a akékoľvek ďalšie požiadavky...
+content_rfq_types:
+  tagline: 3-vrstvový systém RFQ
+  title: Vyberte si správnu<br />úroveň dopytu
+  subtitle: Rôzne objednávky vyžadujú rôzne úrovne podrobností. Vyberte formulár, ktorý zodpovedá fáze nákupu.
+  items:
+    - title: Rýchly dotaz
+      description: 5-6 polí, 30 sekúnd. Pre prvotný kontakt, všeobecné otázky alebo dostupnosť bazéna. Náš tím posúdi každý dopyt a vykoná ďalšie kroky.
+      icon: tabler:bolt
+    - title: Štandardná RFQ
+      description: 8-10 polí, 2 minúty. Pre špecifické ponuky bazénov s výberom modelu, množstvom a požiadavkami na dodanie. Podrobná cenová ponuka pripravená na základe potvrdených požiadaviek.
+      icon: tabler:file-text
+    - title: Projekt RFQ
+      description: 10-14 polí, 5 minút. Pre rezortné flotily, glampingové projekty, maloobchodné programy alebo výrobu OEM/ODM vyžadujúcu vlastnú konfiguráciu. Pridelený špecializovaný projektový manažér.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Rýchly dotaz
+  subtitle: Rýchly kontakt pre všeobecné otázky a prvotné žiadosti o informácie.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+      placeholder: Vaše celé meno
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: vy@example.com
+    - name: companyName
+      label: Názov spoločnosti (voliteľné)
+      type: text
+      required: false
+      placeholder: Vaša spoločnosť
+    - name: buyerType
+      label: Som...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Rodinný/individuálny zákazník
+        - value: Distributor / Importer
+          label: Distribútor / dovozca
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / súkromná značka
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Maloobchodník
+        - value: Other
+          label: Iné
+    - name: productInterest
+      label: Skupina záujmov
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Obdĺžnikový bazén Drop-Stitch
+        - value: Round Drop Stitch Pool (Blue)
+          label: Okruhový bazén Drop-Stitch(modrý)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Okruhový bazén Drop-Stitch(sivý)
+        - value: Pool with Cover
+          label: Bazén s krytom
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
+    - name: message
+      label: Čo potrebujete?
+      type: textarea
+      required: false
+      placeholder: Stručný popis vašich požiadaviek...
+form_standard:
+  title: Štandardná RFQ
+  subtitle: Požiadavka na podrobnú cenovú ponuku pre konkrétne skupiny a množstvá.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Názov spoločnosti
+      type: text
+      required: false
+    - name: buyerType
+      label: Typ kupujúceho
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Rodinný/individuálny zákazník
+        - value: Distributor / Importer
+          label: Distribútor / dovozca
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / súkromná značka
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Maloobchodník
+        - value: Other
+          label: Iné
+    - name: productModel
+      label: Model / typ bazéna
+      type: text
+      required: true
+      placeholder: napr. Obdĺžnikový bazén, okrúhly sivý bazén s krytom
+    - name: quantity
+      label: Odhadované množstvo
+      type: text
+      required: true
+      placeholder: napr. cieľové množstvo alebo skúšobná objednávka
+    - name: targetMarket
+      label: Cieľový trh/región
+      type: text
+      required: true
+      placeholder: napr. EÚ, Severná Amerika, Stredný východ
+    - name: deliveryTimeline
+      label: Požadované doručenie
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Do 30 dní
+        - value: 30-60 days
+          label: 30-60 dní
+        - value: 60-90 days
+          label: 60-90 dní
+        - value: Planning ahead (90+ days)
+          label: Plánovanie dopredu (viac ako 90 dní)
+        - value: Just researching
+          label: Len skúmam
+    - name: message
+      label: Ďalšie podrobnosti
+      type: textarea
+      required: false
+form_project:
+  title: Projekt RFQ
+  subtitle: Komplexný projektový prieskum pre rezortné, maloobchodné alebo OEM/ODM programy.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Názov spoločnosti
+      type: text
+      required: true
+    - name: buyerType
+      label: Typ kupujúceho
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distribútor / dovozca
+        - value: Brand Owner / Private Label
+          label: Vlastník značky / súkromná značka
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Maloobchodný reťazec
+        - value: Other
+          label: Iné
+    - name: projectType
+      label: Typ projektu
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Rezort / Hotelové bazény
+        - value: Glamping / Holiday Park
+          label: Glamping / Holiday Park
+        - value: Retail Program
+          label: Maloobchodný program
+        - value: Private Label / OEM
+          label: Súkromná značka / OEM
+        - value: Dealer Stock Order
+          label: Objednávka skladu predajcu
+        - value: Other
+          label: Iné
+    - name: poolTypes
+      label: Vyžadujú sa typy bazénov
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Obdĺžnikové bazény Drop-Stitch
+        - value: Round Blue Pools
+          label: Okruhlé modré bazény
+        - value: Round Grey Pools
+          label: Gruhé sivé bazény
+        - value: Pools with Covers
+          label: Bazény s krytmi
+        - value: Custom Sizes
+          label: Vlastné veľkosti
+    - name: fleetSize
+      label: Rozsah množstva
+      type: text
+      required: true
+      placeholder: napr. cieľový ročný objem
+    - name: customRequirements
+      label: Potreby vlastnej konfigurácie
+      type: textarea
+      required: false
+      placeholder: Veľkosti, farby, kryty, požiadavky na značku...
+    - name: targetMarket
+      label: Cieľový trh
+      type: text
+      required: true
+    - name: budgetRange
+      label: Rozpočtový rozsah
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Menej ako 10 000 USD
+        - value: $10,000 - $50,000
+          label: 10 000 – 50 000 USD
+        - value: $50,000 - $200,000
+          label: 50 000 – 200 000 USD
+        - value: $200,000+
+          label: 200 000 $ a viac
+        - value: Prefer not to say
+          label: Radšej nehovor
+    - name: deliveryTimeline
+      label: Časová os projektu
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Urgentné (do 30 dní)
+        - value: Standard (45–60 days)
+          label: Štandard (45 – 60 dní)
+        - value: Planned (60–90 days)
+          label: Plánované (60 – 90 dní)
+        - value: Future planning (90+ days)
+          label: Plánovanie do budúcnosti (viac ako 90 dní)
+    - name: message
+      label: Podrobnosti a požiadavky projektu
+      type: textarea
+      required: false
+      placeholder: Popíšte svoj projekt a akékoľvek špecifické požiadavky...
+faq:
+  title: Časté otázky týkajúce sa ponuky
+  subtitle: Čo môžete očakávať pred a po odoslaní projektu.
+  columns: 2
+  items:
+    - title: Aké informácie sú potrebné na presnú cenovú ponuku?
+      description: Typ produktu alebo referenčný produkt, cieľové rozmery, materiály alebo požiadavky na výkon, potreby značky a balenia, odhadované množstvo, cieľový trh a dátum dodania. Ak je detail stále otvorený, zadajte „TBD“.
+      icon: tabler:file-invoice
+    - title: Ako dlho trvá získanie cenovej ponuky?
+      description: Na väčšinu otázok dostanete odpoveď do jedného pracovného dňa a kompletná cenová ponuka je odoslaná do 48 pracovných hodín. Komplexné alebo plne prispôsobené konfigurácie môžu vyžadovať technické objasnenie pred konečnou cenou.
+      icon: tabler:clock
+    - title: Môžem nahrať kresby alebo referenčné obrázky?
+      description: Áno. Pomocou voliteľného poľa prílohy nahrajte hárok so špecifikáciami, kresbu, referenčný obrázok alebo obal. Akceptované formáty zahŕňajú PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF a ZIP, do 20 MB.
+      icon: tabler:paperclip
+    - title: Vytvára odoslanie RFQ objednávku?
+      description: Nie. RFQ začína diskusiu o projekte. Obchodné podmienky, vzorky, nástroje a výroba sú potvrdené až po písomnom súhlase oboch strán.
+      icon: tabler:checklist
+    - title: Aké sú typické výrobné časy?
+      description: Štandardná produkcia beží 45 dní mimo sezóny a až 60 dní počas hlavnej sezóny január – apríl, počítané z vkladu a potvrdených umeleckých diel. Plánujte objednávky počas hlavnej sezóny včas.
+      icon: tabler:calendar-stats
+cta:
+  title: Chcete diskutovať e-mailom?
+  subtitle: Pošlite svoj dopyt priamo nášmu tímu na adresu info@inflatablepoolfactory.com a my ho skontrolujeme a odpovieme s ďalšími krokmi.
+  actions:
+    - variant: primary
+      text: Pošlite nám priamo e-mail
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Nahranie výkresu / referencie (voliteľné)
+  file_hint: Špecifikačný hárok, kresba, referenčný obrázok alebo obal – PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF alebo ZIP, do 20 MB.
+  consent_text: Súhlasím so spracovaním mojich osobných údajov v súlade s
+  consent_link_text: Zásady ochrany osobných údajov
+  consent_error: Pred odoslaním potvrďte, že súhlasíte so Zásadami ochrany osobných údajov.

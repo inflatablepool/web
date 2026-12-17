@@ -1,0 +1,418 @@
+meta:
+  title: Şişme Havuz OEM/ODM Teklifi İste
+  description: Şişme havuz OEM veya ODM sorgulamasını başlatmak için ürün özelliklerini, özelleştirme gereksinimlerinizi ve tahmini sipariş miktarını paylaşın.
+breadcrumb: Teklif İste
+hero_text:
+  tagline: OEM / ODM Teklifi
+  title: Şişme Havuz İste<br />OEM/ODM Teklifi
+  subtitle: |-
+    Ürün gereksinimlerinizi, tahmini sipariş miktarını ve hedef pazarınızı paylaşın. Ekibimiz bilgileri inceleyecek ve ürün seçimi, özelleştirme veya üretim teklifi için sonraki adımları belirleyecektir.<br />
+    Teknik çizimleriniz, referans fotoğraflarınız veya paketleme gereksinimleriniz varsa bunları da talebinize ekleyin.
+steps2_process:
+  title: Nasıl Çalışır?
+  subtitle: Sorgulamadan teklif vermeye kadar dört basit adım.
+  items:
+    - title: '1. Adım: Gereksinimlerinizi Gönderin'
+      description: Aşağıdaki formu alıcı tipinizi, ürün tipinizi, miktarını, özelleştirme seviyenizi ve hedef pazarınızı belirterek doldurun. Ne kadar ayrıntılı bilgi verirseniz teklifiniz o kadar doğru olur.
+      icon: tabler:file-text
+    - title: '2. Adım: İnceliyoruz ve Öneri Veriyoruz'
+      description: Ekibimiz gereksinimlerinizi inceler ve açıklama için sizinle iletişime geçebilir. Boyutlar, renkler, aksesuarlar ve uygun OEM veya ODM yolu hakkında öneriler sunuyoruz.
+      icon: tabler:users
+    - title: '3. Adım: Teklifinizi Alın'
+      description: Anlaşılan kapsamı, birim fiyatlandırmayı, teslim süresini, ödeme koşullarını ve gönderim seçeneklerini kapsayan ayrıntılı bir teklif alırsınız. Gereksinimleri inceliyoruz ve sonraki adımlarla yanıt veriyoruz; karmaşık projeler teknik açıklama gerektirebilir.
+      icon: tabler:currency-dollar
+    - title: '4. Adım: Sipariş ve Teslimat'
+      description: Teklif kabulünden sonra üretim ve nakliyeyi düzenliyoruz. Süreç boyunca düzenli güncellemeler.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Proje Teklif Talebi
+  title: Bize Şişme Havuz Projenizden Bahsedin
+  subtitle: '* ile işaretli alanların doldurulması zorunludur. Bir ayrıntı henüz onaylanmadıysa "TBD" yazın, ekibimiz konuyu takip edecektir.'
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Proje Teklif Talebini Gönder
+  success_message: Teşekkürler — proje özetiniz alındı. Ekibimiz gereksinimleri inceleyecek ve 48 iş saati içinde yanıt verecektir. Eğer bir detay eksikse, teklif vermeden önce hedef boyutlar, miktarlar, pazar veya ambalaj hakkında açıklama isteyebiliriz.
+  error_message: RFQ'nuzu gönderirken bir şeyler ters gitti. Lütfen tekrar deneyin veya doğrudan info@inflatablepoolfactory.com adresinden bize e-posta gönderin.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Ad
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Soyadı
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: İş E-postası
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Şirket Adı
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Alıcı Türü
+      row: 3
+      type: select
+      required: true
+      placeholder: Alıcı türünü seçin
+      options:
+        - value: Brand Owner / Private Label
+          label: Marka Sahibi / Özel Etiket
+        - value: Importer / Distributor
+          label: İthalatçı / Dağıtıcı
+        - value: Retailer / E-commerce
+          label: Perakendeci / E-ticaret
+        - value: Hotel / Resort / Hospitality
+          label: Otel / Tatil Köyü / Konaklama
+        - value: Commercial Project
+          label: Ticari Proje
+        - value: Other
+          label: Diğer
+    - name: productType
+      label: Ürün Türü
+      row: 3
+      type: select
+      required: true
+      placeholder: Ürün türünü seçin
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Dikdörtgen Drop-StitchHavuzu
+        - value: Round Pool (Blue)
+          label: Yuvarlak Havuz (Mavi)
+        - value: Round Pool (Grey)
+          label: Yuvarlak Havuz (Gri)
+        - value: SPA / Hot Tub
+          label: SPA / Jakuzi
+        - value: Custom OEM / ODM
+          label: Özel OEM / ODM
+        - value: Not Sure Yet
+          label: Henüz Emin Değilim
+    - name: quantity
+      label: Tahmini Miktar
+      row: 4
+      type: text
+      required: true
+      placeholder: örneğin, hedef miktar veya TBD
+    - name: customizationLevel
+      label: Özelleştirme Düzeyi
+      row: 4
+      type: select
+      required: true
+      placeholder: Özelleştirme düzeyini seçin
+      options:
+        - value: Standard Product
+          label: Standart Ürün
+        - value: Logo / Branding Only
+          label: Yalnızca Logo / Markalama
+        - value: Custom Sizes, Colors or Packaging
+          label: Özel Boyutlar, Renkler veya Paketleme
+        - value: ODM / Product Development
+          label: ODM / Ürün Geliştirme
+        - value: Not Sure Yet
+          label: Henüz Emin Değilim
+    - name: country
+      label: Ülke / Hedef Pazar
+      row: 5
+      type: text
+      required: true
+      placeholder: örn. Almanya, BAE, ABD
+    - name: targetDelivery
+      label: Hedef Teslimat Tarihi
+      row: 5
+      type: text
+      required: false
+      placeholder: ör. 2027 2. Çeyreği veya henüz bilinmiyor
+    - name: message
+      label: Proje Özeti
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Ürün boyutları, malzemeler, markalama, paketleme ve diğer gereksinimler...
+content_rfq_types:
+  tagline: 3 Katmanlı RFQ Sistemi
+  title: Doğru<br />Sorgu Düzeyini Seçin
+  subtitle: Farklı siparişler farklı düzeyde ayrıntı gerektirir. Satın alma aşamanıza uygun formu seçin.
+  items:
+    - title: Hızlı Sorgulama
+      description: 5-6 alan, 30 saniye. İlk iletişim, genel sorular veya havuzun kullanılabilirliği için. Ekibimiz her talebi inceler ve sonraki adımları takip eder.
+      icon: tabler:bolt
+    - title: Standart RFQ
+      description: 8-10 alan, 2 dakika. Model seçimi, miktar ve teslimat gerekliliklerini içeren özel havuz teklifleri için. Onaylanan gereksinimlere göre hazırlanan ayrıntılı teklif.
+      icon: tabler:file-text
+    - title: Proje Teklif Talebi
+      description: 10-14 alan, 5 dakika. Özel konfigürasyon gerektiren tatil yeri filoları, glamping projeleri, perakende programları veya OEM/ODM üretimi için. Özel proje yöneticisi atandı.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Hızlı Sorgulama
+  subtitle: Genel sorular ve ilk bilgi talepleri için hızlı iletişim.
+  fields:
+    - name: fullName
+      label: Tam Ad
+      type: text
+      required: true
+      placeholder: Tam adınız
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+      placeholder: siz@example.com
+    - name: companyName
+      label: Şirket Adı (isteğe bağlı)
+      type: text
+      required: false
+      placeholder: Şirketiniz
+    - name: buyerType
+      label: Ben bir...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Aile / Bireysel Müşteri
+        - value: Distributor / Importer
+          label: Dağıtımcı / İthalatçı
+        - value: Brand Owner / Private Label
+          label: Marka Sahibi / Özel Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Tatil Köyü / Glamping
+        - value: Retailer
+          label: Perakendeci
+        - value: Other
+          label: Diğer
+    - name: productInterest
+      label: İlgi Havuzu
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Dikdörtgen Drop-StitchHavuzu
+        - value: Round Drop Stitch Pool (Blue)
+          label: Yuvarlak Drop-StitchHavuzu (Mavi)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Yuvarlak Drop-StitchHavuzu (Gri)
+        - value: Pool with Cover
+          label: Kapaklı Havuz
+        - value: OEM/ODM Custom
+          label: OEM/ODM Özel
+    - name: message
+      label: Neye ihtiyacın var?
+      type: textarea
+      required: false
+      placeholder: Gereksinimlerinizin kısa açıklaması...
+form_standard:
+  title: Standart RFQ
+  subtitle: Belirli havuzlar ve miktarlar için ayrıntılı teklif talebi.
+  fields:
+    - name: fullName
+      label: Tam Ad
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+    - name: companyName
+      label: Şirket Adı
+      type: text
+      required: false
+    - name: buyerType
+      label: Alıcı Türü
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Aile / Bireysel Müşteri
+        - value: Distributor / Importer
+          label: Dağıtımcı / İthalatçı
+        - value: Brand Owner / Private Label
+          label: Marka Sahibi / Özel Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Tatil Köyü / Glamping
+        - value: Retailer
+          label: Perakendeci
+        - value: Other
+          label: Diğer
+    - name: productModel
+      label: Havuz Modeli / Türü
+      type: text
+      required: true
+      placeholder: örneğin, Dikdörtgen havuz, kapaklı yuvarlak gri havuz
+    - name: quantity
+      label: Tahmini Miktar
+      type: text
+      required: true
+      placeholder: ör. hedef miktar veya deneme siparişi
+    - name: targetMarket
+      label: Hedef Pazar / Bölge
+      type: text
+      required: true
+      placeholder: ör. AB, Kuzey Amerika, Orta Doğu
+    - name: deliveryTimeline
+      label: İstenen Teslimat
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: 30 gün içinde
+        - value: 30-60 days
+          label: 30-60 gün
+        - value: 60-90 days
+          label: 60-90 gün
+        - value: Planning ahead (90+ days)
+          label: İleriye dönük planlama (90+ gün)
+        - value: Just researching
+          label: Sadece araştırıyorum
+    - name: message
+      label: Ek Ayrıntılar
+      type: textarea
+      required: false
+form_project:
+  title: Proje Teklif Talebi
+  subtitle: Tatil köyü, perakende satış veya OEM/ODM programları için kapsamlı proje sorgulama.
+  fields:
+    - name: fullName
+      label: Tam Ad
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+    - name: companyName
+      label: Şirket Adı
+      type: text
+      required: true
+    - name: buyerType
+      label: Alıcı Türü
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Dağıtımcı / İthalatçı
+        - value: Brand Owner / Private Label
+          label: Marka Sahibi / Özel Etiket
+        - value: Hotel / Resort / Glamping
+          label: Otel / Tatil Köyü / Glamping
+        - value: Retail Chain
+          label: Perakende Zinciri
+        - value: Other
+          label: Diğer
+    - name: projectType
+      label: Proje Türü
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Tatil Köyü / Otel Havuzları
+        - value: Glamping / Holiday Park
+          label: Glamping / Tatil Parkı
+        - value: Retail Program
+          label: Perakende Programı
+        - value: Private Label / OEM
+          label: Özel Etiket / OEM
+        - value: Dealer Stock Order
+          label: Bayi Stok Siparişi
+        - value: Other
+          label: Diğer
+    - name: poolTypes
+      label: Gerekli Havuz Türleri
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Dikdörtgen Drop-StitchHavuzları
+        - value: Round Blue Pools
+          label: Yuvarlak Mavi Havuzlar
+        - value: Round Grey Pools
+          label: Yuvarlak Gri Havuzlar
+        - value: Pools with Covers
+          label: Kapalı Havuzlar
+        - value: Custom Sizes
+          label: Özel Boyutlar
+    - name: fleetSize
+      label: Miktar Aralığı
+      type: text
+      required: true
+      placeholder: örneğin, hedef yıllık hacim
+    - name: customRequirements
+      label: Özel Yapılandırma İhtiyaçları
+      type: textarea
+      required: false
+      placeholder: Boyutlar, renkler, kapaklar, marka gereksinimleri...
+    - name: targetMarket
+      label: Hedef Pazar
+      type: text
+      required: true
+    - name: budgetRange
+      label: Bütçe Aralığı
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: 10.000$'ın altında
+        - value: $10,000 - $50,000
+          label: 10.000$ - 50.000$
+        - value: $50,000 - $200,000
+          label: 50.000$ - 200.000$
+        - value: $200,000+
+          label: 200.000$+
+        - value: Prefer not to say
+          label: Söylememeyi tercih ederim
+    - name: deliveryTimeline
+      label: Proje Zaman Çizelgesi
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Acil (30 gün içinde)
+        - value: Standard (45–60 days)
+          label: Standart (45–60 gün)
+        - value: Planned (60–90 days)
+          label: Planlandı (60–90 gün)
+        - value: Future planning (90+ days)
+          label: Gelecek planlaması (90+ gün)
+    - name: message
+      label: Proje Ayrıntıları ve Gereksinimler
+      type: textarea
+      required: false
+      placeholder: Projenizi ve özel gereksinimlerinizi açıklayın...
+faq:
+  title: Teklif SSS
+  subtitle: Proje özetinizi göndermeden önce ve sonra neler beklenmeli?
+  columns: 2
+  items:
+    - title: Doğru bir fiyat teklifi için hangi bilgiler gereklidir?
+      description: Ürün türü veya referans ürün, hedef boyutlar, malzemeler veya performans gereksinimleri, markalama ve paketleme ihtiyaçları, tahmini miktar, hedef pazar ve teslimat tarihi. Bir detay hala açıksa “TBD” girin.
+      icon: tabler:file-invoice
+    - title: Teklif almak ne kadar sürer?
+      description: Çoğu soruya bir iş günü içinde yanıt verilir ve teklifin tamamı 48 iş saati içinde gönderilir. Karmaşık veya tamamen özel konfigürasyonlar, nihai fiyatlandırmadan önce teknik açıklama gerektirebilir.
+      icon: tabler:clock
+    - title: Çizimleri veya referans görsellerini yükleyebilir miyim?
+      description: Evet. Teknik özellikler sayfası, çizim, referans görseli veya ambalaj resmini yüklemek için isteğe bağlı ek alanını kullanın. Kabul edilen formatlar arasında 20 MB'a kadar PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF ve ZIP bulunur.
+      icon: tabler:paperclip
+    - title: RFQ göndermek bir sipariş oluşturur mu?
+      description: Hayır. RFQ bir proje tartışması başlatır. Ticari şartlar, numuneler, aletler ve üretim ancak her iki taraf da yazılı olarak mutabakata vardıktan sonra onaylanır.
+      icon: tabler:checklist
+    - title: Tipik üretim teslim süreleri nedir?
+      description: Standart üretim, sezon dışında 45 gün ve Ocak-Nisan yoğun sezonunda 60 güne kadar gerçekleştirilir; bu süre, depozito ve onaylanmış sanat eserlerinden sayılır. Yoğun sezon siparişlerini erken planlayın.
+      icon: tabler:calendar-stats
+cta:
+  title: E-posta yoluyla tartışmayı mı tercih edersiniz?
+  subtitle: Sorgunuzu doğrudan info@inflatablepoolfactory.com adresinden ekibimize gönderin; biz de inceleyip sonraki adımlarla yanıt verelim.
+  actions:
+    - variant: primary
+      text: Bize doğrudan e-posta gönderin
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Çizim / referans yükleme (isteğe bağlı)
+  file_hint: Teknik özellikler sayfası, çizim, referans görseli veya ambalaj resmi — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF veya ZIP, 20 MB'a kadar.
+  consent_text: Kişisel verilerimin sözleşmeye uygun olarak işlenmesini kabul ediyorum.
+  consent_link_text: Gizlilik Politikası
+  consent_error: Lütfen göndermeden önce Gizlilik Politikasını kabul ettiğinizi onaylayın.

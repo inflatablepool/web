@@ -1,0 +1,418 @@
+meta:
+  title: ขอใบเสนอราคาสระว่ายน้ำเป่าลม OEM/ODM
+  description: แชร์ข้อมูลจำเพาะของผลิตภัณฑ์ ข้อกำหนดในการปรับแต่ง และปริมาณการสั่งซื้อโดยประมาณเพื่อเริ่มสอบถามข้อมูล OEM หรือ ODM สำหรับสระน้ำเป่าลม
+breadcrumb: ขอใบเสนอราคา
+hero_text:
+  tagline: ใบเสนอราคา OEM / ODM
+  title: ขอใบเสนอราคาสระน้ำเป่าลม<br />OEM/ODM
+  subtitle: |-
+    แบ่งปันความต้องการผลิตภัณฑ์ของคุณ ปริมาณการสั่งซื้อโดยประมาณ และตลาดเป้าหมาย ทีมงานของเราจะตรวจสอบข้อมูลและกำหนดขั้นตอนถัดไปสำหรับการเลือกผลิตภัณฑ์ การปรับแต่ง หรือใบเสนอราคาการผลิต<br />
+    หากคุณมีภาพวาดทางเทคนิค ภาพถ่ายอ้างอิง หรือข้อกำหนดด้านบรรจุภัณฑ์ ให้รวมสิ่งเหล่านี้มาพร้อมกับคำถามของคุณ
+steps2_process:
+  title: มันทำงานอย่างไร
+  subtitle: สี่ขั้นตอนง่ายๆ จากการสอบถามไปจนถึงใบเสนอราคา
+  items:
+    - title: 'ขั้นตอนที่ 1: ส่งข้อกำหนดของคุณ'
+      description: กรอกแบบฟอร์มด้านล่างพร้อมประเภทผู้ซื้อ ประเภทผลิตภัณฑ์ ปริมาณ ระดับการปรับแต่ง และตลาดเป้าหมาย ยิ่งคุณระบุรายละเอียดมากเท่าใด ใบเสนอราคาของคุณก็จะยิ่งแม่นยำมากขึ้นเท่านั้น
+      icon: tabler:file-text
+    - title: 'ขั้นตอนที่ 2: เราตรวจสอบและให้คำแนะนำ'
+      description: ทีมของเราจะตรวจสอบข้อกำหนดของคุณและอาจติดต่อคุณเพื่อขอคำชี้แจง เราให้คำแนะนำเกี่ยวกับขนาด สี อุปกรณ์เสริม และเส้นทาง OEM หรือ ODM ที่เหมาะสม
+      icon: tabler:users
+    - title: 'ขั้นตอนที่ 3: รับใบเสนอราคาของคุณ'
+      description: คุณได้รับใบเสนอราคาโดยละเอียดซึ่งครอบคลุมขอบเขตที่ตกลงไว้ ราคาต่อหน่วย ระยะเวลาดำเนินการ เงื่อนไขการชำระเงิน และตัวเลือกในการจัดส่ง เราตรวจสอบข้อกำหนดและตอบกลับตามขั้นตอนถัดไป โครงการที่ซับซ้อนอาจต้องมีการชี้แจงด้านเทคนิค
+      icon: tabler:currency-dollar
+    - title: 'ขั้นตอนที่ 4: การสั่งซื้อและการจัดส่ง'
+      description: หลังจากรับใบเสนอราคาแล้ว เราจะจัดเตรียมการผลิตและการจัดส่ง อัปเดตเป็นประจำตลอดกระบวนการ
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: RFQ โครงการ
+  title: บอกเราเกี่ยวกับโครงการสระน้ำเป่าลมของคุณ
+  subtitle: ช่องที่มีเครื่องหมาย * จำเป็นต้องกรอก หากรายละเอียดยังไม่ได้รับการยืนยัน ให้ระบุ “TBD” แล้วทีมงานของเราจะติดตามผล
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: ส่ง RFQ โครงการ
+  success_message: ขอบคุณ — ได้รับบทสรุปโครงการของคุณแล้ว ทีมงานของเราจะตรวจสอบข้อกำหนดและตอบกลับภายใน 48 ชั่วโมงทำการ หากรายละเอียดหายไป เราอาจขอคำชี้แจงเกี่ยวกับขนาดเป้าหมาย ปริมาณ ตลาด หรือบรรจุภัณฑ์ก่อนที่จะเสนอราคา
+  error_message: มีข้อผิดพลาดในการส่ง RFQ ของคุณ โปรดลองอีกครั้งหรือส่งอีเมลถึงเราโดยตรงที่ info@inflatablepoolfactory.com
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: ชื่อ
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: นามสกุล
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: อีเมลธุรกิจ
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: ชื่อบริษัท
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: ประเภทผู้ซื้อ
+      row: 3
+      type: select
+      required: true
+      placeholder: เลือกประเภทผู้ซื้อ
+      options:
+        - value: Brand Owner / Private Label
+          label: เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - value: Importer / Distributor
+          label: ผู้นำเข้า / ผู้จัดจำหน่าย
+        - value: Retailer / E-commerce
+          label: ผู้ค้าปลีก / อีคอมเมิร์ซ
+        - value: Hotel / Resort / Hospitality
+          label: โรงแรม/รีสอร์ท/งานบริการ
+        - value: Commercial Project
+          label: โครงการเชิงพาณิชย์
+        - value: Other
+          label: อื่นๆ
+    - name: productType
+      label: ประเภทสินค้า
+      row: 3
+      type: select
+      required: true
+      placeholder: เลือกประเภทผลิตภัณฑ์
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: สระ Drop-Stitchสี่เหลี่ยม
+        - value: Round Pool (Blue)
+          label: สระน้ำทรงกลม (สีน้ำเงิน)
+        - value: Round Pool (Grey)
+          label: สระน้ำทรงกลม (สีเทา)
+        - value: SPA / Hot Tub
+          label: สปา / อ่างน้ำร้อน
+        - value: Custom OEM / ODM
+          label: กำหนดเอง OEM / ODM
+        - value: Not Sure Yet
+          label: ยังไม่แน่ใจ
+    - name: quantity
+      label: ปริมาณโดยประมาณ
+      row: 4
+      type: text
+      required: true
+      placeholder: เช่น ปริมาณเป้าหมายหรือ TBD
+    - name: customizationLevel
+      label: ระดับการปรับแต่ง
+      row: 4
+      type: select
+      required: true
+      placeholder: เลือกระดับการปรับแต่ง
+      options:
+        - value: Standard Product
+          label: สินค้ามาตรฐาน
+        - value: Logo / Branding Only
+          label: โลโก้/แบรนด์เท่านั้น
+        - value: Custom Sizes, Colors or Packaging
+          label: ขนาด สี หรือบรรจุภัณฑ์ที่กำหนดเอง
+        - value: ODM / Product Development
+          label: ODM / การพัฒนาผลิตภัณฑ์
+        - value: Not Sure Yet
+          label: ยังไม่แน่ใจ
+    - name: country
+      label: ประเทศ / ตลาดเป้าหมาย
+      row: 5
+      type: text
+      required: true
+      placeholder: เช่น เยอรมนี, ยูเออี, สหรัฐอเมริกา
+    - name: targetDelivery
+      label: วันที่จัดส่งตามเป้าหมาย
+      row: 5
+      type: text
+      required: false
+      placeholder: เช่น ไตรมาสที่ 2 ปี 2027 หรือ TBD
+    - name: message
+      label: บทสรุปโครงการ
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: ขนาดผลิตภัณฑ์ วัสดุ แบรนด์ บรรจุภัณฑ์ และข้อกำหนดอื่นๆ...
+content_rfq_types:
+  tagline: ระบบ RFQ 3 ชั้น
+  title: เลือกระดับที่เหมาะสม<br />สอบถาม
+  subtitle: คำสั่งซื้อที่แตกต่างกันต้องมีรายละเอียดในระดับที่แตกต่างกัน เลือกแบบฟอร์มที่ตรงกับขั้นตอนการซื้อของคุณ
+  items:
+    - title: สอบถามด่วน
+      description: 5-6 ช่อง 30 วินาที สำหรับการติดต่อเบื้องต้น คำถามทั่วไป หรือความพร้อมของสระว่ายน้ำ ทีมงานของเราจะตรวจสอบคำถามแต่ละข้อและติดตามขั้นตอนถัดไป
+      icon: tabler:bolt
+    - title: RFQ มาตรฐาน
+      description: 8-10 ช่อง 2 นาที สำหรับใบเสนอราคาเฉพาะกลุ่มพร้อมการเลือกรุ่น ปริมาณ และข้อกำหนดในการจัดส่ง ใบเสนอราคาโดยละเอียดที่จัดทำขึ้นตามข้อกำหนดที่ได้รับการยืนยัน
+      icon: tabler:file-text
+    - title: RFQ โครงการ
+      description: 10-14 ช่อง 5 นาที สำหรับกลุ่มรถในรีสอร์ท โครงการแกลมปิ้ง โครงการค้าปลีก หรือการผลิต OEM/ODM ที่ต้องการการกำหนดค่าแบบกำหนดเอง ผู้จัดการโครงการเฉพาะที่ได้รับมอบหมาย
+      icon: tabler:clipboard-list
+form_quick:
+  title: สอบถามด่วน
+  subtitle: ติดต่ออย่างรวดเร็วสำหรับคำถามทั่วไปและการขอข้อมูลเบื้องต้น
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+      placeholder: ชื่อเต็มของคุณ
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: ชื่อบริษัท (ไม่บังคับ)
+      type: text
+      required: false
+      placeholder: บริษัทของคุณ
+    - name: buyerType
+      label: ฉันคือ...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: ครอบครัว / ลูกค้าบุคคล
+        - value: Distributor / Importer
+          label: ผู้จัดจำหน่าย/ผู้นำเข้า
+        - value: Brand Owner / Private Label
+          label: เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - value: Hotel / Resort / Glamping
+          label: โรงแรม / รีสอร์ท / แกลมปิ้ง
+        - value: Retailer
+          label: ผู้ค้าปลีก
+        - value: Other
+          label: อื่นๆ
+    - name: productInterest
+      label: กลุ่มความสนใจ
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: สระ Drop-Stitchสี่เหลี่ยม
+        - value: Round Drop Stitch Pool (Blue)
+          label: สระน้ำ Drop-Stitchแบบกลม (สีน้ำเงิน)
+        - value: Round Drop Stitch Pool (Grey)
+          label: สระน้ำกลม Drop-Stitch(สีเทา)
+        - value: Pool with Cover
+          label: สระน้ำพร้อมฝาปิด
+        - value: OEM/ODM Custom
+          label: OEM/ODM กำหนดเอง
+    - name: message
+      label: คุณต้องการอะไร?
+      type: textarea
+      required: false
+      placeholder: คำอธิบายโดยย่อเกี่ยวกับความต้องการของคุณ...
+form_standard:
+  title: RFQ มาตรฐาน
+  subtitle: ขอใบเสนอราคาโดยละเอียดสำหรับกลุ่มและปริมาณเฉพาะ
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+    - name: companyName
+      label: ชื่อบริษัท
+      type: text
+      required: false
+    - name: buyerType
+      label: ประเภทผู้ซื้อ
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: ครอบครัว / ลูกค้าบุคคล
+        - value: Distributor / Importer
+          label: ผู้จัดจำหน่าย/ผู้นำเข้า
+        - value: Brand Owner / Private Label
+          label: เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - value: Hotel / Resort / Glamping
+          label: โรงแรม / รีสอร์ท / แกลมปิ้ง
+        - value: Retailer
+          label: ผู้ค้าปลีก
+        - value: Other
+          label: อื่นๆ
+    - name: productModel
+      label: รุ่น / ประเภทของสระน้ำ
+      type: text
+      required: true
+      placeholder: เช่น สระสี่เหลี่ยม สระกลมสีเทา มีฝาปิด
+    - name: quantity
+      label: ปริมาณโดยประมาณ
+      type: text
+      required: true
+      placeholder: เช่น ปริมาณเป้าหมายหรือคำสั่งทดลอง
+    - name: targetMarket
+      label: ตลาดเป้าหมาย / ภูมิภาค
+      type: text
+      required: true
+      placeholder: เช่น EU, อเมริกาเหนือ, ตะวันออกกลาง
+    - name: deliveryTimeline
+      label: การจัดส่งที่ต้องการ
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: ภายใน 30 วัน
+        - value: 30-60 days
+          label: 30-60 วัน
+        - value: 60-90 days
+          label: 60-90 วัน
+        - value: Planning ahead (90+ days)
+          label: การวางแผนล่วงหน้า (90+ วัน)
+        - value: Just researching
+          label: เพิ่งค้นคว้า
+    - name: message
+      label: รายละเอียดเพิ่มเติม
+      type: textarea
+      required: false
+form_project:
+  title: RFQ โครงการ
+  subtitle: สอบถามโครงการที่ครอบคลุมสำหรับโปรแกรมรีสอร์ท ร้านค้าปลีก หรือ OEM/ODM
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+    - name: companyName
+      label: ชื่อบริษัท
+      type: text
+      required: true
+    - name: buyerType
+      label: ประเภทผู้ซื้อ
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: ผู้จัดจำหน่าย/ผู้นำเข้า
+        - value: Brand Owner / Private Label
+          label: เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - value: Hotel / Resort / Glamping
+          label: โรงแรม / รีสอร์ท / แกลมปิ้ง
+        - value: Retail Chain
+          label: ร้านค้าปลีก
+        - value: Other
+          label: อื่นๆ
+    - name: projectType
+      label: ประเภทโครงการ
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: รีสอร์ท / สระว่ายน้ำโรงแรม
+        - value: Glamping / Holiday Park
+          label: แกลมปิ้ง / ฮอลิเดย์พาร์ค
+        - value: Retail Program
+          label: โปรแกรมการค้าปลีก
+        - value: Private Label / OEM
+          label: ฉลากส่วนตัว/OEM
+        - value: Dealer Stock Order
+          label: คำสั่งซื้อสต็อกของตัวแทนจำหน่าย
+        - value: Other
+          label: อื่นๆ
+    - name: poolTypes
+      label: ต้องใช้ประเภทสระว่ายน้ำ
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: สระ Drop-Stitchสี่เหลี่ยม
+        - value: Round Blue Pools
+          label: สระน้ำทรงกลมสีน้ำเงิน
+        - value: Round Grey Pools
+          label: สระน้ำสีเทากลม
+        - value: Pools with Covers
+          label: สระน้ำพร้อมผ้าคลุม
+        - value: Custom Sizes
+          label: ขนาดที่กำหนดเอง
+    - name: fleetSize
+      label: ช่วงปริมาณ
+      type: text
+      required: true
+      placeholder: เช่น เป้าหมายปริมาณประจำปี
+    - name: customRequirements
+      label: ความต้องการการกำหนดค่าแบบกำหนดเอง
+      type: textarea
+      required: false
+      placeholder: ขนาด สี ปก ข้อกำหนดของแบรนด์...
+    - name: targetMarket
+      label: ตลาดเป้าหมาย
+      type: text
+      required: true
+    - name: budgetRange
+      label: ช่วงงบประมาณ
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: ต่ำกว่า $10,000
+        - value: $10,000 - $50,000
+          label: $10,000 - 50,000 ดอลลาร์
+        - value: $50,000 - $200,000
+          label: 50,000 - 200,000 ดอลลาร์
+        - value: $200,000+
+          label: $200,000+
+        - value: Prefer not to say
+          label: ไม่อยากพูด
+    - name: deliveryTimeline
+      label: ไทม์ไลน์ของโครงการ
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: ด่วน (ภายใน 30 วัน)
+        - value: Standard (45–60 days)
+          label: มาตรฐาน (45–60 วัน)
+        - value: Planned (60–90 days)
+          label: วางแผนไว้ (60–90 วัน)
+        - value: Future planning (90+ days)
+          label: การวางแผนในอนาคต (90+ วัน)
+    - name: message
+      label: รายละเอียดโครงการและข้อกำหนด
+      type: textarea
+      required: false
+      placeholder: อธิบายโครงการของคุณและข้อกำหนดเฉพาะใดๆ...
+faq:
+  title: คำถามที่พบบ่อยเกี่ยวกับใบเสนอราคา
+  subtitle: สิ่งที่คาดหวังก่อนและหลังคุณส่งสรุปโครงการ
+  columns: 2
+  items:
+    - title: ข้อมูลใดที่จำเป็นสำหรับใบเสนอราคาที่ถูกต้อง?
+      description: ประเภทผลิตภัณฑ์หรือผลิตภัณฑ์อ้างอิง ขนาดเป้าหมาย วัสดุหรือข้อกำหนดด้านประสิทธิภาพ ความต้องการด้านแบรนด์และบรรจุภัณฑ์ ปริมาณโดยประมาณ ตลาดเป้าหมาย และวันที่จัดส่ง หากรายละเอียดยังคงเปิดอยู่ ให้ป้อน "TBD"
+      icon: tabler:file-invoice
+    - title: ต้องใช้เวลานานแค่ไหนในการรับใบเสนอราคา?
+      description: คำถามส่วนใหญ่จะได้รับการตอบกลับภายในหนึ่งวันทำการ และระบบจะส่งใบเสนอราคาที่สมบูรณ์ภายใน 48 ชั่วโมงทำการ การกำหนดค่าที่ซับซ้อนหรือกำหนดเองทั้งหมดอาจต้องมีการชี้แจงด้านเทคนิคก่อนกำหนดราคาขั้นสุดท้าย
+      icon: tabler:clock
+    - title: ฉันสามารถอัปโหลดภาพวาดหรือรูปภาพอ้างอิงได้หรือไม่
+      description: ใช่ ใช้ช่องไฟล์แนบที่เป็นตัวเลือกเพื่ออัปโหลดแผ่นข้อมูลจำเพาะ ภาพวาด รูปภาพอ้างอิง หรืออาร์ตเวิร์กบรรจุภัณฑ์ รูปแบบที่ยอมรับ ได้แก่ PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF และ ZIP สูงสุด 20 MB
+      icon: tabler:paperclip
+    - title: การส่ง RFQ ทำให้เกิดคำสั่งซื้อหรือไม่
+      description: ไม่ RFQ เริ่มการอภิปรายโครงการ เงื่อนไขทางการค้า ตัวอย่าง เครื่องมือ และการผลิตจะได้รับการยืนยันหลังจากที่ทั้งสองฝ่ายตกลงเป็นลายลักษณ์อักษรเท่านั้น
+      icon: tabler:checklist
+    - title: ระยะเวลารอคอยในการผลิตโดยทั่วไปคือเท่าไร?
+      description: การผลิตมาตรฐานดำเนินการในช่วงนอกฤดูกาล 45 วัน และสูงสุด 60 วันในช่วงพีคซีซันของเดือนมกราคม-เมษายน นับจากการฝากและงานศิลปะที่ได้รับการยืนยัน วางแผนคำสั่งซื้อในช่วงฤดูท่องเที่ยวตั้งแต่เนิ่นๆ
+      icon: tabler:calendar-stats
+cta:
+  title: ต้องการพูดคุยทางอีเมลไหม?
+  subtitle: ส่งคำถามของคุณโดยตรงถึงทีมงานของเราที่ info@inflatablepoolfactory.com แล้วเราจะตรวจสอบและตอบกลับในขั้นตอนต่อไป
+  actions:
+    - variant: primary
+      text: ส่งอีเมลถึงเราโดยตรง
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: การวาด / การอัปโหลดอ้างอิง (ไม่บังคับ)
+  file_hint: แผ่นข้อมูลจำเพาะ ภาพวาด รูปภาพอ้างอิง หรืออาร์ตเวิร์กบรรจุภัณฑ์ — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF หรือ ZIP สูงสุด 20 MB
+  consent_text: ฉันตกลงที่จะประมวลผลข้อมูลส่วนบุคคลของฉันตาม
+  consent_link_text: นโยบายความเป็นส่วนตัว
+  consent_error: โปรดยืนยันว่าคุณยอมรับนโยบายความเป็นส่วนตัวก่อนส่ง

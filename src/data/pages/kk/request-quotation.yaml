@@ -1,285 +1,418 @@
+meta:
+  title: Үрленетін бассейн OEM/ODM бағасын сұрау
+  description: Үлдірілетін пул OEM немесе ODM сұрауын бастау үшін өнім сипаттамаларын, теңшеу талаптарын және болжалды тапсырыс санын бөлісіңіз.
+breadcrumb: Баға ұсынысын сұрау
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM / ODM бағасы
+  title: Үрленетін бассейнді сұрау<br />OEM/ODM бағасы
+  subtitle: |-
+    Өнімге қойылатын талаптарды, болжалды тапсырыс көлемін және мақсатты нарықты бөлісіңіз. Біздің команда ақпаратты қарап шығып, өнімді таңдау, теңшеу немесе өндіріс бағасын алу үшін келесі қадамдарды анықтайды.<br />
+    Егер сізде техникалық сызбалар, анықтамалық фотосуреттер немесе қаптамаға қойылатын талаптар болса, оларды сұрауыңызға қосыңыз.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Бұл қалай жұмыс істейді
+  subtitle: Сұраудан дәйексөзге дейін төрт қарапайым қадам.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: '1-қадам: Талаптарыңызды жіберіңіз'
+      description: Төмендегі пішінді сатып алушы түрі, өнім түрі, саны, теңшеу деңгейі және мақсатты нарықпен толтырыңыз. Сіз неғұрлым егжей-тегжейлі берсеңіз, баға ұсынысыңыз соғұрлым дәлірек болады.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: '2-қадам: Біз қарастырамыз және кеңес береміз'
+      description: Біздің команда талаптарыңызды қарастырады және түсініктеме алу үшін сізбен байланыса алады. Біз өлшемдер, түстер, керек-жарақтар және сәйкес OEM немесе ODM жолы бойынша ұсыныстар береміз.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: '3-қадам: Бағаңызды алыңыз'
+      description: Сіз келісілген ауқымды, бірлік бағасын, жеткізу уақытын, төлем шарттарын және жеткізу опцияларын қамтитын егжей-тегжейлі баға ұсынысын аласыз. Біз талаптарды қарастырамыз және келесі қадамдармен жауап береміз; күрделі жобалар техникалық түсіндіруді қажет етуі мүмкін.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: '4-қадам: Тапсырыс беру және жеткізу'
+      description: Баға ұсыныстарын қабылдағаннан кейін біз өндіру мен жөнелтуді ұйымдастырамыз. Процесс барысында тұрақты жаңартулар.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Жобаның RFQ
+  title: Үрленетін бассейн жобасы туралы айтып беріңіз
+  subtitle: '* белгіленген өрістер қажет. Егер егжей-тегжей әлі расталмаса, «TBD» енгізіңіз және біздің команда қадағалайды.'
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Жобаның RFQ жіберу
+  success_message: Рахмет — жобаңыз туралы қысқаша ақпарат алынды. Біздің команда талаптарды қарап, 48 жұмыс сағаты ішінде жауап береді. Егер егжей-тегжей жоқ болса, баға белгілеу алдында мақсатты өлшемдер, мөлшерлер, нарық немесе қаптама туралы түсініктеме сұрауымыз мүмкін.
+  error_message: Сіздің RFQ жіберу кезінде бірдеңе дұрыс болмады. Қайталап көріңіз немесе бізге info@inflatablepoolfactory.com электрондық поштасына тікелей хат жіберіңіз.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Аты
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
+    - name: lastName
+      label: Тегі
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Бизнес электрондық поштасы
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Компания атауы
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Сатып алушы түрі
+      row: 3
+      type: select
+      required: true
+      placeholder: Сатып алушы түрін таңдаңыз
+      options:
+        - value: Brand Owner / Private Label
+          label: Бренд иесі / Жеке белгі
+        - value: Importer / Distributor
+          label: Импорттаушы/Дистрибьютор
+        - value: Retailer / E-commerce
+          label: Бөлшек сатушы / электрондық коммерция
+        - value: Hotel / Resort / Hospitality
+          label: Қонақ үй / Курорт / Қонақжайлық
+        - value: Commercial Project
+          label: Коммерциялық жоба
+        - value: Other
+          label: Басқа
+    - name: productType
+      label: Өнім түрі
+      row: 3
+      type: select
+      required: true
+      placeholder: Өнім түрін таңдаңыз
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Тікбұрышты Drop-Stitchпулы
+        - value: Round Pool (Blue)
+          label: Дөңгелек бассейн (көк)
+        - value: Round Pool (Grey)
+          label: Дөңгелек бассейн (сұр)
+        - value: SPA / Hot Tub
+          label: СПА / Ыстық ванна
+        - value: Custom OEM / ODM
+          label: Таңдамалы OEM / ODM
+        - value: Not Sure Yet
+          label: Әлі сенімді емеспін
+    - name: quantity
+      label: Болжамды саны
+      row: 4
+      type: text
+      required: true
+      placeholder: мысалы, мақсатты мөлшер немесе TBD
+    - name: customizationLevel
+      label: Реттеу деңгейі
+      row: 4
+      type: select
+      required: true
+      placeholder: Реттеу деңгейін таңдаңыз
+      options:
+        - value: Standard Product
+          label: Стандартты өнім
+        - value: Logo / Branding Only
+          label: Тек логотип / Брендинг
+        - value: Custom Sizes, Colors or Packaging
+          label: Теңшелетін өлшемдер, түстер немесе қаптама
+        - value: ODM / Product Development
+          label: ODM / Өнімді әзірлеу
+        - value: Not Sure Yet
+          label: Әлі сенімді емеспін
+    - name: country
+      label: Ел / Мақсатты нарық
+      row: 5
+      type: text
+      required: true
+      placeholder: мыс. Германия, БАӘ, АҚШ
+    - name: targetDelivery
+      label: Нысанды жеткізу күні
+      row: 5
+      type: text
+      required: false
+      placeholder: мыс. 2027 ж. 2-тоқсан немесе TBD
+    - name: message
+      label: Жобаның қысқаша сипаттамасы
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Өнім өлшемдері, материалдар, бренд, орау және кез келген басқа талаптар...
+content_rfq_types:
+  tagline: 3 деңгейлі RFQ жүйесі
+  title: Оң жақ<br />Сұрау деңгейін таңдаңыз
+  subtitle: Әртүрлі тапсырыстар әртүрлі деңгейлі мәліметтерді қажет етеді. Сатып алу кезеңіңізге сәйкес келетін пішінді таңдаңыз.
+  items:
+    - title: Жылдам сұрау
+      description: 5-6 өріс, 30 секунд. Бастапқы байланыс, жалпы сұрақтар немесе пулдың қолжетімділігі үшін. Біздің команда әрбір сұрауды қарап, келесі қадамдарды орындайды.
+      icon: tabler:bolt
+    - title: Стандартты RFQ
+      description: 8-10 өріс, 2 минут. Үлгі таңдауы, саны және жеткізу талаптары бар арнайы пул баға ұсыныстары үшін. Бекітілген талаптарға сәйкес дайындалған егжей-тегжейлі баға ұсынысы.
+      icon: tabler:file-text
+    - title: Жобаның RFQ
+      description: 10-14 өріс, 5 минут. Арнайы конфигурацияны қажет ететін курорттық парктер, глампинг жобалары, бөлшек сауда бағдарламалары немесе OEM/ODM өндірісі үшін. Арнайы жоба менеджері тағайындалды.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Жылдам сұрау
+  subtitle: Жалпы сұрақтар мен бастапқы ақпарат сұраулары үшін жылдам байланыс.
+  fields:
+    - name: fullName
+      label: Толық аты-жөні
+      type: text
+      required: true
+      placeholder: Толық аты-жөніңіз
     - name: businessEmail
-      label: Email
+      label: Электрондық пошта
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Компания атауы (міндетті емес)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Сіздің компанияңыз
     - name: buyerType
-      label: I am a...
+      label: Мен...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Отбасы / Жеке тұтынушы
+        - value: Distributor / Importer
+          label: Дистрибьютор / Импорттаушы
+        - value: Brand Owner / Private Label
+          label: Бренд иесі / Жеке белгі
+        - value: Hotel / Resort / Glamping
+          label: Қонақ үй / Курорт / Глампинг
+        - value: Retailer
+          label: Бөлшек сатушы
+        - value: Other
+          label: Басқа
     - name: productInterest
-      label: Pool of Interest
+      label: Қызығушылықтар пулы
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: Тікбұрышты Drop-Stitchпулы
+        - value: Round Drop Stitch Pool (Blue)
+          label: Дөңгелек Drop-Stitchпулы (көк)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Дөңгелек Drop-Stitchпулы (сұр)
+        - value: Pool with Cover
+          label: Қақпағы бар бассейн
+        - value: OEM/ODM Custom
+          label: OEM/ODM реттелетін
     - name: message
-      label: What do you need?
+      label: Сізге не керек?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Талаптарыңыздың қысқаша сипаттамасы...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Стандартты RFQ
+  subtitle: Нақты пулдар мен мөлшерлер үшін егжей-тегжейлі баға ұсынысы сұрауы.
   fields:
     - name: fullName
-      label: Full Name
+      label: Толық аты-жөні
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Электрондық пошта
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Компания атауы
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Сатып алушы түрі
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Отбасы / Жеке тұтынушы
+        - value: Distributor / Importer
+          label: Дистрибьютор / Импорттаушы
+        - value: Brand Owner / Private Label
+          label: Бренд иесі / Жеке белгі
+        - value: Hotel / Resort / Glamping
+          label: Қонақ үй / Курорт / Глампинг
+        - value: Retailer
+          label: Бөлшек сатушы
+        - value: Other
+          label: Басқа
     - name: productModel
-      label: Pool Model / Type
+      label: Пул үлгісі / түрі
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: мысалы, төртбұрышты бассейн, қақпағы бар дөңгелек сұр бассейн
     - name: quantity
-      label: Estimated Quantity
+      label: Болжамды саны
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: мысалы, мақсатты мөлшер немесе сынақ тапсырысы
     - name: targetMarket
-      label: Target Market / Region
+      label: Мақсатты нарық / аймақ
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: мысалы, ЕО, Солтүстік Америка, Таяу Шығыс
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Қалаған жеткізу
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: 30 күн ішінде
+        - value: 30-60 days
+          label: 30-60 күн
+        - value: 60-90 days
+          label: 60-90 күн
+        - value: Planning ahead (90+ days)
+          label: Алдын ала жоспарлау (90+ күн)
+        - value: Just researching
+          label: Жай ғана зерттеп жатырмын
     - name: message
-      label: Additional Details
+      label: Қосымша мәліметтер
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Жобаның RFQ
+  subtitle: Курорт, бөлшек сауда немесе OEM/ODM бағдарламаларына арналған кешенді жоба сұрауы.
   fields:
     - name: fullName
-      label: Full Name
+      label: Толық аты-жөні
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Электрондық пошта
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Компания атауы
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Сатып алушы түрі
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: Дистрибьютор / Импорттаушы
+        - value: Brand Owner / Private Label
+          label: Бренд иесі / Жеке белгі
+        - value: Hotel / Resort / Glamping
+          label: Қонақ үй / Курорт / Глампинг
+        - value: Retail Chain
+          label: Бөлшек сауда желісі
+        - value: Other
+          label: Басқа
     - name: projectType
-      label: Project Type
+      label: Жоба түрі
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: курорттық / қонақ үй бассейндері
+        - value: Glamping / Holiday Park
+          label: Глампинг / Демалыс саябағы
+        - value: Retail Program
+          label: Бөлшек сауда бағдарламасы
+        - value: Private Label / OEM
+          label: Жеке жапсырма / OEM
+        - value: Dealer Stock Order
+          label: Дилердің акцияларына тапсырыс
+        - value: Other
+          label: Басқа
     - name: poolTypes
-      label: Pool Types Required
+      label: Міндетті бассейн түрлері
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: Тікбұрышты Drop-Stitchпулдары
+        - value: Round Blue Pools
+          label: Дөңгелек көк бассейндер
+        - value: Round Grey Pools
+          label: Дөңгелек сұр бассейндер
+        - value: Pools with Covers
+          label: Қақпақтары бар бассейндер
+        - value: Custom Sizes
+          label: Арнаулы өлшемдер
     - name: fleetSize
-      label: Quantity Range
+      label: Сан диапазоны
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: мысалы, мақсатты жылдық көлем
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Арнаулы конфигурация қажеттіліктері
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Өлшемдері, түстері, мұқабалары, брендке қойылатын талаптар...
     - name: targetMarket
-      label: Target Market
+      label: Мақсатты нарық
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Бюджет ауқымы
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: 10 000 доллардан аз
+        - value: $10,000 - $50,000
+          label: 10 000 - 50 000 доллар
+        - value: $50,000 - $200,000
+          label: 50 000 - 200 000 доллар
+        - value: $200,000+
+          label: 200 000$+
+        - value: Prefer not to say
+          label: Айтпауды жөн көремін
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Жобаның хронологиясы
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Шұғыл (30 күн ішінде)
+        - value: Standard (45–60 days)
+          label: Стандарт (45–60 күн)
+        - value: Planned (60–90 days)
+          label: Жоспарланған (60–90 күн)
+        - value: Future planning (90+ days)
+          label: Болашақты жоспарлау (90+ күн)
     - name: message
-      label: Project Details & Requirements
+      label: Жоба мәліметтері мен талаптары
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Жобаңызды және кез келген нақты талаптарды сипаттаңыз...
+faq:
+  title: Дәйексөз туралы жиі қойылатын сұрақтар
+  subtitle: Жоба туралы қысқаша ақпаратты жібергенге дейін және одан кейін не күтуге болады.
+  columns: 2
+  items:
+    - title: Дұрыс баға белгілеу үшін қандай ақпарат қажет?
+      description: Өнім түрі немесе анықтамалық өнім, мақсатты өлшемдер, материалдар немесе өнімділікке қойылатын талаптар, таңбалау және орау қажеттіліктері, болжалды саны, мақсатты нарық және жеткізу күні. Мәлімет әлі ашық болса, «TBD» енгізіңіз.
+      icon: tabler:file-invoice
+    - title: Бағаны алу қанша уақытты алады?
+      description: Сұраулардың көпшілігі бір жұмыс күні ішінде жауап алады және толық баға ұсынысы 48 жұмыс сағаты ішінде жіберіледі. Күрделі немесе толығымен реттелетін конфигурациялар түпкілікті баға белгілеу алдында техникалық түсіндіруді қажет етуі мүмкін.
+      icon: tabler:clock
+    - title: Сызбаларды немесе анықтамалық кескіндерді жүктей аламын ба?
+      description: Иә. Қосымша тіркеме өрісін арнайы парақты, сызбаны, анықтамалық кескінді немесе қаптама суретін жүктеп салу үшін пайдаланыңыз. Қабылданған пішімдерге PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF және ZIP кіреді, 20 МБ дейін.
+      icon: tabler:paperclip
+    - title: RFQ жіберу тапсырыс жасай ма?
+      description: Жоқ. RFQ жобаны талқылауды бастайды. Коммерциялық шарттар, үлгілер, құрал-саймандар және өндіріс екі тарап жазбаша келісімнен кейін ғана расталады.
+      icon: tabler:checklist
+    - title: Өндірістің әдеттегі мерзімдері қандай?
+      description: Стандартты өндіріс маусымнан тыс 45 күн және қаңтар-сәуір айларының ең жоғары маусымында 60 күнге дейін жұмыс істейді, бұл депозит пен расталған өнер туындысы негізінде есептеледі. Ең жоғары маусымға тапсырыстарды ертерек жоспарлаңыз.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Электрондық пошта арқылы талқылауды қалайсыз ба?
+  subtitle: Сұрауыңызды info@inflatablepoolfactory.com мекенжайы бойынша тікелей біздің командаға жіберіңіз, біз оны қарап шығып, келесі қадамдарға жауап береміз.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Бізге тікелей электрондық хат жіберіңіз
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Сызба / сілтеме жүктеп салу (міндетті емес)
+  file_hint: Техникалық парақ, сызба, анықтамалық кескін немесе орауыш өнер туындысы — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF немесе ZIP, 20 МБ дейін.
+  consent_text: Мен жеке деректерімді келесі ережелерге сәйкес өңдеуге келісемін
+  consent_link_text: Құпиялылық саясаты
+  consent_error: Жібермес бұрын Құпиялылық саясатын қабылдағаныңызды растаңыз.

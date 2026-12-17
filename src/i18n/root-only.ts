@@ -9,7 +9,6 @@ export const ROOT_ONLY_ROUTES = [
   // language-switcher links for them would be dead URLs.
   '/products/specs',
   '/products/compare',
-  '/request-quotation',
   '/ai-answer-center',
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.

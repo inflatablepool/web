@@ -1,285 +1,418 @@
+meta:
+  title: درخواست استخر بادی OEM/ODM
+  description: مشخصات محصول، الزامات سفارشی‌سازی و مقدار تخمینی سفارش را برای شروع یک استخر بادی OEM یا ODM به اشتراک بگذارید.
+breadcrumb: درخواست پیشنهاد
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM / ODM نقل قول
+  title: درخواست یک استخر بادی<br /> نقل قول OEM/ODM
+  subtitle: |-
+    نیازهای محصول، مقدار تخمینی سفارش و بازار هدف خود را به اشتراک بگذارید. تیم ما اطلاعات را بررسی می‌کند و مراحل بعدی را برای انتخاب محصول، سفارشی‌سازی یا قیمت‌گذاری تولید تعیین می‌کند.<br />
+    اگر نقشه‌های فنی، عکس‌های مرجع یا الزامات بسته‌بندی دارید، آنها را با درخواست خود همراه کنید.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: چگونه کار می‌کند
+  subtitle: چهار مرحله ساده از استعلام تا نقل قول.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'مرحله 1: الزامات خود را ارسال کنید'
+      description: فرم زیر را با نوع خریدار، نوع محصول، مقدار، سطح سفارشی‌سازی و بازار هدف خود پر کنید. هرچه جزئیات بیشتری ارائه دهید، نقل قول شما دقیق تر است.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'مرحله 2: ما بررسی و مشاوره می‌کنیم'
+      description: تیم ما شرایط شما را بررسی می‌کند و ممکن است برای شفاف‌سازی با شما تماس بگیرد. ما توصیه هایی در مورد اندازه ها، رنگ ها، لوازم جانبی و مسیر OEM یا ODM مناسب ارائه می دهیم.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'مرحله 3: پیشنهاد خود را دریافت کنید'
+      description: شما یک نقل قول دقیق دریافت می‌کنید که محدوده مورد توافق، قیمت واحد، زمان تحویل، شرایط پرداخت و گزینه‌های حمل و نقل را پوشش می‌دهد. ما الزامات را بررسی می کنیم و با مراحل بعدی پاسخ می دهیم. پروژه های پیچیده ممکن است نیاز به توضیح فنی داشته باشند.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'مرحله 4: سفارش و تحویل'
+      description: پس از پذیرش قیمت، ما تولید و حمل و نقل را ترتیب می دهیم. به روز رسانی منظم در طول فرآیند.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: RFQ پروژه
+  title: درباره پروژه استخر بادی خود به ما بگویید
+  subtitle: فیلدهای علامت گذاری شده * الزامی است. اگر جزئیات هنوز تایید نشده است، "TBD" را وارد کنید و تیم ما پیگیری خواهد کرد.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: ارسال RFQ پروژه
+  success_message: با تشکر - خلاصه پروژه شما دریافت شد. تیم ما الزامات را بررسی کرده و ظرف 48 ساعت کاری پاسخ خواهد داد. اگر جزئیاتی وجود نداشته باشد، ممکن است قبل از نقل قول در مورد اندازه، مقدار، بازار یا بسته بندی هدف توضیح دهیم.
+  error_message: در ارسال RFQ شما مشکلی پیش آمد. لطفاً دوباره امتحان کنید یا مستقیماً به ما ایمیل بزنید info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: نام
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
+    - name: lastName
+      label: نام خانوادگی
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: ایمیل تجاری
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: نام شرکت
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: نوع خریدار
+      row: 3
+      type: select
+      required: true
+      placeholder: نوع خریدار را انتخاب کنید
+      options:
+        - value: Brand Owner / Private Label
+          label: مالک برند / برچسب خصوصی
+        - value: Importer / Distributor
+          label: وارد کننده / توزیع کننده
+        - value: Retailer / E-commerce
+          label: خرده فروش / تجارت الکترونیک
+        - value: Hotel / Resort / Hospitality
+          label: هتل / استراحتگاه / مهمان نوازی
+        - value: Commercial Project
+          label: پروژه تجاری
+        - value: Other
+          label: سایر
+    - name: productType
+      label: نوع محصول
+      row: 3
+      type: select
+      required: true
+      placeholder: نوع محصول را انتخاب کنید
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: استخر Drop-Stitchمستطیلی
+        - value: Round Pool (Blue)
+          label: استخر گرد (آبی)
+        - value: Round Pool (Grey)
+          label: استخر گرد (خاکستری)
+        - value: SPA / Hot Tub
+          label: SPA / جکوزی
+        - value: Custom OEM / ODM
+          label: OEM / ODM سفارشی
+        - value: Not Sure Yet
+          label: هنوز مطمئن نیستم
+    - name: quantity
+      label: تعداد تخمینی
+      row: 4
+      type: text
+      required: true
+      placeholder: به عنوان مثال، مقدار هدف یا TBD
+    - name: customizationLevel
+      label: سطح سفارشی‌سازی
+      row: 4
+      type: select
+      required: true
+      placeholder: سطح سفارشی‌سازی را انتخاب کنید
+      options:
+        - value: Standard Product
+          label: محصول استاندارد
+        - value: Logo / Branding Only
+          label: لوگو / فقط نام تجاری
+        - value: Custom Sizes, Colors or Packaging
+          label: اندازه‌ها، رنگ‌ها یا بسته‌بندی سفارشی
+        - value: ODM / Product Development
+          label: ODM / توسعه محصول
+        - value: Not Sure Yet
+          label: هنوز مطمئن نیستم
+    - name: country
+      label: کشور / بازار هدف
+      row: 5
+      type: text
+      required: true
+      placeholder: به عنوان مثال آلمان، امارات، ایالات متحده آمریکا
+    - name: targetDelivery
+      label: تاریخ تحویل هدف
+      row: 5
+      type: text
+      required: false
+      placeholder: به عنوان مثال Q2 2027 یا TBD
+    - name: message
+      label: خلاصه پروژه
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: ابعاد محصول، مواد، نام تجاری، بسته بندی و هر نیاز دیگر...
+content_rfq_types:
+  tagline: سیستم RFQ 3 لایه
+  title: سطح جستجوی مناسب<br />را انتخاب کنید
+  subtitle: سفارش‌های مختلف به سطوح مختلفی از جزئیات نیاز دارند. فرمی را انتخاب کنید که با مرحله خرید شما مطابقت دارد.
+  items:
+    - title: پرسش سریع
+      description: 5-6 فیلد، 30 ثانیه. برای تماس اولیه، سوالات عمومی، یا در دسترس بودن استخر. تیم ما هر درخواست را بررسی می کند و مراحل بعدی را دنبال می کند.
+      icon: tabler:bolt
+    - title: RFQ استاندارد
+      description: 8-10 فیلد، 2 دقیقه. برای استخرهای خاص با انتخاب مدل، کمیت و الزامات تحویل. نقل قول تفصیلی در برابر الزامات تایید شده تهیه شده است.
+      icon: tabler:file-text
+    - title: RFQ پروژه
+      description: 10-14 فیلد، 5 دقیقه. برای ناوگان تفریحی، پروژه های گلمپینگ، برنامه های خرده فروشی، یا تولید OEM/ODM که نیاز به پیکربندی سفارشی دارند. مدیر پروژه اختصاص داده شد.
+      icon: tabler:clipboard-list
+form_quick:
+  title: پرسش سریع
+  subtitle: تماس سریع برای سوالات عمومی و درخواست اطلاعات اولیه.
+  fields:
+    - name: fullName
+      label: نام کامل
+      type: text
+      required: true
+      placeholder: نام کامل شما
     - name: businessEmail
-      label: Email
+      label: ایمیل
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: نام شرکت (اختیاری)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: شرکت شما
     - name: buyerType
-      label: I am a...
+      label: من یک ...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: خانواده / مشتری فردی
+        - value: Distributor / Importer
+          label: توزیع کننده / واردکننده
+        - value: Brand Owner / Private Label
+          label: مالک برند / برچسب خصوصی
+        - value: Hotel / Resort / Glamping
+          label: هتل / استراحتگاه / Glamping
+        - value: Retailer
+          label: خرده فروش
+        - value: Other
+          label: سایر
     - name: productInterest
-      label: Pool of Interest
+      label: پول مورد علاقه
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: استخر Drop-Stitchمستطیلی
+        - value: Round Drop Stitch Pool (Blue)
+          label: استخر Drop-Stitchگرد (آبی)
+        - value: Round Drop Stitch Pool (Grey)
+          label: استخر Drop-Stitchگرد (خاکستری)
+        - value: Pool with Cover
+          label: استخر با روکش
+        - value: OEM/ODM Custom
+          label: OEM/ODM سفارشی
     - name: message
-      label: What do you need?
+      label: به چه چیزی نیاز دارید؟
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: توضیح مختصری از نیازهای شما...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: RFQ استاندارد
+  subtitle: درخواست قیمت دقیق برای استخرها و مقادیر خاص.
   fields:
     - name: fullName
-      label: Full Name
+      label: نام کامل
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: ایمیل
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: نام شرکت
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: نوع خریدار
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: خانواده / مشتری فردی
+        - value: Distributor / Importer
+          label: توزیع کننده / واردکننده
+        - value: Brand Owner / Private Label
+          label: مالک برند / برچسب خصوصی
+        - value: Hotel / Resort / Glamping
+          label: هتل / استراحتگاه / Glamping
+        - value: Retailer
+          label: خرده فروش
+        - value: Other
+          label: سایر
     - name: productModel
-      label: Pool Model / Type
+      label: مدل / نوع استخر
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: به عنوان مثال، استخر مستطیلی، استخر خاکستری گرد با روکش
     - name: quantity
-      label: Estimated Quantity
+      label: تعداد تخمینی
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: به عنوان مثال، مقدار هدف یا سفارش آزمایشی
     - name: targetMarket
-      label: Target Market / Region
+      label: بازار/منطقه هدف
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: به عنوان مثال، اتحادیه اروپا، آمریکای شمالی، خاورمیانه
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: تحویل مورد نظر
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: در عرض 30 روز
+        - value: 30-60 days
+          label: 30-60 روز
+        - value: 60-90 days
+          label: 60-90 روز
+        - value: Planning ahead (90+ days)
+          label: برنامه‌ریزی از قبل (90+ روز)
+        - value: Just researching
+          label: فقط در حال تحقیق
     - name: message
-      label: Additional Details
+      label: جزئیات اضافی
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: RFQ پروژه
+  subtitle: استعلام پروژه جامع برای برنامه‌های تفریحی، خرده‌فروشی یا OEM/ODM.
   fields:
     - name: fullName
-      label: Full Name
+      label: نام کامل
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: ایمیل
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: نام شرکت
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: نوع خریدار
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: توزیع کننده / واردکننده
+        - value: Brand Owner / Private Label
+          label: مالک برند / برچسب خصوصی
+        - value: Hotel / Resort / Glamping
+          label: هتل / استراحتگاه / Glamping
+        - value: Retail Chain
+          label: زنجیره خرده فروشی
+        - value: Other
+          label: سایر
     - name: projectType
-      label: Project Type
+      label: نوع پروژه
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: استراحتگاه / استخرهای هتل
+        - value: Glamping / Holiday Park
+          label: گلمپینگ / پارک تعطیلات
+        - value: Retail Program
+          label: برنامه خرده فروشی
+        - value: Private Label / OEM
+          label: برچسب خصوصی / OEM
+        - value: Dealer Stock Order
+          label: سفارش سهام فروشنده
+        - value: Other
+          label: سایر
     - name: poolTypes
-      label: Pool Types Required
+      label: انواع استخر مورد نیاز است
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: استخرهای مستطیلی Drop-Stitch
+        - value: Round Blue Pools
+          label: استخرهای آبی گرد
+        - value: Round Grey Pools
+          label: استخرهای گرد خاکستری
+        - value: Pools with Covers
+          label: استخر با روکش
+        - value: Custom Sizes
+          label: اندازه‌های سفارشی
     - name: fleetSize
-      label: Quantity Range
+      label: محدوده کمیت
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: به عنوان مثال، حجم سالانه هدف
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: نیازهای پیکربندی سفارشی
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: اندازه‌ها، رنگ‌ها، پوشش‌ها، الزامات برندسازی...
     - name: targetMarket
-      label: Target Market
+      label: بازار هدف
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: محدوده بودجه
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: زیر 10000 دلار
+        - value: $10,000 - $50,000
+          label: 10000 تا 50000 دلار
+        - value: $50,000 - $200,000
+          label: 50000 تا 200000 دلار
+        - value: $200,000+
+          label: 200000 دلار +
+        - value: Prefer not to say
+          label: ترجیح دهید نگویید
     - name: deliveryTimeline
-      label: Project Timeline
+      label: جدول زمانی پروژه
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: فوریت (در عرض 30 روز)
+        - value: Standard (45–60 days)
+          label: استاندارد (45-60 روز)
+        - value: Planned (60–90 days)
+          label: برنامه ریزی شده (60 تا 90 روز)
+        - value: Future planning (90+ days)
+          label: برنامه ریزی آینده (90+ روز)
     - name: message
-      label: Project Details & Requirements
+      label: جزئیات و الزامات پروژه
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: پروژه خود و هرگونه نیاز خاص را شرح دهید...
+faq:
+  title: سوالات متداول نقل قول
+  subtitle: قبل و بعد از ارسال خلاصه پروژه خود چه انتظاری دارید.
+  columns: 2
+  items:
+    - title: چه اطلاعاتی برای یک نقل قول دقیق مورد نیاز است؟
+      description: نوع محصول یا محصول مرجع، ابعاد هدف، مواد یا الزامات عملکرد، نیازهای برند و بسته بندی، مقدار تخمینی، بازار هدف و تاریخ تحویل. اگر جزئیاتی هنوز باز است، «TBD» را وارد کنید.
+      icon: tabler:file-invoice
+    - title: چه مدت طول می کشد تا یک نقل قول دریافت کنید؟
+      description: اکثر پرسش‌ها در عرض یک روز کاری پاسخ دریافت می‌کنند و یک نقل قول کامل ظرف 48 ساعت کاری ارسال می‌شود. تنظیمات پیچیده یا کاملا سفارشی ممکن است قبل از قیمت گذاری نهایی نیاز به توضیح فنی داشته باشند.
+      icon: tabler:clock
+    - title: آیا می توانم نقاشی ها یا تصاویر مرجع را آپلود کنم؟
+      description: بله. از فیلد پیوست اختیاری برای آپلود برگه مشخصات، طراحی، تصویر مرجع یا اثر هنری بسته بندی استفاده کنید. فرمت های پذیرفته شده شامل PDF، PNG، JPG، WebP، AI، PSD، DWG، DXF و ZIP، حداکثر تا 20 مگابایت است.
+      icon: tabler:paperclip
+    - title: آیا ارسال RFQ یک سفارش ایجاد می‌کند؟
+      description: خیر. RFQ بحث پروژه را آغاز می کند. شرایط تجاری، نمونه ها، ابزار و تولید تنها پس از توافق کتبی دو طرف تایید می شود.
+      icon: tabler:checklist
+    - title: زمان های تولید معمولی چیست؟
+      description: تولید استاندارد 45 روز خارج از فصل و حداکثر تا 60 روز در طول فصل اوج ژانویه تا آوریل اجرا می‌شود، که از سپرده و آثار هنری تأیید شده محاسبه می‌شود. سفارشات فصل اوج را زودتر برنامه ریزی کنید.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: ترجیح می‌دهید از طریق ایمیل بحث کنید؟
+  subtitle: درخواست خود را مستقیماً به تیم ما به آدرس info@inflatablepoolfactory.com ارسال کنید و ما آن را بررسی کرده و در مراحل بعدی پاسخ خواهیم داد.
   actions:
     - variant: primary
-      text: Email us directly
+      text: به طور مستقیم به ما ایمیل بزنید
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: بارگذاری رسم / مرجع (اختیاری)
+  file_hint: برگ مشخصات، طراحی، تصویر مرجع یا آثار هنری بسته‌بندی — PNG، JPG، SVG، WebP، PDF، AI، PSD، DWG، DXF یا ZIP، تا ۲۰ مگابایت.
+  consent_text: من با پردازش اطلاعات شخصی خود مطابق با
+  consent_link_text: خط مشی رازداری
+  consent_error: لطفاً قبل از ارسال تأیید کنید که سیاست حفظ حریم خصوصی را می‌پذیرید.

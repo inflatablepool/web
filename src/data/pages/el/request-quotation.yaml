@@ -1,144 +1,217 @@
+meta:
+  title: Ζητήστε μια προσφορά για φουσκωτή πισίνα OEM/ODM
+  description: Μοιραστείτε τις προδιαγραφές του προϊόντος σας, τις απαιτήσεις προσαρμογής και την εκτιμώμενη ποσότητα παραγγελίας για να ξεκινήσετε μια έρευνα OEM ή ODM για φουσκωτή πισίνα.
+breadcrumb: Αίτημα προσφοράς
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: Προσφορά OEM / ODM
+  title: Ζητήστε μια φουσκωτή πισίνα<br />Προσφορά OEM/ODM
+  subtitle: |-
+    Μοιραστείτε τις απαιτήσεις για τα προϊόντα σας, την εκτιμώμενη ποσότητα παραγγελίας και την αγορά-στόχο. Η ομάδα μας θα εξετάσει τις πληροφορίες και θα καθορίσει τα επόμενα βήματα για την επιλογή προϊόντων, την προσαρμογή ή την προσφορά κατασκευής.<br />
+    Εάν έχετε τεχνικά σχέδια, φωτογραφίες αναφοράς ή απαιτήσεις συσκευασίας, συμπεριλάβετέ τα στην ερώτησή σας.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Πώς λειτουργεί
+  subtitle: Τέσσερα απλά βήματα από την έρευνα έως την προσφορά.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Βήμα 1: Υποβάλετε τις απαιτήσεις σας'
+      description: Συμπληρώστε την παρακάτω φόρμα με τον τύπο αγοραστή, τον τύπο προϊόντος, την ποσότητα, το επίπεδο προσαρμογής και την αγορά-στόχο. Όσο περισσότερες λεπτομέρειες παρέχετε, τόσο πιο ακριβής είναι η προσφορά σας.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Βήμα 2: Ελέγχουμε και συμβουλεύουμε'
+      description: Η ομάδα μας εξετάζει τις απαιτήσεις σας και ενδέχεται να επικοινωνήσει μαζί σας για διευκρινίσεις. Παρέχουμε συστάσεις για μεγέθη, χρώματα, αξεσουάρ και την κατάλληλη διαδρομή OEM ή ODM.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Βήμα 3: Λάβετε την προσφορά σας'
+      description: Λαμβάνετε μια λεπτομερή προσφορά που καλύπτει το συμφωνημένο εύρος, την τιμολόγηση μονάδας, τον χρόνο παράδοσης, τους όρους πληρωμής και τις επιλογές αποστολής. Εξετάζουμε τις απαιτήσεις και απαντάμε με τα επόμενα βήματα. σύνθετα έργα ενδέχεται να απαιτούν τεχνική διευκρίνιση.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Βήμα 4: Παραγγελία και παράδοση'
+      description: Μετά την αποδοχή της προσφοράς, κανονίζουμε την παραγωγή και την αποστολή. Τακτικές ενημερώσεις σε όλη τη διαδικασία.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Συμβουλευτική ζήτηση έργου
+  title: Πείτε μας για το έργο σας για φουσκωτή πισίνα
+  subtitle: Τα πεδία με την ένδειξη * είναι υποχρεωτικά. Εάν μια λεπτομέρεια δεν έχει επιβεβαιωθεί ακόμη, πληκτρολογήστε "TBD" και η ομάδα μας θα συνεχίσει.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Υποβολή RFQ έργου
+  success_message: Ευχαριστούμε — ελήφθη η σύντομη περιγραφή του έργου σας. Η ομάδα μας θα εξετάσει τις απαιτήσεις και θα απαντήσει εντός 48 εργάσιμων ωρών. Εάν λείπει μια λεπτομέρεια, ενδέχεται να ζητήσουμε διευκρινίσεις σχετικά με τα μεγέθη, τις ποσότητες, την αγορά ή τη συσκευασία-στόχο πριν από την προσφορά.
+  error_message: Κάτι πήγε στραβά με την αποστολή του RFQ σας. Δοκιμάστε ξανά ή στείλτε μας email απευθείας στο info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Όνομα
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
+    - name: lastName
+      label: Επώνυμο
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Επιχειρηματικό email
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Όνομα εταιρείας
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Τύπος αγοραστή
+      row: 3
+      type: select
+      required: true
+      placeholder: Επιλέξτε τύπο αγοραστή
+      options:
+        - value: Brand Owner / Private Label
+          label: Κάτοχος επωνυμίας / Ιδιωτική ετικέτα
+        - value: Importer / Distributor
+          label: Εισαγωγέας / Διανομέας
+        - value: Retailer / E-commerce
+          label: Πωλητής λιανικής / Ηλεκτρονικό εμπόριο
+        - value: Hotel / Resort / Hospitality
+          label: Ξενοδοχείο / Θέρετρο / Φιλοξενία
+        - value: Commercial Project
+          label: Εμπορικό έργο
+        - value: Other
+          label: Άλλο
+    - name: productType
+      label: Τύπος προϊόντος
+      row: 3
+      type: select
+      required: true
+      placeholder: Επιλέξτε τύπο προϊόντος
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Ορθογώνια Πισίνα Drop-Stitch
+        - value: Round Pool (Blue)
+          label: Στρογγυλή πισίνα (Μπλε)
+        - value: Round Pool (Grey)
+          label: Στρογγυλή πισίνα (Γκρι)
+        - value: SPA / Hot Tub
+          label: SPA / Υδρομασάζ
+        - value: Custom OEM / ODM
+          label: Προσαρμοσμένο OEM / ODM
+        - value: Not Sure Yet
+          label: Δεν είμαι σίγουρος ακόμα
+    - name: quantity
+      label: Εκτιμώμενη ποσότητα
+      row: 4
+      type: text
+      required: true
+      placeholder: π.χ., ποσότητα στόχος ή TBD
+    - name: customizationLevel
+      label: Επίπεδο προσαρμογής
+      row: 4
+      type: select
+      required: true
+      placeholder: Επιλέξτε επίπεδο προσαρμογής
+      options:
+        - value: Standard Product
+          label: Τυπικό προϊόν
+        - value: Logo / Branding Only
+          label: Λογότυπο / Μόνο επωνυμία
+        - value: Custom Sizes, Colors or Packaging
+          label: Προσαρμοσμένα μεγέθη, χρώματα ή συσκευασία
+        - value: ODM / Product Development
+          label: ODM / Ανάπτυξη προϊόντων
+        - value: Not Sure Yet
+          label: Δεν είμαι σίγουρος ακόμα
+    - name: country
+      label: Χώρα / Αγορά-στόχος
+      row: 5
+      type: text
+      required: true
+      placeholder: π.χ. Γερμανία, ΗΑΕ, ΗΠΑ
+    - name: targetDelivery
+      label: Στοχευόμενη ημερομηνία παράδοσης
+      row: 5
+      type: text
+      required: false
+      placeholder: π.χ. Q2 2027 ή TBD
+    - name: message
+      label: Σύντομα έργου
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Διαστάσεις προϊόντος, υλικά, επωνυμία, συσκευασία και οποιεσδήποτε άλλες απαιτήσεις...
+content_rfq_types:
+  tagline: Σύστημα RFQ 3 επιπέδων
+  title: Επιλέξτε το σωστό<br />Επίπεδο διερεύνησης
+  subtitle: Διαφορετικές παραγγελίες χρειάζονται διαφορετικά επίπεδα λεπτομέρειας. Επιλέξτε τη φόρμα που ταιριάζει με το στάδιο αγοράς σας.
+  items:
+    - title: Γρήγορη έρευνα
+      description: 5-6 πεδία, 30 δευτερόλεπτα. Για αρχική επαφή, γενικές ερωτήσεις ή διαθεσιμότητα πισίνας. Η ομάδα μας εξετάζει κάθε έρευνα και ακολουθεί τα επόμενα βήματα.
+      icon: tabler:bolt
+    - title: Τυπικό RFQ
+      description: 8-10 πεδία, 2 λεπτά. Για συγκεκριμένες προσφορές πισίνας με επιλογή μοντέλου, ποσότητα και απαιτήσεις παράδοσης. Λεπτομερής προσφορά συντάχθηκε με βάση τις επιβεβαιωμένες απαιτήσεις.
+      icon: tabler:file-text
+    - title: Συμβουλευτική ζήτηση έργου
+      description: 10-14 πεδία, 5 λεπτά. Για στόλους θερέτρου, έργα glamping, προγράμματα λιανικής πώλησης ή κατασκευή OEM/ODM που απαιτεί προσαρμοσμένη διαμόρφωση. Ανατέθηκε ειδικός διαχειριστής έργου.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Γρήγορη έρευνα
+  subtitle: Γρήγορη επικοινωνία για γενικές ερωτήσεις και αιτήματα αρχικών πληροφοριών.
+  fields:
+    - name: fullName
+      label: Ονοματεπώνυμο
+      type: text
+      required: true
+      placeholder: Το πλήρες όνομά σας
     - name: businessEmail
       label: Email
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Όνομα εταιρείας (προαιρετικό)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Η εταιρεία σας
     - name: buyerType
-      label: I am a...
+      label: Είμαι ένας...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Οικογένεια / Μεμονωμένος Πελάτης
+        - value: Distributor / Importer
+          label: Διανομέας / Εισαγωγέας
+        - value: Brand Owner / Private Label
+          label: Κάτοχος επωνυμίας / Ιδιωτική ετικέτα
+        - value: Hotel / Resort / Glamping
+          label: Ξενοδοχείο / Θέρετρο / Glamping
+        - value: Retailer
+          label: Πωλητής λιανικής
+        - value: Other
+          label: Άλλο
     - name: productInterest
-      label: Pool of Interest
+      label: Συμμετοχή ενδιαφέροντος
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - value: Rectangular Drop Stitch Pool
+          label: Ορθογώνια Πισίνα Drop-Stitch
+        - value: Round Drop Stitch Pool (Blue)
+          label: Στρογγυλή πισίνα Drop-Stitch(Μπλε)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Στρογγυλή πισίνα Drop-Stitch(Γκρι)
+        - value: Pool with Cover
+          label: Πισίνα με κάλυμμα
+        - value: OEM/ODM Custom
+          label: Προσαρμοσμένο OEM/ODM
     - name: message
-      label: What do you need?
+      label: Τι χρειάζεστε;
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Σύντομη περιγραφή των απαιτήσεών σας...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Τυπικό RFQ
+  subtitle: Λεπτομερές αίτημα προσφοράς για συγκεκριμένες ομάδες και ποσότητες.
   fields:
     - name: fullName
-      label: Full Name
+      label: Ονοματεπώνυμο
       type: text
       required: true
     - name: businessEmail
@@ -146,56 +219,66 @@ form_standard:
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Όνομα εταιρείας
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Τύπος αγοραστή
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - value: Family / Individual Customer
+          label: Οικογένεια / Μεμονωμένος Πελάτης
+        - value: Distributor / Importer
+          label: Διανομέας / Εισαγωγέας
+        - value: Brand Owner / Private Label
+          label: Κάτοχος επωνυμίας / Ιδιωτική ετικέτα
+        - value: Hotel / Resort / Glamping
+          label: Ξενοδοχείο / Θέρετρο / Glamping
+        - value: Retailer
+          label: Πωλητής λιανικής
+        - value: Other
+          label: Άλλο
     - name: productModel
-      label: Pool Model / Type
+      label: Μοντέλο / Τύπος πισίνας
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: π.χ., Ορθογώνια πισίνα, στρογγυλή γκρι πισίνα με κάλυμμα
     - name: quantity
-      label: Estimated Quantity
+      label: Εκτιμώμενη ποσότητα
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
+      placeholder: π.χ. στοχευόμενη ποσότητα ή δοκιμαστική παραγγελία
     - name: targetMarket
-      label: Target Market / Region
+      label: Αγορά-στόχος / Περιοχή
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: π.χ., ΕΕ, Βόρεια Αμερική, Μέση Ανατολή
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Επιθυμητή παράδοση
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Within 30 days
+          label: Μέσα σε 30 ημέρες
+        - value: 30-60 days
+          label: 30-60 ημέρες
+        - value: 60-90 days
+          label: 60-90 ημέρες
+        - value: Planning ahead (90+ days)
+          label: Σχεδιασμός εκ των προτέρων (90+ ημέρες)
+        - value: Just researching
+          label: Μόνο έρευνα
     - name: message
-      label: Additional Details
+      label: Πρόσθετες λεπτομέρειες
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Συμβουλευτική ζήτηση έργου
+  subtitle: Ολοκληρωμένη έρευνα έργου για προγράμματα θέρετρου, λιανικής ή OEM/ODM.
   fields:
     - name: fullName
-      label: Full Name
+      label: Ονοματεπώνυμο
       type: text
       required: true
     - name: businessEmail
@@ -203,83 +286,133 @@ form_project:
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Όνομα εταιρείας
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Τύπος αγοραστή
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - value: Distributor / Importer
+          label: Διανομέας / Εισαγωγέας
+        - value: Brand Owner / Private Label
+          label: Κάτοχος επωνυμίας / Ιδιωτική ετικέτα
+        - value: Hotel / Resort / Glamping
+          label: Ξενοδοχείο / Θέρετρο / Glamping
+        - value: Retail Chain
+          label: Αλυσίδα λιανικής
+        - value: Other
+          label: Άλλο
     - name: projectType
-      label: Project Type
+      label: Τύπος έργου
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - value: Resort / Hotel Pools
+          label: Πισίνες θερέτρου / ξενοδοχείων
+        - value: Glamping / Holiday Park
+          label: Glamping / Πάρκο διακοπών
+        - value: Retail Program
+          label: Πρόγραμμα λιανικής
+        - value: Private Label / OEM
+          label: Private Label / OEM
+        - value: Dealer Stock Order
+          label: Παραγγελία μετοχών αντιπροσώπου
+        - value: Other
+          label: Άλλο
     - name: poolTypes
-      label: Pool Types Required
+      label: Απαιτούνται τύποι πισίνας
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - value: Rectangular Drop Stitch Pools
+          label: Ορθογώνιες πισίνες Drop-Stitch
+        - value: Round Blue Pools
+          label: Στρογγυλές μπλε πισίνες
+        - value: Round Grey Pools
+          label: Στρογγυλές γκρι πισίνες
+        - value: Pools with Covers
+          label: Πισίνες με καλύμματα
+        - value: Custom Sizes
+          label: Προσαρμοσμένα μεγέθη
     - name: fleetSize
-      label: Quantity Range
+      label: Εύρος ποσότητας
       type: text
       required: true
-      placeholder: e.g., target annual volume
+      placeholder: π.χ., στόχος ετήσιου όγκου
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Ανάγκες προσαρμοσμένης διαμόρφωσης
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Μεγέθη, χρώματα, εξώφυλλα, απαιτήσεις επωνυμίας...
     - name: targetMarket
-      label: Target Market
+      label: Αγορά-στόχος
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Εύρος προϋπολογισμού
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Κάτω από 10.000 $
+        - value: $10,000 - $50,000
+          label: 10.000 $ - 50.000 $
+        - value: $50,000 - $200,000
+          label: 50.000 - 200.000 $
+        - value: $200,000+
+          label: 200.000 $+
+        - value: Prefer not to say
+          label: Προτιμήστε να μην πείτε
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Χρονολόγιο έργου
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Επείγουσα (εντός 30 ημερών)
+        - value: Standard (45–60 days)
+          label: Τυπικό (45–60 ημέρες)
+        - value: Planned (60–90 days)
+          label: Προγραμματισμένο (60–90 ημέρες)
+        - value: Future planning (90+ days)
+          label: Μελλοντικός προγραμματισμός (90+ ημέρες)
     - name: message
-      label: Project Details & Requirements
+      label: Λεπτομέρειες και απαιτήσεις έργου
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Περιγράψτε το έργο σας και τυχόν συγκεκριμένες απαιτήσεις...
+faq:
+  title: Συνήθεις ερωτήσεις σχετικά με την προσφορά
+  subtitle: Τι να περιμένετε πριν και μετά την υποβολή της σύντομης έκθεσης του έργου σας.
+  columns: 2
+  items:
+    - title: Ποιες πληροφορίες χρειάζονται για μια ακριβή προσφορά;
+      description: Τύπος προϊόντος ή προϊόν αναφοράς, στοχευόμενες διαστάσεις, υλικά ή απαιτήσεις απόδοσης, ανάγκες επωνυμίας και συσκευασίας, εκτιμώμενη ποσότητα, αγορά-στόχος και ημερομηνία παράδοσης. Εάν μια λεπτομέρεια είναι ακόμα ανοιχτή, πληκτρολογήστε "TBD".
+      icon: tabler:file-invoice
+    - title: Πόσος χρόνος χρειάζεται για να λάβετε μια προσφορά;
+      description: Τα περισσότερα ερωτήματα λαμβάνουν απάντηση εντός μιας εργάσιμης ημέρας και μια πλήρης προσφορά αποστέλλεται εντός 48 εργάσιμων ωρών. Οι σύνθετες ή πλήρως προσαρμοσμένες διαμορφώσεις ενδέχεται να απαιτούν τεχνική διευκρίνιση πριν από την τελική τιμολόγηση.
+      icon: tabler:clock
+    - title: Μπορώ να ανεβάσω σχέδια ή εικόνες αναφοράς;
+      description: Ναι. Χρησιμοποιήστε το προαιρετικό πεδίο συνημμένου για να ανεβάσετε ένα φύλλο προδιαγραφών, ένα σχέδιο, μια εικόνα αναφοράς ή ένα έργο τέχνης συσκευασίας. Οι αποδεκτές μορφές περιλαμβάνουν PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF και ZIP, έως 20 MB.
+      icon: tabler:paperclip
+    - title: Η υποβολή μιας RFQ δημιουργεί μια παραγγελία;
+      description: Όχι. Το RFQ ξεκινά μια συζήτηση για το έργο. Οι εμπορικοί όροι, τα δείγματα, τα εργαλεία και η παραγωγή επιβεβαιώνονται μόνο αφού συμφωνήσουν γραπτώς και οι δύο πλευρές.
+      icon: tabler:checklist
+    - title: Ποιοι είναι οι τυπικοί χρόνοι παραγωγής;
+      description: Η τυπική παραγωγή εκτελείται 45 ημέρες εκτός σεζόν και έως 60 ημέρες κατά την περίοδο αιχμής Ιανουαρίου-Απριλίου, υπολογίζεται από την κατάθεση και το επιβεβαιωμένο έργο τέχνης. Σχεδιάστε νωρίς τις παραγγελίες για την περίοδο αιχμής.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Προτιμάτε να συζητάτε μέσω email;
+  subtitle: Στείλτε το ερώτημά σας απευθείας στην ομάδα μας στη διεύθυνση info@inflatablepoolfactory.com και θα το ελέγξουμε και θα απαντήσουμε με τα επόμενα βήματα.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Στείλτε μας απευθείας email
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Μεταφόρτωση σχεδίου / αναφοράς (προαιρετικό)
+  file_hint: Φύλλο προδιαγραφών, σχέδιο, εικόνα αναφοράς ή έργο τέχνης συσκευασίας — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ή ZIP, έως 20 MB.
+  consent_text: Συμφωνώ με την επεξεργασία των προσωπικών μου δεδομένων σύμφωνα με την
+  consent_link_text: Πολιτική απορρήτου
+  consent_error: Επιβεβαιώστε ότι αποδέχεστε την Πολιτική Απορρήτου πριν την υποβάλετε.

@@ -1,0 +1,137 @@
+---
+export const prerender = true;
+
+import Steps2 from '~/components/widgets/Steps2.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import RfqAssistant from '~/components/ai/RfqAssistant.astro';
+import ContactUs from '~/components/widgets/Contact.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'site:config';
+import type { MetaData } from '~/types';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/request-quotation.ts';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { localizeHref } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+const t = (key: string) => getUiForLang(locale)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'request-quotation') || getPageContent('en', 'request-quotation');
+
+const hero = page.hero_text ?? {};
+const process = page.steps2_process ?? {};
+const form = page.content_form ?? {};
+const faq = page.faq ?? {};
+const cta = page.cta ?? {};
+const meta = page.meta ?? {};
+const formExtras = page.form_extras ?? {};
+const ctaActions = (cta.actions ?? []).map((a: any) => ({ ...a, href: localizeHref(a.href, locale) }));
+
+const metadata = {
+  title: meta.title ? `${meta.title} | ${SITE.name}` : `${SITE.name}`,
+  description: meta.description || '',
+  openGraph: { type: 'website' },
+} as MetaData;
+
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${locale}/` },
+  { name: page.breadcrumb || 'Request Quotation' },
+];
+
+const consent = {
+  required: true,
+  text: formExtras.consent_text || '',
+  link_text: formExtras.consent_link_text || 'Privacy Policy',
+  link_href: localizeHref('/privacy', locale),
+  error_message: formExtras.consent_error || '',
+};
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <HeroText tagline={hero.tagline} title={hero.title} subtitle={hero.subtitle} />
+  <Steps2
+    tagline={process.tagline}
+    title={process.title}
+    subtitle={process.subtitle}
+    items={process.items}
+    image={process.image}
+  />
+  {locale === 'en' && <RfqAssistant formId={`${form.id || 'rfq'}-form`} />}
+  <ContactUs
+    id={form.id || 'rfq'}
+    tagline={form.tagline}
+    title={form.title}
+    subtitle={form.subtitle}
+    emailTo={form.email_to || 'info@inflatablepoolfactory.com'}
+    emailSubject={form.email_subject || 'OEM/ODM quotation request'}
+    submitButton={form.submit_button || ''}
+    successMessage={form.success_message}
+    errorMessage={form.error_message}
+    fields={form.fields ?? []}
+    consent={consent}
+    defaultCountryCode={form.default_country_code || '+86'}
+    enableFileUpload={true}
+    fileLabel={formExtras.file_label || ''}
+    fileHint={formExtras.file_hint || ''}
+  />
+  <FAQs title={faq.title} subtitle={faq.subtitle} columns={faq.columns} items={faq.items} />
+  <CallToAction title={cta.title} subtitle={cta.subtitle} actions={ctaActions} />
+  <script is:inline>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const product = params.get('product') || params.get('productType');
+      const buyer = params.get('buyer');
+      const quantity = params.get('quantity');
+      const customization = params.get('customization') || params.get('customizationLevel');
+      const country = params.get('country');
+      const delivery = params.get('delivery');
+      const brief = params.get('brief');
+      const root = document.getElementById('rfq-form') || document;
+
+      const setSelect = (name, value) => {
+        if (!value) return false;
+        const select = root.querySelector(`select[name="${name}"]`);
+        if (!(select instanceof HTMLSelectElement)) return false;
+        const match = Array.from(select.options).find((option) => option.value === value);
+        if (!match) return false;
+        if (!select.value) select.value = value;
+        return true;
+      };
+
+      const setText = (name, value) => {
+        if (!value) return;
+        const field = root.querySelector(`[name="${name}"]`);
+        if (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) {
+          if (!field.value.trim()) field.value = value;
+        }
+      };
+
+      setSelect('buyerType', buyer);
+      const productPrefilled = setSelect('productType', product);
+      setText('quantity', quantity);
+      setSelect('customizationLevel', customization);
+      setText('country', country);
+      setText('targetDelivery', delivery);
+
+      const message = document.getElementById('rfq-message');
+      if (message instanceof HTMLTextAreaElement && !message.value.trim()) {
+        const lines = [];
+        if (brief) {
+          lines.push(brief);
+        } else {
+          if (product && !productPrefilled) lines.push(product);
+        }
+        if (lines.length) message.value = `${lines.join('\n')}\n`;
+      }
+    })();
+  </script>
+</Layout>

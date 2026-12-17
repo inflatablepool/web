@@ -1,0 +1,418 @@
+meta:
+  title: Поискайте оферта за надуваем басейн OEM/ODM
+  description: Споделете вашите продуктови спецификации, изисквания за персонализиране и очаквано количество на поръчката, за да започнете OEM или ODM запитване за надуваем басейн.
+breadcrumb: Искане на оферта
+hero_text:
+  tagline: OEM / ODM оферта
+  title: Заявка за надуваем басейн<br />OEM/ODM оферта
+  subtitle: |-
+    Споделете вашите продуктови изисквания, очаквано количество на поръчката и целевия пазар. Нашият екип ще прегледа информацията и ще определи следващите стъпки за избор на продукт, персонализиране или оферта за производство.<br />
+    Ако имате технически чертежи, референтни снимки или изисквания към опаковката, включете ги във вашето запитване.
+steps2_process:
+  title: Как работи
+  subtitle: Четири лесни стъпки от запитване до оферта.
+  items:
+    - title: 'Стъпка 1: Изпратете вашите изисквания'
+      description: Попълнете формуляра по-долу с вашия тип купувач, тип продукт, количество, ниво на персонализиране и целеви пазар. Колкото повече подробности предоставите, толкова по-точна е вашата оферта.
+      icon: tabler:file-text
+    - title: 'Стъпка 2: Ние преглеждаме и съветваме'
+      description: Нашият екип преглежда вашите изисквания и може да се свърже с вас за разяснение. Предоставяме препоръки относно размери, цветове, аксесоари и подходящ OEM или ODM път.
+      icon: tabler:users
+    - title: 'Стъпка 3: Получете вашата оферта'
+      description: Получавате подробна оферта, обхващаща договорения обхват, единична цена, време за доставка, условия на плащане и опции за доставка. Преглеждаме изискванията и отговаряме със следващите стъпки; сложните проекти може да изискват техническо пояснение.
+      icon: tabler:currency-dollar
+    - title: 'Стъпка 4: Поръчка и доставка'
+      description: След приемане на офертата, ние организираме производството и доставката. Редовни актуализации през целия процес.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Заявление за запитване за проект
+  title: Разкажете ни за вашия проект за надуваем басейн
+  subtitle: Полетата, маркирани с * са задължителни. Ако подробностите все още не са потвърдени, въведете „TBD“ и нашият екип ще проследи.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Изпратете RFQ за проект
+  success_message: Благодарим — кратката ви информация за проекта е получена. Нашият екип ще прегледа изискванията и ще отговори в рамките на 48 работни часа. Ако даден детайл липсва, може да поискаме разяснение относно целевите размери, количества, пазар или опаковка, преди да предложим оферта.
+  error_message: Нещо се обърка при изпращането на Вашата заявка за оферта. Моля, опитайте отново или ни пишете директно на info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Собствено име
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Фамилия
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: Бизнес имейл
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Име на компанията
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Тип купувач
+      row: 3
+      type: select
+      required: true
+      placeholder: Изберете тип купувач
+      options:
+        - value: Brand Owner / Private Label
+          label: Собственик на търговска марка / частен етикет
+        - value: Importer / Distributor
+          label: Вносител/Дистрибутор
+        - value: Retailer / E-commerce
+          label: Търговец на дребно / Електронна търговия
+        - value: Hotel / Resort / Hospitality
+          label: Хотел / курорт / хотелиерство
+        - value: Commercial Project
+          label: Търговски проект
+        - value: Other
+          label: Други
+    - name: productType
+      label: Тип продукт
+      row: 3
+      type: select
+      required: true
+      placeholder: Изберете тип продукт
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Правоъгълен басейн Drop-Stitch
+        - value: Round Pool (Blue)
+          label: Кръгъл басейн (син)
+        - value: Round Pool (Grey)
+          label: Кръгъл басейн (сив)
+        - value: SPA / Hot Tub
+          label: СПА / Гореща вана
+        - value: Custom OEM / ODM
+          label: Персонализиран OEM / ODM
+        - value: Not Sure Yet
+          label: Все още не съм сигурен
+    - name: quantity
+      label: Очаквано количество
+      row: 4
+      type: text
+      required: true
+      placeholder: напр. целево количество или TBD
+    - name: customizationLevel
+      label: Ниво на персонализиране
+      row: 4
+      type: select
+      required: true
+      placeholder: Изберете ниво на персонализиране
+      options:
+        - value: Standard Product
+          label: Стандартен продукт
+        - value: Logo / Branding Only
+          label: Само лого/брандиране
+        - value: Custom Sizes, Colors or Packaging
+          label: Потребителски размери, цветове или опаковки
+        - value: ODM / Product Development
+          label: ODM / Разработка на продукти
+        - value: Not Sure Yet
+          label: Все още не съм сигурен
+    - name: country
+      label: Държава / Целеви пазар
+      row: 5
+      type: text
+      required: true
+      placeholder: напр. Германия, ОАЕ, САЩ
+    - name: targetDelivery
+      label: Целева дата на доставка
+      row: 5
+      type: text
+      required: false
+      placeholder: напр. Q2 2027 или ще бъде уточнено
+    - name: message
+      label: Кратко описание на проекта
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Размери на продукта, материали, марка, опаковка и всякакви други изисквания...
+content_rfq_types:
+  tagline: 3-степенна RFQ система
+  title: Изберете правилното<br />ниво на запитване
+  subtitle: Различните поръчки се нуждаят от различни нива на детайлност. Изберете формуляра, който съответства на вашия етап на покупка.
+  items:
+    - title: Бързо запитване
+      description: 5-6 полета, 30 секунди. За първоначален контакт, общи въпроси или наличност на басейн. Нашият екип преглежда всяко запитване и следва следващите стъпки.
+      icon: tabler:bolt
+    - title: Стандартен RFQ
+      description: 8-10 полета, 2 минути. За конкретни оферти за басейн с изисквания за избор на модел, количество и доставка. Подробна оферта, изготвена спрямо потвърдените изисквания.
+      icon: tabler:file-text
+    - title: Заявление за запитване за проект
+      description: 10-14 полета, 5 минути. За курортни паркове, глемпинг проекти, програми за търговия на дребно или производство на OEM/ODM, изискващи персонализирана конфигурация. Назначен е специален ръководител на проекта.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Бързо запитване
+  subtitle: Бърз контакт за общи въпроси и първоначални заявки за информация.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+      placeholder: Вашето пълно име
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Име на фирмата (по избор)
+      type: text
+      required: false
+      placeholder: Вашата компания
+    - name: buyerType
+      label: Аз съм...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Семейство / Индивидуален клиент
+        - value: Distributor / Importer
+          label: Дистрибутор / Вносител
+        - value: Brand Owner / Private Label
+          label: Собственик на търговска марка / частен етикет
+        - value: Hotel / Resort / Glamping
+          label: Хотел / Курорт / Глемпинг
+        - value: Retailer
+          label: Търговец на дребно
+        - value: Other
+          label: Други
+    - name: productInterest
+      label: Сбор от интереси
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Правоъгълен басейн Drop-Stitch
+        - value: Round Drop Stitch Pool (Blue)
+          label: Кръгъл басейн Drop-Stitch(син)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Кръгъл басейн Drop-Stitch(сив)
+        - value: Pool with Cover
+          label: Басейн с покривало
+        - value: OEM/ODM Custom
+          label: OEM/ODM по избор
+    - name: message
+      label: Какво ви трябва?
+      type: textarea
+      required: false
+      placeholder: Кратко описание на вашите изисквания...
+form_standard:
+  title: Стандартен RFQ
+  subtitle: Подробна заявка за оферта за конкретни пулове и количества.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+    - name: companyName
+      label: Име на компанията
+      type: text
+      required: false
+    - name: buyerType
+      label: Тип купувач
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Семейство / Индивидуален клиент
+        - value: Distributor / Importer
+          label: Дистрибутор / Вносител
+        - value: Brand Owner / Private Label
+          label: Собственик на търговска марка / частен етикет
+        - value: Hotel / Resort / Glamping
+          label: Хотел / Курорт / Глемпинг
+        - value: Retailer
+          label: Търговец на дребно
+        - value: Other
+          label: Други
+    - name: productModel
+      label: Модел / Тип басейн
+      type: text
+      required: true
+      placeholder: напр. правоъгълен басейн, кръгъл сив басейн с капак
+    - name: quantity
+      label: Очаквано количество
+      type: text
+      required: true
+      placeholder: напр. целево количество или пробна поръчка
+    - name: targetMarket
+      label: Целеви пазар/регион
+      type: text
+      required: true
+      placeholder: напр. ЕС, Северна Америка, Близкия изток
+    - name: deliveryTimeline
+      label: Желана доставка
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: В рамките на 30 дни
+        - value: 30-60 days
+          label: 30-60 дни
+        - value: 60-90 days
+          label: 60-90 дни
+        - value: Planning ahead (90+ days)
+          label: Планиране напред (90+ дни)
+        - value: Just researching
+          label: Просто проучвам
+    - name: message
+      label: Допълнителни подробности
+      type: textarea
+      required: false
+form_project:
+  title: Заявление за запитване за проект
+  subtitle: Изчерпателно запитване за проекти за програми за курорти, търговия на дребно или OEM/ODM.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+    - name: companyName
+      label: Име на компанията
+      type: text
+      required: true
+    - name: buyerType
+      label: Тип купувач
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Дистрибутор / Вносител
+        - value: Brand Owner / Private Label
+          label: Собственик на търговска марка / частен етикет
+        - value: Hotel / Resort / Glamping
+          label: Хотел / Курорт / Глемпинг
+        - value: Retail Chain
+          label: Търговска верига
+        - value: Other
+          label: Други
+    - name: projectType
+      label: Тип проект
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Курортни / хотелски басейни
+        - value: Glamping / Holiday Park
+          label: Глемпинг / Ваканционен парк
+        - value: Retail Program
+          label: Програма за търговия на дребно
+        - value: Private Label / OEM
+          label: Частен етикет / OEM
+        - value: Dealer Stock Order
+          label: Поръчка на склад на дилър
+        - value: Other
+          label: Други
+    - name: poolTypes
+      label: Изискват се типове басейн
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Правоъгълни басейни Drop-Stitch
+        - value: Round Blue Pools
+          label: Кръгли сини басейни
+        - value: Round Grey Pools
+          label: Кръгли сиви басейни
+        - value: Pools with Covers
+          label: Басейни с капаци
+        - value: Custom Sizes
+          label: Потребителски размери
+    - name: fleetSize
+      label: Количествен диапазон
+      type: text
+      required: true
+      placeholder: напр. целеви годишен обем
+    - name: customRequirements
+      label: Необходимости от персонализирана конфигурация
+      type: textarea
+      required: false
+      placeholder: Размери, цветове, корици, изисквания за брандиране...
+    - name: targetMarket
+      label: Целеви пазар
+      type: text
+      required: true
+    - name: budgetRange
+      label: Бюджетен диапазон
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Под $10 000
+        - value: $10,000 - $50,000
+          label: $10 000 - $50 000
+        - value: $50,000 - $200,000
+          label: $50 000 - $200 000
+        - value: $200,000+
+          label: $200 000+
+        - value: Prefer not to say
+          label: Предпочитам да не казвам
+    - name: deliveryTimeline
+      label: График на проекта
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Спешно (в рамките на 30 дни)
+        - value: Standard (45–60 days)
+          label: Стандартен (45–60 дни)
+        - value: Planned (60–90 days)
+          label: Планиран (60–90 дни)
+        - value: Future planning (90+ days)
+          label: Бъдещо планиране (90+ дни)
+    - name: message
+      label: Подробности и изисквания за проекта
+      type: textarea
+      required: false
+      placeholder: Опишете вашия проект и всички специфични изисквания...
+faq:
+  title: Често задавани въпроси за цитати
+  subtitle: Какво да очаквате преди и след като изпратите краткото си описание на проекта.
+  columns: 2
+  items:
+    - title: Каква информация е необходима за точна оферта?
+      description: Тип продукт или референтен продукт, целеви размери, материали или изисквания за производителност, нужди от брандиране и опаковане, прогнозно количество, целеви пазар и дата на доставка. Ако даден детайл все още е отворен, въведете „TBD“.
+      icon: tabler:file-invoice
+    - title: Колко време отнема получаването на оферта?
+      description: На повечето запитвания се отговаря в рамките на един работен ден, а пълната оферта се изпраща в рамките на 48 работни часа. Сложните или напълно персонализирани конфигурации може да изискват технически пояснения преди окончателното ценообразуване.
+      icon: tabler:clock
+    - title: Мога ли да качвам чертежи или референтни изображения?
+      description: Да. Използвайте незадължителното поле за прикачен файл, за да качите спецификационен лист, чертеж, референтно изображение или изображение на опаковката. Приетите формати включват PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF и ZIP, до 20 MB.
+      icon: tabler:paperclip
+    - title: Изпращането на RFQ създава ли поръчка?
+      description: Не. RFQ започва обсъждане на проекта. Търговските условия, пробите, инструментите и производството се потвърждават само след писмено съгласие на двете страни.
+      icon: tabler:checklist
+    - title: Какви са типичните срокове за производство?
+      description: Стандартното производство продължава 45 дни извън сезона и до 60 дни през пиковия сезон януари–април, считано от депозита и потвърдените произведения на изкуството. Планирайте поръчките за пиковия сезон отрано.
+      icon: tabler:calendar-stats
+cta:
+  title: Предпочитате да обсъждате по имейл?
+  subtitle: Изпратете вашето запитване директно до нашия екип на info@inflatablepoolfactory.com и ние ще го прегледаме и ще ви отговорим със следващите стъпки.
+  actions:
+    - variant: primary
+      text: Изпратете ни имейл директно
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Качване на чертеж / справка (по избор)
+  file_hint: Спецификация, чертеж, референтно изображение или илюстрация на опаковката — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF или ZIP, до 20 MB.
+  consent_text: Съгласен съм личните ми данни да бъдат обработвани в съответствие с
+  consent_link_text: Политика за поверителност
+  consent_error: Моля, потвърдете, че приемате Политиката за поверителност, преди да изпратите.

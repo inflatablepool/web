@@ -1,285 +1,418 @@
+meta:
+  title: Vraag een OEM/ODM-offerte aan voor een opblaasbaar zwembad
+  description: Deel uw productspecificaties, aanpassingsvereisten en geschatte bestelhoeveelheid om een OEM- of ODM-aanvraag voor een opblaasbaar zwembad te starten.
+breadcrumb: Offerte aanvragen
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Share your product requirements, estimated order quantity and target market. Our team will review the information and determine the next steps for product selection, customization or manufacturing quotation.'
+  tagline: OEM/ODM-offerte
+  title: Vraag een opblaasbaar zwembad aan<br />OEM/ODM-offerte
+  subtitle: |-
+    Deel uw productvereisten, geschatte bestelhoeveelheid en doelmarkt. Ons team zal de informatie beoordelen en de volgende stappen voor productselectie, maatwerk of productieofferte bepalen.<br />
+    Als u technische tekeningen, referentiefoto's of verpakkingswensen heeft, kunt u deze bij uw aanvraag voegen.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Hoe het werkt
+  subtitle: Vier eenvoudige stappen van aanvraag tot offerte.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Stap 1: Dien uw vereisten in'
+      description: Vul het onderstaande formulier in met uw koperstype, producttype, hoeveelheid, aanpassingsniveau en doelgroep. Hoe meer details u verstrekt, hoe nauwkeuriger uw offerte.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Stap 2: Wij beoordelen en adviseren'
+      description: Ons team beoordeelt uw vereisten en kan contact met u opnemen voor opheldering. We geven aanbevelingen over maten, kleuren, accessoires en het juiste OEM- of ODM-pad.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation covering the agreed scope, unit pricing, lead time, payment terms and shipping options. We review the requirements and reply with the next steps; complex projects may require technical clarification.'
+    - title: 'Stap 3: Ontvang uw offerte'
+      description: U ontvangt een gedetailleerde offerte met daarin de overeengekomen omvang, eenheidsprijs, doorlooptijd, betalingsvoorwaarden en verzendopties. We beoordelen de vereisten en antwoorden met de volgende stappen; complexe projecten kunnen technische verduidelijking vereisen.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Stap 4: Bestelling & levering'
+      description: Na acceptatie van de offerte regelen wij de productie en verzending. Regelmatige updates gedurende het hele proces.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  id: rfq
+  tagline: Projectaanvraag
+  title: Vertel ons over uw opblaaszwembadproject
+  subtitle: Velden gemarkeerd met een * zijn verplicht. Als een detail nog niet is bevestigd, voer dan 'Nader vast te stellen' in en ons team zal contact met u opnemen.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Projectofferteaanvraag indienen
+  success_message: Bedankt — uw projectbeschrijving is ontvangen. Ons team zal de vereisten beoordelen en binnen 48 kantooruren reageren. Als er een detail ontbreekt, kunnen we om opheldering vragen over de beoogde maten, hoeveelheden, markt of verpakking voordat we een prijsopgave doen.
+  error_message: Er is iets misgegaan bij het verzenden van uw offerteaanvraag. Probeer het opnieuw of stuur ons een e-mail via info@inflatablepoolfactory.com.
+  default_country_code: '+86'
   fields:
-    - name: Pool Type
-      type: select
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
-      type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
-      type: text
-      placeholder: e.g., target quantity
-    - name: Target Market
-      type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
-      type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
-      type: select
-      options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
-      type: select
-      options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
-      type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
-      type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
-      type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
-      type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
-      type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
-content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
-  items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. Our team reviews each inquiry and follows up with next steps.'
-      icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation prepared against the confirmed scope.'
-      icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
-      icon: tabler:clipboard-list
-
-form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: firstName
+      label: Voornaam
+      row: 1
       type: text
       required: true
-      placeholder: Your full name
-    - name: businessEmail
-      label: Email
-      type: email
-      required: true
-      placeholder: you@example.com
-    - name: companyName
-      label: Company Name (optional)
-      type: text
-      required: false
-      placeholder: Your company
-    - name: buyerType
-      label: I am a...
-      type: select
-      required: true
-      options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productInterest
-      label: Pool of Interest
-      type: multiselect
-      required: true
-      options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
-    - name: message
-      label: What do you need?
-      type: textarea
-      required: false
-      placeholder: Brief description of your requirements...
-
-form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
-  fields:
-    - name: fullName
-      label: Full Name
+    - name: lastName
+      label: Achternaam
+      row: 1
       type: text
       required: true
-    - name: businessEmail
-      label: Email
+    - name: email
+      label: Zakelijke e-mail
+      row: 2
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Bedrijfsnaam
+      row: 2
       type: text
-      required: false
+      required: true
     - name: buyerType
-      label: Buyer Type
+      label: Type koper
+      row: 3
       type: select
       required: true
+      placeholder: Selecteer kopertype
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
-    - name: productModel
-      label: Pool Model / Type
-      type: text
+        - value: Brand Owner / Private Label
+          label: Merkeigenaar/private label
+        - value: Importer / Distributor
+          label: Importeur / Distributeur
+        - value: Retailer / E-commerce
+          label: Detailhandelaar / E-commerce
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / Gastvrijheid
+        - value: Commercial Project
+          label: Commercieel project
+        - value: Other
+          label: Anders
+    - name: productType
+      label: Producttype
+      row: 3
+      type: select
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: Selecteer producttype
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Rechthoekige Drop-Stitch-pool
+        - value: Round Pool (Blue)
+          label: Rond zwembad (blauw)
+        - value: Round Pool (Grey)
+          label: Rond zwembad (grijs)
+        - value: SPA / Hot Tub
+          label: SPA/bubbelbad
+        - value: Custom OEM / ODM
+          label: Aangepaste OEM/ODM
+        - value: Not Sure Yet
+          label: Nog niet zeker
     - name: quantity
-      label: Estimated Quantity
+      label: Geschatte hoeveelheid
+      row: 4
       type: text
       required: true
-      placeholder: e.g., target quantity or trial order
-    - name: targetMarket
-      label: Target Market / Region
-      type: text
-      required: true
-      placeholder: e.g., EU, North America, Middle East
-    - name: deliveryTimeline
-      label: Desired Delivery
+      placeholder: Bijv. doelhoeveelheid of nader vast te stellen
+    - name: customizationLevel
+      label: Aanpassingsniveau
+      row: 4
       type: select
       required: true
+      placeholder: Selecteer aanpassingsniveau
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - value: Standard Product
+          label: Standaardproduct
+        - value: Logo / Branding Only
+          label: Alleen logo/branding
+        - value: Custom Sizes, Colors or Packaging
+          label: Aangepaste formaten, kleuren of verpakking
+        - value: ODM / Product Development
+          label: ODM / Productontwikkeling
+        - value: Not Sure Yet
+          label: Nog niet zeker
+    - name: country
+      label: Land/doelmarkt
+      row: 5
+      type: text
+      required: true
+      placeholder: Bijv. Duitsland, VAE, VS
+    - name: targetDelivery
+      label: Gestreefde leverdatum
+      row: 5
+      type: text
+      required: false
+      placeholder: Bijv. Tweede kwartaal 2027, of nader vast te stellen
     - name: message
-      label: Additional Details
+      label: Projectoverzicht
+      row: 6
       type: textarea
       required: false
-
-form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+      rows: 5
+      placeholder: Productafmetingen, materialen, branding, verpakking en andere vereisten...
+content_rfq_types:
+  tagline: 3-tier offerteaanvraagsysteem
+  title: Kies het juiste<br />onderzoeksniveau
+  subtitle: Verschillende bestellingen hebben verschillende detailniveaus nodig. Selecteer het formulier dat bij uw aankoopfase past.
+  items:
+    - title: Snel onderzoek
+      description: 5-6 velden, 30 seconden. Voor het eerste contact, algemene vragen of beschikbaarheid van het zwembad. Ons team beoordeelt elke aanvraag en volgt de volgende stappen op.
+      icon: tabler:bolt
+    - title: Standaard offerteaanvraag
+      description: 8-10 velden, 2 minuten. Voor specifieke zwembadoffertes met modelselectie, hoeveelheid en leveringsvereisten. Gedetailleerde offerte opgesteld op basis van de bevestigde vereisten.
+      icon: tabler:file-text
+    - title: Projectaanvraag
+      description: 10-14 velden, 5 minuten. Voor resortvloten, glampingprojecten, retailprogramma's of OEM/ODM-productie die een aangepaste configuratie vereisen. Toegewijde projectmanager toegewezen.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Snel onderzoek
+  subtitle: Snel contact voor algemene vragen en eerste informatieverzoeken.
   fields:
     - name: fullName
-      label: Full Name
+      label: Volledige naam
       type: text
       required: true
+      placeholder: Je volledige naam
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
+      placeholder: jij@voorbeeld.com
     - name: companyName
-      label: Company Name
+      label: Bedrijfsnaam (optioneel)
       type: text
-      required: true
+      required: false
+      placeholder: Uw bedrijf
     - name: buyerType
-      label: Buyer Type
+      label: Ik ben een...
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
-    - name: projectType
-      label: Project Type
-      type: select
-      required: true
-      options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
-    - name: poolTypes
-      label: Pool Types Required
+        - value: Family / Individual Customer
+          label: Familie/individuele klant
+        - value: Distributor / Importer
+          label: Distributeur / Importeur
+        - value: Brand Owner / Private Label
+          label: Merkeigenaar/private label
+        - value: Hotel / Resort / Glamping
+          label: Hotel/Resort/Glamping
+        - value: Retailer
+          label: Detailhandelaar
+        - value: Other
+          label: Anders
+    - name: productInterest
+      label: Poel van interesse
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
-    - name: fleetSize
-      label: Quantity Range
-      type: text
-      required: true
-      placeholder: e.g., target annual volume
-    - name: customRequirements
-      label: Custom Configuration Needs
+        - value: Rectangular Drop Stitch Pool
+          label: Rechthoekige Drop-Stitch-pool
+        - value: Round Drop Stitch Pool (Blue)
+          label: Rond Drop-Stitchzwembad (blauw)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Rond Drop-Stitchzwembad (grijs)
+        - value: Pool with Cover
+          label: Zwembad met deksel
+        - value: OEM/ODM Custom
+          label: OEM/ODM aangepast
+    - name: message
+      label: Wat heb je nodig?
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Korte beschrijving van uw vereisten...
+form_standard:
+  title: Standaard offerteaanvraag
+  subtitle: Gedetailleerde offerteaanvraag voor specifieke pools en aantallen.
+  fields:
+    - name: fullName
+      label: Volledige naam
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Bedrijfsnaam
+      type: text
+      required: false
+    - name: buyerType
+      label: Type koper
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Familie/individuele klant
+        - value: Distributor / Importer
+          label: Distributeur / Importeur
+        - value: Brand Owner / Private Label
+          label: Merkeigenaar/private label
+        - value: Hotel / Resort / Glamping
+          label: Hotel/Resort/Glamping
+        - value: Retailer
+          label: Detailhandelaar
+        - value: Other
+          label: Anders
+    - name: productModel
+      label: Zwembadmodel/type
+      type: text
+      required: true
+      placeholder: Bijv. rechthoekig zwembad, rond grijs zwembad met afdekking
+    - name: quantity
+      label: Geschatte hoeveelheid
+      type: text
+      required: true
+      placeholder: Bijv. doelhoeveelheid of proefbestelling
     - name: targetMarket
-      label: Target Market
+      label: Doelmarkt/regio
+      type: text
+      required: true
+      placeholder: Bijv. EU, Noord-Amerika, Midden-Oosten
+    - name: deliveryTimeline
+      label: Gewenste levering
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Binnen 30 dagen
+        - value: 30-60 days
+          label: 30-60 dagen
+        - value: 60-90 days
+          label: 60-90 dagen
+        - value: Planning ahead (90+ days)
+          label: Vooruit plannen (90+ dagen)
+        - value: Just researching
+          label: Gewoon onderzoek doen
+    - name: message
+      label: Aanvullende details
+      type: textarea
+      required: false
+form_project:
+  title: Projectaanvraag
+  subtitle: Uitgebreid projectonderzoek voor resort-, retail- of OEM/ODM-programma's.
+  fields:
+    - name: fullName
+      label: Volledige naam
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Bedrijfsnaam
+      type: text
+      required: true
+    - name: buyerType
+      label: Type koper
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Distributeur / Importeur
+        - value: Brand Owner / Private Label
+          label: Merkeigenaar/private label
+        - value: Hotel / Resort / Glamping
+          label: Hotel/Resort/Glamping
+        - value: Retail Chain
+          label: Detailhandelketen
+        - value: Other
+          label: Anders
+    - name: projectType
+      label: Projecttype
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Resort-/hotelzwembaden
+        - value: Glamping / Holiday Park
+          label: Glamping / Vakantiepark
+        - value: Retail Program
+          label: Retailprogramma
+        - value: Private Label / OEM
+          label: Privélabel / OEM
+        - value: Dealer Stock Order
+          label: Dealervoorraadbestelling
+        - value: Other
+          label: Anders
+    - name: poolTypes
+      label: Pooltypen vereist
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Rechthoekige Drop-Stitch-pools
+        - value: Round Blue Pools
+          label: Ronde blauwe zwembaden
+        - value: Round Grey Pools
+          label: Ronde grijze zwembaden
+        - value: Pools with Covers
+          label: Zwembaden met afdekkingen
+        - value: Custom Sizes
+          label: Aangepaste formaten
+    - name: fleetSize
+      label: Aantalbereik
+      type: text
+      required: true
+      placeholder: bijvoorbeeld het beoogde jaarlijkse volume
+    - name: customRequirements
+      label: Aangepaste configuratiebehoeften
+      type: textarea
+      required: false
+      placeholder: Maten, kleuren, omslagen, merkvereisten...
+    - name: targetMarket
+      label: Doelmarkt
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Budgetbereik
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - value: Under $10,000
+          label: Minder dan $ 10.000
+        - value: $10,000 - $50,000
+          label: $10.000 - $50.000
+        - value: $50,000 - $200,000
+          label: $50.000 - $200.000
+        - value: $200,000+
+          label: $200.000+
+        - value: Prefer not to say
+          label: Zeg ik liever niet
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Projecttijdlijn
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (45–60 days)
-        - Planned (60–90 days)
-        - Future planning (90+ days)
+        - value: Urgent (within 30 days)
+          label: Dringend (binnen 30 dagen)
+        - value: Standard (45–60 days)
+          label: Standaard (45-60 dagen)
+        - value: Planned (60–90 days)
+          label: Gepland (60-90 dagen)
+        - value: Future planning (90+ days)
+          label: Toekomstplanning (90+ dagen)
     - name: message
-      label: Project Details & Requirements
+      label: Projectdetails en vereisten
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Beschrijf uw project en eventuele specifieke vereisten...
+faq:
+  title: Veelgestelde vragen over offertes
+  subtitle: Wat u kunt verwachten voor en na het indienen van uw projectoverzicht.
+  columns: 2
+  items:
+    - title: Welke informatie is nodig voor een nauwkeurige offerte?
+      description: Producttype of referentieproduct, doelafmetingen, materialen of prestatie-eisen, merk- en verpakkingsbehoeften, geschatte hoeveelheid, doelmarkt en leverdatum. Als een detail nog open is, voer dan “TBD” in.
+      icon: tabler:file-invoice
+    - title: Hoe lang duurt het voordat ik een offerte ontvang?
+      description: De meeste vragen krijgen binnen één werkdag antwoord en een volledige offerte wordt binnen 48 kantooruren verzonden. Voor complexe of volledig op maat gemaakte configuraties kan technische verduidelijking nodig zijn voordat de definitieve prijsstelling wordt bepaald.
+      icon: tabler:clock
+    - title: Kan ik tekeningen of referentieafbeeldingen uploaden?
+      description: Ja. Gebruik het optionele bijlageveld om een ​​specificatieblad, tekening, referentieafbeelding of verpakkingsillustraties te uploaden. Geaccepteerde formaten zijn onder meer PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF en ZIP, tot 20 MB.
+      icon: tabler:paperclip
+    - title: Creëert het indienen van een offerteaanvraag een bestelling?
+      description: Nee. De offerteaanvraag start een projectbespreking. Commerciële voorwaarden, monsters, gereedschappen en productie worden pas bevestigd nadat beide partijen schriftelijk akkoord zijn gegaan.
+      icon: tabler:checklist
+    - title: Wat zijn de typische productiedoorlooptijden?
+      description: De standaardproductie duurt 45 dagen buiten het seizoen en maximaal 60 dagen tijdens het hoogseizoen januari-april, gerekend vanaf de aanbetaling en het bevestigde artwork. Plan bestellingen voor het hoogseizoen vroeg.
+      icon: tabler:calendar-stats
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@inflatablepoolfactory.com and we will review it and follow up with next steps.'
+  title: Liever bespreken via e-mail?
+  subtitle: Stuur uw vraag rechtstreeks naar ons team op info@inflatablepoolfactory.com en wij zullen deze beoordelen en antwoorden met de volgende stappen.
   actions:
     - variant: primary
-      text: Email us directly
+      text: E-mail ons rechtstreeks
       href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Tekening/referentie-upload (optioneel)
+  file_hint: Specificatieblad, tekening, referentieafbeelding of verpakkingsillustraties — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF of ZIP, tot 20 MB.
+  consent_text: Ik ga akkoord met de verwerking van mijn persoonlijke gegevens in overeenstemming met de
+  consent_link_text: Privacybeleid
+  consent_error: Bevestig dat u het privacybeleid accepteert voordat u het indient.

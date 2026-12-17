@@ -1,0 +1,418 @@
+meta:
+  title: Minta Sebut Harga OEM/ODM Pool Kembung
+  description: Kongsi spesifikasi produk anda, keperluan penyesuaian dan anggaran kuantiti pesanan untuk memulakan pertanyaan OEM atau ODM kolam kembung.
+breadcrumb: Minta Sebutharga
+hero_text:
+  tagline: Sebut Harga OEM / ODM
+  title: Minta Kolam Kembung<br />Petikan OEM/ODM
+  subtitle: |-
+    Kongsi keperluan produk anda, anggaran kuantiti pesanan dan pasaran sasaran. Pasukan kami akan menyemak maklumat dan menentukan langkah seterusnya untuk pemilihan produk, penyesuaian atau sebut harga pembuatan.<br />
+    Jika anda mempunyai lukisan teknikal, foto rujukan atau keperluan pembungkusan, sertakan dengan pertanyaan anda.
+steps2_process:
+  title: Cara Ia Berfungsi
+  subtitle: Empat langkah mudah daripada pertanyaan kepada petikan.
+  items:
+    - title: 'Langkah 1: Serahkan Keperluan Anda'
+      description: Isi borang di bawah dengan jenis pembeli anda, jenis produk, kuantiti, tahap penyesuaian dan pasaran sasaran. Lebih terperinci yang anda berikan, lebih tepat petikan anda.
+      icon: tabler:file-text
+    - title: 'Langkah 2: Kami Semak & Nasihat'
+      description: Pasukan kami menyemak keperluan anda dan mungkin menghubungi anda untuk mendapatkan penjelasan. Kami memberikan cadangan tentang saiz, warna, aksesori dan laluan OEM atau ODM yang sesuai.
+      icon: tabler:users
+    - title: 'Langkah 3: Terima Sebut Harga Anda'
+      description: Anda menerima sebut harga terperinci meliputi skop yang dipersetujui, harga unit, masa utama, syarat pembayaran dan pilihan penghantaran. Kami menyemak keperluan dan membalas dengan langkah seterusnya; projek yang kompleks mungkin memerlukan penjelasan teknikal.
+      icon: tabler:currency-dollar
+    - title: 'Langkah 4: Pesanan & Penghantaran'
+      description: Selepas penerimaan sebut harga, kami mengatur pengeluaran dan penghantaran. Kemas kini biasa sepanjang proses.
+      icon: tabler:truck-delivery
+content_form:
+  id: rfq
+  tagline: Projek RFQ
+  title: Beritahu Kami Mengenai Projek Kolam Kembung Anda
+  subtitle: Medan bertanda * diperlukan. Jika butiran belum disahkan lagi, masukkan "TBD" dan pasukan kami akan membuat susulan.
+  email_to: info@inflatablepoolfactory.com
+  email_subject: OEM/ODM quotation request
+  submit_button: Serahkan Projek RFQ
+  success_message: Terima kasih — ringkasan projek anda telah diterima. Pasukan kami akan menyemak keperluan dan membalas dalam masa 48 jam perniagaan. Jika butiran tiada, kami mungkin meminta penjelasan mengenai saiz sasaran, kuantiti, pasaran atau pembungkusan sebelum memetik.
+  error_message: Sesuatu telah berlaku semasa menghantar RFQ anda. Sila cuba lagi atau e-mel terus kepada kami di info@inflatablepoolfactory.com.
+  default_country_code: '+86'
+  fields:
+    - name: firstName
+      label: Nama Pertama
+      row: 1
+      type: text
+      required: true
+    - name: lastName
+      label: Nama Keluarga
+      row: 1
+      type: text
+      required: true
+    - name: email
+      label: E-mel Perniagaan
+      row: 2
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Syarikat
+      row: 2
+      type: text
+      required: true
+    - name: buyerType
+      label: Jenis Pembeli
+      row: 3
+      type: select
+      required: true
+      placeholder: Pilih jenis pembeli
+      options:
+        - value: Brand Owner / Private Label
+          label: Pemilik Jenama / Label Peribadi
+        - value: Importer / Distributor
+          label: Pengimport / Pengedar
+        - value: Retailer / E-commerce
+          label: Peruncit / E-dagang
+        - value: Hotel / Resort / Hospitality
+          label: Hotel / Resort / Hospitaliti
+        - value: Commercial Project
+          label: Projek Komersial
+        - value: Other
+          label: Lain-lain
+    - name: productType
+      label: Jenis Produk
+      row: 3
+      type: select
+      required: true
+      placeholder: Pilih jenis produk
+      options:
+        - value: Rectangular Drop-Stitch Pool
+          label: Kolam Drop-Stitchsegi empat tepat
+        - value: Round Pool (Blue)
+          label: Kolam Bulat (Biru)
+        - value: Round Pool (Grey)
+          label: Kolam Bulat (Kelabu)
+        - value: SPA / Hot Tub
+          label: SPA / Tab Mandi Panas
+        - value: Custom OEM / ODM
+          label: OEM / ODM tersuai
+        - value: Not Sure Yet
+          label: Belum Pasti
+    - name: quantity
+      label: Anggaran Kuantiti
+      row: 4
+      type: text
+      required: true
+      placeholder: cth., kuantiti sasaran atau TBD
+    - name: customizationLevel
+      label: Tahap Penyesuaian
+      row: 4
+      type: select
+      required: true
+      placeholder: Pilih tahap penyesuaian
+      options:
+        - value: Standard Product
+          label: Produk Standard
+        - value: Logo / Branding Only
+          label: Logo / Penjenamaan Sahaja
+        - value: Custom Sizes, Colors or Packaging
+          label: Saiz, Warna atau Pembungkusan Tersuai
+        - value: ODM / Product Development
+          label: ODM / Pembangunan Produk
+        - value: Not Sure Yet
+          label: Belum Pasti
+    - name: country
+      label: Negara / Pasaran Sasaran
+      row: 5
+      type: text
+      required: true
+      placeholder: cth. Jerman, UAE, Amerika Syarikat
+    - name: targetDelivery
+      label: Tarikh Penghantaran Sasaran
+      row: 5
+      type: text
+      required: false
+      placeholder: cth. Q2 2027, atau TBD
+    - name: message
+      label: Ringkas Projek
+      row: 6
+      type: textarea
+      required: false
+      rows: 5
+      placeholder: Dimensi produk, bahan, penjenamaan, pembungkusan dan sebarang keperluan lain...
+content_rfq_types:
+  tagline: Sistem RFQ 3 Peringkat
+  title: Pilih Tahap Siasatan<br />Tepat
+  subtitle: Pesanan yang berbeza memerlukan tahap perincian yang berbeza. Pilih borang yang sepadan dengan peringkat pembelian anda.
+  items:
+    - title: Siasatan Pantas
+      description: 5-6 medan, 30 saat. Untuk hubungan awal, soalan umum atau ketersediaan kolam. Pasukan kami menyemak setiap pertanyaan dan membuat susulan dengan langkah seterusnya.
+      icon: tabler:bolt
+    - title: RFQ standard
+      description: 8-10 medan, 2 minit. Untuk sebut harga kumpulan khusus dengan pemilihan model, kuantiti dan keperluan penghantaran. Sebut harga terperinci disediakan terhadap keperluan yang telah disahkan.
+      icon: tabler:file-text
+    - title: Projek RFQ
+      description: 10-14 medan, 5 minit. Untuk armada resort, projek glamping, program runcit atau pembuatan OEM/ODM yang memerlukan konfigurasi tersuai. Pengurus projek yang berdedikasi ditugaskan.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Siasatan Pantas
+  subtitle: Hubungan pantas untuk soalan umum dan permintaan maklumat awal.
+  fields:
+    - name: fullName
+      label: Nama Penuh
+      type: text
+      required: true
+      placeholder: Nama penuh anda
+    - name: businessEmail
+      label: E-mel
+      type: email
+      required: true
+      placeholder: anda@contoh.com
+    - name: companyName
+      label: Nama Syarikat (pilihan)
+      type: text
+      required: false
+      placeholder: Syarikat anda
+    - name: buyerType
+      label: Saya seorang...
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Keluarga / Pelanggan Individu
+        - value: Distributor / Importer
+          label: Pengedar / Pengimport
+        - value: Brand Owner / Private Label
+          label: Pemilik Jenama / Label Peribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Peruncit
+        - value: Other
+          label: Lain-lain
+    - name: productInterest
+      label: Kumpulan Menarik
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pool
+          label: Kolam Drop-Stitchsegi empat tepat
+        - value: Round Drop Stitch Pool (Blue)
+          label: Kolam Drop-StitchBulat (Biru)
+        - value: Round Drop Stitch Pool (Grey)
+          label: Kolam Drop-StitchPusingan (Kelabu)
+        - value: Pool with Cover
+          label: Kolam renang dengan Penutup
+        - value: OEM/ODM Custom
+          label: OEM/ODM Custom
+    - name: message
+      label: Apa yang anda perlukan?
+      type: textarea
+      required: false
+      placeholder: Perihalan ringkas tentang keperluan anda...
+form_standard:
+  title: RFQ standard
+  subtitle: Permintaan sebut harga terperinci untuk kumpulan dan kuantiti tertentu.
+  fields:
+    - name: fullName
+      label: Nama Penuh
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mel
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Syarikat
+      type: text
+      required: false
+    - name: buyerType
+      label: Jenis Pembeli
+      type: select
+      required: true
+      options:
+        - value: Family / Individual Customer
+          label: Keluarga / Pelanggan Individu
+        - value: Distributor / Importer
+          label: Pengedar / Pengimport
+        - value: Brand Owner / Private Label
+          label: Pemilik Jenama / Label Peribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retailer
+          label: Peruncit
+        - value: Other
+          label: Lain-lain
+    - name: productModel
+      label: Model / Jenis Kolam
+      type: text
+      required: true
+      placeholder: cth., Kolam segi empat tepat, kolam bulat kelabu dengan penutup
+    - name: quantity
+      label: Anggaran Kuantiti
+      type: text
+      required: true
+      placeholder: cth., kuantiti sasaran atau pesanan percubaan
+    - name: targetMarket
+      label: Sasaran Pasaran / Wilayah
+      type: text
+      required: true
+      placeholder: cth., EU, Amerika Utara, Timur Tengah
+    - name: deliveryTimeline
+      label: Penghantaran yang Diingini
+      type: select
+      required: true
+      options:
+        - value: Within 30 days
+          label: Dalam masa 30 hari
+        - value: 30-60 days
+          label: 30-60 hari
+        - value: 60-90 days
+          label: 60-90 hari
+        - value: Planning ahead (90+ days)
+          label: Merancang lebih awal (90+ hari)
+        - value: Just researching
+          label: Sekadar menyelidik
+    - name: message
+      label: Butiran Tambahan
+      type: textarea
+      required: false
+form_project:
+  title: Projek RFQ
+  subtitle: Siasatan projek yang komprehensif untuk program resort, runcit atau OEM/ODM.
+  fields:
+    - name: fullName
+      label: Nama Penuh
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mel
+      type: email
+      required: true
+    - name: companyName
+      label: Nama Syarikat
+      type: text
+      required: true
+    - name: buyerType
+      label: Jenis Pembeli
+      type: select
+      required: true
+      options:
+        - value: Distributor / Importer
+          label: Pengedar / Pengimport
+        - value: Brand Owner / Private Label
+          label: Pemilik Jenama / Label Peribadi
+        - value: Hotel / Resort / Glamping
+          label: Hotel / Resort / Glamping
+        - value: Retail Chain
+          label: Rantaian Runcit
+        - value: Other
+          label: Lain-lain
+    - name: projectType
+      label: Jenis Projek
+      type: select
+      required: true
+      options:
+        - value: Resort / Hotel Pools
+          label: Kolam Resor / Hotel
+        - value: Glamping / Holiday Park
+          label: Glamping / Taman Percutian
+        - value: Retail Program
+          label: Program Runcit
+        - value: Private Label / OEM
+          label: Label Peribadi / OEM
+        - value: Dealer Stock Order
+          label: Pesanan Stok Peniaga
+        - value: Other
+          label: Lain-lain
+    - name: poolTypes
+      label: Jenis Kolam Diperlukan
+      type: multiselect
+      required: true
+      options:
+        - value: Rectangular Drop Stitch Pools
+          label: Kolam Drop-Stitchsegi empat tepat
+        - value: Round Blue Pools
+          label: Kolam Biru Bulat
+        - value: Round Grey Pools
+          label: Kolam Kelabu Bulat
+        - value: Pools with Covers
+          label: Kolam renang dengan Penutup
+        - value: Custom Sizes
+          label: Saiz Tersuai
+    - name: fleetSize
+      label: Julat Kuantiti
+      type: text
+      required: true
+      placeholder: cth., sasaran volum tahunan
+    - name: customRequirements
+      label: Keperluan Konfigurasi Tersuai
+      type: textarea
+      required: false
+      placeholder: Saiz, warna, penutup, keperluan penjenamaan...
+    - name: targetMarket
+      label: Sasaran Pasaran
+      type: text
+      required: true
+    - name: budgetRange
+      label: Julat Belanjawan
+      type: select
+      required: false
+      options:
+        - value: Under $10,000
+          label: Bawah $10,000
+        - value: $10,000 - $50,000
+          label: $10,000 - $50,000
+        - value: $50,000 - $200,000
+          label: $50,000 - $200,000
+        - value: $200,000+
+          label: $200,000+
+        - value: Prefer not to say
+          label: Lebih suka untuk tidak berkata
+    - name: deliveryTimeline
+      label: Garis Masa Projek
+      type: select
+      required: true
+      options:
+        - value: Urgent (within 30 days)
+          label: Urgent (dalam 30 hari)
+        - value: Standard (45–60 days)
+          label: Standard (45–60 hari)
+        - value: Planned (60–90 days)
+          label: Dirancang (60–90 hari)
+        - value: Future planning (90+ days)
+          label: Perancangan masa depan (90+ hari)
+    - name: message
+      label: Butiran & Keperluan Projek
+      type: textarea
+      required: false
+      placeholder: Terangkan projek anda dan sebarang keperluan khusus...
+faq:
+  title: Soalan Lazim Sebutharga
+  subtitle: Perkara yang diharapkan sebelum dan selepas anda menyerahkan ringkasan projek anda.
+  columns: 2
+  items:
+    - title: Apakah maklumat yang diperlukan untuk petikan yang tepat?
+      description: Jenis produk atau produk rujukan, dimensi sasaran, bahan atau keperluan prestasi, keperluan penjenamaan dan pembungkusan, anggaran kuantiti, pasaran sasaran dan tarikh penghantaran. Jika butiran masih terbuka, masukkan "TBD".
+      icon: tabler:file-invoice
+    - title: Berapa lama masa yang diambil untuk menerima sebut harga?
+      description: Kebanyakan pertanyaan mendapat jawapan dalam satu hari perniagaan dan sebut harga lengkap dihantar dalam masa 48 jam perniagaan. Konfigurasi yang rumit atau tersuai sepenuhnya mungkin memerlukan penjelasan teknikal sebelum penetapan harga akhir.
+      icon: tabler:clock
+    - title: Bolehkah saya memuat naik lukisan atau imej rujukan?
+      description: Ya. Gunakan medan lampiran pilihan untuk memuat naik helaian spesifikasi, lukisan, imej rujukan atau karya seni pembungkusan. Format yang diterima termasuk PDF, PNG, JPG, WebP, AI, PSD, DWG, DXF dan ZIP, sehingga 20 MB.
+      icon: tabler:paperclip
+    - title: Adakah penyerahan RFQ menghasilkan pesanan?
+      description: Tidak. RFQ memulakan perbincangan projek. Terma komersial, sampel, perkakas dan pengeluaran hanya disahkan selepas kedua-dua pihak bersetuju secara bertulis.
+      icon: tabler:checklist
+    - title: Apakah masa utama pengeluaran biasa?
+      description: Pengeluaran standard dijalankan selama 45 hari di luar musim dan sehingga 60 hari semasa musim puncak Januari–April, dikira daripada deposit dan karya seni yang disahkan. Rancang pesanan musim puncak lebih awal.
+      icon: tabler:calendar-stats
+cta:
+  title: Lebih suka berbincang melalui e-mel?
+  subtitle: Hantar pertanyaan anda terus kepada pasukan kami di info@inflatablepoolfactory.com dan kami akan menyemaknya dan membalas dengan langkah seterusnya.
+  actions:
+    - variant: primary
+      text: E-mel terus kepada kami
+      href: mailto:info@inflatablepoolfactory.com
+form_extras:
+  file_label: Muat naik lukisan / rujukan (pilihan)
+  file_hint: Helaian spesifikasi, lukisan, imej rujukan atau karya seni pembungkusan — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF atau ZIP, sehingga 20 MB.
+  consent_text: Saya bersetuju dengan pemprosesan data peribadi saya menurut
+  consent_link_text: Dasar Privasi
+  consent_error: Sila sahkan bahawa anda menerima Dasar Privasi sebelum menyerahkan.

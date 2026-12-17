@@ -1,3 +1,7 @@
+meta:
+  title: Request an Inflatable Pool OEM/ODM Quote
+  description: 'Share your product specifications, customization requirements and estimated order quantity to start an inflatable pool OEM or ODM inquiry.'
+breadcrumb: Request Quotation
 hero_text:
   tagline: OEM / ODM Quote
   title: 'Request an Inflatable Pool<br />OEM/ODM Quote'
@@ -348,3 +352,11 @@ cta:
     - variant: primary
       text: Email us directly
       href: mailto:info@inflatablepoolfactory.com
+
+form_extras:
+  file_label: 'Drawing / reference upload (optional)'
+  file_hint: 'Spec sheet, drawing, reference image or packaging artwork — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF or ZIP, up to 20 MB.'
+  consent_text: 'I agree to the processing of my personal data in accordance with the'
+  consent_link_text: Privacy Policy
+  consent_error: 'Please confirm that you accept the Privacy Policy before submitting.'
+
