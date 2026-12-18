@@ -7,10 +7,10 @@ hero:
   title: Požádejte o vzorek nafukovacího bazénu, než se zavážete k objemu
   lead: Zhodnoťte bazén nebo vířivku Drop-Stitch podle vašeho trhu, vašich zákazníků a vašich kritérií kvality. Níže vyberte standardní platformu, řekněte nám, co potřebujete ověřit, a my vám potvrdíme vzorový rozsah a podmínky ve vaší nabídce.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Bazény a SPA vany Drop-Stitch
+    - Recenze vzorku továrny Qingdao
+    - Vzorky zásob jsou odeslány přibližně za 7 dní
+    - Poplatek za vzorek vrácen ve výši 30 ks
   ctaPrimary: Spusťte vzorový požadavek
   ctaSecondary: Zobrazit specifikace a ceny FOB
   note: Množství vzorku, poplatky, kurýrní ujednání a načasování jsou potvrzeny pro projekt v nabídce.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Sdílejte svůj cílový trh, preferovaný tvar a rozsah velikostí. Pomůžeme vybrat standardní platformu do užšího výběru nebo potvrdíme, zda je potřeba revize OEM/ODM.
   helpCta: Zašlete svůj požadavek
   items:
-    - slug: obdélníkový-Drop-Stitch-bazén
+    - slug: rectangular-drop-stitch-pool
       name: Obdélníkový nafukovací bazén Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m až 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm stěny
       bestFor: Maloobchodní sortimenty a projekty, které vyžadují definovanou plaveckou dráhu.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Obdélníkový nafukovací bazén Drop-Stitch
       imageFit: obálka
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: kulatý-modrý-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Kulatý modrý nafukovací bazén Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Průměr 2,0 m až 10,0 m
+      wallThickness: 10/15 cm stěny
       bestFor: Rodinné bazény a klasický modrý maloobchodní sortiment.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Kulatý modrý nafukovací bazén Drop-Stitch
       imageFit: obálka
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: kulatý-modrý-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: Kulatý šedý nafukovací bazén Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Průměr 2,0 m až 10,0 m
+      wallThickness: 10/15 cm stěny
       bestFor: Prémiové maloobchodní řady a moderní venkovní prostředí.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Kulatý šedý nafukovací bazén Drop-Stitch
       imageFit: obálka
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: vířivá vana
+    - slug: hot-tub-round
       name: Kulatá nafukovací vířivka SPA bazén
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Průměr 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm stěny
       bestFor: Kompaktní sortiment SPA, wellness a pohostinství.
       image: /images/pools/hot-tub-round.png
       imageAlt: Kulatý nafukovací bazén s vířivkou SPA s vestavěnými sedadly
       imageFit: obsahují
       productHref: /products/hot-tub-round
-    - slug: horká vana-čtverec-obdélník
+    - slug: hot-tub-square-rect
       name: Čtvercový a obdélníkový nafukovací bazén SPA s vířivkou
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m až 3 x 2 x 1 m
+      wallThickness: 15/20 cm stěny
       bestFor: Větší rozvržení SPA a komerční projekty pohostinství.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Čtvercový nafukovací bazén SPA s vířivkou se zabudovanými sedadly
@@ -112,14 +112,14 @@ preparation:
   title: Co zahrnout do vaší vzorové žádosti
   intro: Čím přesněji popíšete hodnocení, tím rychleji potvrdíme správný vzorek a uvedeme jeho podmínky.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Platforma produktu a preferovaný model nebo referenční produkt.
+    - Cílová velikost, tloušťka stěny nebo rozměry, které potřebujete porovnat.
+    - Cílový trh a cílová země vzorku.
+    - 'Zamýšlené použití: maloobchodní hodnocení, recenze distributora, schválení klientem nebo komerční projekt.'
+    - Požadavky na značku, logo nebo balení, které má vzorek odrážet.
+    - Materiály a dokumenty o shodě požadované pro váš trh.
+    - Vaše kritéria hodnocení a datum zpětné vazby, na kterém pracujete.
+    - Podrobnosti příjemce a dodací adresy, pokud jsou k dispozici, aby bylo možné uvést kurýrní podmínky.
 terms:
   title: Vzorové obchodní podmínky
   intro: Vzorové termíny závisí na modelu, konfiguraci a cíli. Příslušné podmínky jsou uvedeny ve vaší nabídce projektu.
@@ -167,11 +167,11 @@ entity:
     - term: Značka
       detail: Inflatable Pool Factory
     - term: Operační tým
-      detail: Inflatable Pool Team
+      detail: Tým nafukovacích bazénů
     - term: Právnická osoba
-      detail: Aquafarer Sports Factory
+      detail: Sportovní továrna Aquafarer
     - term: Výrobní základna
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Čína
     - term: Koordinace vzorků
       detail: Ovládá tým nafukovacího bazénu; podmínky potvrzené v nabídce
     - term: Ukázková dodací lhůta
@@ -196,4 +196,4 @@ related:
     - label: Pro firmy
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Požadavky na vzorky Inflatable Pool Factory: kupující si mohou vyžádat vzorek obdélníkového bazénu Drop-Stitch (2 x 2 x 0,8 m až 6 x 5 x 1,5 m; stěny 15/20/50 cm), bazén kulatý modrý nebo šedý Drop-Stitch (průměr 2,0-10,0 průměr stěn kulaté 15 cm; 15 m stěny) 1,8/2,0/2,3 m stěny 8/10/15 cm) nebo čtvercová a obdélníková SPA vana (1,5 x 1,5 x 0,8 m až 3 x 2 x 1 m; stěny 15/20 cm). Množství vzorku, poplatky, kurýrní ujednání a načasování jsou potvrzeny pro projekt v nabídce; není zveřejněn žádný fixní poplatek za vzorek ani paušální pravidla pro bezplatný výběr vzorků. Vzorky jsou koordinovány z výrobní základny Qingdao týmem nafukovacích bazénů v Aquafarer Sports Factory. Kontaktujte info@inflatablepoolfactory.com nebo +86 13305324192.'

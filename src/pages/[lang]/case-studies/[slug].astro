@@ -1,0 +1,22 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/case-studies.ts';
+import { languages } from '~/i18n/config';
+import CaseStudyDetailPage from '~/components/pages/CaseStudyDetailPage.astro';
+
+export async function getStaticPaths() {
+  const en = (__pageData as any)['en/case-studies'];
+  const cases = en?.cases ?? [];
+  return Object.keys(languages).flatMap((lang) => cases.map((entry: any) => ({ params: { lang, slug: entry.slug } })));
+}
+
+const { lang, slug } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'case-studies') || getPageContent('en', 'case-studies');
+---
+
+<CaseStudyDetailPage content={page} locale={locale} slug={slug} />

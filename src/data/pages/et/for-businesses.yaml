@@ -7,18 +7,18 @@ hero:
   title: B2B täispuhutavad basseinilahendused kaubamärkidele ja äriklientidele
   lead: Toetame B2B ostjaid, kes otsivad täispuhutavate basseinide tootmist, kohandatud tootearendust ja privaatsete kaubamärkide lahendusi. Ükskõik, kas arendate uut toodet, laiendate olemasolevat valikut või hankite kommertsprojekti jaoks hankimist, meie meeskond saab teie nõuded üle vaadata ja arutada sobivat tootmisviisi.
   chips:
-    - OEM and ODM manufacturing
-    - Custom product development
-    - Private-label and packaging options
-    - Product sourcing for commercial applications
+    - OEM- ja ODM-i tootmine
+    - Kohandatud tootearendus
+    - Erimärgistuse ja pakendamise võimalused
+    - Kommertsrakenduste jaoks mõeldud toodete hankimine
 tracks:
   - icon: tabler:building-cottage
     title: Puhkuseks rentimine ja majapidamisteenus
     description: Varustage kajutid, ööbimiskohad ja lühiajalised üürid basseinide ja SPA-vannidega, mis paigaldatakse vähem kui tunniga ja hoiustatakse väljaspool hooaega.
     points:
-      - Seasonal setups with no construction
-      - Commercial configurations available
-      - Volume pricing for multi-unit sites
+      - Hooajalised seadistused ilma ehituseta
+      - Saadaval on kaubanduslikud konfiguratsioonid
+      - Mitme üksusega saitide mahuhinnad
     href: /pool-ideas/pools-for-vacation-rentals
     quoteHref: /request-quotation?buyer=Hotel%20%2F%20Resort%20%2F%20Hospitality&product=Commercial%20pool%20for%20a%20vacation%20rental
     sampleRequest: false
@@ -27,9 +27,9 @@ tracks:
     title: Jaemüügi- ja brändipartnerid
     description: Varustage Inflatable Pool Factory jaemüügiseeriat või hakake oma turul Drop-Stitch basseinide ja SPA vannide turustuspartneriks.
     points:
-      - Wholesale program with project-specific MOQ
-      - Full size and FOB price matrix published
-      - Qingdao-based production and order coordination
+      - Projektipõhise MOQ-ga hulgimüügiprogramm
+      - Täissuuruses ja FOB-hinnamaatriks on avaldatud
+      - Qingdaos põhinev tootmise ja tellimuste koordineerimine
     href: /wholesale
     quoteHref: /request-quotation?buyer=Importer%20%2F%20Distributor&product=Wholesale%20drop-stitch%20pool%20range
     sampleRequest: false
@@ -38,9 +38,9 @@ tracks:
     title: Kohandatud OEM / ODM
     description: 'Teie spetsifikatsioon, meie tehas: kohandatud suurused, värvid, logo trükkimine, kaaned ja jaemüügipakendid, mis on toodetud meie Qingdao tootmisbaasis.'
     points:
-      - Five-step documented production process
-      - Pressure and leak-test requirements agreed per project
-      - Custom packaging and accessories
+      - Viieetapiline dokumenteeritud tootmisprotsess
+      - Rõhu ja lekketesti nõuded on kokku lepitud projekti kohta
+      - Kohandatud pakend ja tarvikud
     href: /oem-odm
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Custom%20OEM%20%2F%20ODM%20pool
     sampleRequest: false
@@ -49,9 +49,9 @@ tracks:
     title: Private Label Pools
     description: Esitage oma basseini bränd end tõestanud Drop-Stitch platvormidel – alates toote kohandamisest kuni kaubamärgiga pakendite ja dokumentatsioonini.
     points:
-      - Your brand on standard drop-stitch platforms
-      - Branded manuals, packaging, and warranty docs
-      - QC checkpoints agreed with your team
+      - Teie bränd standardsetel Drop-Stitch platvormidel
+      - Kaubamärgiga juhendid, pakendid ja garantiidokumendid
+      - QC kontrollpunktid on teie meeskonnaga kokku lepitud
     href: /private-label
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Private-label%20pool%20program
     sampleRequest: false
@@ -60,9 +60,9 @@ tracks:
     title: Hindamise näidis
     description: Enne mahutellimuse täitmist vaadake üle standardne Drop-Stitch bassein või SPA vann oma turul.
     points:
-      - Five standard pool and SPA platforms
-      - Sample terms confirmed in the quotation
-      - Sample feedback reviewed before production planning
+      - Viis standardset basseini- ja SPA-platvormi
+      - Tsitaadis kinnitatud näidistingimused
+      - Tagasiside näidis on üle vaadatud enne tootmise planeerimist
     href: /sample-request
     quoteHref: ''
     sampleRequest: true

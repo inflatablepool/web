@@ -7,10 +7,10 @@ hero:
   title: اطلب عينة من حوض السباحة القابل للنفخ قبل الالتزام بالحجم
   lead: قم بتقييم حوض السباحة Drop-Stitch أو حوض SPA وفقًا لسوقك وعملائك ومعايير الجودة الخاصة بك. اختر منصة قياسية أدناه، وأخبرنا بما تحتاج إلى التحقق منه، وسنقوم بتأكيد نطاق العينة والشروط الواردة في عرض الأسعار الخاص بك.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - حمامات السباحة وأحواض السبا Drop-Stitch
+    - مراجعة عينة من مصنع تشينغداو
+    - يتم شحن عينات المخزون خلال 7 أيام تقريبًا
+    - يتم استرداد رسوم العينة عند 30 قطعة
   ctaPrimary: بدء طلب عينة
   ctaSecondary: عرض المواصفات وأسعار FOB
   note: يتم تأكيد كمية العينة والرسوم وترتيبات البريد السريع والتوقيت لكل مشروع في عرض الأسعار.
@@ -47,46 +47,46 @@ platforms:
   helpBody: شارك السوق المستهدف والشكل المفضل ونطاق الحجم. سنساعد في وضع قائمة مختصرة لمنصة قياسية أو تأكيد ما إذا كانت هناك حاجة إلى مراجعة OEM/ODM.
   helpCta: أرسل طلبك
   items:
-    - slug: مسبح مستطيل Drop-Stitch
+    - slug: rectangular-drop-stitch-pool
       name: حمام سباحة مستطيل الشكل قابل للنفخ Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 × 2 × 0.8 م إلى 6 × 5 × 1.5 م
+      wallThickness: جدران مقاس 15 / 20 / 50 سم
       bestFor: نطاقات البيع بالتجزئة والمشاريع التي تحتاج إلى مسار سباحة محدد.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: حمام سباحة قابل للنفخ مستطيل الشكل Drop-Stitch
       imageFit: الغلاف
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: حوض سباحة دائري-أزرق-Drop-Stitch
+    - slug: round-blue-drop-stitch-pool
       name: حمام سباحة دائري أزرق قابل للنفخ Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: القطر من 2.0 م إلى 10.0 م
+      wallThickness: حوائط 10 / 15 سم
       bestFor: مسابح عائلية وتشكيلة التجزئة الزرقاء الكلاسيكية.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: حمام سباحة قابل للنفخ باللون الأزرق المستدير Drop-Stitch
       imageFit: الغلاف
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: دائري-أزرق-Drop-Stitch-pool#رمادي
+    - slug: round-blue-drop-stitch-pool#grey
       name: حمام سباحة دائري رمادي قابل للنفخ Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: القطر من 2.0 م إلى 10.0 م
+      wallThickness: حوائط 10 / 15 سم
       bestFor: نطاقات البيع بالتجزئة المتميزة والأماكن الخارجية الحديثة.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: حمام سباحة قابل للنفخ باللون الرمادي المستدير Drop-Stitch
       imageFit: الغلاف
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: حوض استحمام ساخن دائري
+    - slug: hot-tub-round
       name: حوض سباحة دائري قابل للنفخ بحوض استحمام ساخن
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: القطر 1.8 م / 2.0 م / 2.3 م
+      wallThickness: جدران مقاس 8 / 10 / 15 سم
       bestFor: تشكيلات المنتجعات الصحية والعافية والضيافة المدمجة.
       image: /images/pools/hot-tub-round.png
       imageAlt: حوض استحمام ساخن دائري قابل للنفخ مع مقاعد مدمجة
       imageFit: يحتوي
       productHref: /products/hot-tub-round
-    - slug: حوض استحمام ساخن-مربع-مستقيم
+    - slug: hot-tub-square-rect
       name: مسبح سبا مربع ومستطيل قابل للنفخ بحوض استحمام ساخن
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1.5×1.5×0.8 م إلى 3×2×1 م
+      wallThickness: حوائط 15 / 20 سم
       bestFor: مخططات SPA أكبر ومشاريع الضيافة التجارية.
       image: /images/pools/hot-tub-square.webp
       imageAlt: حوض استحمام ساخن مربع قابل للنفخ مع مقاعد مدمجة
@@ -112,14 +112,14 @@ preparation:
   title: ما يجب تضمينه في نموذج الطلب الخاص بك
   intro: كلما قمت بوصف التقييم بدقة أكبر، تمكنا بشكل أسرع من تأكيد العينة الصحيحة واقتباس شروطها.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - منصة المنتج والنموذج المفضل، أو منتج مرجعي.
+    - الحجم المستهدف أو سمك الجدار أو الأبعاد التي تحتاج إلى مقارنتها.
+    - السوق المستهدف وبلد المقصد للعينة.
+    - 'الاستخدام المقصود: تقييم البيع بالتجزئة، أو مراجعة الموزع، أو موافقة العميل أو مشروع تجاري.'
+    - متطلبات العلامة التجارية أو الشعار أو التغليف التي تريد أن تعكسها العينة.
+    - مستندات المواد والامتثال المطلوبة لسوقك.
+    - معايير التقييم الخاصة بك وتاريخ تقديم الملاحظات الذي تعمل عليه.
+    - تفاصيل عنوان المرسل إليه والتسليم، إذا كانت متوفرة، لذلك يمكن ذكر شروط البريد السريع.
 terms:
   title: نموذج للمصطلحات التجارية
   intro: تعتمد نماذج المصطلحات على الطراز والتكوين والوجهة. الشروط المطبقة مذكورة في عرض أسعار المشروع الخاص بك.
@@ -165,13 +165,13 @@ entity:
   intro: يتم ذكر العلامة التجارية وفريق التشغيل والكيان القانوني وقاعدة الإنتاج بشكل متسق عبر صفحات B2B الخاصة بنا.
   items:
     - term: العلامة التجارية
-      detail: Inflatable Pool Factory
+      detail: س101س
     - term: فريق التشغيل
-      detail: Inflatable Pool Team
+      detail: فريق البلياردو القابل للنفخ
     - term: الكيان القانوني
-      detail: Aquafarer Sports Factory
+      detail: مصنع أكوافار للرياضة
     - term: قاعدة الإنتاج
-      detail: Qingdao, Shandong, China
+      detail: تشينغداو، شاندونغ، الصين
     - term: عينة من التنسيق
       detail: يتم التعامل معها بواسطة فريق حمام السباحة القابل للنفخ؛ الشروط المؤكدة في الاقتباس
     - term: مهلة العينة
@@ -196,4 +196,4 @@ related:
     - label: للشركات
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'طلبات عينة Inflatable Pool Factory: يمكن للمشترين طلب عينة من حوض السباحة Drop-Stitch المستطيل (2 × 2 × 0.8 م إلى 6 × 5 × 1.5 م، جدران 15/20/50 سم)، حمام سباحة Drop-Stitch دائري أزرق أو رمادي (قطر 2.0-10.0 م، جدران 10/15 سم)، حوض سبا دائري (قطر 1.8/2.0/2.3) م؛ جدران 8/10/15 سم) أو حوض سبا مربع ومستطيل (1.5 × 1.5 × 0.8 م إلى 3 × 2 × 1 م؛ 15/20 سم). يتم تأكيد كمية العينة والرسوم وترتيب البريد السريع والتوقيت لكل مشروع في عرض الأسعار؛ لا يتم نشر أي رسوم عينة ثابتة أو سياسة عينة مجانية شاملة. يتم تنسيق العينات من قاعدة إنتاج تشينغداو بواسطة فريق حوض السباحة القابل للنفخ في مصنع Aquafarer الرياضي. اتصل بـ info@inflatablepoolfactory.com أو +86 13305324192.'

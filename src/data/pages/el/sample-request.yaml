@@ -7,10 +7,10 @@ hero:
   title: Ζητήστε ένα δείγμα φουσκωτής πισίνας προτού δεσμευτείτε για όγκο
   lead: Αξιολογήστε μια πισίνα ή μπανιέρα SPA Drop-Stitch με βάση την αγορά σας, τους πελάτες σας και τα ποιοτικά κριτήρια σας. Επιλέξτε μια τυπική πλατφόρμα παρακάτω, πείτε μας τι πρέπει να επαληθεύσετε και θα επιβεβαιώσουμε το δείγμα εμβέλειας και τους όρους στην προσφορά σας.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch πισίνες και μπανιέρες SPA
+    - Εξέταση δείγματος εργοστασίου του Qingdao
+    - Δείγματα αποθέματος αποστέλλονται σε περίπου 7 ημέρες
+    - Το κόστος του δείγματος επιστράφηκε στα 30 τεμ
   ctaPrimary: Ξεκινήστε ένα δείγμα αιτήματος
   ctaSecondary: Προβολή προδιαγραφών και τιμών FOB
   note: Η ποσότητα δείγματος, οι χρεώσεις, η διευθέτηση με ταχυμεταφορές και ο χρόνος επιβεβαιώνονται ανά έργο στην προσφορά.
@@ -47,37 +47,37 @@ platforms:
   helpBody: Μοιραστείτε την αγορά-στόχο, το προτιμώμενο εύρος σχήματος και μεγέθους. Θα βοηθήσουμε στη σύντομη λίστα μιας τυπικής πλατφόρμας ή θα επιβεβαιώσουμε εάν απαιτείται έλεγχος του OEM/ODM.
   helpCta: Στείλτε την απαίτησή σας
   items:
-    - slug: παραλληλόγραμμο-Drop-Stitch-πισίνα
+    - slug: rectangular-drop-stitch-pool
       name: Ορθογώνια φουσκωτή πισίνα Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m έως 6 x 5 x 1,5 m
+      wallThickness: τοίχοι 15 / 20 / 50 cm
       bestFor: Σιρές λιανικής και έργα που χρειάζονται μια καθορισμένη λωρίδα κολύμβησης.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Ορθογώνια Drop-Stitch φουσκωτή πισίνα
       imageFit: εξώφυλλο
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Στρογγυλή μπλε φουσκωτή πισίνα Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Διάμετρος 2,0 m έως 10,0 m
+      wallThickness: τοίχοι 10 / 15 cm
       bestFor: Οικογενειακές πισίνες και μια κλασική μπλε ποικιλία λιανικής.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Στρογγυλή μπλε Drop-Stitch φουσκωτή πισίνα
       imageFit: εξώφυλλο
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: Στρογγυλή γκρι φουσκωτή πισίνα Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Διάμετρος 2,0 m έως 10,0 m
+      wallThickness: τοίχοι 10 / 15 cm
       bestFor: Σειρά λιανικής premium και σύγχρονες ρυθμίσεις εξωτερικού χώρου.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Στρογγυλή γκρι Drop-Stitch φουσκωτή πισίνα
       imageFit: εξώφυλλο
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: υδρομασάζ
+    - slug: hot-tub-round
       name: Στρογγυλή Πισίνα SPA με φουσκωτό υδρομασάζ
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Διάμετρος 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm τοίχοι
       bestFor: Μικρή ποικιλία σπα, ευεξίας και φιλοξενίας.
       image: /images/pools/hot-tub-round.png
       imageAlt: Στρογγυλό φουσκωτό υδρομασάζ πισίνα SPA με ενσωματωμένα καθίσματα
@@ -85,8 +85,8 @@ platforms:
       productHref: /products/hot-tub-round
     - slug: hot-tub-square-rect
       name: Τετράγωνο και ορθογώνιο φουσκωτό υδρομασάζ Πισίνα SPA
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m έως 3 x 2 x 1 m
+      wallThickness: τοίχοι 15 / 20 cm
       bestFor: Μεγαλύτερες διατάξεις SPA και έργα εμπορικής φιλοξενίας.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Τετράγωνο φουσκωτό υδρομασάζ πισίνα SPA με ενσωματωμένα καθίσματα
@@ -112,14 +112,14 @@ preparation:
   title: Τι να συμπεριλάβετε στο δείγμα του αιτήματός σας
   intro: Όσο ακριβέστερα περιγράφετε την αξιολόγηση, τόσο πιο γρήγορα μπορούμε να επιβεβαιώσουμε το σωστό δείγμα και να παραθέσουμε τους όρους του.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Πλατφόρμα προϊόντος και προτιμώμενο μοντέλο ή προϊόν αναφοράς.
+    - Μέγεθος στόχου, πάχος τοιχώματος ή διαστάσεις που πρέπει να συγκρίνετε.
+    - Αγορά-στόχος και χώρα προορισμού για το δείγμα.
+    - 'Προβλεπόμενη χρήση: αξιολόγηση λιανικής, έλεγχος διανομέα, έγκριση πελάτη ή εμπορικό έργο.'
+    - Απαιτήσεις επωνυμίας, λογότυπου ή συσκευασίας που θέλετε να αντικατοπτρίζει το δείγμα.
+    - Υλικά και έγγραφα συμμόρφωσης που απαιτούνται για την αγορά σας.
+    - Τα κριτήρια αξιολόγησής σας και η ημερομηνία σχολίων για την οποία εργάζεστε.
+    - Λεπτομέρειες του παραλήπτη και της διεύθυνσης παράδοσης, εάν υπάρχουν, ώστε να μπορούν να αναφέρονται οι όροι ταχυμεταφοράς.
 terms:
   title: Δείγματα εμπορικών όρων
   intro: Οι δειγματοληπτικοί όροι εξαρτώνται από το μοντέλο, τη διαμόρφωση και τον προορισμό. Οι ισχύοντες όροι αναφέρονται στην προσφορά του έργου σας.
@@ -167,11 +167,11 @@ entity:
     - term: Μάρκα
       detail: Inflatable Pool Factory
     - term: Επιχειρησιακή ομάδα
-      detail: Inflatable Pool Team
+      detail: Ομάδα φουσκωτής πισίνας
     - term: Νομικό πρόσωπο
       detail: Aquafarer Sports Factory
     - term: Βάση παραγωγής
-      detail: Qingdao, Shandong, China
+      detail: Κινγκντάο, Σαντόνγκ, Κίνα
     - term: Συντονισμός δείγματος
       detail: Χειρίζεται από την ομάδα της φουσκωτής πισίνας. όρους που επιβεβαιώνονται στην προσφορά
     - term: Δείγμα χρόνου παράδοσης
@@ -196,4 +196,4 @@ related:
     - label: Για επιχειρήσεις
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Αιτήματα δειγμάτων Inflatable Pool Factory: οι αγοραστές μπορούν να ζητήσουν ένα δείγμα της ορθογώνιας πισίνας Drop-Stitch (2 x 2 x 0,8 m έως 6 x 5 x 1,5 m, τοίχοι 15/20/50 cm), στρογγυλή μπλε ή γκρι πισίνα Drop-Stitch (διάμετρος μπανιέρας 10,0 cm (διάμετρος 2,0-10,0 m5 στρογγυλή μπανιέρα) 1,8/2,0/2,3 m, τοίχοι 8/10/15 cm) ή τετράγωνη και ορθογώνια μπανιέρα SPA (1,5 x 1,5 x 0,8 m έως 3 x 2 x 1 m, τοίχοι 15/20 cm). Η ποσότητα του δείγματος, οι χρεώσεις, η συμφωνία με ταχυμεταφορές και ο χρόνος επιβεβαιώνονται ανά έργο στην προσφορά. δεν δημοσιεύεται σταθερή χρέωση δειγμάτων ή γενική πολιτική δωρεάν δειγμάτων. Τα δείγματα συντονίζονται από την παραγωγική βάση του Qingdao από την ομάδα φουσκωτής πισίνας στο Aquafarer Sports Factory. Επικοινωνήστε στο info@inflatablepoolfactory.com ή στο +86 13305324192.'

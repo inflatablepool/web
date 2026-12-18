@@ -1,0 +1,36 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'site:config';
+import type { MetaData } from '~/types';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/case-studies.ts';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import CaseStudiesIndexPage from '~/components/pages/CaseStudiesIndexPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+const t = (key: string) => getUiForLang(locale)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'case-studies') || getPageContent('en', 'case-studies');
+const meta = page.meta ?? {};
+
+const metadata = {
+  title: meta.title ? `${meta.title} | ${SITE.name}` : `${SITE.name}`,
+  description: meta.description || '',
+  openGraph: { type: 'website' },
+} as MetaData;
+
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${locale}/` }, { name: page.breadcrumb || 'Case Studies' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <CaseStudiesIndexPage content={page} locale={locale} />
+</Layout>

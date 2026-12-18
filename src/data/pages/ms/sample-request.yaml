@@ -7,10 +7,10 @@ hero:
   title: Minta Sampel Kolam Kembung Sebelum Anda Menepati Kelantangan
   lead: Nilai kolam Drop-Stitch atau tab SPA berbanding pasaran anda, pelanggan anda dan kriteria kualiti anda. Pilih platform standard di bawah, beritahu kami perkara yang anda perlukan untuk mengesahkan dan kami akan mengesahkan skop dan terma sampel dalam petikan anda.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Kolam Drop-Stitch dan tab SPA
+    - Semakan sampel kilang Qingdao
+    - Sampel stok dihantar dalam masa lebih kurang 7 hari
+    - Yuran sampel dikembalikan pada 30 pcs
   ctaPrimary: Mulakan permintaan sampel
   ctaSecondary: Lihat spesifikasi & harga FOB
   note: Kuantiti sampel, caj, susunan kurier dan masa disahkan bagi setiap projek dalam sebut harga.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Kongsi pasaran sasaran anda, bentuk pilihan dan julat saiz. Kami akan membantu menyenarai pendek platform standard atau mengesahkan sama ada semakan OEM/ODM diperlukan.
   helpCta: Hantar keperluan anda
   items:
-    - slug: kolam segi empat tepat-Drop-Stitch
+    - slug: rectangular-drop-stitch-pool
       name: Kolam Renang Drop-Stitch Kembung segi empat tepat
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0.8 m hingga 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm dinding
       bestFor: Julat runcit dan projek yang memerlukan lorong renang yang ditetapkan.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Kolam renang kembung Drop-Stitch segi empat tepat
       imageFit: kulit
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: bulu-biru-Drop-Stitch-kolam
+    - slug: round-blue-drop-stitch-pool
       name: Kolam Renang Drop-Stitch Kembung Biru Bulat
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diameter 2.0 m hingga 10.0 m
+      wallThickness: 10 / 15 cm dinding
       bestFor: Kolam keluarga dan pelbagai jenis runcit biru klasik.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Kolam renang kembung Drop-Stitch biru bulat
       imageFit: kulit
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: bulu-biru-Drop-Stitch-kolam#kelabu
+    - slug: round-blue-drop-stitch-pool#grey
       name: Kolam Renang Kembung Drop-Stitch Kelabu Bulat
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diameter 2.0 m hingga 10.0 m
+      wallThickness: 10 / 15 cm dinding
       bestFor: Julat runcit premium dan tetapan luar moden.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Kolam renang boleh kembung Drop-Stitch kelabu bulat
       imageFit: kulit
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: bulat tab mandi panas
+    - slug: hot-tub-round
       name: Kolam SPA Tab Panas Kembung Bulat
       sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      wallThickness: 8 / 10 / 15 cm dinding
       bestFor: Pelbagai SPA, kesihatan dan hospitaliti padat.
       image: /images/pools/hot-tub-round.png
       imageAlt: Kolam renang SPA tab mandi panas kembung bulat dengan tempat duduk terbina dalam
       imageFit: mengandungi
       productHref: /products/hot-tub-round
-    - slug: tab-panas-persegi-tegak
+    - slug: hot-tub-square-rect
       name: Kolam SPA Tab Mandi Kembung Segi Empat dan Segi Empat
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1.5 x 1.5 x 0.8 m hingga 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm dinding
       bestFor: Susun atur SPA yang lebih besar dan projek hospitaliti komersial.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Kolam renang SPA tab mandi panas kembung persegi dengan tempat duduk terbina dalam
@@ -112,14 +112,14 @@ preparation:
   title: Perkara yang Perlu Disertakan dalam Permintaan Contoh Anda
   intro: Lebih tepat anda menerangkan penilaian, lebih cepat kami boleh mengesahkan sampel yang betul dan memetik syaratnya.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Platform produk dan model pilihan, atau produk rujukan.
+    - Saiz sasaran, ketebalan dinding atau dimensi yang anda perlu bandingkan.
+    - Sasarkan pasaran dan negara destinasi untuk sampel.
+    - 'Penggunaan yang dimaksudkan: penilaian runcit, semakan pengedar, kelulusan pelanggan atau projek komersial.'
+    - Keperluan penjenamaan, logo atau pembungkusan yang anda mahu sampel ditunjukkan.
+    - Dokumen bahan dan pematuhan diperlukan untuk pasaran anda.
+    - Kriteria penilaian anda dan tarikh maklum balas yang sedang anda usahakan.
+    - Butiran penerima dan alamat penghantaran, jika ada, jadi syarat kurier boleh disebut.
 terms:
   title: Contoh Syarat Komersial
   intro: Syarat sampel bergantung pada model, konfigurasi dan destinasi. Syarat yang berkenaan dinyatakan dalam sebut harga projek anda.
@@ -165,11 +165,11 @@ entity:
   intro: Jenama, pasukan operasi, entiti undang-undang dan pangkalan pengeluaran dinyatakan secara konsisten di seluruh halaman B2B kami.
   items:
     - term: Jenama
-      detail: Inflatable Pool Factory
+      detail: S101Q
     - term: Pasukan pengendali
-      detail: Inflatable Pool Team
+      detail: Pasukan Kolam Kembung
     - term: Entiti sah
-      detail: Aquafarer Sports Factory
+      detail: Kilang Sukan Aquafarer
     - term: Pangkalan pengeluaran
       detail: Qingdao, Shandong, China
     - term: Sampel penyelarasan
@@ -196,4 +196,4 @@ related:
     - label: Untuk Perniagaan
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Permintaan sampel Inflatable Pool Factory: pembeli boleh meminta sampel kolam Drop-Stitch segi empat tepat (2 x 2 x 0.8 m hingga 6 x 5 x 1.5 m; dinding 15/20/50 cm), bulat biru atau kelabu Drop-Stitch kolam (diameter 2.0-10.0 m; dinding SPA; 10 meter; 1.8/2.0/2.3 m; dinding 8/10/15 cm) atau tab SPA persegi dan segi empat tepat (1.5 x 1.5 x 0.8 m hingga 3 x 2 x 1 m; dinding 15/20 cm). Kuantiti sampel, caj, susunan kurier dan masa disahkan setiap projek dalam sebut harga; tiada yuran sampel tetap atau dasar sampel bebas selimut diterbitkan. Sampel diselaraskan dari pangkalan pengeluaran Qingdao oleh Pasukan Kolam Kembung di Kilang Sukan Aquafarer. Hubungi info@inflatablepoolfactory.com atau +86 13305324192.'

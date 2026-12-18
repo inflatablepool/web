@@ -7,18 +7,18 @@ hero:
   title: B2B puflanadigan hovuz yechimlari brendlar va tijorat xaridorlari uchun
   lead: Biz shishiriladigan basseyn ishlab chiqarish, maxsus mahsulotlar ishlab chiqish va xususiy yorliqli yechimlarni qidirayotgan B2B xaridorlarini qo‘llab-quvvatlaymiz. Siz yangi mahsulotni ishlab chiqyapsizmi, mavjud assortimentni kengaytirasizmi yoki tijorat loyihasi uchun manba qidiryapsizmi, bizning jamoamiz sizning talablaringizni ko'rib chiqishi va tegishli ishlab chiqarish yondashuvini muhokama qilishi mumkin.
   chips:
-    - OEM and ODM manufacturing
-    - Custom product development
-    - Private-label and packaging options
-    - Product sourcing for commercial applications
+    - OEM va ODM ishlab chiqarish
+    - Mahsulotni maxsus ishlab chiqish
+    - Shaxsiy yorliq va qadoqlash imkoniyatlari
+    - Tijoriy ilovalar uchun mahsulot manbalari
 tracks:
   - icon: tabler:building-cottage
     title: Ta'til uchun ijara va glamping
     description: Kabinalar, glamping maydonchalari va qisqa muddatli ijaralarni basseyn va SPA vannalari bilan jihozlang, ular bir soatdan kamroq vaqt ichida oʻrnatiladi va mavsumdan tashqari saqlanadi.
     points:
-      - Seasonal setups with no construction
-      - Commercial configurations available
-      - Volume pricing for multi-unit sites
+      - Tuzilishsiz mavsumiy sozlashlar
+      - Tijoriy konfiguratsiyalar mavjud
+      - Koʻp blokli saytlar uchun hajmli narxlar
     href: /pool-ideas/pools-for-vacation-rentals
     quoteHref: /request-quotation?buyer=Hotel%20%2F%20Resort%20%2F%20Hospitality&product=Commercial%20pool%20for%20a%20vacation%20rental
     sampleRequest: false
@@ -27,9 +27,9 @@ tracks:
     title: Chakana savdo va brend hamkorlari
     description: Chakana Inflatable Pool Factory assortimentini zaxiralang yoki bozoringizdagi Drop-Stitch basseynlari va SPA vannalarining distribyutor hamkoriga aylaning.
     points:
-      - Wholesale program with project-specific MOQ
-      - Full size and FOB price matrix published
-      - Qingdao-based production and order coordination
+      - Loyihaga xos MOQ bilan ulgurji dastur
+      - Toʻliq oʻlcham va FOB narxlar matritsasi chop etildi
+      - Qingdaoda ishlab chiqarish va buyurtmalarni muvofiqlashtirish
     href: /wholesale
     quoteHref: /request-quotation?buyer=Importer%20%2F%20Distributor&product=Wholesale%20drop-stitch%20pool%20range
     sampleRequest: false
@@ -38,9 +38,9 @@ tracks:
     title: Maxsus OEM / ODM
     description: "Sizning spetsifikatsiyangiz, fabrikamiz: Qingdao ishlab chiqarish bazamizda ishlab chiqarilgan maxsus o'lchamlar, ranglar, logotip chop etish, qopqoqlar va chakana qadoqlash."
     points:
-      - Five-step documented production process
-      - Pressure and leak-test requirements agreed per project
-      - Custom packaging and accessories
+      - Besh bosqichli hujjatlashtirilgan ishlab chiqarish jarayoni
+      - Har bir loyiha uchun kelishilgan bosim va oqish sinovi talablari
+      - Xususiy qadoqlash va aksessuarlar
     href: /oem-odm
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Custom%20OEM%20%2F%20ODM%20pool
     sampleRequest: false
@@ -49,9 +49,9 @@ tracks:
     title: Private Label Pools
     description: Tasdiqlangan Drop-Stitch platformalarida oʻz hovuz brendingizni ishga tushiring — mahsulotni moslashtirishdan tortib to markali qadoqlash va hujjatlargacha.
     points:
-      - Your brand on standard drop-stitch platforms
-      - Branded manuals, packaging, and warranty docs
-      - QC checkpoints agreed with your team
+      - Standart Drop-Stitch platformalarida brendingiz
+      - Brend qoʻllanmalari, qadoqlash va kafolat hujjatlari
+      - QC nazorat punktlari jamoangiz bilan kelishilgan
     href: /private-label
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Private-label%20pool%20program
     sampleRequest: false
@@ -60,9 +60,9 @@ tracks:
     title: Baholash namunasi
     description: Tovar hajmiga buyurtma berishdan oldin bozoringizdagi standart Drop-Stitch hovuz yoki SPA vannasini ko‘rib chiqing.
     points:
-      - Five standard pool and SPA platforms
-      - Sample terms confirmed in the quotation
-      - Sample feedback reviewed before production planning
+      - Beshta standart basseyn va SPA platformasi
+      - Iqtibosda tasdiqlangan shartlar namunasi
+      - Ishlab chiqarishni rejalashtirishdan oldin namunaviy fikr-mulohaza ko‘rib chiqildi
     href: /sample-request
     quoteHref: ''
     sampleRequest: true

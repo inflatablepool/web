@@ -7,10 +7,10 @@ hero:
   title: Ovozni ko'paytirishga rozi bo'lishdan oldin puflanadigan hovuz namunasini so'rang
   lead: Drop-Stitch hovuz yoki SPA vannasini bozoringiz, mijozlaringiz va sifat mezonlaringiz asosida baholang. Quyida standart platformani tanlang, bizga nimani tekshirishingiz kerakligini ayting va biz sizning taklifingizdagi namunaviy hajm va shartlarni tasdiqlaymiz.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch basseynlari va SPA vannalari
+    - Qingdao zavodi namunasini ko'rib chiqish
+    - Birja namunalari taxminan 7 kun ichida jo‘natiladi
+    - Namunaviy toʻlov 30 dona qaytarildi
   ctaPrimary: Namunaviy soʻrovni boshlash
   ctaSecondary: Xususiyatlar va FOB narxlarini ko‘rish
   note: Namunalar miqdori, toʻlovlari, kurerlik xizmati va vaqti har bir loyiha uchun kotirovkada tasdiqlangan.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Maqsadli bozor, afzal qilingan shakl va oʻlcham oraligʻini baham koʻring. Biz standart platformani roʻyxatga olishga yordam beramiz yoki OEM/ODM tekshiruvi zarurligini tasdiqlaymiz.
   helpCta: Talabingizni yuboring
   items:
-    - slug: to'rtburchak-Drop-Stitch-hovuz
+    - slug: rectangular-drop-stitch-pool
       name: To‘rtburchak shaklidagi shishiriladigan Drop-Stitch suzish havzasi
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m dan 6 x 5 x 1,5 m gacha
+      wallThickness: 15 / 20 / 50 sm devorlar
       bestFor: Chakana savdo maydonchalari va suzish yoʻlagini talab qiladigan loyihalar.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Toʻrtburchak shaklidagi Drop-Stitch puflanadigan suzish havzasi
       imageFit: qopqoq
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: dumaloq-ko‘k-Drop-Stitch-hovuz
+    - slug: round-blue-drop-stitch-pool
       name: Dumaloq koʻk shishiriladigan Drop-Stitch suzish havzasi
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diametri 2,0 m dan 10,0 m gacha
+      wallThickness: 10 / 15 sm devorlar
       bestFor: Oilaviy basseynlar va klassik koʻk rangli chakana savdo assortimenti.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Dumaloq koʻk Drop-Stitch puflanadigan suzish havzasi
       imageFit: qopqoq
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: yumaloq-ko‘k-Drop-Stitch-hovuz#kulrang
+    - slug: round-blue-drop-stitch-pool#grey
       name: Dumaloq kulrang shishiriladigan Drop-Stitch suzish havzasi
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diametri 2,0 m dan 10,0 m gacha
+      wallThickness: 10 / 15 sm devorlar
       bestFor: Premium chakana savdo qatorlari va zamonaviy tashqi makon sozlamalari.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Dumaloq kulrang Drop-Stitch puflanadigan suzish havzasi
       imageFit: qopqoq
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: issiq vanna
+    - slug: hot-tub-round
       name: Dumaloq shamollatiladigan issiq vannali SPA basseyni
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Diametri 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 sm devorlar
       bestFor: Ixcham SPA, sog'lomlashtirish va mehmondo'stlik assortimentlari.
       image: /images/pools/hot-tub-round.png
       imageAlt: Oʻrnatilgan oʻrindiqli dumaloq shamollatiladigan issiq vannali SPA basseyni
       imageFit: oʻz ichiga oladi
       productHref: /products/hot-tub-round
-    - slug: issiq vanna-kvadrat-to'g'ri
+    - slug: hot-tub-square-rect
       name: Kvadrat va toʻrtburchak shaklidagi shamollatiladigan issiq vannali SPA basseyni
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m dan 3 x 2 x 1 m gacha
+      wallThickness: 15 / 20 sm devorlar
       bestFor: Yirik SPA sxemalari va tijoriy mehmondoʻstlik loyihalari.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Kvadrat shaklidagi shamollatiladigan issiq vannali SPA basseyni, oʻrnatilgan oʻrindiqlar
@@ -112,14 +112,14 @@ preparation:
   title: Namunaviy so'rovingizga nimani kiritish kerak
   intro: Baholashni qanchalik aniq taʼriflasangiz, toʻgʻri namunani tezroq tasdiqlashimiz va uning shartlarini keltirishimiz mumkin.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Mahsulot platformasi va afzal model yoki namunaviy mahsulot.
+    - Nishon oʻlchami, devor qalinligi yoki solishtirishingiz kerak boʻlgan oʻlchamlar.
+    - Maqsadli bozor va namuna uchun moʻljallangan mamlakat.
+    - 'Maqsadli foydalanish: chakana savdoni baholash, distribyutor tekshiruvi, mijozni tasdiqlash yoki tijorat loyihasi.'
+    - Brending, logotip yoki qadoqlash talablari namunada aks ettirilishi kerak.
+    - Bozoringiz uchun talab qilinadigan materiallar va muvofiqlik hujjatlari.
+    - Baholash mezonlari va siz ustida ishlayotgan fikr-mulohaza sanasi.
+    - Yuk oluvchi va yetkazib berish manzili tafsilotlari, agar mavjud boʻlsa, kurerlik shartlarini keltirish mumkin.
 terms:
   title: Tijorat shartlari namunasi
   intro: Namunaviy shartlar model, konfiguratsiya va belgilangan joyga bogʻliq. Amaldagi shartlar sizning loyiha kotirovkangizda ko'rsatilgan.
@@ -167,11 +167,11 @@ entity:
     - term: Tovar
       detail: Inflatable Pool Factory
     - term: Operativ guruh
-      detail: Inflatable Pool Team
+      detail: Puflanadigan basseyn jamoasi
     - term: Yuridik shaxs
-      detail: Aquafarer Sports Factory
+      detail: Aquafarer sport zavodi
     - term: Ishlab chiqarish bazasi
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandun, Xitoy
     - term: Koordinatsiya namunasi
       detail: Puflanadigan basseyn jamoasi tomonidan boshqariladi; kotirovkada tasdiqlangan shartlar
     - term: Namunaviy yetkazib berish vaqti
@@ -196,4 +196,4 @@ related:
     - label: Bizneslar uchun
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: "Inflatable Pool Factory namunasi soʻrovlari: xaridorlar toʻrtburchak Drop-Stitch hovuzining namunasini (2 x 2 x 0,8 m dan 6 x 5 x 1,5 m gacha; devorlari 15/20/50 sm), yumaloq koʻk yoki kulrang Drop-Stitch hovuzining (diametri 2,0-10 sm; SPA10 dumaloq vanna) soʻrashi mumkin. (diametri 1,8/2,0/2,3 m; devorlari 8/10/15 sm) yoki kvadrat va to'rtburchaklar SPA vannasi (1,5 x 1,5 x 0,8 m dan 3 x 2 x 1 m; 15/20 sm devorlar). Namuna miqdori, to'lovlari, kurerlik tartibi va muddati har bir loyiha uchun kotirovkada tasdiqlangan; qat'iy namunaviy to'lov yoki bepul namuna siyosati nashr etilmaydi. Namunalar Qingdao ishlab chiqarish bazasidan Aquafarer sport zavodidagi Puflanadigan hovuz jamoasi tomonidan muvofiqlashtiriladi. Aloqa uchun info@inflatablepoolfactory.com yoki +86 13305324192."

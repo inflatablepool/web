@@ -38,11 +38,6 @@
 /:lang/inflatable-pool-water-capacity /inflatable-pool-water-capacity/ 301
 /:lang/inflatable-pool-water-capacity/ /inflatable-pool-water-capacity/ 301
 
-# Case studies are EN-only content; give /:lang/ URLs a 301 fallback instead of 404.
-/:lang/case-studies /case-studies/ 301
-/:lang/case-studies/ /case-studies/ 301
-/:lang/case-studies/* /case-studies/:splat 301
-
 # Private label is localized for the 36 enabled languages (real /<lang>/private-label/
 # pages). The retired locales ja/ko/zh have no such page, so deep links from old
 # hreflang/index entries fall back to the English page instead of 404ing.

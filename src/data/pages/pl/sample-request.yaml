@@ -7,10 +7,10 @@ hero:
   title: Poproś o próbkę nadmuchiwanego basenu, zanim zdecydujesz się na zwiększenie objętości
   lead: Oceń basen lub wannę SPA Drop-Stitch pod kątem swojego rynku, klientów i kryteriów jakości. Wybierz poniżej standardową platformę, powiedz nam, co musisz zweryfikować, a my potwierdzimy przykładowy zakres i warunki w Twojej wycenie.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Baseny i wanny SPA Drop-Stitch
+    - Recenzja próbki fabryki Qingdao
+    - Próbki magazynowe wysyłamy w ciągu około 7 dni
+    - Zwrot opłaty za próbkę przy 30 szt
   ctaPrimary: Rozpocznij żądanie próbki
   ctaSecondary: Wyświetl specyfikacje i ceny FOB
   note: Przykładowa ilość, opłaty, organizacja przesyłki kurierskiej i termin są potwierdzone dla każdego projektu w wycenie.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Podziel się swoim rynkiem docelowym, preferowanym kształtem i zakresem rozmiarów. Pomożemy wybrać standardową platformę lub potwierdzimy, czy konieczna jest recenzja OEM/ODM.
   helpCta: Wyślij swoje wymagania
   items:
-    - slug: prostokątny basen Drop-Stitch
+    - slug: rectangular-drop-stitch-pool
       name: Prostokątny nadmuchiwany basen Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m do 6 x 5 x 1,5 m
+      wallThickness: Ściany 15 / 20 / 50 cm
       bestFor: Asortyment i projekty detaliczne wymagające określonego toru pływania.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Prostokątny nadmuchiwany basen Drop-Stitch
       imageFit: okładka
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: okrągły-niebieski-basen-Drop-Stitch
+    - slug: round-blue-drop-stitch-pool
       name: Okrągły niebieski nadmuchiwany basen Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Średnica 2,0 m do 10,0 m
+      wallThickness: Ściany 10 / 15 cm
       bestFor: Baseny rodzinne i klasyczny niebieski asortyment detaliczny.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Okrągły niebieski nadmuchiwany basen Drop-Stitch
       imageFit: okładka
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: okrągły-niebieski-Drop-Stitch-pool#szary
+    - slug: round-blue-drop-stitch-pool#grey
       name: Okrągły szary nadmuchiwany basen Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Średnica 2,0 m do 10,0 m
+      wallThickness: Ściany 10 / 15 cm
       bestFor: Asortyment detaliczny premium i nowoczesne aranżacje zewnętrzne.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Okrągły szary nadmuchiwany basen Drop-Stitch
       imageFit: okładka
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: okrągła wanna z hydromasażem
+    - slug: hot-tub-round
       name: Okrągły nadmuchiwany basen SPA z wanną z hydromasażem
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Średnica 1,8 m / 2,0 m / 2,3 m
+      wallThickness: Ściany 8 / 10 / 15 cm
       bestFor: Kompaktowy asortyment SPA, wellness i hotelarstwo.
       image: /images/pools/hot-tub-round.png
       imageAlt: Okrągły nadmuchiwany basen SPA z wbudowanymi siedziskami
       imageFit: zawiera
       productHref: /products/hot-tub-round
-    - slug: wanna-jacuzzi-kwadrat-prostokąt
+    - slug: hot-tub-square-rect
       name: Kwadratowy i prostokątny nadmuchiwany basen SPA z wanną z hydromasażem
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m do 3 x 2 x 1 m
+      wallThickness: Ściany 15/20 cm
       bestFor: Większe projekty SPA i komercyjne projekty hotelarskie.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Kwadratowa nadmuchiwana wanna z hydromasażem, basen SPA z wbudowanymi siedziskami
@@ -112,14 +112,14 @@ preparation:
   title: Co uwzględnić w żądaniu próbki
   intro: Im dokładniej opiszesz ocenę, tym szybciej będziemy w stanie potwierdzić właściwą próbkę i podać jej warunki.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Platforma produktowa i preferowany model lub produkt referencyjny.
+    - Docelowy rozmiar, grubość ścianki lub wymiary, które chcesz porównać.
+    - Rynek docelowy i kraj docelowy dla próbki.
+    - 'Przeznaczone zastosowanie: ocena detaliczna, recenzja dystrybutora, zatwierdzenie klienta lub projekt komercyjny.'
+    - Wymagania dotyczące marki, logo lub opakowania, które próbka ma odzwierciedlać.
+    - Dokumenty dotyczące materiałów i zgodności wymagane na Twoim rynku.
+    - Twoje kryteria oceny i data opinii, do której pracujesz.
+    - Dane odbiorcy i adres dostawy, jeśli są dostępne, aby można było podać warunki przesyłki kurierskiej.
 terms:
   title: Przykładowe warunki handlowe
   intro: Przykładowe terminy zależą od modelu, konfiguracji i miejsca docelowego. Obowiązujące warunki są podane w wycenie projektu.
@@ -167,11 +167,11 @@ entity:
     - term: Marka
       detail: Inflatable Pool Factory
     - term: Zespół operacyjny
-      detail: Inflatable Pool Team
+      detail: Zespół dmuchanych basenów
     - term: Osoba prawna
-      detail: Aquafarer Sports Factory
+      detail: Fabryka Sportu Aquafarer
     - term: Baza produkcyjna
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Chiny
     - term: Przykładowa koordynacja
       detail: Obsługiwane przez zespół basenów nadmuchiwanych; warunki potwierdzone w ofercie
     - term: Przykładowy czas realizacji
@@ -196,4 +196,4 @@ related:
     - label: Dla firm
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Żądania próbek Inflatable Pool Factory: kupujący mogą zamówić próbkę prostokątnego basenu Drop-Stitch (2 x 2 x 0,8 m do 6 x 5 x 1,5 m; ściany 15/20/50 cm), okrągłego niebieskiego lub szarego basenu Drop-Stitch (średnica 2,0-10,0 m; ściany 10/15 cm), okrągłej wanny SPA (średnica 1,8/2,0/2,3 m; ściany 8/10/15 cm) lub kwadratowa i prostokątna wanna SPA (1,5 x 1,5 x 0,8 m do 3 x 2 x 1 m; ściany 15/20 cm). Ilość próbek, opłaty, organizacja przesyłki kurierskiej i termin są potwierdzone dla każdego projektu w ofercie; nie publikowano żadnych stałych opłat za próbkę ani ogólnych zasad dotyczących bezpłatnych próbek. Próbki są koordynowane z bazy produkcyjnej Qingdao przez zespół dmuchanych basenów w Aquafarer Sports Factory. Skontaktuj się z info@inflatablepoolfactory.com lub +86 13305324192.'

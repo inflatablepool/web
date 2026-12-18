@@ -7,10 +7,10 @@ hero:
   title: Kérjen felfújható medencemintát, mielőtt elkötelezi magát a térfogat mellett
   lead: Értékelje fel a Drop-Stitch medencét vagy SPA kádat piaca, ügyfelei és minőségi kritériumai alapján. Válasszon alább egy szabványos platformot, mondja el, mit kell ellenőriznie, mi pedig megerősítjük az ajánlatában szereplő mintakört és feltételeket.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch medencék és SPA kádak
+    - Qingdao gyári minta felülvizsgálata
+    - A készletminták körülbelül 7 napon belül kiszállításra kerülnek
+    - Mintadíj visszatérítve 30 db
   ctaPrimary: Indítson mintakérést
   ctaSecondary: Tekintse meg a műszaki adatokat és a FOB-árakat
   note: A mintamennyiség, a díjak, a futár megszervezése és az időzítés projektenként megerősítve az árajánlatban.
@@ -47,37 +47,37 @@ platforms:
   helpBody: Ossza meg célpiacát, preferált formáját és mérettartományát. Segítünk kiválasztani egy szabványos platformot, vagy megerősítjük, hogy szükség van-e a OEM/ODM felülvizsgálatára.
   helpCta: Küldje el igényét
   items:
-    - slug: téglalap alakú Drop-Stitch-medence
+    - slug: rectangular-drop-stitch-pool
       name: Téglalap alakú felfújható Drop-Stitch úszómedence
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m – 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm-es falak
       bestFor: Kiskereskedelmi pályák és projektek, amelyekhez meghatározott úszósávra van szükség.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Téglalap alakú Drop-Stitch felfújható úszómedence
       imageFit: borító
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: kör-kék-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Kör, kék, felfújható Drop-Stitch úszómedence
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Átmérője 2,0-10,0 m
+      wallThickness: 10 / 15 cm-es falak
       bestFor: Családi medencék és klasszikus kék kiskereskedelmi választék.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Kerek kék Drop-Stitch felfújható úszómedence
       imageFit: borító
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: kerek-kék-Drop-Stitch-medence#szürke
+    - slug: round-blue-drop-stitch-pool#grey
       name: Kerek szürke, felfújható Drop-Stitch úszómedence
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Átmérője 2,0-10,0 m
+      wallThickness: 10 / 15 cm-es falak
       bestFor: Prémium kiskereskedelmi választék és modern kültéri beállítások.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Kerek szürke Drop-Stitch felfújható úszómedence
       imageFit: borító
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: forrófürdő-kör
+    - slug: hot-tub-round
       name: Kerek, felfújható pezsgőfürdős fürdőmedence
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Átmérő 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm-es falak
       bestFor: Kompakt fürdő-, wellness- és vendéglátó-kínálat.
       image: /images/pools/hot-tub-round.png
       imageAlt: Kör felfújható pezsgőfürdős SPA medence beépített ülőkékkel
@@ -85,8 +85,8 @@ platforms:
       productHref: /products/hot-tub-round
     - slug: hot-tub-square-rect
       name: Négyzet alakú és téglalap alakú felfújható pezsgőfürdős fürdőmedence
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m – 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm-es falak
       bestFor: Nagyobb gyógyfürdő-elrendezések és kereskedelmi vendéglátó-projektek.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Négyzet alakú felfújható pezsgőfürdős SPA medence beépített ülésekkel
@@ -112,14 +112,14 @@ preparation:
   title: Mit tartalmazzon a mintakérelem?
   intro: Minél pontosabban írja le az értékelést, annál gyorsabban tudjuk megerősíteni a megfelelő mintát és idézni annak feltételeit.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Termékplatform és preferált modell, vagy referenciatermék.
+    - Célméret, falvastagság vagy az összehasonlítandó méretek.
+    - A minta célpiaca és célországa.
+    - 'Felhasználás: kiskereskedelmi értékelés, forgalmazói áttekintés, ügyfél jóváhagyása vagy kereskedelmi projekt.'
+    - Márka, logó vagy csomagolás követelményei, amelyeket a mintán tükrözni szeretne.
+    - Az Ön piacán szükséges anyagok és megfelelőségi dokumentumok.
+    - Az Ön értékelési kritériumai és a visszajelzés dátuma, amelyen dolgozik.
+    - A címzett és a szállítási cím adatai, ha rendelkezésre állnak, így a futár feltételeit idézni lehet.
 terms:
   title: Minta kereskedelmi feltételek
   intro: A mintafeltételek a modelltől, a konfigurációtól és a célállomástól függenek. Az alkalmazandó feltételeket a projekt árajánlat tartalmazza.
@@ -167,11 +167,11 @@ entity:
     - term: Márka
       detail: Inflatable Pool Factory
     - term: Üzemeltető csapat
-      detail: Inflatable Pool Team
+      detail: Felfújható medence csapata
     - term: Jogi személy
-      detail: Aquafarer Sports Factory
+      detail: Aquafarer Sportgyár
     - term: Termelési bázis
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Kína
     - term: Minta koordináció
       detail: A felfújható medence csapata kezeli; az árajánlatban megerősített feltételek
     - term: Minta átfutási idő
@@ -196,4 +196,4 @@ related:
     - label: Vállalkozásoknak
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory mintakérések: a vásárlók kérhetnek mintát a téglalap alakú Drop-Stitch medencéből (2 x 2 x 0,8 m-től 6 x 5 x 1,5 m-ig; 15/20/50 cm-es falak), körkék vagy szürke Drop-Stitch medencékből (átmérő 2,0-10,0 m; SPA átmérő 2,0-10,0 m; 10,0 cm) 1,8/2,0/2,3 m; 8/10/15 cm-es falak) vagy négyzet és téglalap alakú SPA kád (1,5 x 1,5 x 0,8 m-től 3 x 2 x 1 m-ig; 15/20 cm-es falak). A mintamennyiség, a díjak, a futár megszervezése és az időzítés projektenként visszaigazolva az árajánlatban; nem tesznek közzé fix mintadíjat vagy általános ingyenes minta szabályzatot. A mintákat a qingdaói gyártóbázisról az Aquafarer Sports Factory felfújható medence csapata koordinálja. Vegye fel a kapcsolatot az info@inflatablepoolfactory.com vagy a +86 13305324192 telefonszámon.'

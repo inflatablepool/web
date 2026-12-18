@@ -7,10 +7,10 @@ hero:
   title: Solicite una muestra de piscina inflable antes de comprometerse con el volumen
   lead: Evalúe una piscina o bañera de SPA Drop-Stitch frente a su mercado, sus clientes y sus criterios de calidad. Elija una plataforma estándar a continuación, díganos qué necesita verificar y confirmaremos el alcance y los términos de la muestra en su cotización.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch piscinas y tinas SPA
+    - Revisión de muestra de la fábrica de Qingdao
+    - Las muestras en existencia se envían en aproximadamente 7 días
+    - Tarifa de muestra reembolsada a 30 unidades
   ctaPrimary: Iniciar una solicitud de muestra
   ctaSecondary: Ver especificaciones y precios FOB
   note: La cantidad de muestra, los cargos, el acuerdo de mensajería y el tiempo se confirman por proyecto en la cotización.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Comparta su mercado objetivo, forma preferida y rango de tamaño. Le ayudaremos a seleccionar una plataforma estándar o a confirmar si se necesita una revisión OEM/ODM.
   helpCta: Envía tu requerimiento
   items:
-    - slug: rectangular-Drop-Stitch-piscina
+    - slug: rectangular-drop-stitch-pool
       name: Piscina Hinchable Rectangular Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m a 6 x 5 x 1,5 m
+      wallThickness: Paredes 15 / 20 / 50 cm
       bestFor: Gamas comerciales y proyectos que necesitan un carril de nado definido.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Piscina hinchable rectangular Drop-Stitch
       imageFit: portada
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: piscina-redonda-azul-Drop-Stitch
+    - slug: round-blue-drop-stitch-pool
       name: Piscina Hinchable Redonda Azul Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diámetro 2,0 m a 10,0 m
+      wallThickness: Paredes de 10 / 15 cm
       bestFor: Piscinas familiares y un surtido minorista azul clásico.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Piscina hinchable redonda azul Drop-Stitch
       imageFit: portada
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: redondo-azul-Drop-Stitch-piscina#gris
+    - slug: round-blue-drop-stitch-pool#grey
       name: Piscina Hinchable Redonda Gris Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diámetro 2,0 m a 10,0 m
+      wallThickness: Paredes de 10 / 15 cm
       bestFor: Gamas minoristas premium y entornos exteriores modernos.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Piscina hinchable redonda gris Drop-Stitch
       imageFit: portada
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: jacuzzi-redondo
+    - slug: hot-tub-round
       name: Piscina SPA con jacuzzi inflable redondo
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Diámetro 1,8 m / 2,0 m / 2,3 m
+      wallThickness: Paredes de 8 / 10 / 15 cm
       bestFor: Surtidos compactos de SPA, bienestar y hostelería.
       image: /images/pools/hot-tub-round.png
       imageAlt: Piscina SPA hinchable redonda con asientos incorporados
       imageFit: contienen
       productHref: /products/hot-tub-round
-    - slug: jacuzzi-cuadrado-rect
+    - slug: hot-tub-square-rect
       name: Piscina SPA Hinchable Cuadrada y Rectangular
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m a 3 x 2 x 1 m
+      wallThickness: Paredes de 15 / 20 cm
       bestFor: Diseños de SPA más grandes y proyectos de hospitalidad comercial.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Jacuzzi hinchable cuadrado Piscina SPA con asientos incorporados
@@ -112,14 +112,14 @@ preparation:
   title: Qué incluir en su solicitud de muestra
   intro: Cuanto más precisamente describa la evaluación, más rápido podremos confirmar la muestra correcta y citar sus términos.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Plataforma de producto y modelo preferido, o un producto de referencia.
+    - Tamaño objetivo, espesor de pared o las dimensiones que necesita comparar.
+    - Mercado objetivo y país de destino de la muestra.
+    - 'Uso previsto: evaluación minorista, revisión de distribuidores, aprobación del cliente o proyecto comercial.'
+    - Requisitos de marca, logotipo o empaque que desea que refleje la muestra.
+    - Materiales y documentos de cumplimiento requeridos para su mercado.
+    - Sus criterios de evaluación y la fecha de comentarios para la que está trabajando.
+    - Detalles del destinatario y dirección de entrega, si están disponibles, para poder cotizar los términos de mensajería.
 terms:
   title: Términos comerciales de muestra
   intro: Los términos de muestra dependen del modelo, la configuración y el destino. Los términos aplicables se indican en la cotización de su proyecto.
@@ -167,9 +167,9 @@ entity:
     - term: Marca
       detail: Inflatable Pool Factory
     - term: Equipo operativo
-      detail: Inflatable Pool Team
+      detail: Equipo de piscina inflable
     - term: Entidad jurídica
-      detail: Aquafarer Sports Factory
+      detail: Fábrica de deportes Aquafarer
     - term: Base de producción
       detail: Qingdao, Shandong, China
     - term: Coordinación de muestra
@@ -196,4 +196,4 @@ related:
     - label: Para empresas
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Solicitudes de muestra Inflatable Pool Factory: los compradores pueden solicitar una muestra de la piscina Drop-Stitch rectangular (2 x 2 x 0,8 m a 6 x 5 x 1,5 m; paredes de 15/20/50 cm), piscina Drop-Stitch redonda azul o gris (diámetro 2,0-10,0 m; paredes de 10/15 cm), bañera de SPA redonda (diámetro 1,8/2,0/2,3 m; paredes de 8/10/15 cm) o bañera SPA cuadrada y rectangular (de 1,5 x 1,5 x 0,8 m a 3 x 2 x 1 m; paredes de 15/20 cm). La cantidad de muestra, los cargos, el acuerdo de mensajería y el tiempo se confirman por proyecto en la cotización; no se publica ninguna tarifa fija por muestra ni una política general de muestra gratuita. Las muestras son coordinadas desde la base de producción de Qingdao por el equipo de piscinas inflables de Aquafarer Sports Factory. Póngase en contacto con info@inflatablepoolfactory.com o +86 13305324192.'

@@ -7,10 +7,10 @@ hero:
   title: Көлемді шығаруға міндеттеме бермес бұрын үрлемелі бассейн үлгісін сұраңыз
   lead: Drop-Stitch пулын немесе SPA ваннасын нарыққа, тұтынушыларға және сапа критерийлеріне сәйкес бағалаңыз. Төменде стандартты платформаны таңдаңыз, бізге нені тексеру керек екенін айтыңыз, біз сіздің баға ұсынысыңыздағы үлгі көлемі мен шарттарды растаймыз.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch бассейндері және SPA ванналары
+    - Циндао зауытының үлгісін шолу
+    - Қор сынамалары шамамен 7 күнде жеткізіледі
+    - Үлгі алымы 30 дана көлемінде қайтарылды
   ctaPrimary: Үлгі сұрауды бастау
   ctaSecondary: Сипаттамалар мен FOB бағаларын көру
   note: Үлгі саны, алымдар, курьерлік тапсырыс және уақыт бір жоба үшін баға ұсынысында расталады.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Мақсатты нарықты, қалаған пішін мен өлшем ауқымын бөлісіңіз. Біз стандартты платформаның қысқаша тізіміне көмектесеміз немесе OEM/ODM шолуының қажет екенін растаймыз.
   helpCta: Талапыңызды жіберіңіз
   items:
-    - slug: тік бұрышты-Drop-Stitch-пул
+    - slug: rectangular-drop-stitch-pool
       name: Тік бұрышты үрленетін Drop-Stitch жүзу бассейні
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 м - 6 x 5 x 1,5 м
+      wallThickness: 15 / 20 / 50 см қабырғалар
       bestFor: Анықталған жүзу жолағын қажет ететін бөлшек сауда алаңдары мен жобалар.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Тік бұрышты Drop-Stitch үрлемелі бассейн
       imageFit: мұқаба
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: дөңгелек-көк-Drop-Stitch-бассейн
+    - slug: round-blue-drop-stitch-pool
       name: Дөңгелек көк үрленетін Drop-Stitch жүзу бассейні
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Диаметрі 2,0 м-ден 10,0 м-ге дейін
+      wallThickness: 10 / 15 см қабырғалар
       bestFor: Отбасылық бассейндер және классикалық көк бөлшек сауда ассортименті.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Дөңгелек көк Drop-Stitch үрлемелі бассейн
       imageFit: мұқаба
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: дөңгелек-көк-Drop-Stitch-бассейн#сұр
+    - slug: round-blue-drop-stitch-pool#grey
       name: Дөңгелек сұр үрленетін Drop-Stitch жүзу бассейні
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Диаметрі 2,0 м-ден 10,0 м-ге дейін
+      wallThickness: 10 / 15 см қабырғалар
       bestFor: Премиум бөлшек сауда ауқымдары және заманауи сыртқы параметрлер.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Дөңгелек сұр Drop-Stitch үрлемелі бассейн
       imageFit: мұқаба
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: ыстық ванна
+    - slug: hot-tub-round
       name: Дөңгелек үрленетін ыстық ванна СПА бассейні
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Диаметрі 1,8 м / 2,0 м / 2,3 м
+      wallThickness: 8 / 10 / 15 см қабырғалар
       bestFor: Шағын SPA, сауықтыру және қонақжайлылық ассортименті.
       image: /images/pools/hot-tub-round.png
       imageAlt: Кондырғылары бар дөңгелек үрленетін ыстық ванна СПА бассейні
       imageFit: құрамында
       productHref: /products/hot-tub-round
-    - slug: ыстық ванна-шаршы-тік
+    - slug: hot-tub-square-rect
       name: Төртбұрышты және тікбұрышты үрленетін ыстық ванна СПА бассейні
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 м - 3 x 2 x 1 м
+      wallThickness: 15 / 20 см қабырғалар
       bestFor: Үлкен SPA макеттері және коммерциялық қонақжайлылық жобалары.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Кіріктірілген орындықтары бар төртбұрышты үрленетін ыстық ванна СПА бассейні
@@ -112,14 +112,14 @@ preparation:
   title: Үлгі сұрауыңызға не қосу керек
   intro: Бағалауды неғұрлым дәл сипаттасаңыз, дұрыс үлгіні соғұрлым тезірек растап, оның шарттарын келтіре аламыз.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Өнім платформасы және таңдаулы үлгі немесе анықтамалық өнім.
+    - Нысаналы өлшем, қабырға қалыңдығы немесе салыстыру қажет өлшемдер.
+    - Үлгі үшін мақсатты нарық және тағайындалған ел.
+    - 'Тағайындалған пайдалану: бөлшек баға, дистрибьютордың шолуы, клиентті мақұлдау немесе коммерциялық жоба.'
+    - Үлгіні көрсетуді қалайтын бренд, логотип немесе қаптама талаптары.
+    - Нарықыңыз үшін қажетті материалдық және сәйкестік құжаттары.
+    - Бағалау критерийлері және сіз жұмыс істеп жатқан кері байланыс күні.
+    - Жүк алушы және жеткізу мекенжайы мәліметтері, бар болса, курьер шарттарына сілтеме жасауға болады.
 terms:
   title: Коммерциялық шарттар үлгісі
   intro: Үлгі шарттар үлгіге, конфигурацияға және тағайындалған жерге байланысты. Қолданылатын шарттар жобаңыздың баға ұсынысында көрсетілген.
@@ -167,11 +167,11 @@ entity:
     - term: Бренд
       detail: Inflatable Pool Factory
     - term: Операциялық топ
-      detail: Inflatable Pool Team
+      detail: Үрленетін бассейн командасы
     - term: Заңды тұлға
-      detail: Aquafarer Sports Factory
+      detail: Aquafarer спорт зауыты
     - term: Өндіріс базасы
-      detail: Qingdao, Shandong, China
+      detail: Циндао, Шаньдун, Қытай
     - term: Үлгі үйлестіру
       detail: Үрленетін бассейн командасымен жұмыс істейді; дәйексөзде расталған шарттар
     - term: Үлгі жеткізу уақыты
@@ -196,4 +196,4 @@ related:
     - label: Бизнес үшін
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory үлгі сұраулары: сатып алушылар тікбұрышты Drop-Stitch пулының үлгісін (2 x 2 x 0,8 м-ден 6 x 5 x 1,5 м; қабырғалары 15/20/50 см), дөңгелек көк немесе сұр Drop-Stitch бассейнінің (диаметрі 2,0-10 мм; SPA10) дөңгелек ваннасының үлгісін сұрай алады. (диаметрі 1,8/2,0/2,3 м; қабырғалары 8/10/15 см) немесе шаршы және тікбұрышты SPA ваннасы (1,5 x 1,5 x 0,8 м-ден 3 x 2 x 1 м; 15/20 см қабырғалар). Үлгінің саны, алымдары, курьерлік жөнелтілімі және мерзімі әр жоба бойынша баға ұсынысында расталады; белгіленген үлгі ақысы немесе тегін үлгі саясаты жарияланбайды. Үлгілерді Циндао өндірістік базасынан Aquafarer спорт зауытындағы үрлемелі бассейн командасы үйлестіреді. Байланыс info@inflatablepoolfactory.com немесе +86 13305324192.'

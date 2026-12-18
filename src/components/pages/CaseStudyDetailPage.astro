@@ -1,0 +1,164 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { localizeHref } from '~/i18n/routing';
+import { toAssetUrl } from '~/utils/images';
+import { marked } from 'marked';
+import { SITE } from 'site:config';
+
+export interface Props {
+  content: any;
+  locale: string;
+  slug: string;
+}
+
+const { content, locale, slug } = Astro.props;
+const detail = content.detail ?? {};
+const cases = content.cases ?? [];
+const entry = cases.find((item: any) => item.slug === slug);
+if (!entry) throw new Error(`case study not found: ${slug}`);
+const others = cases.filter((item: any) => item.slug !== slug);
+
+const bodyMarkdown = (entry.body ?? []).join('\n');
+const bodyHtml = marked.parse(bodyMarkdown);
+
+const metadata = {
+  title: `${entry.title} | ${SITE.name}`,
+  description: entry.description ?? entry.summary ?? entry.title,
+  openGraph: { type: 'article' },
+};
+
+const crumbs = [
+  { name: content.breadcrumb || 'Case Studies', href: `/${locale}/case-studies/` },
+  { name: entry.title },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <JsonLd
+    type="Article"
+    article={{
+      headline: entry.title,
+      description: (entry.description ?? entry.summary ?? entry.title).slice(0, 200),
+      image: entry.image ? toAssetUrl(entry.image) : undefined,
+      datePublished: entry.publishDate,
+      dateModified: entry.publishDate,
+      authorName: 'Inflatable Pool Factory Team',
+    }}
+    data={{ url: `${SITE.site}/case-studies/${entry.slug}` }}
+  />
+
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-8 md:mb-10 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {detail.caseStudyLabel}{entry.category ? ` · ${entry.category}` : ''}
+      </p>
+      <h1 class="text-3xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{entry.title}</h1>
+      {entry.summary && <p class="mt-4 text-lg text-gray-500 dark:text-slate-400 leading-relaxed">{entry.summary}</p>}
+      <div class="mt-5 flex flex-wrap gap-2">
+        {
+          (entry.tags ?? []).map((tag: string) => (
+            <span class="px-2.5 py-0.5 text-xs font-medium rounded-full bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-400">
+              {tag}
+            </span>
+          ))
+        }
+      </div>
+      {
+        entry.environment && (
+          <p class="mt-4 text-sm text-gray-500 dark:text-slate-400 flex items-center gap-2">
+            <Icon name="tabler:map-pin" class="w-4 h-4 shrink-0" />
+            {entry.environment}
+          </p>
+        )
+      }
+    </header>
+
+    {
+      entry.image && (
+        <img
+          src={toAssetUrl(entry.image)}
+          alt={entry.imageAlt ?? entry.title}
+          class="aspect-[3/2] w-full rounded-2xl border border-gray-100 dark:border-slate-800 object-cover shadow-sm"
+          width="1536"
+          height="1024"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+      )
+    }
+  </section>
+
+  {
+    entry.skill && (
+      <section class="bg-gray-50/50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 py-8 md:py-10 flex flex-wrap items-center gap-x-8 gap-y-3">
+          <div class="flex items-center gap-2 text-sm text-gray-600 dark:text-slate-300">
+            <Icon name="tabler:tool" class="w-4 h-4 text-primary dark:text-blue-400 shrink-0" />
+            <span>{entry.skill}</span>
+          </div>
+          <div class="flex items-center gap-2 text-sm text-gray-600 dark:text-slate-300">
+            <Icon name="tabler:calendar" class="w-4 h-4 text-primary dark:text-blue-400 shrink-0" />
+            <span>{entry.publishDate}</span>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="max-w-4xl mx-auto px-4 md:px-6 py-10 md:py-14">
+    <div
+      class="prose prose-lg dark:prose-invert dark:prose-headings:text-slate-300 prose-headings:font-heading prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 max-w-none prose-table:block prose-table:overflow-x-auto"
+      set:html={bodyHtml}
+    />
+  </section>
+
+  <section class="bg-gray-900 dark:bg-slate-800">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-white mb-4">{detail.ctaTitle}</h2>
+      <p class="text-gray-300 mb-8">{detail.ctaBody}</p>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a
+          href={localizeHref('/request-quotation', locale)}
+          class="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all"
+        >
+          <Icon name="tabler:file-invoice" class="w-5 h-5" />
+          {detail.ctaPrimary}
+        </a>
+        <a
+          href={localizeHref('/oem-odm', locale)}
+          class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
+        >
+          {detail.ctaSecondary}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {
+    others.length > 0 && (
+      <section class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+        <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+          {detail.moreTitle}
+        </h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {others.map((other: any) => (
+            <a
+              href={`/${locale}/case-studies/${other.slug}/`}
+              class="block p-5 bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
+            >
+              <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">{other.title}</h3>
+              <p class="mt-1 text-xs text-gray-500 dark:text-slate-400 line-clamp-2">{other.summary}</p>
+              <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-700 dark:text-sky-400">
+                {detail.readMoreLabel}
+                <Icon name="tabler:arrow-right" class="w-3.5 h-3.5" />
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+</Layout>

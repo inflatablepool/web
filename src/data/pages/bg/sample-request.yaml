@@ -7,10 +7,10 @@ hero:
   title: Заявете проба от надуваем басейн, преди да се ангажирате с обем
   lead: Оценете басейн или СПА вана Drop-Stitch спрямо вашия пазар, вашите клиенти и вашите критерии за качество. Изберете стандартна платформа по-долу, кажете ни какво трябва да проверите и ние ще потвърдим примерния обхват и условията във вашата оферта.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch басейни и SPA вани
+    - Преглед на проба от фабриката в Кингдао
+    - Мострите на склад се доставят за около 7 дни
+    - Таксата за проба е възстановена на 30 бр
   ctaPrimary: Започнете примерна заявка
   ctaSecondary: Вижте спецификации и FOB цени
   note: Количеството на пробата, таксите, договореността с куриера и времето се потвърждават за всеки проект в офертата.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Споделете своя целеви пазар, предпочитана форма и гама от размери. Ние ще помогнем да изберете стандартна платформа или да потвърдим дали е необходим преглед на OEM/ODM.
   helpCta: Изпратете вашето изискване
   items:
-    - slug: правоъгълен-Drop-Stitch-пул
+    - slug: rectangular-drop-stitch-pool
       name: Правоъгълен надуваем басейн Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m до 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 см стени
       bestFor: Търговски асортименти и проекти, които се нуждаят от дефинирана алея за плуване.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Правоъгълен надуваем басейн Drop-Stitch
       imageFit: корица
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: кръгъл-син-Drop-Stitch-басейн
+    - slug: round-blue-drop-stitch-pool
       name: Кръгъл син надуваем басейн Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Диаметър 2,0 m до 10,0 m
+      wallThickness: 10 / 15 см стени
       bestFor: Семейни басейни и класически син асортимент на дребно.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Кръгъл син надуваем басейн Drop-Stitch
       imageFit: корица
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: кръгъл-син-Drop-Stitch-басейн#сив
+    - slug: round-blue-drop-stitch-pool#grey
       name: Кръгъл сив надуваем басейн Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Диаметър 2,0 m до 10,0 m
+      wallThickness: 10 / 15 см стени
       bestFor: Премиум асортименти на дребно и модерна обстановка на открито.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Кръгъл сив надуваем басейн Drop-Stitch
       imageFit: корица
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: гореща вана-кръг
+    - slug: hot-tub-round
       name: Кръгъл надуваем СПА басейн с гореща вана
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Диаметър 1,8 м / 2,0 м / 2,3 м
+      wallThickness: 8 / 10 / 15 см стени
       bestFor: Компактен СПА, уелнес и хотелски асортименти.
       image: /images/pools/hot-tub-round.png
       imageAlt: Кръгъл надуваем джакузи SPA басейн с вградени седалки
       imageFit: съдържат
       productHref: /products/hot-tub-round
-    - slug: хидромасажна вана-квадратна-права
+    - slug: hot-tub-square-rect
       name: Квадратен и правоъгълен надуваем спа басейн с гореща вана
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m до 3 x 2 x 1 m
+      wallThickness: 15 / 20см стени
       bestFor: По-големи СПА планове и проекти за търговски хотели.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Квадратна надуваема джакузи SPA басейн с вградени седалки
@@ -112,14 +112,14 @@ preparation:
   title: Какво да включите във вашата примерна заявка
   intro: Колкото по-точно опишете оценката, толкова по-бързо можем да потвърдим правилната проба и да цитираме нейните условия.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Продуктова платформа и предпочитан модел или референтен продукт.
+    - Размер на целта, дебелина на стената или размерите, които трябва да сравните.
+    - Целеви пазар и държава на местоназначение за извадката.
+    - 'Предвидена употреба: оценка на дребно, преглед от дистрибутор, одобрение от клиент или търговски проект.'
+    - Изисквания за марка, лого или опаковка, които искате да отразява пробата.
+    - Материали и документи за съответствие, необходими за вашия пазар.
+    - Вашите критерии за оценка и датата за обратна връзка, към която работите.
+    - Подробности за получателя и адреса за доставка, ако има такива, за да могат да бъдат цитирани куриерските условия.
 terms:
   title: Примерни търговски условия
   intro: Примерните условия зависят от модела, конфигурацията и дестинацията. Приложимите условия са посочени във вашата оферта за проект.
@@ -167,11 +167,11 @@ entity:
     - term: Марка
       detail: Inflatable Pool Factory
     - term: Оперативен екип
-      detail: Inflatable Pool Team
+      detail: Екип за надуваем басейн
     - term: Юридическо лице
-      detail: Aquafarer Sports Factory
+      detail: Спортна фабрика Aquafarer
     - term: Производствена база
-      detail: Qingdao, Shandong, China
+      detail: Киндао, Шандонг, Китай
     - term: Примерна координация
       detail: Работи от екипа на надуваемия басейн; условия, потвърдени в офертата
     - term: Примерно време за доставка
@@ -196,4 +196,4 @@ related:
     - label: За бизнеса
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory примерни заявки: купувачите могат да поискат мостра от правоъгълен басейн Drop-Stitch (2 x 2 x 0,8 m до 6 x 5 x 1,5 m; 15/20/50 cm стени), кръгъл син или сив басейн Drop-Stitch (диаметър 2,0-10,0 m; 10/15 cm стени), кръгла СПА вана (диаметър 1,8/2,0/2,3 м; стени 8/10/15 см) или квадратна и правоъгълна СПА вана (1,5 х 1,5 х 0,8 м до 3 х 2 х 1 м; стени 15/20 см). Примерното количество, таксите, договореността с куриера и времето се потвърждават за всеки проект в офертата; не се публикува фиксирана такса за проби или обща политика за безплатни проби. Пробите се координират от производствената база в Кингдао от екипа за надуваеми басейни в Aquafarer Sports Factory. Свържете се с info@inflatablepoolfactory.com или +86 13305324192.'

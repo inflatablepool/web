@@ -7,10 +7,10 @@ hero:
   title: Prieš įsipareigodami padidinti tūrį, paprašykite pripučiamo baseino pavyzdžio
   lead: Įvertinkite Drop-Stitch baseiną arba SPA vonią pagal savo rinką, klientus ir kokybės kriterijus. Toliau pasirinkite standartinę platformą, nurodykite, ką turite patvirtinti, ir mes patvirtinsime jūsų pasiūlymo pavyzdinę apimtį ir sąlygas.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch baseinai ir SPA vonios
+    - Čingdao gamyklos pavyzdžių apžvalga
+    - Atsargų pavyzdžiai pristatomi maždaug per 7 dienas
+    - Pavyzdžio mokestis grąžintas 30 vnt
   ctaPrimary: Pradėkite užklausos pavyzdį
   ctaSecondary: Peržiūrėkite specifikacijas ir FOB kainas
   note: Pavyzdžių kiekis, mokesčiai, kurjerio susitarimas ir laikas patvirtinami pasiūlyme kiekvienam projektui.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Pasidalinkite savo tiksline rinka, pageidaujamos formos ir dydžio diapazonu. Padėsime standartinės platformos sąraše arba patvirtinsime, ar reikalinga OEM/ODM peržiūra.
   helpCta: Atsiųskite savo reikalavimą
   items:
-    - slug: stačiakampis-Drop-Stitch-baseinas
+    - slug: rectangular-drop-stitch-pool
       name: Stačiakampis pripučiamas Drop-Stitch baseinas
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m iki 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm sienos
       bestFor: Mažmeninės prekybos diapazonai ir projektai, kuriems reikia apibrėžto plaukimo takelio.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Stačiakampis Drop-Stitch pripučiamas baseinas
       imageFit: viršelis
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: apvalus-mėlynas-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Apvalus mėlynas pripučiamas Drop-Stitch baseinas
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Skersmuo nuo 2,0 m iki 10,0 m
+      wallThickness: 10 / 15 cm sienos
       bestFor: Šeimos baseinai ir klasikinis mėlynos spalvos mažmeninės prekybos asortimentas.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Apvalus mėlynas Drop-Stitch pripučiamas baseinas
       imageFit: viršelis
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: apvalus-mėlynas-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: Apvalus pilkas pripučiamas Drop-Stitch baseinas
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Skersmuo nuo 2,0 m iki 10,0 m
+      wallThickness: 10 / 15 cm sienos
       bestFor: Aukščiausios klasės mažmeninės prekybos asortimentas ir šiuolaikiški lauko įrenginiai.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Apvalus pilkas Drop-Stitch pripučiamas baseinas
       imageFit: viršelis
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: sūkurinė vonia
+    - slug: hot-tub-round
       name: Apvalus pripučiamas SPA baseinas su sūkurine vonia
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Skersmuo 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm sienos
       bestFor: Kompaktiškas SPA, sveikatingumo ir svetingumo paslaugų asortimentas.
       image: /images/pools/hot-tub-round.png
       imageAlt: Apvalus pripučiamas kubilas SPA baseinas su įmontuotomis sėdynėmis
       imageFit: yra
       productHref: /products/hot-tub-round
-    - slug: hot-tub-square-rec
+    - slug: hot-tub-square-rect
       name: Kvadratinis ir stačiakampis pripučiamas kubilas SPA baseinas
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m iki 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm sienos
       bestFor: Didesnis SPA išplanavimas ir komercinio svetingumo projektai.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Kvadratinis pripučiamas kubilas SPA baseinas su įmontuotomis sėdynėmis
@@ -112,14 +112,14 @@ preparation:
   title: Ką įtraukti į pavyzdinį užklausą
   intro: Kuo tiksliau apibūdinsite vertinimą, tuo greičiau galėsime patvirtinti tinkamą pavyzdį ir pacituoti jo sąlygas.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Gaminio platforma ir pageidaujamas modelis arba etaloninis produktas.
+    - Tikslinis dydis, sienelės storis arba matmenys, kuriuos reikia palyginti.
+    - Tikslinė rinka ir imties paskirties šalis.
+    - 'Numatomas naudojimas: mažmeninės prekybos įvertinimas, platintojo peržiūra, kliento patvirtinimas arba komercinis projektas.'
+    - Prekės ženklo, logotipo ar pakuotės reikalavimai, kuriuos norite atspindėti pavyzdyje.
+    - Jūsų rinkai reikalinga medžiaga ir atitikties dokumentai.
+    - Jūsų vertinimo kriterijai ir atsiliepimo data, dėl kurios dirbate.
+    - Išsami informacija apie gavėją ir pristatymo adresą, jei yra, kad būtų galima nurodyti kurjerių sąlygas.
 terms:
   title: Komercinių sąlygų pavyzdžiai
   intro: Sąlygų pavyzdžiai priklauso nuo modelio, konfigūracijos ir paskirties vietos. Taikomos sąlygos nurodytos jūsų projekto pasiūlyme.
@@ -167,11 +167,11 @@ entity:
     - term: Prekės ženklas
       detail: Inflatable Pool Factory
     - term: Veiklos komanda
-      detail: Inflatable Pool Team
+      detail: Pripučiamo baseino komanda
     - term: Juridinis asmuo
-      detail: Aquafarer Sports Factory
+      detail: Aquafarer sporto gamykla
     - term: Gamybos bazė
-      detail: Qingdao, Shandong, China
+      detail: Čingdao, Šandongas, Kinija
     - term: Koordinavimo pavyzdys
       detail: Tvarko pripučiamo baseino komanda; sąlygos, patvirtintos citatoje
     - term: Pavyzdinis pristatymo laikas
@@ -196,4 +196,4 @@ related:
     - label: Įmonėms
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory pavyzdžių užklausos: pirkėjai gali prašyti stačiakampio Drop-Stitch baseino pavyzdžio (nuo 2 x 2 x 0,8 m iki 6 x 5 x 1,5 m; 15/20/50 cm sienos), apvalių mėlynų arba pilkų Drop-Stitch baseino sienelių (skersmuo 2,0-10,0 m), SPA apvalios 5 cm skersmens. 1,8/2,0/2,3 m sienelės 8/10/15 cm) arba kvadratinis ir stačiakampis SPA kubilas (nuo 1,5 x 1,5 x 0,8 m iki 3 x 2 x 1 m; 15/20 cm sienos). Mėginio kiekis, mokesčiai, kurjerio susitarimas ir laikas patvirtinami kiekvienam projektui pasiūlyme; neskelbiamas fiksuotas mėginio mokestis arba bendra nemokama mėginio politika. Mėginius iš Čingdao gamybos bazės koordinuoja „Aquafarer“ sporto gamyklos pripučiamo baseino komanda. Kreipkitės į info@inflatablepoolfactory.com arba +86 13305324192.'

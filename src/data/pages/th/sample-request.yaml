@@ -7,10 +7,10 @@ hero:
   title: ขอตัวอย่างสระน้ำเป่าลมก่อนที่คุณจะเพิ่มระดับเสียง
   lead: ประเมินพูล Drop-Stitch หรืออ่างสปาโดยเทียบกับตลาด ลูกค้า และเกณฑ์คุณภาพของคุณ เลือกแพลตฟอร์มมาตรฐานด้านล่าง บอกเราว่าคุณต้องตรวจสอบอะไรบ้าง แล้วเราจะยืนยันขอบเขตและเงื่อนไขตัวอย่างในใบเสนอราคาของคุณ
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - สระว่ายน้ำ Drop-Stitch และอ่างสปา
+    - รีวิวตัวอย่างโรงงานชิงเต่า
+    - ตัวอย่างสต็อกจะจัดส่งภายในประมาณ 7 วัน
+    - คืนค่าธรรมเนียมตัวอย่างที่ 30 ชิ้น
   ctaPrimary: เริ่มคำขอตัวอย่าง
   ctaSecondary: ดูข้อมูลจำเพาะและราคา FOB
   note: ปริมาณตัวอย่าง ค่าธรรมเนียม การจัดการจัดส่ง และระยะเวลาได้รับการยืนยันต่อโครงการในใบเสนอราคา
@@ -47,46 +47,46 @@ platforms:
   helpBody: แชร์ตลาดเป้าหมาย รูปร่างและขนาดที่ต้องการ เราจะช่วยคัดเลือกแพลตฟอร์มมาตรฐานหรือยืนยันว่าจำเป็นต้องมีการตรวจสอบ OEM/ODM หรือไม่
   helpCta: ส่งความต้องการของคุณ
   items:
-    - slug: สี่เหลี่ยม-Drop-Stitch-พูล
+    - slug: rectangular-drop-stitch-pool
       name: สระว่ายน้ำเป่าลมทรงสี่เหลี่ยม รุ่น Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0.8 ม. ถึง 6 x 5 x 1.5 ม.
+      wallThickness: ผนัง 15 / 20 / 50 ซม
       bestFor: ช่วงการค้าปลีกและโครงการที่ต้องการช่องทางว่ายน้ำที่กำหนดไว้
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: สระว่ายน้ำเป่าลมทรงสี่เหลี่ยม Drop-Stitch
       imageFit: ปก
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: กลม-น้ำเงิน-Drop-Stitch-พูล
+    - slug: round-blue-drop-stitch-pool
       name: สระว่ายน้ำเป่าลมทรงกลม รุ่น Drop-Stitch สีฟ้า
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: เส้นผ่านศูนย์กลาง 2.0 ม. ถึง 10.0 ม
+      wallThickness: ผนัง 10 / 15 ซม
       bestFor: สระน้ำสำหรับครอบครัวและร้านค้าปลีกสีน้ำเงินสุดคลาสสิก
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: สระว่ายน้ำเป่าลมทรงกลม รุ่น Drop-Stitch สีน้ำเงิน
       imageFit: ปก
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: สระว่ายน้ำเป่าลมทรงกลม รุ่น Drop-Stitch สีเทา
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: เส้นผ่านศูนย์กลาง 2.0 ม. ถึง 10.0 ม
+      wallThickness: ผนัง 10 / 15 ซม
       bestFor: ร้านค้าปลีกระดับพรีเมียมและพื้นที่กลางแจ้งที่ทันสมัย
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: สระว่ายน้ำเป่าลมทรงกลม รุ่น Drop-Stitch สีเทา
       imageFit: ปก
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: อ่างน้ำร้อน-กลม
+    - slug: hot-tub-round
       name: สระน้ำสปาอ่างน้ำร้อนทรงกลม
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: เส้นผ่านศูนย์กลาง 1.8 ม. / 2.0 ม. / 2.3 ม
+      wallThickness: ผนัง8 / 10 / 15 ซม
       bestFor: สปาขนาดกะทัดรัด ทางเลือกด้านสุขภาพและการต้อนรับ
       image: /images/pools/hot-tub-round.png
       imageAlt: สระสปาอ่างน้ำร้อนเป่าลมทรงกลมพร้อมที่นั่งในตัว
       imageFit: ประกอบด้วย
       productHref: /products/hot-tub-round
-    - slug: อ่างน้ำร้อน-สี่เหลี่ยม-สี่เหลี่ยม
+    - slug: hot-tub-square-rect
       name: สระสปาอ่างน้ำร้อนทรงสี่เหลี่ยมและสี่เหลี่ยม
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1.5 x 1.5 x 0.8 ม. ถึง 3 x 2 x 1 ม.
+      wallThickness: ผนัง 15 / 20 ซม
       bestFor: รูปแบบสปาที่ใหญ่ขึ้นและโครงการการต้อนรับเชิงพาณิชย์
       image: /images/pools/hot-tub-square.webp
       imageAlt: สระสปาอ่างน้ำร้อนแบบเป่าลมทรงสี่เหลี่ยมพร้อมที่นั่งในตัว
@@ -112,14 +112,14 @@ preparation:
   title: สิ่งที่จะรวมไว้ในคำขอตัวอย่างของคุณ
   intro: ยิ่งคุณอธิบายการประเมินได้แม่นยำมากเท่าไร เราก็จะสามารถยืนยันตัวอย่างที่ถูกต้องและเสนอเงื่อนไขได้เร็วยิ่งขึ้นเท่านั้น
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - แพลตฟอร์มผลิตภัณฑ์และรุ่นที่ต้องการ หรือผลิตภัณฑ์อ้างอิง
+    - ขนาดเป้าหมาย ความหนาของผนัง หรือขนาดที่คุณต้องการเปรียบเทียบ
+    - ตลาดเป้าหมายและประเทศปลายทางสำหรับตัวอย่าง
+    - 'การใช้งานตามวัตถุประสงค์: การประเมินการค้าปลีก การตรวจสอบผู้จัดจำหน่าย การอนุมัติจากลูกค้า หรือโครงการเชิงพาณิชย์'
+    - ข้อกำหนดด้านแบรนด์ โลโก้ หรือบรรจุภัณฑ์ที่คุณต้องการให้ตัวอย่างสะท้อน
+    - เอกสารวัสดุและการปฏิบัติตามข้อกำหนดที่จำเป็นสำหรับตลาดของคุณ
+    - เกณฑ์การประเมินของคุณและวันที่แสดงความคิดเห็นที่คุณกำลังดำเนินการ
+    - รายละเอียดผู้รับสินค้าและที่อยู่ในการจัดส่ง (หากมี) เพื่อให้สามารถอ้างอิงเงื่อนไขการจัดส่งได้
 terms:
   title: ตัวอย่างข้อกำหนดทางการค้า
   intro: คำศัพท์ตัวอย่างขึ้นอยู่กับรุ่น การกำหนดค่า และปลายทาง ข้อกำหนดที่เกี่ยวข้องระบุไว้ในใบเสนอราคาโครงการของคุณ
@@ -167,11 +167,11 @@ entity:
     - term: แบรนด์
       detail: Inflatable Pool Factory
     - term: ทีมงานปฏิบัติการ
-      detail: Inflatable Pool Team
+      detail: ทีมสระน้ำเป่าลม
     - term: นิติบุคคล
-      detail: Aquafarer Sports Factory
+      detail: โรงงานกีฬาอควาฟาเรอร์
     - term: ฐานการผลิต
-      detail: Qingdao, Shandong, China
+      detail: ชิงเต่า ซานตง จีน
     - term: ตัวอย่างการประสานงาน
       detail: ดูแลโดยทีมงานสระน้ำเป่าลม เงื่อนไขที่ยืนยันในใบเสนอราคา
     - term: ระยะเวลารอคอยตัวอย่าง
@@ -196,4 +196,4 @@ related:
     - label: สำหรับธุรกิจ
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'คำขอตัวอย่าง Inflatable Pool Factory: ผู้ซื้อสามารถขอตัวอย่างสระ Drop-Stitch ทรงสี่เหลี่ยม (2 x 2 x 0.8 ม. ถึง 6 x 5 x 1.5 ม. ผนัง 15/20/50 ซม.), สระ Drop-Stitch ทรงกลมสีน้ำเงินหรือสีเทา (เส้นผ่านศูนย์กลาง 2.0-10.0 ม. ผนัง 10/15 ซม.), อ่างสปาทรงกลม (เส้นผ่านศูนย์กลาง 1.8/2.0/2.3 ม. ผนัง 8/10/15 ซม.) หรืออ่างสปาทรงสี่เหลี่ยมและสี่เหลี่ยม (1.5 x 1.5 x 0.8 ม. ถึง 3 x 2 x 1 ม. ผนัง 15/20 ซม.) ปริมาณตัวอย่าง ค่าธรรมเนียม การจัดเตรียมการจัดส่ง และระยะเวลาได้รับการยืนยันต่อโครงการในใบเสนอราคา ไม่มีการเผยแพร่ค่าธรรมเนียมตัวอย่างคงที่หรือนโยบายตัวอย่างฟรีแบบครอบคลุม ตัวอย่างได้รับการประสานงานจากฐานการผลิตชิงเต่าโดยทีมงานสระน้ำเป่าลมที่โรงงาน Aquafarer Sports ติดต่อ info@inflatablepoolfactory.com หรือ +86 13305324192'

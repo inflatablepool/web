@@ -7,18 +7,18 @@ hero:
   title: Markalar ve Ticari Alıcılar için B2B Şişme Havuz Çözümleri
   lead: Şişme yüzme havuzu imalatı, özel ürün geliştirme ve özel markalı çözümler arayan B2B alıcılarını destekliyoruz. İster yeni bir ürün geliştiriyor olun, ister mevcut ürün yelpazenizi genişletiyor olun, ister ticari bir proje için kaynak arıyor olun, ekibimiz gereksinimlerinizi inceleyebilir ve uygun üretim yaklaşımını tartışabilir.
   chips:
-    - OEM and ODM manufacturing
-    - Custom product development
-    - Private-label and packaging options
-    - Product sourcing for commercial applications
+    - OEM ve ODM üretimi
+    - Özel ürün geliştirme
+    - Özel etiket ve paketleme seçenekleri
+    - Ticari uygulamalar için ürün tedariki
 tracks:
   - icon: tabler:building-cottage
     title: Kiralık Tatil Evleri ve Glamping
     description: Kabinleri, glamping alanlarını ve kısa süreli kiralamaları, bir saatten kısa sürede kurulan ve sezon dışında depolanan havuzlar ve SPA küvetleriyle donatın.
     points:
-      - Seasonal setups with no construction
-      - Commercial configurations available
-      - Volume pricing for multi-unit sites
+      - İnşaatsız sezonluk kurulumlar
+      - Ticari konfigürasyonlar mevcut
+      - Çok birimli siteler için toplu fiyatlandırma
     href: /pool-ideas/pools-for-vacation-rentals
     quoteHref: /request-quotation?buyer=Hotel%20%2F%20Resort%20%2F%20Hospitality&product=Commercial%20pool%20for%20a%20vacation%20rental
     sampleRequest: false
@@ -27,9 +27,9 @@ tracks:
     title: Perakende ve Marka Ortakları
     description: Perakende Inflatable Pool Factory serisini stoklayın veya pazarınızdaki Drop-Stitch havuzları ve SPA küvetleri için dağıtım ortağı olun.
     points:
-      - Wholesale program with project-specific MOQ
-      - Full size and FOB price matrix published
-      - Qingdao-based production and order coordination
+      - Projeye özel MOQ'lu toptan satış programı
+      - Tam boyut ve FOB fiyat matrisi yayınlandı
+      - Qingdao merkezli üretim ve sipariş koordinasyonu
     href: /wholesale
     quoteHref: /request-quotation?buyer=Importer%20%2F%20Distributor&product=Wholesale%20drop-stitch%20pool%20range
     sampleRequest: false
@@ -38,9 +38,9 @@ tracks:
     title: Özel OEM / ODM
     description: 'Sizin spesifikasyonlarınız, fabrikamız: Qingdao üretim üssümüzde üretilen özel boyutlar, renkler, logo baskısı, kapaklar ve perakende ambalajlar.'
     points:
-      - Five-step documented production process
-      - Pressure and leak-test requirements agreed per project
-      - Custom packaging and accessories
+      - Beş adımlı belgelenmiş üretim süreci
+      - Proje başına kabul edilen basınç ve sızıntı testi gereksinimleri
+      - Özel ambalaj ve aksesuarlar
     href: /oem-odm
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Custom%20OEM%20%2F%20ODM%20pool
     sampleRequest: false
@@ -49,9 +49,9 @@ tracks:
     title: Özel Etiket Havuzları
     description: Kendi havuz markanızı, kanıtlanmış Drop-Stitch platformlarında ürün uyarlamasından markalı paketleme ve belgelere kadar başlatın.
     points:
-      - Your brand on standard drop-stitch platforms
-      - Branded manuals, packaging, and warranty docs
-      - QC checkpoints agreed with your team
+      - Standart Drop-Stitch platformlarındaki markanız
+      - Markalı kılavuzlar, ambalaj ve garanti belgeleri
+      - Ekibinizle kararlaştırılan kalite kontrol kontrol noktaları
     href: /private-label
     quoteHref: /request-quotation?buyer=Brand%20Owner%20%2F%20Private%20Label&product=Private-label%20pool%20program
     sampleRequest: false
@@ -60,9 +60,9 @@ tracks:
     title: Örnek Değerlendirme
     description: Toplu sipariş vermeden önce pazarınızdaki standart bir Drop-Stitch havuzunu veya SPA küvetini inceleyin.
     points:
-      - Five standard pool and SPA platforms
-      - Sample terms confirmed in the quotation
-      - Sample feedback reviewed before production planning
+      - Beş standart havuz ve SPA platformu
+      - Teklifte onaylanan örnek terimler
+      - Üretim planlamasından önce incelenen örnek geri bildirim
     href: /sample-request
     quoteHref: ''
     sampleRequest: true

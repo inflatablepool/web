@@ -7,10 +7,10 @@ hero:
   title: Pyydä ilmatäytteinen uima-allasnäyte ennen kuin sitoudut volyymiin
   lead: Arvioi Drop-Stitch-allas tai poreallas markkinasi, asiakkaidesi ja laatukriteeriesi perusteella. Valitse alta vakioalusta, kerro meille, mitä sinun on vahvistettava, niin vahvistamme tarjouksesi laajuuden ja ehdot.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch-altaat ja SPA-altaat
+    - Qingdaon tehtaan näytearvostelu
+    - Varastonäytteet lähetetään noin 7 päivässä
+    - Näytemaksu palautetaan 30 kpl
   ctaPrimary: Aloita esimerkkipyyntö
   ctaSecondary: Näytä tekniset tiedot ja FOB-hinnat
   note: Näytemäärä, maksut, kuriirijärjestely ja ajoitus vahvistetaan tarjouksessa projektikohtaisesti.
@@ -47,37 +47,37 @@ platforms:
   helpBody: Jaa kohdemarkkinasi, haluamasi muoto ja koko. Autamme listaamaan vakioalustan tai vahvistamaan, tarvitaanko OEM/ODM-arviointi.
   helpCta: Lähetä vaatimuksesi
   items:
-    - slug: suorakulmainen-Drop-Stitch-allas
+    - slug: rectangular-drop-stitch-pool
       name: Suorakulmainen puhallettava Drop-Stitch-uima-allas
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m - 6 x 5 x 1,5 m
+      wallThickness: 15/20/50 cm seinät
       bestFor: Vähittäismyyntialueet ja projektit, jotka tarvitsevat määritellyn uimaradan.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Suorakulmainen puhallettava Drop-Stitch-uima-allas
       imageFit: kansi
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Pyöreä sininen puhallettava Drop-Stitch-uima-allas
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Halkaisija 2,0 m - 10,0 m
+      wallThickness: 10 / 15 cm seinät
       bestFor: Perhealtaat ja klassinen sininen valikoima.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Pyöreä sininen Drop-Stitch puhallettava uima-allas
       imageFit: kansi
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: pyöreä-sininen-Drop-Stitch-allas#harmaa
+    - slug: round-blue-drop-stitch-pool#grey
       name: Pyöreä harmaa puhallettava Drop-Stitch-uima-allas
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Halkaisija 2,0 m - 10,0 m
+      wallThickness: 10 / 15 cm seinät
       bestFor: Paljousvalikoimat ja modernit ulkoilumahdollisuudet.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Pyöreä harmaa Drop-Stitch puhallettava uima-allas
       imageFit: kansi
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: kylpytynnyri
+    - slug: hot-tub-round
       name: Pyöreä puhallettava poreallas SPA-allas
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Halkaisija 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm seinät
       bestFor: Kompakti kylpylä-, hyvinvointi- ja vieraanvaraisuusvalikoima.
       image: /images/pools/hot-tub-round.png
       imageAlt: Pyöreä puhallettava kylpytynnyri SPA-allas, jossa on sisäänrakennetut istuimet
@@ -85,8 +85,8 @@ platforms:
       productHref: /products/hot-tub-round
     - slug: hot-tub-square-rect
       name: Neliön ja suorakaiteen muotoinen puhallettava kylpytynnyri SPA-allas
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m - 3 x 2 x 1 m
+      wallThickness: 15/20 cm seinät
       bestFor: Suuremmat kylpyläsuunnittelut ja kaupalliset vieraanvaraisuushankkeet.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Neliön muotoinen puhallettava kylpytynnyri SPA-allas sisäänrakennetuilla istuimilla
@@ -112,14 +112,14 @@ preparation:
   title: Mitä sisällytä näytepyyntöösi
   intro: Mitä tarkemmin kuvailet arviointia, sitä nopeammin voimme vahvistaa oikean näytteen ja lainata sen ehdot.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Tuotealusta ja haluttu malli tai vertailutuote.
+    - Tavoitekoko, seinämän paksuus tai mitat, joita haluat vertailla.
+    - Otoksen kohdemarkkinat ja kohdemaa.
+    - 'Käyttötarkoitus: vähittäiskaupan arviointi, jakelijan arvio, asiakkaan hyväksyntä tai kaupallinen projekti.'
+    - Brändi-, logo- tai pakkausvaatimukset, joita haluat näytteen vastaavan.
+    - Markkinaasi tarvittavat materiaalit ja vaatimustenmukaisuusasiakirjat.
+    - Arviointikriteerisi ja palautteen päivämäärä, jota kohti työskentelet.
+    - Vastaanottaja- ja toimitusosoitetiedot, jos ne ovat saatavilla, jotta kuriiriehtoja voidaan lainata.
 terms:
   title: Esimerkkejä kaupallisista ehdoista
   intro: Esimerkit riippuvat mallista, kokoonpanosta ja kohteesta. Sovellettavat ehdot on ilmoitettu projektitarjouksessasi.
@@ -171,7 +171,7 @@ entity:
     - term: Oikeushenkilö
       detail: Aquafarer Sports Factory
     - term: Tuotantokanta
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Kiina
     - term: Koordinointiesimerkki
       detail: Inflatable Pool Teamin hoitaa; tarjouksessa vahvistetut ehdot
     - term: Esimerkki läpimenoajasta
@@ -196,4 +196,4 @@ related:
     - label: Yrityksille
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory-näytepyynnöt: ostajat voivat pyytää näytteen suorakaiteen muotoisesta Drop-Stitch-altaasta (2 x 2 x 0,8 m - 6 x 5 x 1,5 m; seinät 15/20/50 cm), pyöreät siniset tai harmaat Drop-Stitch-altaat (halkaisija 2,0-10,0 m), pyöreä 5 cm, SPA 1,8/2,0/2,3 m; seinät 8/10/15 cm) tai neliön ja suorakaiteen muotoinen SPA-amme (1,5 x 1,5 x 0,8 m - 3 x 2 x 1 m; seinät 15/20 cm). Näytteen määrä, maksut, kuriirijärjestely ja ajoitus vahvistetaan tarjouksessa projektikohtaisesti; kiinteää näytemaksua tai yleistä ilmaista näytepolitiikkaa ei julkaista. Aquafarer Sports Factoryn puhallettava allasryhmä koordinoi näytteet Qingdaon tuotantokeskuksesta. Ota yhteyttä info@inflatablepoolfactory.com tai +86 13305324192.'

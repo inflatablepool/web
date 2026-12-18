@@ -106,19 +106,19 @@ comparison:
 customize:
   title: สิ่งที่คุณสามารถปรับแต่งได้
   items:
-    - Pool dimensions, wall thickness (10/15/20/50 cm) and height
-    - Fabric colorways, rail-band colors and floor patterns
-    - Logo printing, fitted covers, built-in seats, 5 mm insulated bottoms
-    - Valve placement, 38 mm filter ports, drain and safety valves
-    - Carton artwork, color boxes, manuals and hang tags
+    - ขนาดสระว่ายน้ำ ความหนาของผนัง (10/15/20/50 ซม.) และความสูง
+    - สีผ้า สีแถบราง และลวดลายพื้น
+    - พิมพ์โลโก้ หุ้มพอดีตัว เบาะนั่งในตัว พื้นฉนวนหนา 5 มม
+    - การวางวาล์ว, พอร์ตตัวกรอง 38 mm, ท่อระบายและวาล์วนิรภัย
+    - งานศิลปะกล่อง กล่องสี คู่มือและป้ายแขวน
 planning:
   title: การวางแผนข้อมูลจำเพาะ
   items:
-    - Operating pressure and wall rigidity are defined in the approved product specification.
-    - Pressure-relief valve settings and maximum tolerances are confirmed for each model.
-    - Pressure and leak-test method, hold time and acceptance criteria are agreed per project.
-    - Material and UV requirements are reviewed against the target market; compliance documentation is confirmed per project.
-    - Pump, repair-kit and accessory inclusions are confirmed in the quotation and packing list.
+    - แรงดันใช้งานและความแข็งแกร่งของผนังถูกกำหนดไว้ในข้อกำหนดของผลิตภัณฑ์ที่ได้รับอนุมัติ
+    - การตั้งค่าวาล์วระบายแรงดันและความคลาดเคลื่อนสูงสุดได้รับการยืนยันสำหรับแต่ละรุ่น
+    - วิธีทดสอบแรงดันและการรั่วไหล เวลาพัก และเกณฑ์การยอมรับเป็นไปตามที่ตกลงกันในแต่ละโครงการ
+    - มีการตรวจสอบข้อกำหนดด้านวัสดุและรังสียูวีโดยเทียบกับตลาดเป้าหมาย เอกสารการปฏิบัติตามข้อกำหนดได้รับการยืนยันตามโครงการ
+    - การรวมปั๊ม ชุดซ่อม และอุปกรณ์เสริมได้รับการยืนยันในใบเสนอราคาและรายการบรรจุภัณฑ์
 terms:
   title: 'ข้อกำหนดทางการค้า: MOQ, เวลานำและข้อกำหนดตัวอย่าง'
   intro: ข้อกำหนดเชิงพาณิชย์เฉพาะโครงการได้รับการยืนยันในใบเสนอราคาของคุณตามขอบเขตผลิตภัณฑ์ การปรับแต่ง และฤดูกาล
@@ -143,13 +143,13 @@ checklist:
   title: 'รายการตรวจสอบ: สิ่งที่เราต้องการสำหรับใบเสนอราคาที่กำหนดเองที่แม่นยำ'
   intro: เตรียมรายละเอียดเหล่านี้ก่อนส่งคำถามของคุณเพื่อให้เราตรวจสอบข้อกำหนดของคุณเพื่อรับใบเสนอราคา OEM/ODM ที่ถูกต้อง
   items:
-    - 'Product type or reference product: rectangular, round, SPA or a custom configuration.'
-    - 'Target dimensions: length × width × outer wall height (or internal water depth goal).'
-    - 'Estimated order quantity: initial sample request plus projected mass production volume.'
-    - 'Branding requirements: number of logo colors, logo placement locations, and preferred EVA deck pad texture.'
-    - 'Target destination and delivery terms: FOB port, CIF, or DDP destination address.'
-    - 'Target retail or commercial launch date: your required delivery window.'
-    - 'Required compliance documentation: the regional standards and declarations your market requires. We confirm which requirements can be supported for the specific product and project.'
+    - 'ประเภทผลิตภัณฑ์หรือผลิตภัณฑ์อ้างอิง: สี่เหลี่ยม กลม SPA หรือการกำหนดค่าแบบกำหนดเอง'
+    - 'ขนาดเป้าหมาย: ยาว × กว้าง × ความสูงของผนังด้านนอก (หรือเป้าหมายความลึกของน้ำภายใน)'
+    - 'ปริมาณการสั่งซื้อโดยประมาณ: คำขอตัวอย่างเริ่มต้นบวกกับปริมาณการผลิตจำนวนมากที่คาดการณ์ไว้'
+    - 'ข้อกำหนดในการสร้างแบรนด์: จำนวนสีโลโก้ ตำแหน่งการวางโลโก้ และพื้นผิวแผ่นรองเด็ค EVA ที่ต้องการ'
+    - 'ปลายทางเป้าหมายและเงื่อนไขการจัดส่ง: พอร์ต FOB, ที่อยู่ปลายทาง CIF หรือ DDP'
+    - 'กำหนดเป้าหมายวันที่เปิดตัวร้านค้าปลีกหรือเชิงพาณิชย์: กรอบเวลาในการจัดส่งที่คุณต้องการ'
+    - 'เอกสารการปฏิบัติตามข้อกำหนดที่จำเป็น: มาตรฐานระดับภูมิภาคและการประกาศที่ตลาดของคุณต้องการ เรายืนยันว่าข้อกำหนดใดบ้างที่สามารถรองรับผลิตภัณฑ์และโครงการเฉพาะได้'
 faq:
   title: คำถามที่พบบ่อยเกี่ยวกับผู้ซื้อ OEM/ODM
   intro: คำตอบโดยตรงสำหรับคำถามที่ผู้ซื้อถามก่อนแชร์ภาพวาดหรือขอตัวอย่าง

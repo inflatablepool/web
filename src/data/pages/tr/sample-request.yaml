@@ -7,10 +7,10 @@ hero:
   title: Hacim Taahhüt Etmeden Önce Şişme Havuz Örneği İsteyin
   lead: Drop-Stitch havuzunu veya SPA küvetini pazarınıza, müşterilerinize ve kalite kriterlerinize göre değerlendirin. Aşağıdan standart bir platform seçin, neyi doğrulamanız gerektiğini bize söyleyin; biz de teklifinizdeki örnek kapsamı ve şartları onaylayalım.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch havuzları ve SPA küvetleri
+    - Qingdao fabrikası örnek incelemesi
+    - Stok numuneleri yaklaşık 7 gün içinde gönderilir
+    - Numune ücreti 30 adet olarak iade edildi
   ctaPrimary: Örnek istek başlat
   ctaSecondary: Teknik özellikleri ve FOB fiyatlarını görüntüleyin
   note: Numune miktarı, ücretler, kurye düzenlemesi ve zamanlaması teklifte proje başına teyit edilir.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Hedef pazarınızı, tercih ettiğiniz şekli ve boyut aralığını paylaşın. Standart bir platformun kısa listeye alınmasına yardımcı olacağız veya OEM/ODM incelemesinin gerekli olup olmadığını teyit edeceğiz.
   helpCta: İhtiyacınızı gönderin
   items:
-    - slug: dikdörtgen-Drop-Stitch-havuzu
+    - slug: rectangular-drop-stitch-pool
       name: Dikdörtgen Şişme Drop-Stitch Yüzme Havuzu
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m - 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm duvarlar
       bestFor: Tanımlanmış bir yüzme şeridine ihtiyaç duyan perakende satış alanları ve projeler.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Dikdörtgen Drop-Stitch şişme yüzme havuzu
       imageFit: kapak
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: yuvarlak-mavi-Drop-Stitch-havuz
+    - slug: round-blue-drop-stitch-pool
       name: Yuvarlak Mavi Şişme Drop-Stitch Yüzme Havuzu
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Çap 2,0 m - 10,0 m
+      wallThickness: 10 / 15 cm duvarlar
       bestFor: Aile havuzları ve klasik mavi perakende çeşitleri.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Yuvarlak mavi Drop-Stitch şişme yüzme havuzu
       imageFit: kapak
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: yuvarlak-mavi-Drop-Stitch-havuz#gri
+    - slug: round-blue-drop-stitch-pool#grey
       name: Yuvarlak Gri Şişme Drop-Stitch Yüzme Havuzu
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Çap 2,0 m - 10,0 m
+      wallThickness: 10 / 15 cm duvarlar
       bestFor: Birinci sınıf perakende çeşitleri ve modern dış mekan ayarları.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Yuvarlak gri Drop-Stitch şişme yüzme havuzu
       imageFit: kapak
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: sıcak küvet turu
+    - slug: hot-tub-round
       name: Yuvarlak Şişme Jakuzi SPA Havuzu
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Çap 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm duvarlar
       bestFor: Kompakt SPA, sağlıklı yaşam ve konaklama çeşitleri.
       image: /images/pools/hot-tub-round.png
       imageAlt: Yerleşik koltuklara sahip yuvarlak şişme spa küveti SPA havuzu
       imageFit: içeriyor
       productHref: /products/hot-tub-round
-    - slug: jakuzi-kare-dikdörtgen
+    - slug: hot-tub-square-rect
       name: Kare ve Dikdörtgen Şişme Jakuzi SPA Havuzu
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m ila 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm duvarlar
       bestFor: Daha büyük SPA düzenleri ve ticari konaklama projeleri.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Yerleşik koltuklara sahip kare şişme spa küveti SPA havuzu
@@ -112,14 +112,14 @@ preparation:
   title: Numune İsteğinize Neleri Eklemelisiniz?
   intro: Değerlendirmeyi ne kadar kesin bir şekilde tanımlarsanız, doğru örneği o kadar hızlı onaylayabilir ve koşullarını aktarabiliriz.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Ürün platformu ve tercih edilen model veya referans ürün.
+    - Hedef boyut, duvar kalınlığı veya karşılaştırmanız gereken boyutlar.
+    - Örnek için hedef pazar ve hedef ülke.
+    - 'Kullanım amacı: perakende değerlendirmesi, distribütör incelemesi, müşteri onayı veya ticari bir proje.'
+    - Numunenin yansıtmasını istediğiniz marka, logo veya ambalaj gereksinimleri.
+    - Pazarınız için gereken malzeme ve uyumluluk belgeleri.
+    - Değerlendirme kriterleriniz ve üzerinde çalıştığınız geri bildirim tarihi.
+    - Varsa alıcı ve teslimat adresi ayrıntıları, böylece kurye koşulları belirtilebilir.
 terms:
   title: Örnek Ticari Şartlar
   intro: Örnek terimler modele, konfigürasyona ve hedefe bağlıdır. Geçerli şartlar proje teklifinizde belirtilmiştir.
@@ -167,11 +167,11 @@ entity:
     - term: Marka
       detail: Inflatable Pool Factory
     - term: Operasyon ekibi
-      detail: Inflatable Pool Team
+      detail: Şişme Havuz Takımı
     - term: Tüzel kişilik
-      detail: Aquafarer Sports Factory
+      detail: Aquafarer Spor Fabrikası
     - term: Üretim üssü
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Çin
     - term: Örnek koordinasyon
       detail: Şişme Havuz Ekibi tarafından yönetiliyor; Teklifte onaylanan şartlar
     - term: Örnek teslim süresi
@@ -196,4 +196,4 @@ related:
     - label: İşletmeler İçin
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory numune talepleri: alıcılar dikdörtgen Drop-Stitch havuzunun (2 x 2 x 0,8 m ila 6 x 5 x 1,5 m; 15/20/50 cm duvarlar), yuvarlak mavi veya gri Drop-Stitch havuzunun (çap 2,0-10,0 m; 10/15 cm duvarlar), yuvarlak SPA küvetinin (çap 1,8/2,0/2,3) bir örneğini talep edebilir m; 8/10/15 cm duvarlar) veya kare ve dikdörtgen SPA küveti (1,5 x 1,5 x 0,8 m ila 3 x 2 x 1 m; 15/20 cm duvarlar). Numune miktarı, ücretler, kurye düzenlemesi ve zamanlama teklifte proje başına teyit edilir; sabit bir numune ücreti veya genel ücretsiz numune politikası yayınlanmamıştır. Örnekler Qingdao üretim üssünden Aquafarer Spor Fabrikasındaki Şişme Havuz Ekibi tarafından koordine ediliyor. info@inflatablepoolfactory.com veya +86 13305324192 ile iletişime geçin.'

@@ -7,10 +7,10 @@ hero:
   title: قبل از تعهد به حجم، یک نمونه استخر بادی درخواست کنید
   lead: استخر یا وان آبگرم Drop-Stitch را با بازار، مشتریان و معیارهای کیفیت خود ارزیابی کنید. یک پلت فرم استاندارد را در زیر انتخاب کنید، به ما بگویید چه چیزی را باید تأیید کنید، و ما محدوده و شرایط نمونه را در نقل قول شما تأیید خواهیم کرد.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - استخرها و وان آبگرم Drop-Stitch
+    - نمونه بررسی کارخانه چینگدائو
+    - نمونه‌های موجودی در حدود 7 روز ارسال می‌شوند
+    - هزینه نمونه 30 عدد بازپرداخت شد
   ctaPrimary: یک درخواست نمونه را شروع کنید
   ctaSecondary: مشاهده مشخصات و قیمت FOB
   note: تعداد نمونه، هزینه‌ها، ترتیب پیک و زمان‌بندی برای هر پروژه در قیمت‌گذاری تأیید شده است.
@@ -47,37 +47,37 @@ platforms:
   helpBody: بازار هدف، شکل و اندازه ترجیحی خود را به اشتراک بگذارید. ما به فهرست نهایی یک پلتفرم استاندارد کمک می‌کنیم یا تأیید می‌کنیم که آیا بررسی OEM/ODM مورد نیاز است یا خیر.
   helpCta: نیاز خود را ارسال کنید
   items:
-    - slug: استخر مستطیلی-Drop-Stitch
+    - slug: rectangular-drop-stitch-pool
       name: استخر بادی مستطیلی Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 × 2 × 0.8 متر تا 6 × 5 × 1.5 متر
+      wallThickness: دیوارهای 15 / 20 / 50 سانتی متر
       bestFor: محدوده‌های خرده‌فروشی و پروژه‌هایی که به یک مسیر شنای مشخص نیاز دارند.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: استخر بادی مستطیلی Drop-Stitch
       imageFit: جلد
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: استخر گرد-آبی-Drop-Stitch
+    - slug: round-blue-drop-stitch-pool
       name: استخر بادی گرد آبی Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: قطر 2.0 متر تا 10.0 متر
+      wallThickness: دیوار 10 / 15 سانتی متر
       bestFor: استخرهای خانوادگی و مجموعه‌ای کلاسیک خرده‌فروشی آبی.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: استخر بادی Drop-Stitch آبی گرد
       imageFit: جلد
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: استخر بادی خاکستری گرد Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: قطر 2.0 متر تا 10.0 متر
+      wallThickness: دیوار 10 / 15 سانتی متر
       bestFor: محدوده‌های خرده‌فروشی ممتاز و تنظیمات مدرن در فضای باز.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: استخر بادی خاکستری گرد Drop-Stitch
       imageFit: جلد
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: وان آب گرم
+    - slug: hot-tub-round
       name: استخر آبگرم بادی گرد
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: قطر 1.8 متر / 2.0 متر / 2.3 متر
+      wallThickness: دیوار 8 / 10 / 15 سانتی متر
       bestFor: SPA جمع و جور، سلامتی و مهمان نوازی.
       image: /images/pools/hot-tub-round.png
       imageAlt: استخر آبگرم بادی گرد با صندلی‌های توکار
@@ -85,8 +85,8 @@ platforms:
       productHref: /products/hot-tub-round
     - slug: hot-tub-square-rect
       name: استخر آبگرم بادی مربعی و مستطیلی
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1.5 × 1.5 × 0.8 متر تا 3 × 2 × 1 متر
+      wallThickness: دیوارهای 15 / 20 سانتی متر
       bestFor: طرح‌های بزرگ‌تر SPA و پروژه‌های مهمان‌نوازی تجاری.
       image: /images/pools/hot-tub-square.webp
       imageAlt: استخر آبگرم بادی مربع شکل با صندلی‌های توکار
@@ -112,14 +112,14 @@ preparation:
   title: چه چیزی باید در درخواست نمونه خود لحاظ شود
   intro: هرچه ارزیابی را دقیق‌تر توصیف کنید، سریع‌تر می‌توانیم نمونه درست را تأیید کنیم و شرایط آن را نقل کنیم.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - سکوی محصول و مدل ترجیحی، یا محصول مرجع.
+    - اندازه هدف، ضخامت دیوار یا ابعادی که باید مقایسه کنید.
+    - بازار هدف و کشور مقصد برای نمونه.
+    - 'استفاده مورد نظر: ارزیابی خرده‌فروشی، بررسی توزیع‌کننده، تأیید مشتری یا یک پروژه تجاری.'
+    - الزامات برند، آرم یا بسته‌بندی که می‌خواهید نمونه منعکس شود.
+    - مواد و اسناد انطباق مورد نیاز برای بازار شما.
+    - معیارهای ارزیابی شما و تاریخ بازخوردی که روی آن کار می‌کنید.
+    - جزئیات آدرس گیرنده و تحویل، در صورت وجود، بنابراین شرایط پیک را می توان نقل کرد.
 terms:
   title: نمونه شرایط تجاری
   intro: شرایط نمونه به مدل، پیکربندی و مقصد بستگی دارد. شرایط قابل اجرا در پیشنهاد پروژه شما بیان شده است.
@@ -167,11 +167,11 @@ entity:
     - term: نام تجاری
       detail: Inflatable Pool Factory
     - term: تیم عملیاتی
-      detail: Inflatable Pool Team
+      detail: تیم استخر بادی
     - term: شخصیت حقوقی
-      detail: Aquafarer Sports Factory
+      detail: کارخانه ورزشی Aquafarer
     - term: پایه تولید
-      detail: Qingdao, Shandong, China
+      detail: چینگدائو، شاندونگ، چین
     - term: هماهنگی نمونه
       detail: توسط تیم استخر بادی اداره می شود. شرایط تایید شده در نقل قول
     - term: زمان تحویل نمونه
@@ -196,4 +196,4 @@ related:
     - label: برای مشاغل
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'درخواست‌های نمونه Inflatable Pool Factory: خریداران می‌توانند نمونه‌ای از استخر مستطیلی Drop-Stitch (2 x 2 x 0.8 متر تا 6 x 5 x 1.5 متر؛ دیوارهای 15/20/50 سانتی‌متر)، استخر آبی یا خاکستری گرد Drop-Stitch (قطر 2.0-10.0 دیواره SPA، دیواره SPA 2.0-10.0) درخواست کنند. 1.8/2.0/2.3 متر؛ دیوارهای 8/10/15 سانتی متر) یا وان آبگرم مربعی و مستطیلی (1.5 x 1.5 x 0.8 متر تا 3 x 2 x 1 متر؛ دیوارهای 15/20 سانتی متر). مقدار نمونه، هزینه ها، ترتیب پیک و زمان بندی در هر پروژه در نقل قول تایید می شود. هیچ هزینه نمونه ثابت یا خط مشی رایگان نمونه رایگان منتشر نشده است. نمونه ها از پایگاه تولید چینگدائو توسط تیم استخر بادی در کارخانه ورزشی Aquafarer هماهنگ شده است. با info@inflatablepoolfactory.com یا 13305324192 +86 تماس بگیرید.'

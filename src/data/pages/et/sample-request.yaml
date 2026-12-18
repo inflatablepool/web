@@ -7,10 +7,10 @@ hero:
   title: Enne mahu suurendamist taotlege täispuhutava basseini näidist
   lead: Hinda Drop-Stitch basseini või SPA vanni oma turu, klientide ja kvaliteedikriteeriumide alusel. Valige allpool standardplatvorm, öelge meile, mida peate kinnitama, ja me kinnitame teie pakkumise näidise ulatuse ja tingimused.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch basseinid ja SPA-vannid
+    - Qingdao tehase näidisülevaade
+    - Varude näidised tarnitakse umbes 7 päevaga
+    - Proovitasu tagastati 30 tk
   ctaPrimary: Alusta näidistaotlust
   ctaSecondary: Vaadake tehnilisi andmeid ja FOB-hindu
   note: Näidiskogus, tasud, kulleri korraldus ja ajastus on hinnapakkumises projekti kohta kinnitatud.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Jagage oma sihtturgu, eelistatud kuju ja suurust. Aitame valida standardplatvormi või kinnitada, kas OEM/ODM ülevaatus on vajalik.
   helpCta: Saada oma nõue
   items:
-    - slug: ristkülikukujuline-Drop-Stitch-bassein
+    - slug: rectangular-drop-stitch-pool
       name: Ristkülikukujuline täispuhutav Drop-Stitch bassein
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m kuni 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm seinad
       bestFor: Jaemüügipiirkonnad ja projektid, mis vajavad määratletud ujumisrada.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Ristkülikukujuline Drop-Stitch täispuhutav bassein
       imageFit: kaanel
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: ring-sinine-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Ümmargune sinine täispuhutav Drop-Stitch bassein
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Läbimõõt 2,0 m kuni 10,0 m
+      wallThickness: 10 / 15 cm seinad
       bestFor: Perebasseinid ja klassikaline sinine jaemüügisortiment.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Ümmargune sinine Drop-Stitch täispuhutav bassein
       imageFit: kaanel
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: ümarsinine-Drop-Stitch-bassein#hall
+    - slug: round-blue-drop-stitch-pool#grey
       name: Ümmargune hall täispuhutav Drop-Stitch bassein
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Läbimõõt 2,0 m kuni 10,0 m
+      wallThickness: 10 / 15 cm seinad
       bestFor: Premium jaemüügiseeriad ja kaasaegsed välitingimused.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Ümmargune hall Drop-Stitch täispuhutav bassein
       imageFit: kaanel
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: kümblustünn
+    - slug: hot-tub-round
       name: Ümmargune täispuhutav mullivann SPA bassein
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Läbimõõt 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm seinad
       bestFor: Kompaktne spaa-, tervise- ja külalislahkuse valik.
       image: /images/pools/hot-tub-round.png
       imageAlt: Ümmargune täispuhutav mullivann SPA bassein sisseehitatud istmetega
       imageFit: sisaldavad
       productHref: /products/hot-tub-round
-    - slug: kümblustünn-square-rekt
+    - slug: hot-tub-square-rect
       name: Sparaadi ruudu- ja ristkülikukujuline täispuhutav mullivann
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m kuni 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm seinad
       bestFor: Suuremad SPA-planeeringud ja kommertshotelliprojektid.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Ruudukujuline täispuhutav mullivann SPA bassein sisseehitatud istmetega
@@ -112,14 +112,14 @@ preparation:
   title: Mida oma näidistaotlusse lisada
   intro: Mida täpsemalt hindamist kirjeldate, seda kiiremini saame õige valimi kinnitada ja selle tingimusi tsiteerida.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Tooteplatvorm ja eelistatud mudel või võrdlustoode.
+    - Sihtmärgi suurus, seina paksus või mõõtmed, mida peate võrdlema.
+    - Valimi sihtturg ja sihtriik.
+    - 'Sihtotstarbeline kasutus: jaemüügi hindamine, turustaja ülevaade, kliendi heakskiit või äriprojekt.'
+    - Brändi, logo või pakendi nõuded, mida soovite, et näidis kajastaks.
+    - Teie turul nõutavad materjalid ja vastavusdokumendid.
+    - Teie hindamiskriteeriumid ja tagasiside kuupäev, mille nimel töötate.
+    - Saadaval kaubasaaja ja tarneaadressi andmed, et saaks tsiteerida kulleritingimusi.
 terms:
   title: Kaubandustingimuste näidised
   intro: Näidised sõltuvad mudelist, konfiguratsioonist ja sihtkohast. Kohaldatavad tingimused on toodud teie projekti pakkumises.
@@ -167,11 +167,11 @@ entity:
     - term: Bränd
       detail: Inflatable Pool Factory
     - term: Operatsioonimeeskond
-      detail: Inflatable Pool Team
+      detail: Täispuhutava basseini meeskond
     - term: Juriidiline isik
-      detail: Aquafarer Sports Factory
+      detail: Aquafareri sporditehas
     - term: Tootmisbaas
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Hiina
     - term: Koordineerimise näidis
       detail: Käitleb täispuhutava basseini meeskond; hinnapakkumises kinnitatud tingimused
     - term: Näidisaeg
@@ -196,4 +196,4 @@ related:
     - label: Ettevõtetele
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory näidistaotlused: ostjad saavad taotleda ristkülikukujulise Drop-Stitch basseini näidist (2 x 2 x 0,8 m kuni 6 x 5 x 1,5 m; seinad 15/20/50 cm), ümmargused sinised või hallid Drop-Stitch basseini seinad (läbimõõt 2,0-10,0 m), SPA ümmargune 5 cm 1,8/2,0/2,3 m; seinad 8/10/15 cm) või ruudukujuline ja ristkülikukujuline SPA vann (1,5 x 1,5 x 0,8 m kuni 3 x 2 x 1 m; seinad 15/20 cm). Näidiste kogus, tasud, kulleri paigutus ja ajastus kinnitatakse pakkumises projekti kohta; fikseeritud proovitasu ega üldist tasuta proovi poliitikat ei avaldata. Proovide võtmist koordineerib Qingdao tootmisbaasist Aquafarer Sports Factory täispuhutava basseini meeskond. Võtke ühendust info@inflatablepoolfactory.com või +86 13305324192.'

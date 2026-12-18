@@ -65,7 +65,7 @@ const LANGS = [
   'fa',
 ];
 const CACHE_FILE = path.join(ROOT, '.cache', `${PAGE}-l10n-cache.json`);
-const SKIP_KEYS = new Set(['href', 'icon', 'variant', 'id', 'step']);
+const SKIP_KEYS = new Set(['href', 'icon', 'variant', 'id', 'step', 'slug', 'publishDate']);
 const BATCH = 16;
 const MAX_CHARS = 4000;
 
@@ -177,9 +177,15 @@ function shouldTranslate(key, value) {
   return true;
 }
 
-function gather(node, out) {
+function gather(node, out, parentKey = '') {
   if (Array.isArray(node)) {
-    for (const item of node) gather(item, out);
+    for (const item of node) {
+      if (typeof item === 'string') {
+        if (shouldTranslate(parentKey, item)) out.push({ key: parentKey, text: item });
+      } else {
+        gather(item, out, parentKey);
+      }
+    }
     return;
   }
   if (node && typeof node === 'object') {
@@ -187,7 +193,7 @@ function gather(node, out) {
       if (typeof value === 'string') {
         if (shouldTranslate(key, value)) out.push({ key, text: value });
       } else {
-        gather(value, out);
+        gather(value, out, key);
       }
     }
   }
@@ -259,15 +265,22 @@ async function translateBatch(texts, lang) {
   return null;
 }
 
-function apply(node, lang) {
-  if (Array.isArray(node)) return node.map((item) => apply(item, lang));
+function apply(node, lang, parentKey = '') {
+  if (Array.isArray(node)) {
+    return node.map((item) => {
+      if (typeof item === 'string' && shouldTranslate(parentKey, item)) {
+        return cache[lang + '::' + item] || item;
+      }
+      return apply(item, lang, parentKey);
+    });
+  }
   if (node && typeof node === 'object') {
     const out = {};
     for (const [key, value] of Object.entries(node)) {
       if (typeof value === 'string' && shouldTranslate(key, value)) {
         out[key] = cache[lang + '::' + value] || value;
       } else if (value && typeof value === 'object') {
-        out[key] = apply(value, lang);
+        out[key] = apply(value, lang, key);
       } else {
         out[key] = value;
       }

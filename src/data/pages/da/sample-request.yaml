@@ -7,10 +7,10 @@ hero:
   title: Anmod om en oppustelig poolprøve, før du forpligter dig til volumen
   lead: Vurder en Drop-Stitch pool eller spabad i forhold til dit marked, dine kunder og dine kvalitetskriterier. Vælg en standardplatform nedenfor, fortæl os, hvad du skal verificere, og vi vil bekræfte prøveomfanget og vilkårene i dit tilbud.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Drop-Stitch pools og spabade
+    - Qingdao fabriksprøvegennemgang
+    - Lagerprøver sendes om cirka 7 dage
+    - Prøvegebyr refunderes ved 30 stk
   ctaPrimary: Start en prøveanmodning
   ctaSecondary: Se specifikationer og FOB-priser
   note: Prøvemængde, gebyrer, kurerarrangement og timing er bekræftet pr. projekt i tilbuddet.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Del dit målmarked, foretrukne form og størrelsesinterval. Vi hjælper med at udvælge en standardplatform eller bekræfte, om en OEM/ODM-gennemgang er nødvendig.
   helpCta: Send dit krav
   items:
-    - slug: rektangulær-Drop-Stitch-pool
+    - slug: rectangular-drop-stitch-pool
       name: Rektangulær oppustelig Drop-Stitch swimmingpool
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m til 6 x 5 x 1,5 m
+      wallThickness: 15 / 20 / 50 cm vægge
       bestFor: Detailområder og projekter, der har brug for en defineret svømmebane.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Rektangulær Drop-Stitch oppustelig swimmingpool
       imageFit: omslag
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: rund-blå-Drop-Stitch-pool
+    - slug: round-blue-drop-stitch-pool
       name: Rund blå oppustelig Drop-Stitch swimmingpool
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diameter 2,0 m til 10,0 m
+      wallThickness: 10 / 15 cm vægge
       bestFor: Familiepools og et klassisk blåt detailsortiment.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Rund blå Drop-Stitch oppustelig swimmingpool
       imageFit: omslag
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: rund-blå-Drop-Stitch-pool#grå
+    - slug: round-blue-drop-stitch-pool#grey
       name: Rund Grå oppustelig Drop-Stitch swimmingpool
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diameter 2,0 m til 10,0 m
+      wallThickness: 10 / 15 cm vægge
       bestFor: Premium detailserier og moderne udendørs omgivelser.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Rund grå Drop-Stitch oppustelig swimmingpool
       imageFit: omslag
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: boblebad-runde
+    - slug: hot-tub-round
       name: Rund oppustelig spabad SPA-pool
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Diameter 1,8 m / 2,0 m / 2,3 m
+      wallThickness: 8 / 10 / 15 cm vægge
       bestFor: Kompakte SPA-, wellness- og gæstfrihedssortimenter.
       image: /images/pools/hot-tub-round.png
       imageAlt: Rund oppustelig spabad SPA-pool med indbyggede sæder
       imageFit: indeholder
       productHref: /products/hot-tub-round
-    - slug: hot-tub-firkantet-rect
+    - slug: hot-tub-square-rect
       name: Kvadratisk og rektangulær oppustelig spabad SPA-pool
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m til 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm vægge
       bestFor: Større SPA-layouts og kommercielle gæstfrihedsprojekter.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Kvadratisk oppustelig spabad SPA-pool med indbyggede sæder
@@ -112,14 +112,14 @@ preparation:
   title: Hvad skal du inkludere i din prøveanmodning
   intro: Jo mere præcist du beskriver evalueringen, jo hurtigere kan vi bekræfte den rigtige prøve og citere dens vilkår.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Produktplatform og foretrukken model eller et referenceprodukt.
+    - Målstørrelse, vægtykkelse eller de dimensioner, du skal sammenligne.
+    - Målmarked og destinationsland for stikprøven.
+    - 'Tilsigtet brug: detailevaluering, distributørgennemgang, kundegodkendelse eller et kommercielt projekt.'
+    - Krav til branding, logo eller emballage, du ønsker, at prøven skal afspejle.
+    - Der kræves materiale og overensstemmelsesdokumenter til dit marked.
+    - Dine evalueringskriterier og den feedbackdato, du arbejder hen imod.
+    - Modtager- og leveringsadresseoplysninger, hvis de er tilgængelige, så kurervilkår kan oplyses.
 terms:
   title: Eksempler på kommercielle vilkår
   intro: Eksempler på termer afhænger af model, konfiguration og destination. De gældende vilkår fremgår af dit projekttilbud.
@@ -167,11 +167,11 @@ entity:
     - term: Mærke
       detail: Inflatable Pool Factory
     - term: Driftsteam
-      detail: Inflatable Pool Team
+      detail: Team med oppustelig pool
     - term: Juridisk enhed
       detail: Aquafarer Sports Factory
     - term: Produktionsbase
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Kina
     - term: Eksempel på koordinering
       detail: Behandlet af det oppustelige pool-team; vilkår bekræftet i tilbuddet
     - term: Eksempel leveringstid
@@ -196,4 +196,4 @@ related:
     - label: For virksomheder
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'Inflatable Pool Factory prøveanmodninger: købere kan anmode om en prøve af den rektangulære Drop-Stitch pool (2 x 2 x 0,8 m til 6 x 5 x 1,5 m; 15/20/50 cm vægge), rund blå eller grå Drop-Stitch pool (diameter 2,0-10,0 m, væg 10,0 m diameter), rund SPA 10,0 m; 1,8/2,0/2,3 m; 8/10/15 cm vægge) eller firkantet og rektangulært SPA-kar (1,5 x 1,5 x 0,8 m til 3 x 2 x 1 m; 15/20 cm vægge). Prøvemængde, gebyrer, kurerarrangement og timing er bekræftet pr. projekt i tilbuddet; ingen fast prøveafgift eller generel politik for gratis prøveudtagning offentliggøres. Prøver koordineres fra Qingdaos produktionsbase af det oppustelige poolteam på Aquafarer Sports Factory. Kontakt info@inflatablepoolfactory.com eller +86 13305324192.'

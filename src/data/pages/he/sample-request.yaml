@@ -7,10 +7,10 @@ hero:
   title: בקשו דגימת בריכה מתנפחת לפני שאתם מתחייבים לנפח
   lead: הערך בריכה Drop-Stitch או אמבט ספא מול השוק שלך, הלקוחות שלך וקריטריוני האיכות שלך. בחר פלטפורמה סטנדרטית למטה, ספר לנו מה אתה צריך כדי לאמת, ואנו נאשר את ההיקף והתנאים לדוגמה בהצעת המחיר שלך.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - בריכות Drop-Stitch ואמבטיות ספא
+    - סקירה לדוגמה של מפעל צ'ינגדאו
+    - דגימות מלאי נשלחות תוך כ-7 ימים
+    - עמלה לדוגמה הוחזרה ב-30 יחידות
   ctaPrimary: התחל בקשה לדוגמה
   ctaSecondary: הצג מפרט ומחירי FOB
   note: כמות לדוגמה, חיובים, סידור שליחים ותזמון מאושרים לפי פרויקט בהצעת המחיר.
@@ -47,46 +47,46 @@ platforms:
   helpBody: שתף את שוק היעד שלך, את הצורה המועדפת וטווח המידות. אנו נעזור לרשום פלטפורמה סטנדרטית או לאשר אם יש צורך בסקירת OEM/ODM.
   helpCta: שלח את הדרישה שלך
   items:
-    - slug: מלבן-Drop-Stitch-בריכה
+    - slug: rectangular-drop-stitch-pool
       name: בריכת שחייה מתנפחת Drop-Stitch מלבנית
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0.8 מ' עד 6 x 5 x 1.5 מ'
+      wallThickness: קירות של 15 / 20 / 50 ס"מ
       bestFor: טווחי קמעונאות ופרויקטים שצריכים נתיב שחייה מוגדר.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: בריכת שחייה מתנפחת Drop-Stitch מלבנית
       imageFit: כריכה
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: עגול-כחול-Drop-Stitch-בריכה
+    - slug: round-blue-drop-stitch-pool
       name: בריכת שחייה מתנפחת כחולה עגולה Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: קוטר 2.0 מ' עד 10.0 מ'
+      wallThickness: 10 / 15 ס"מ קירות
       bestFor: בריכות משפחתיות ומבחר קמעונאי כחול קלאסי.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: בריכת שחייה מתנפחת Drop-Stitch כחולה עגולה
       imageFit: כריכה
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: round-blue-Drop-Stitch-pool#grey
+    - slug: round-blue-drop-stitch-pool#grey
       name: בריכת שחייה מתנפחת אפור עגולה Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: קוטר 2.0 מ' עד 10.0 מ'
+      wallThickness: 10 / 15 ס"מ קירות
       bestFor: טווחי קמעונאות מובחרים והגדרות חוץ מודרניות.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: בריכת שחייה מתנפחת Drop-Stitch אפורה עגולה
       imageFit: כריכה
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: סיבוב ג'קוזי
+    - slug: hot-tub-round
       name: בריכת ספא עגולה עם ג'קוזי מתנפח
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: קוטר 1.8 מ' / 2.0 מ' / 2.3 מ'
+      wallThickness: קירות 8 / 10 / 15 ס"מ
       bestFor: מגוון ספא, בריאות ואירוח קומפקטי.
       image: /images/pools/hot-tub-round.png
       imageAlt: בריכת ספא עם ג'קוזי מתנפח עגול עם מושבים מובנים
       imageFit: להכיל
       productHref: /products/hot-tub-round
-    - slug: ג'קוזי-ריבוע-רקט
+    - slug: hot-tub-square-rect
       name: בריכת ספא ג'קוזי מתנפח מרובע ומלבני
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1.5 x 1.5 x 0.8 מ' עד 3 x 2 x 1 מ'
+      wallThickness: 15 / 20 ס"מ קירות
       bestFor: פריסות ספא גדולות יותר ופרויקטי אירוח מסחריים.
       image: /images/pools/hot-tub-square.webp
       imageAlt: בריכת ספא ג'קוזי מתנפח מרובע עם מושבים מובנים
@@ -112,14 +112,14 @@ preparation:
   title: מה לכלול בבקשה לדוגמה שלך
   intro: ככל שתתאר את ההערכה בצורה מדויקת יותר, כך נוכל לאשר את המדגם הנכון ולצטט מהר יותר את תנאיו.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - פלטפורמת מוצר ודגם מועדף, או מוצר ייחוס.
+    - גודל היעד, עובי הדופן או המידות שאתה צריך כדי להשוות.
+    - שוק היעד ומדינת היעד של המדגם.
+    - 'שימוש מיועד: הערכה קמעונאית, סקירת מפיצים, אישור לקוח או פרויקט מסחרי.'
+    - דרישות מיתוג, לוגו או אריזה שאתה רוצה שהדוגמה תשקף.
+    - חומר ומסמכי תאימות הנדרשים עבור השוק שלך.
+    - קריטריוני ההערכה שלך ותאריך המשוב שאליו אתה עובד.
+    - פרטי הנמען וכתובת המשלוח, אם זמינים, כך שניתן יהיה לצטט את תנאי השליח.
 terms:
   title: תנאים מסחריים לדוגמה
   intro: מונחים לדוגמה תלויים בדגם, בתצורה וביעד. התנאים הרלוונטיים מצוינים בהצעת המחיר לפרויקט שלך.
@@ -167,11 +167,11 @@ entity:
     - term: מותג
       detail: Inflatable Pool Factory
     - term: צוות הפעלה
-      detail: Inflatable Pool Team
+      detail: צוות בריכה מתנפחת
     - term: ישות משפטית
-      detail: Aquafarer Sports Factory
+      detail: מפעל ספורט אקוופארר
     - term: בסיס ייצור
-      detail: Qingdao, Shandong, China
+      detail: צ'ינגדאו, שאנדונג, סין
     - term: תיאום לדוגמה
       detail: מטופל על ידי צוות הבריכה המתנפחת; תנאים שאושרו בהצעת המחיר
     - term: זמן אספקה לדוגמה
@@ -196,4 +196,4 @@ related:
     - label: לעסקים
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: 'בקשות לדוגמא Inflatable Pool Factory: קונים יכולים לבקש דגימה של בריכת Drop-Stitch המלבנית (2 x 2 x 0.8 מ'' עד 6 x 5 x 1.5 מ''; קירות 15/20/50 ס"מ), בריכת Drop-Stitch עגולה כחולה או אפורה (קוטר 2.0-10.0 ס"מ קיר 10/15 ס"מ אמבט SPA קוטר; 1.8/2.0/2.3 מ''; קירות 8/10/15 ס"מ) או אמבט ספא מרובע ומלבני (1.5 על 1.5 על 0.8 מ'' עד 3 על 2 על 1 מ''; קירות 15/20 ס"מ). כמות מדגם, חיובים, סידור שליחים ותזמון מאושרים לפי פרויקט בהצעת המחיר; לא מתפרסמת עמלת דגימה קבועה או מדיניות כללית של דגימות חינם. הדגימות מתואמות מבסיס הייצור של צ''ינגדאו על ידי צוות הבריכה המתנפחת במפעל הספורט Aquafarer. צור קשר עם info@inflatablepoolfactory.com או +86 13305324192.'

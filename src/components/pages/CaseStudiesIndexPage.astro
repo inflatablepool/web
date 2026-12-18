@@ -1,0 +1,85 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { toAssetUrl } from '~/utils/images';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const index = content.index ?? {};
+const cases = content.cases ?? [];
+const cta = content.cta ?? {};
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{index.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{index.title}</h1>
+    <p class="mt-4 text-lg text-gray-500 dark:text-slate-400 leading-relaxed">{index.lead}</p>
+  </header>
+
+  <div class="grid gap-6 md:grid-cols-2">
+    {
+      cases.map((entry: any) => (
+        <a
+          href={`/${locale}/case-studies/${entry.slug}/`}
+          class="group block bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+        >
+          {entry.image && (
+            <img
+              src={toAssetUrl(entry.image)}
+              alt={entry.imageAlt ?? entry.title}
+              class="aspect-[3/2] w-full object-cover"
+              width="1536"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          )}
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              {(entry.tags ?? []).slice(0, 4).map((tag: string) => (
+                <span class="px-2.5 py-0.5 text-xs font-medium rounded-full bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-400">
+                  {tag}
+                </span>
+              ))}
+            </div>
+            <h2 class="text-lg font-semibold font-heading dark:text-slate-100 leading-snug group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+              {entry.title}
+            </h2>
+            <p class="mt-2 text-sm text-gray-500 dark:text-slate-400 leading-relaxed line-clamp-3">{entry.summary}</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-sky-700 dark:text-sky-400">
+              {index.readLabel}
+              <Icon name="tabler:arrow-right" class="w-4 h-4" />
+            </span>
+          </div>
+        </a>
+      ))
+    }
+  </div>
+</section>
+
+<section class="bg-gray-900 dark:bg-slate-800">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 text-center">
+    <h2 class="text-3xl font-bold tracking-tight text-white mb-4">{cta.title}</h2>
+    <p class="text-gray-300 mb-8">{cta.body}</p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a
+        href={localizeHref('/request-quotation', locale)}
+        class="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all"
+      >
+        <Icon name="tabler:file-invoice" class="w-5 h-5" />
+        {cta.primary}
+      </a>
+      <a
+        href={localizeHref('/oem-odm', locale)}
+        class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
+      >
+        {cta.secondary}
+      </a>
+    </div>
+  </div>
+</section>

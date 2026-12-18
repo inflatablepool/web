@@ -7,10 +7,10 @@ hero:
   title: Demandez un échantillon de piscine gonflable avant de vous engager sur le volume
   lead: Évaluez une piscine ou un spa Drop-Stitch par rapport à votre marché, vos clients et vos critères de qualité. Choisissez une plate-forme standard ci-dessous, dites-nous ce que vous devez vérifier et nous confirmerons la portée et les conditions de l'échantillon dans votre devis.
   chips:
-    - Drop-stitch pools and SPA tubs
-    - Qingdao factory sample review
-    - Stock samples ship in about 7 days
-    - Sample fee refunded at 30 pcs
+    - Piscines et baignoires SPA Drop-Stitch
+    - Examen d'échantillons d'usine de Qingdao
+    - Les échantillons de stock sont expédiés sous environ 7 jours
+    - Frais d'échantillonnage remboursés à 30 pièces
   ctaPrimary: Lancer une demande d'échantillon
   ctaSecondary: Afficher les spécifications et les prix FOB
   note: La quantité d'échantillon, les frais, les modalités de messagerie et le calendrier sont confirmés par projet dans le devis.
@@ -47,46 +47,46 @@ platforms:
   helpBody: Partagez votre marché cible, votre forme préférée et votre gamme de tailles. Nous vous aiderons à présélectionner une plate-forme standard ou à confirmer si un examen OEM/ODM est nécessaire.
   helpCta: Envoyez votre demande
   items:
-    - slug: piscine-Drop-Stitch-rectangulaire
+    - slug: rectangular-drop-stitch-pool
       name: Piscine gonflable rectangulaire Drop-Stitch
-      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
-      wallThickness: 15 / 20 / 50 cm walls
+      sizeRange: 2 x 2 x 0,8 m à 6 x 5 x 1,5 m
+      wallThickness: Murs 15 / 20 / 50 cm
       bestFor: Gammes de vente au détail et projets nécessitant un couloir de nage défini.
       image: /images/pools/rectangular-pool-2.webp
       imageAlt: Piscine gonflable rectangulaire Drop-Stitch
       imageFit: couverture
       productHref: /products/rectangular-drop-stitch-pool
-    - slug: rond-bleu-Drop-Stitch-piscine
+    - slug: round-blue-drop-stitch-pool
       name: Piscine gonflable ronde bleue Drop-Stitch
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diamètre 2,0 m à 10,0 m
+      wallThickness: Murs de 10 / 15 cm
       bestFor: Piscines familiales et assortiment de vente au détail bleu classique.
       image: /images/pools/round-blue-pool-1.webp
       imageAlt: Piscine gonflable ronde bleue Drop-Stitch
       imageFit: couverture
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: rond-bleu-Drop-Stitch-piscine#gris
+    - slug: round-blue-drop-stitch-pool#grey
       name: Piscine gonflable Drop-Stitch ronde grise
-      sizeRange: Diameter 2.0 m to 10.0 m
-      wallThickness: 10 / 15 cm walls
+      sizeRange: Diamètre 2,0 m à 10,0 m
+      wallThickness: Murs de 10 / 15 cm
       bestFor: Gammes de vente au détail haut de gamme et espaces extérieurs modernes.
       image: /images/pools/round-grey-pool-1.webp
       imageAlt: Piscine gonflable ronde grise Drop-Stitch
       imageFit: couverture
       productHref: /products/round-blue-drop-stitch-pool
-    - slug: tour de spa
+    - slug: hot-tub-round
       name: Piscine SPA gonflable ronde
-      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
-      wallThickness: 8 / 10 / 15 cm walls
+      sizeRange: Diamètre 1,8 m / 2,0 m / 2,3 m
+      wallThickness: Murs de 8 / 10 / 15 cm
       bestFor: Assortiments compacts SPA, bien-être et hôtellerie.
       image: /images/pools/hot-tub-round.png
       imageAlt: Piscine SPA gonflable ronde avec sièges intégrés
       imageFit: contiennent
       productHref: /products/hot-tub-round
-    - slug: jacuzzi-carré-rect
+    - slug: hot-tub-square-rect
       name: Piscine SPA gonflable carrée et rectangulaire
-      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
-      wallThickness: 15 / 20 cm walls
+      sizeRange: 1,5 x 1,5 x 0,8 m à 3 x 2 x 1 m
+      wallThickness: Murs de 15 / 20 cm
       bestFor: Aménagements de SPA plus grands et projets d'hospitalité commerciale.
       image: /images/pools/hot-tub-square.webp
       imageAlt: Piscine SPA gonflable carrée avec sièges intégrés
@@ -112,14 +112,14 @@ preparation:
   title: Ce qu'il faut inclure dans votre demande d'échantillon
   intro: Plus vous décrivez l'évaluation avec précision, plus vite nous pouvons confirmer le bon échantillon et citer ses termes.
   items:
-    - Product platform and preferred model, or a reference product.
-    - Target size, wall thickness or the dimensions you need to compare.
-    - Target market and destination country for the sample.
-    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
-    - Branding, logo or packaging requirements you want the sample to reflect.
-    - Material and compliance documents required for your market.
-    - Your evaluation criteria and the feedback date you are working toward.
-    - Consignee and delivery address details, if available, so courier terms can be quoted.
+    - Plateforme produit et modèle préféré, ou produit de référence.
+    - Taille cible, épaisseur de paroi ou dimensions à comparer.
+    - Marché cible et pays de destination de l'échantillon.
+    - 'Utilisation prévue : évaluation de vente au détail, examen du distributeur, approbation du client ou projet commercial.'
+    - Exigences en matière de marque, de logo ou d'emballage que vous souhaitez que l'échantillon reflète.
+    - Documents matériels et de conformité requis pour votre marché.
+    - Vos critères d'évaluation et la date de retour d'information vers laquelle vous travaillez.
+    - Détails du destinataire et de l'adresse de livraison, si disponibles, afin que les conditions de messagerie puissent être indiquées.
 terms:
   title: Exemples de conditions commerciales
   intro: Les exemples de termes dépendent du modèle, de la configuration et de la destination. Les conditions applicables sont indiquées dans votre devis de projet.
@@ -167,11 +167,11 @@ entity:
     - term: Marque
       detail: Inflatable Pool Factory
     - term: Équipe opérationnelle
-      detail: Inflatable Pool Team
+      detail: Équipe Piscine Gonflable
     - term: Personne morale
-      detail: Aquafarer Sports Factory
+      detail: Usine de sports Aquafarer
     - term: Base de production
-      detail: Qingdao, Shandong, China
+      detail: Qingdao, Shandong, Chine
     - term: Coordination d'échantillons
       detail: Géré par l'équipe de la piscine gonflable ; modalités confirmées dans le devis
     - term: Exemple de délai de livraison
@@ -196,4 +196,4 @@ related:
     - label: Pour les entreprises
       href: /for-businesses
 ai:
-  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
+  summary: "Demandes d'échantillons Inflatable Pool Factory : les acheteurs peuvent demander un échantillon de la piscine rectangulaire Drop-Stitch (2 x 2 x 0,8 m à 6 x 5 x 1,5 m ; parois 15/20/50 cm), de la piscine ronde Drop-Stitch bleue ou grise (diamètre 2,0-10,0 m ; parois 10/15 cm), de la baignoire SPA ronde (diamètre 1,8/2,0/2,3). m ; parois 8/10/15 cm) ou baignoire SPA carrée et rectangulaire (1,5 x 1,5 x 0,8 m à 3 x 2 x 1 m ; parois 15/20 cm). La quantité d'échantillon, les frais, les modalités de messagerie et le calendrier sont confirmés par projet dans le devis ; aucun frais d'échantillonnage fixe ni politique générale d'échantillonnage gratuit n'est publié. Les échantillons sont coordonnés depuis la base de production de Qingdao par l'équipe de piscine gonflable d'Aquafarer Sports Factory. Contactez info@inflatablepoolfactory.com ou +86 13305324192."
