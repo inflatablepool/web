@@ -1,0 +1,217 @@
+breadcrumb: Specifikacije skupine in cenik FOB
+meta:
+  title: Specifikacije skupine in cenik FOB
+  description: Specifikacije bazenov Drop-Stitch in cene FOB Qingdao za okrogle, pravokotne in kvadratne bazene ter masažne kadi SPA, z velikostmi, stenami in težo.
+hero:
+  eyebrow: Tovarniški cenik
+  title: Specifikacije skupine in cenik FOB
+  lead: Celoten katalog bazenov Drop-Stitch — velikosti, debeline sten, teže in veleprodajne cene FOB Qingdao.
+  priceBasis: FOB Qingdao, USD — okvirna referenčna cena. Količinska osnova in končna cena sta potrjeni v vaši ponudbi.
+  updated: 'Cenik je bil nazadnje posodobljen:'
+toc:
+  - href: '#reading-guide'
+    label: Kako brati
+  - href: '#round'
+    label: Okrogli bazeni
+  - href: '#rect-square'
+    label: Pravokoten / Kvadraten
+  - href: '#hot-tub-square-rect'
+    label: Square / Rect SPA
+  - href: '#hot-tub-round'
+    label: Okrogli SPA
+  - href: '#accessories'
+    label: Dodatki
+  - href: '#pricing-rules'
+    label: Cenovna pravila
+  - href: '#pressure'
+    label: Tlak in varnost
+  - href: '#production'
+    label: Proizvodnja
+  - href: '#videos'
+    label: Videoposnetki
+  - href: '#advantages'
+    label: Zakaj uvoziti
+keyFeatures:
+  - icon: tabler:shield-check
+    title: Trdna trdnost
+    description: Pri standardnem delovnem tlaku 4–5 PSI stene Drop-Stitch tvorijo ravno, trdno površino, ki se upira sesedanju ali upogibanju navznoter. Uporabniki se lahko naslonijo na steno; ne sedite, ne stojte ali skačite na platišče, razen če to izrecno dovoljuje dokumentacija modela.
+  - icon: tabler:box
+    title: Samonosna integrirana lupina
+    description: Notranja natezna geometrija Drop-Stitch in natančni vzorci naredijo bazen stabilno, enotno strukturo v trenutku, ko se napihne - brez zarjavelih kovinskih delov, ohlapnih pritrdilnih elementov ali prask na okvirju.
+  - icon: tabler:ruler-2
+    title: Velikosti za vsak scenarij
+    description: Okrogli, kvadratni in pravokotni modeli od kompaktnih 1,5 m osebnih bazenov do 10 m komercialnih bazenov — z možnostmi vgradnih sedežev in 5 mm izoliranim dnom, ki jih spremeni v izolirane kopalne kadi za uporabo z zunanjimi grelci.
+  - icon: tabler:bolt
+    title: 5–15 minutna nastavitev
+    description: One person with the included 1000W electric pump inflates a pool to full rigidity in 5–15 minutes; deflated, it folds into carton packaging for minimal off-season storage.
+readingGuide:
+  title: Kako brati ta cenik
+  intro: The columns use different units for different things. Check the definitions before comparing models or estimating water volume.
+  items:
+    - title: Velikost
+      body: Nazivne zunanje mere v metrih. Za okrogle bazene je to premer x višina stene; for rectangular and square pools it is length x width x wall height. Internal dimensions can differ because the inflated wall takes up space.
+    - title: Zid
+      body: Inflated Drop-Stitch wall or chamber thickness (10, 15, 20 or 50 cm). The per-SKU tables below list the exact wall option for each model; serija ne pomeni, da je vsaka velikost na voljo v vsaki steni. It is not the PVC sheet thickness and not the water depth. Debelina laminata je posebna specifikacija materiala.
+    - title: Teža embalaže
+      body: Teža pakiranega izdelka je objavljena na ceniku. To ni napolnjena teža. A filled pool adds about 1,000 kg per cubic metre of water plus occupants and equipment.
+    - title: Cena FOB
+      body: Indicative reference price per unit, FOB Qingdao, in USD. Quantity basis, mixed-container terms and the final price are confirmed in the quotation.
+  capacityStrong: Zmogljivost vode ni navedena na SKU.
+  capacityBody: Izračunajte ga iz notranjega premera ali notranje dolžine in širine, pomnožene z globino vode, ki jo dejansko nameravate uporabiti. Nominalna zunanja velikost precenjuje prostornino.
+  capacityLinks:
+    - href: /inflatable-pool-water-capacity
+      label: Kalkulator količine vode
+      icon: tabler:calculator
+    - href: /drop-stitch-pool-technology
+      label: Tehnološki center
+      icon: tabler:stack-2
+    - href: /drop-stitch-pool-materials
+      label: Vodnik po materialu PVC
+      icon: tabler:layers-intersect
+  catalogBasisPrefix: standardni bazen SKU-ji —
+  catalogBasisSuffix: Optional accessories and custom/OEM sizes are listed separately and are not included in this count.
+seriesMeta:
+  round:
+    highlights: Gosti koraki velikosti, ki pokrivajo 23 velikosti; izjemna odpornost na stransko raztezanje vodnega tlaka; enostavna namestitev — idealno za prosti čas na dvorišču in komercialne dogodke.
+    included:
+      - 1000 W električna zračna črpalka visoke moči
+      - Komplet za popravilo
+  rect-square:
+    highlights: Large models feature 50 cm reinforced extra-thick side walls, supporting lateral water pressure without external metal frames. Rim and wall use depends on the model and its approved user documentation.
+    included:
+      - 1000 W električna zračna črpalka visoke moči
+      - Full-coverage dustproof & waterproof cover
+      - Komplet za popravilo
+  hot-tub-square-rect:
+    highlights: Standardno vgrajeni integrirani napihljivi sedeži in 5 mm izolirana termalna podlaga za zadrževanje toplote; združljiv z različnimi grelnimi enotami in opremo za spa terapijo.
+    included:
+      - Vgrajeni napihljivi sedeži
+      - 5 mm izolirano termo dno
+  hot-tub-round:
+    highlights: Kompaktna zasnova za hidroterapijo, opremljena tudi z vgrajenimi sedeži in 5 mm izoliranim termalnim dnom; majhen odtis, hitro segrevanje z zunanjim grelcem (ni priložen) — za dvorišča in balkone, ocenjene na napolnjeno težo.
+    included:
+      - Vgrajeni napihljivi sedeži
+      - 5 mm izolirano termo dno
+table:
+  item: Št. artikla
+  size: Velikost (m)
+  wall: Zid
+  packedWeight: Teža embalaže
+  fob: FOB Qingdao
+  quote: Pridobite ponudbo
+  onRequest: Na zahtevo
+  inclusions: 'Standardne vključitve:'
+  factoryPhoto: Fotografija tovarne
+  bulkQuotePrefix: Zahtevajte množično ponudbo za
+  quoteAriaPrefix: Zahtevajte ponudbo za artikel
+accessories:
+  title: Izbirni dodatki
+  extra: Doplačilo
+  intro: Dodatki, ki dopolnjujejo pakete bazenov na ključ — pomoč pri vstopu/izstopu, črpanje in kroženje vode.
+  headers:
+    photo: Fotografija
+    accessory: Dodatek
+    spec: Specifikacija
+pricingRules:
+  title: Pravila o cenah in naročanju
+  intro: Kako delujejo cene FOB za veleprodajna naročila, vzorce in ponudbe po meri.
+  items:
+    - title: Standardna cena FOB
+      body: Cene na tej strani so okvirne referenčne cene FOB Qingdao v USD. Količinska osnova in končna cena sta potrjeni v vaši ponudbi. Mešani zabojniki, ki združujejo več SKU-jev in dodatkov, so dobrodošli in so kotirani razčlenjeni.
+    - title: Vzorci naročil
+      body: Vzorčne zahteve, vzorčni stroški in koraki odobritve so potrjeni za vsak projekt, preden se izda količinsko naročilo. To vam omogoča preverjanje kakovosti na vašem trgu, preden se zavežete proizvodnji. Uporabite stran z vzorčnimi zahtevami, da izberete platformo in pošljete merila za ocenjevanje.
+    - title: Ponudbe po meri in OEM/ODM
+      body: Velikosti po meri, barve, tisk logotipa, ovitki in maloprodajna embalaža so navedeni posamezno po tehničnem pregledu. Za potek projekta uporabite stran OEM/ODM.
+    - title: Veljavnost & Incoterms
+      body: Cene veljajo za trenutno proizvodno sezono; pred naročilom potrdite končno ceno pri naši prodajni ekipi. FOB Qingdao je standarden — CFR, CIF in DDP do glavnih vrat so na voljo na zahtevo.
+    - title: MOQ, vključitve in pakiranje
+      body: Najmanjša količina naročila, količinske razlike in ustrezen razred materiala so potrjeni glede na SKU v ponudbi; ne izhajajo iz okvirne cene na enoto. Standardni tovarniški dodatki so navedeni za vsako serijo zgoraj. Dodatki, maloprodajna embalaža, kjer niso navedeni, prevoznina in namembni stroški so navedeni ločeno, razen če je v ponudbi navedeno drugače.
+  links:
+    - href: /guides/how-much-does-a-wholesale-drop-stitch-pool-cost
+      label: Vodnik po veleprodajnih stroških
+    - href: /guides/inflatable-pool-container-loading-guide
+      label: Vodnik za nakladanje zabojnikov
+    - href: /inflatable-pool-packaging-shipping
+      label: Kalkulator embalaže in zabojnikov
+    - href: /certifications
+      label: Certifikacijski center
+    - href: /guides
+      label: Vsi vodniki za javna naročila
+pressure:
+  title: Specifikacije za tlak in varnost
+  intro1: Bazeni Drop-Stitch uporabljajo priporočen delovni tlak, specifičen za model. Stranske stene zračne komore imajo ventil za razbremenitev tlaka; nastavitev razbremenitve in največji polnilni tlak sta potrjena v specifikaciji za vsak model. Preskušanje proizvodnega tlaka in tesnjenja sledi metodi, zadrževalnemu času in merilom sprejemljivosti, dogovorjenim v odobreni specifikaciji.
+  intro2: Bazeni Drop-Stitch uporabljajo priporočen delovni tlak, specifičen za model. Spodnja tabela navaja vse vrednosti tlaka, ki jih objavi to spletno mesto, njihov pomen in naravo podatkov — tako da priporočenega delovnega tlaka, največjega tlaka napihovanja, praga razbremenilnega ventila in referenčnega tlaka tipskega preskusa (Pw) nikoli ne zamenjamo drug z drugim.
+  headers:
+    parameter: Parameter
+    value: Objavljena vrednost
+    nature: Narava podatkov
+    note: Opomba
+  outro1Prefix: Želite videti, kako daleč je dizajn potisnjen nad nazivni tlak? Preberite
+  outro1Results: objavljeni rezultati destruktivnih testov
+  outro1Middle: — 8/8 PASS, vključno z izbruhom pri nazivnem tlaku 3.18× in 72-urno preobremenitvijo z vodo 110% — ali
+  outro1Sop: testiranje SOP
+  outro1After: za njimi. Obseg certificiranja in čakajoči certifikati so navedeni v
+  outro1Cert: certifikacijski center
+  outro1Suffix: .
+  outro2Prefix: Zgornje vrednosti tlaka so objavljene osnovne vrednosti za standardne modele bazenov. Potrdite imensko tablico in odobreno specifikacijo za natančno SKU ter preberite
+  outro2Link: priročnik po terminologiji za pritisk in zid
+  outro2Suffix: pred primerjavo dizajnov.
+  rows:
+    - parameter: Priporočen delovni tlak
+      value: 4–5 PSI
+      nature: Standardna referenca platforme
+      note: Dnevna ciljna inflacija za standardne modele bazenov. Potrdite imensko tablico za točno SKU.
+    - parameter: Največji inflacijski tlak
+      value: 6 PSI
+      nature: Standardna referenca platforme
+      note: Praktična zgornja meja napihovanja — razbremenilni ventil se samodejno sprosti nad tem pragom. Nikoli ne silite inflacije mimo nje.
+    - parameter: Samodejna sprostitev ventila za razbremenitev tlaka
+      value: Above 6 PSI
+      nature: Standardna referenca platforme
+      note: Ščiti pred prenapihovanjem in toplotnim širjenjem; dejanska toleranca odpiranja je potrjena za vsak model.
+    - parameter: Referenčni tlak tipskega preskusa (Pw) v poročilih o porušnem preskusu
+      value: 8.0 PSI (FB-DSP-400 type-test reference)
+      nature: Referenca tipskega preskusa za testirani model
+      note: Referenčni tlak, ki se uporablja samo v poročilih o uničujočem tipskem preskusu. To ni inflacijski tlak — priporočeni delovni tlak je 4–5 PSI.
+    - parameter: Izmerjeni tlak na SKU
+      value: Not published per SKU
+      nature: Čaka na inženirsko potrditev
+      note: Vrednosti na imenski tablici za SKU, tolerance razbremenilnega ventila in preskusni tlaki QC so potrjeni v odobreni specifikaciji modela.
+production:
+  title: Proizvodni proces
+  intro: Vsak bazen Inflatable Pool Factory gre skozi isti petstopenjski tovarniški delovni tok – od tkanine Drop-Stitch, razrezane na CNC, do testiranja tlaka in tesnjenja glede na odobreno proizvodno specifikacijo pred pakiranjem.
+  steps:
+    - title: Priprava materiala in rezanje CNC
+      description: Dvoslojna tkanina Drop-Stitch visoke gostote — enaka konstrukcija Drop-Stitch, ki se uporablja v naši ponudbi bazenov — se dovaja v stroje za rezanje CNC, ki natančno režejo tla bazena, stranske stene in ojačitvene zaplate po inženirskih načrtih.
+    - title: Vgradnja ventilov in fitingov
+      description: Natančne odprtine so preluknjane v določenih stenskih ploščah, nato so standardne odprtine 38 mm za filtrirne črpalke, zaporni ventili za vodo, varnostni ventili za prenapihovanje in odtočni ventili toplotno zatesnjeni proti notranjemu zračnemu in vodnemu tlaku.
+    - title: Sestavljanje plošč in lepljenje tirnic
+      description: Glavna tla in obodne stene so združene v eno samo zračno komoro s specializirano opremo za toplotno varjenje, vsi robovi in šivi pa so opremljeni z dvo- ali troslojnimi ojačanimi trakovi PVC, da prenesejo visok notranji tlak brez deformacij.
+    - title: Integracija in dodelava dodatne opreme
+      description: Namestijo se ročaji, komponente kompleta za popravilo in dodatni pokrovi (npr. pokrovi iz blaga Oxford), čemur sledi vizualni pregled šivov, tesnil ventilov in mer glede na odobreno specifikacijo.
+    - title: Preizkušanje tlaka in tesnjenja
+      description: Dokončani bazeni so napihnjeni na nazivni delovni tlak in preverjeni glede na tlačno in preskusno metodo ter merila sprejemljivosti v odobreni proizvodni specifikaciji pred končnim izpraznitvijo, čiščenjem in pakiranjem.
+videos:
+  title: Videoposnetki izdelkov
+  intro: Oglejte si, kako se bazeni Drop-Stitch napihnejo do popolne togosti in ohranijo obliko pod obremenitvijo.
+  aria1: Inflatable Pool Factory Drop-Stitch predstavitveni videoposnetek bazena 1
+  aria2: Inflatable Pool Factory Drop-Stitch predstavitev bazena 2
+advantages:
+  title: Zakaj uvoziti bazene Drop-Stitch
+  intro: Komercialni primer veleprodajnih programov bazenov Drop-Stitch v primerjavi s trdimi akrilnimi/FRP bazeni in osnovnimi vinilnimi napihljivimi elementi.
+  items:
+    - icon: tabler:ship
+      title: 5–10 % količine pošiljanja v togi sklad
+      description: Praznjen bazen Drop-Stitch vsebuje samo 5–10 % prostornine enakovrednega bazena iz akrila ali steklenih vlaken (FRP) — večja učinkovitost obremenitve zabojnika 20GP/40HQ in nižji stroški skladiščenja v tujini.
+    - icon: tabler:trending-up
+      title: Pozicioniranje srednjega do visokega razreda
+      description: Večja togost in boljši zaključek kot tanki gumenjaki PVC, s konstrukcijo, zasnovano za ponavljajočo se sezonsko uporabo, ki je primerna za bivalne terase, počitniške najeme (Airbnb), glamping in wellness spa segmente.
+    - icon: tabler:plug
+      title: Plug & Play — nizko trenje po prodaji
+      description: 'Brez izkopavanja, betonskih temeljev ali sestavljanja okvirja: končni uporabniki razpakirajo, napihnejo in začnejo polniti v nekaj minutah, kar lahko zmanjša pritožbe glede namestitve in stroške podpore.'
+    - icon: tabler:shopping-cart
+      title: Ekosistem navzkrižne prodaje dodatne opreme
+      description: Stopnice za vkrcanje, varnostne lestve, toplotne prevleke, črpalke za ponovno polnjenje in sistemi peščenih filtrov lahko eno naročilo bazena spremenijo v širši paket na ključ.
+cta:
+  body: Cene so okvirne referenčne cene FOB Qingdao. Za količinske pogoje, mešane posode, velikosti po meri ali projekte OEM/ODM zahtevajte razčlenjeno ponudbo.
+  primary: Zahtevaj ponudbo

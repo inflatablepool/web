@@ -1,0 +1,195 @@
+breadcrumb: "Pool Specifications & FOB Price List"
+meta:
+  title: "Pool Specifications & FOB Price List"
+  description: "Drop-stitch pool specifications and FOB Qingdao prices for round, rectangular and square pools plus hot tub SPAs, with sizes, walls and weights."
+hero:
+  eyebrow: "Factory Price List"
+  title: "Pool Specifications & FOB Price List"
+  lead: "Complete drop-stitch pool catalog — sizes, wall thicknesses, weights, and FOB Qingdao wholesale prices."
+  priceBasis: "FOB Qingdao, USD — indicative reference pricing. Quantity basis and final price are confirmed in your quotation."
+  updated: "Price list last updated:"
+toc:
+  - { href: "#reading-guide", label: "How to Read" }
+  - { href: "#round", label: "Round Pools" }
+  - { href: "#rect-square", label: "Rectangular / Square" }
+  - { href: "#hot-tub-square-rect", label: "Square / Rect SPA" }
+  - { href: "#hot-tub-round", label: "Round SPA" }
+  - { href: "#accessories", label: "Accessories" }
+  - { href: "#pricing-rules", label: "Pricing Rules" }
+  - { href: "#pressure", label: "Pressure & Safety" }
+  - { href: "#production", label: "Production" }
+  - { href: "#videos", label: "Videos" }
+  - { href: "#advantages", label: "Why Import" }
+keyFeatures:
+  - icon: "tabler:shield-check"
+    title: "Rock-Solid Rigidity"
+    description: "At the standard 4–5 PSI operating pressure the drop-stitch walls form a flat, firm surface that resists collapsing or inward buckling. Users can lean against the wall; do not sit, stand or jump on the rim unless the model documentation explicitly permits it."
+  - icon: "tabler:box"
+    title: "Self-Supporting Integrated Shell"
+    description: "Internal drop-stitch tensile geometry and precision patterning make the pool a stable, unified structure the moment it inflates — no rusted metal parts, loose fasteners, or frame scratches."
+  - icon: "tabler:ruler-2"
+    title: "Sizes for Every Scenario"
+    description: "Round, square, and rectangular models from compact 1.5 m personal plunge pools to 10 m commercial pools — with options for built-in seats and 5 mm insulated bottoms that turn them into insulated soaking tubs for use with external heaters."
+  - icon: "tabler:bolt"
+    title: "5–15 Minute Setup"
+    description: "One person with the included 1000W electric pump inflates a pool to full rigidity in 5–15 minutes; deflated, it folds into carton packaging for minimal off-season storage."
+readingGuide:
+  title: "How to Read This Price List"
+  intro: "The columns use different units for different things. Check the definitions before comparing models or estimating water volume."
+  items:
+    - title: "Size"
+      body: "Nominal outside dimensions in metres. For round pools this is diameter x wall height; for rectangular and square pools it is length x width x wall height. Internal dimensions can differ because the inflated wall takes up space."
+    - title: "Wall"
+      body: "Inflated drop-stitch wall or chamber thickness (10, 15, 20 or 50 cm). The per-SKU tables below list the exact wall option for each model; a series range does not mean every size is available in every wall. It is not the PVC sheet thickness and not the water depth. The laminate thickness is a separate material specification."
+    - title: "Packed weight"
+      body: "Weight of the packed product where published on the price list. It is not the filled weight. A filled pool adds about 1,000 kg per cubic metre of water plus occupants and equipment."
+    - title: "FOB price"
+      body: "Indicative reference price per unit, FOB Qingdao, in USD. Quantity basis, mixed-container terms and the final price are confirmed in the quotation."
+  capacityStrong: "Water capacity is not listed per SKU."
+  capacityBody: "Calculate it from the internal diameter or internal length and width, multiplied by the water depth you actually plan to use. The nominal outside size overstates the volume."
+  capacityLinks:
+    - { href: "/inflatable-pool-water-capacity", label: "Water capacity calculator", icon: "tabler:calculator" }
+    - { href: "/drop-stitch-pool-technology", label: "Technology center", icon: "tabler:stack-2" }
+    - { href: "/drop-stitch-pool-materials", label: "PVC material guide", icon: "tabler:layers-intersect" }
+  catalogBasisPrefix: "standard pool SKUs —"
+  catalogBasisSuffix: "Optional accessories and custom/OEM sizes are listed separately and are not included in this count."
+seriesMeta:
+  round:
+    highlights: "Dense size increments covering 23 sizes; outstanding resistance to lateral water-pressure expansion; easy installation — ideal for residential backyard leisure and commercial events."
+    included:
+      - "1000W high-power electric air pump"
+      - "Repair kit"
+  rect-square:
+    highlights: "Large models feature 50 cm reinforced extra-thick side walls, supporting lateral water pressure without external metal frames. Rim and wall use depends on the model and its approved user documentation."
+    included:
+      - "1000W high-power electric air pump"
+      - "Full-coverage dustproof & waterproof cover"
+      - "Repair kit"
+  hot-tub-square-rect:
+    highlights: "Standard built-in integrated inflatable seats and a 5 mm insulated thermal bottom base for heat retention; compatible with various heating units and spa therapy equipment."
+    included:
+      - "Built-in inflatable seats"
+      - "5 mm insulated thermal bottom"
+  hot-tub-round:
+    highlights: "Compact hydrotherapy design, also equipped with built-in seats and a 5 mm insulated thermal bottom base; small footprint, quick warm-up with an external heater (not included) — for courtyards and balconies rated for the filled weight."
+    included:
+      - "Built-in inflatable seats"
+      - "5 mm insulated thermal bottom"
+table:
+  item: "Item No."
+  size: "Size (m)"
+  wall: "Wall"
+  packedWeight: "Packed weight"
+  fob: "FOB Qingdao"
+  quote: "Get quote"
+  onRequest: "On request"
+  inclusions: "Standard inclusions:"
+  factoryPhoto: "Factory photo"
+  bulkQuotePrefix: "Request a bulk quote for"
+  quoteAriaPrefix: "Request a quote for item"
+accessories:
+  title: "Optional Accessories"
+  extra: "Extra charge"
+  intro: "Add-ons that complete turnkey pool packages — entry/exit assistance, pumping, and water circulation."
+  headers:
+    photo: "Photo"
+    accessory: "Accessory"
+    spec: "Specification"
+pricingRules:
+  title: "Pricing & Ordering Rules"
+  intro: "How FOB pricing works for wholesale orders, samples and custom quotes."
+  items:
+    - title: "Standard FOB Pricing"
+      body: "The prices on this page are indicative FOB Qingdao reference prices in USD. Quantity basis and final price are confirmed in your quotation. Mixed containers combining several SKUs and accessories are welcome and are quoted itemized."
+    - title: "Sample Orders"
+      body: "Sample requirements, sample charges and approval steps are confirmed per project before a volume order is released. This lets you verify quality in your market before committing to production. Use the sample request page to choose a platform and send your evaluation criteria."
+    - title: "Custom & OEM/ODM Quotes"
+      body: "Custom sizes, colors, logo printing, covers and retail packaging are quoted individually after engineering review. Use the OEM/ODM page for the project flow."
+    - title: "Validity & Incoterms"
+      body: "Prices are valid for the current production season; confirm final pricing with our sales team before ordering. FOB Qingdao is standard — CFR, CIF and DDP to major ports are available on request."
+    - title: "MOQ, Inclusions & Packing"
+      body: "Minimum order quantity, quantity breaks and the applicable material grade are confirmed per SKU in the quotation; they are not inferred from the indicative unit price. Standard factory inclusions are listed for each series above. Accessories, retail packaging where not listed, freight and destination charges are quoted separately unless the quotation states otherwise."
+  links:
+    - { href: "/guides/how-much-does-a-wholesale-drop-stitch-pool-cost", label: "Wholesale Cost Guide" }
+    - { href: "/guides/inflatable-pool-container-loading-guide", label: "Container Loading Guide" }
+    - { href: "/inflatable-pool-packaging-shipping", label: "Packaging & Container Calculator" }
+    - { href: "/certifications", label: "Certification Center" }
+    - { href: "/guides", label: "All Procurement Guides" }
+pressure:
+  title: "Pressure & Safety Specifications"
+  intro1: "Drop-stitch pools use a model-specific recommended operating pressure. Air-chamber side walls carry a pressure-relief valve; the relief setting and maximum inflation pressure are confirmed in the specification for each model. Production pressure and leak testing follows the method, hold time and acceptance criteria agreed in the approved specification."
+  intro2: "Drop-stitch pools use a model-specific recommended operating pressure. The table below lists every pressure figure this site publishes, what it means and its data nature — so the recommended operating pressure, the maximum inflation pressure, the relief-valve threshold and the type-test reference pressure (Pw) are never confused with each other."
+  headers:
+    parameter: "Parameter"
+    value: "Published value"
+    nature: "Data nature"
+    note: "Note"
+  outro1Prefix: "Want to see how far the design is pushed beyond the rated pressure? Read the"
+  outro1Results: "published destructive-test results"
+  outro1Middle: "— 8/8 PASS, including a burst at 3.18× rated pressure and a 72-hour 110% water overload — or the"
+  outro1Sop: "testing SOP"
+  outro1After: "behind them. The certification scope and pending certificates are listed in the"
+  outro1Cert: "certification center"
+  outro1Suffix: "."
+  outro2Prefix: "The pressure figures above are published baselines for standard pool models. Confirm the nameplate and approved specification for the exact SKU, and read the"
+  outro2Link: "pressure and wall terminology guide"
+  outro2Suffix: "before comparing designs."
+  rows:
+    - parameter: "Recommended operating pressure"
+      value: "4–5 PSI"
+      nature: "Standard platform reference"
+      note: "The everyday inflation target for standard pool models. Confirm the nameplate for the exact SKU."
+    - parameter: "Maximum inflation pressure"
+      value: "6 PSI"
+      nature: "Standard platform reference"
+      note: "The practical inflation cap — the relief valve auto-releases above this threshold. Never force inflation past it."
+    - parameter: "Pressure-relief valve auto-release"
+      value: "Above 6 PSI"
+      nature: "Standard platform reference"
+      note: "Protects against over-inflation and heat expansion; the actual opening tolerance is confirmed per model."
+    - parameter: "Type-test reference pressure (Pw) in destructive-test reports"
+      value: "8.0 PSI (FB-DSP-400 type-test reference)"
+      nature: "Type-test reference for the tested model"
+      note: "The reference pressure used only in the destructive type-test reports. It is not an inflation pressure — the recommended operating pressure is 4–5 PSI."
+    - parameter: "Per-SKU measured pressure"
+      value: "Not published per SKU"
+      nature: "Pending engineering confirmation"
+      note: "Per-SKU nameplate values, relief-valve tolerances and QC test pressures are confirmed in the approved model specification."
+production:
+  title: "Production Process"
+  intro: "Every Inflatable Pool Factory pool goes through the same five-step factory workflow — from CNC-cut drop-stitch fabric to pressure and leak testing against the approved production specification before packing."
+  steps:
+    - title: "Material Preparation & CNC Cutting"
+      description: "High-density double-layer drop-stitch fabric — the same drop-stitch construction used across our pool range — is fed into CNC cutting machines that precisely cut pool floors, side walls, and reinforcement patches per engineering blueprints."
+    - title: "Valve & Fitting Installation"
+      description: "Precise ports are punched in the designated wall panels, then 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves, and drain valves are heat-sealed in place against internal air and water pressure."
+    - title: "Panel Assembly & Rail Bonding"
+      description: "The main floor and perimeter walls are joined into a single air chamber with specialized heat-welding equipment, and all edges and seams receive double or triple-layer reinforced PVC rail bands to withstand high internal pressure without deformation."
+    - title: "Accessory Integration & Finishing"
+      description: "Handles, repair-kit components, and optional covers (e.g. Oxford fabric lids) are fitted, followed by visual inspection of seams, valve seals and dimensions against the approved specification."
+    - title: "Pressure & Leak Testing"
+      description: "Completed pools are inflated to the rated operating pressure and checked against the pressure and leak-test method and acceptance criteria in the approved production specification before final deflating, cleaning, and packaging."
+videos:
+  title: "Product Videos"
+  intro: "Watch the drop-stitch pools inflate to full rigidity and hold shape under load."
+  aria1: "Inflatable Pool Factory drop-stitch pool demo video 1"
+  aria2: "Inflatable Pool Factory drop-stitch pool demo video 2"
+advantages:
+  title: "Why Import Drop-Stitch Pools"
+  intro: "The commercial case for wholesale drop-stitch pool programs versus rigid acrylic/FRP pools and entry-level vinyl inflatables."
+  items:
+    - icon: "tabler:ship"
+      title: "5–10% of Rigid Pool Shipping Volume"
+      description: "A deflated drop-stitch pool packs at just 5–10% of the volume of an equivalent acrylic or fiberglass (FRP) pool — higher 20GP/40HQ container load efficiency and lower overseas warehousing costs."
+    - icon: "tabler:trending-up"
+      title: "Mid-to-High-End Positioning"
+      description: "More rigidity and a better finish than thin-gauge PVC inflatables, with a construction designed for repeated seasonal use, suited to residential patio, vacation rental (Airbnb), glamping and wellness spa segments."
+    - icon: "tabler:plug"
+      title: "Plug & Play — Low After-Sales Friction"
+      description: "No excavation, concrete foundations or frame assembly: end users unbox, inflate and start filling within minutes, which can reduce installation complaints and support costs."
+    - icon: "tabler:shopping-cart"
+      title: "Cross-Selling Accessory Ecosystem"
+      description: "Boarding steps, safety ladders, thermal covers, rechargeable pumps, and sand filter systems can turn a single pool order into a broader turnkey package."
+cta:
+  body: "Prices are indicative FOB Qingdao reference prices. For quantity terms, mixed containers, custom sizes, or OEM/ODM projects, request an itemized quotation."
+  primary: "Request a Quotation"

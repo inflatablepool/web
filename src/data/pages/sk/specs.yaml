@@ -1,0 +1,217 @@
+breadcrumb: Špecifikácie bazénov a cenník FOB
+meta:
+  title: Špecifikácie bazénov a cenník FOB
+  description: Špecifikácie bazénov Drop-Stitch a ceny FOB Qingdao pre okrúhle, obdĺžnikové a štvorcové bazény plus vírivky SPA s veľkosťami, stenami a hmotnosťami.
+hero:
+  eyebrow: Cenník z výroby
+  title: Špecifikácie bazénov a cenník FOB
+  lead: Kompletný katalóg bazénov Drop-Stitch – veľkosti, hrúbky stien, hmotnosti a veľkoobchodné ceny FOB Qingdao.
+  priceBasis: FOB Qingdao, USD – orientačná referenčná cena. Množstevný základ a konečná cena sú potvrdené vo vašej cenovej ponuke.
+  updated: 'Posledná aktualizácia cenníka:'
+toc:
+  - href: '#reading-guide'
+    label: Ako čítať
+  - href: '#round'
+    label: Okruhové bazény
+  - href: '#rect-square'
+    label: Obdĺžnikový / štvorcový
+  - href: '#hot-tub-square-rect'
+    label: Štvorcové / obdĺžnikové SPA
+  - href: '#hot-tub-round'
+    label: Okruh SPA
+  - href: '#accessories'
+    label: Príslušenstvo
+  - href: '#pricing-rules'
+    label: Cenové pravidlá
+  - href: '#pressure'
+    label: Tlak a bezpečnosť
+  - href: '#production'
+    label: Produkcia
+  - href: '#videos'
+    label: Videá
+  - href: '#advantages'
+    label: Prečo importovať
+keyFeatures:
+  - icon: tabler:shield-check
+    title: Skalná tuhosť
+    description: Pri štandardnom prevádzkovom tlaku 4–5 PSI tvoria steny Drop-Stitch plochý, pevný povrch, ktorý odoláva zrúteniu alebo vybočeniu dovnútra. Používatelia sa môžu oprieť o stenu; neseďte, nestojte ani neskáčte na ráfik, pokiaľ to dokumentácia modelu výslovne nepovoľuje.
+  - icon: tabler:box
+    title: Samonosný integrovaný shell
+    description: Vnútorná ťažná geometria Drop-Stitch a presné vzorovanie robia z bazéna stabilnú, jednotnú štruktúru v momente, keď sa nafúkne – žiadne zhrdzavené kovové časti, uvoľnené upevňovacie prvky alebo škrabance na ráme.
+  - icon: tabler:ruler-2
+    title: Veľkosti pre každý scenár
+    description: Okrúhle, štvorcové a obdĺžnikové modely od kompaktných 1,5 m osobných ponorných bazénov až po 10 m komerčné bazény – s možnosťami zabudovaných sedadiel a 5 mm izolovaným dnom, ktoré ich premenia na izolované vane na použitie s externými ohrievačmi.
+  - icon: tabler:bolt
+    title: 5–15 minútové nastavenie
+    description: Jedna osoba s priloženou 1000W elektrickou pumpou nafúkne bazén do plnej tuhosti za 5–15 minút; vyfúknutý, zloží sa do kartónového obalu pre minimálne skladovanie mimo sezóny.
+readingGuide:
+  title: Ako čítať tento cenník
+  intro: Stĺpce používajú rôzne jednotky pre rôzne veci. Pred porovnaním modelov alebo odhadom objemu vody skontrolujte definície.
+  items:
+    - title: Veľkosť
+      body: Nominálne vonkajšie rozmery v metroch. Pre kruhové bazény je to priemer x výška steny; pre obdĺžnikové a štvorcové bazény je to dĺžka x šírka x výška steny. Vnútorné rozmery sa môžu líšiť, pretože nafúknutá stena zaberá miesto.
+    - title: Stena
+      body: Hrúbka steny alebo komory nafúknutého Drop-Stitch (10, 15, 20 alebo 50 cm). Nižšie uvedené tabuľky podľa SKU uvádzajú presnú možnosť steny pre každý model; sériový sortiment neznamená, že každá veľkosť je dostupná v každej stene. Nie je to hrúbka plechu PVC a nie hĺbka vody. Hrúbka laminátu je samostatná špecifikácia materiálu.
+    - title: Hmotnosť balenia
+      body: Hmotnosť zabaleného produktu je uvedená v cenníku. Nie je to naplnená hmotnosť. Naplnený bazén pridáva asi 1 000 kg na meter kubický vody plus obyvatelia a vybavenie.
+    - title: Cena FOB
+      body: Orientačná referenčná cena za jednotku, FOB Qingdao, v USD. Množstvo, podmienky zmiešaného kontajnera a konečná cena sú potvrdené v cenovej ponuke.
+  capacityStrong: Vodná kapacita nie je uvedená na jednotku SKU.
+  capacityBody: Vypočítajte to z vnútorného priemeru alebo vnútornej dĺžky a šírky, vynásobených hĺbkou vody, ktorú skutočne plánujete použiť. Nominálna vonkajšia veľkosť prevyšuje objem.
+  capacityLinks:
+    - href: /inflatable-pool-water-capacity
+      label: Kalkulačka vodnej kapacity
+      icon: tabler:calculator
+    - href: /drop-stitch-pool-technology
+      label: Technologické centrum
+      icon: tabler:stack-2
+    - href: /drop-stitch-pool-materials
+      label: Sprievodca materiálom PVC
+      icon: tabler:layers-intersect
+  catalogBasisPrefix: štandardné SKU fondu —
+  catalogBasisSuffix: Voliteľné príslušenstvo a vlastné/OEM veľkosti sú uvedené samostatne a nie sú zahrnuté v tomto počte.
+seriesMeta:
+  round:
+    highlights: Husté prírastky veľkosti zahŕňajúce 23 veľkostí; vynikajúca odolnosť voči bočnej expanzii tlaku vody; jednoduchá inštalácia – ideálne pre rekreačné a komerčné podujatia v obytných dvoroch.
+    included:
+      - 1000W vysokovýkonné elektrické vzduchové čerpadlo
+      - Sada na opravu
+  rect-square:
+    highlights: Veľké modely majú 50 cm zosilnené extra hrubé bočné steny, ktoré podporujú bočný tlak vody bez vonkajších kovových rámov. Použitie ráfika a steny závisí od modelu a jeho schválenej používateľskej dokumentácie.
+    included:
+      - 1000W vysokovýkonné elektrické vzduchové čerpadlo
+      - Plahotesný a vodotesný kryt s úplným pokrytím
+      - Sada na opravu
+  hot-tub-square-rect:
+    highlights: Štandardné vstavané integrované nafukovacie sedadlá a 5 mm izolovaná spodná základňa pre udržanie tepla; kompatibilné s rôznymi vykurovacími jednotkami a zariadeniami pre kúpeľnú terapiu.
+    included:
+      - Vstavané nafukovacie sedadlá
+      - 5 mm izolované tepelné dno
+  hot-tub-round:
+    highlights: Kompaktný dizajn hydroterapie, tiež vybavený vstavanými sedadlami a 5 mm izolovanou tepelnou spodnou základňou; malý pôdorys, rýchle zahriatie s externým ohrievačom (nie je súčasťou dodávky) — pre nádvoria a balkóny dimenzované na plnú hmotnosť.
+    included:
+      - Vstavané nafukovacie sedadlá
+      - 5 mm izolované tepelné dno
+table:
+  item: Položka č.
+  size: Veľkosť (m)
+  wall: Stena
+  packedWeight: Hmotnosť balenia
+  fob: FOB Qingdao
+  quote: Získať cenovú ponuku
+  onRequest: Na vyžiadanie
+  inclusions: 'Štandardné zahrnutia:'
+  factoryPhoto: Fotka z výroby
+  bulkQuotePrefix: Požiadajte o hromadnú cenovú ponuku pre
+  quoteAriaPrefix: Požiadajte o cenovú ponuku na položku
+accessories:
+  title: Voliteľné príslušenstvo
+  extra: Príplatok
+  intro: Doplnky, ktoré dopĺňajú balíky bazénov na kľúč – pomoc pri vstupe/výstupe, čerpanie a cirkulácia vody.
+  headers:
+    photo: Foto
+    accessory: Príslušenstvo
+    spec: Špecifikácia
+pricingRules:
+  title: Pravidlá cien a objednávania
+  intro: Ako funguje cena FOB pre veľkoobchodné objednávky, vzorky a vlastné cenové ponuky.
+  items:
+    - title: Štandardná cena FOB
+      body: Ceny na tejto stránke sú orientačné referenčné ceny za FOB Qingdao v USD. Množstevný základ a konečná cena sú potvrdené vo vašej cenovej ponuke. Zmiešané kontajnery kombinujúce niekoľko SKU a príslušenstvo sú vítané a sú uvedené v položkách.
+    - title: Vzorové objednávky
+      body: Požiadavky na vzorky, poplatky za vzorky a kroky schvaľovania sú potvrdené pre každý projekt pred vydaním objemovej objednávky. To vám umožní overiť kvalitu na vašom trhu pred tým, ako sa pustíte do výroby. Na výber platformy a odoslanie kritérií hodnotenia použite stránku so vzorovou žiadosťou.
+    - title: Vlastné a OEM/ODM cenové ponuky
+      body: Vlastné veľkosti, farby, tlač loga, obaly a maloobchodné balenie sú uvedené individuálne po technickej kontrole. Na tok projektu použite stránku OEM/ODM.
+    - title: Platnosť a podmienky Incoterms
+      body: Ceny sú platné pre aktuálnu výrobnú sezónu; pred objednávkou potvrďte konečnú cenu s naším predajným tímom. FOB Qingdao je štandard – CFR, CIF a DDP k hlavným portom sú k dispozícii na požiadanie.
+    - title: MOQ, inklúzie a balenie
+      body: Minimálne množstvo objednávky, množstevné prestávky a príslušná trieda materiálu sú potvrdené na SKU v cenovej ponuke; nie sú odvodené z indikatívnej jednotkovej ceny. Štandardné výrobné inklúzie sú uvedené pre každú sériu vyššie. Príslušenstvo, maloobchodné balenie, ak nie je uvedené, prepravné a poplatky za miesto určenia sú uvedené samostatne, pokiaľ cenová ponuka neuvádza inak.
+  links:
+    - href: /guides/how-much-does-a-wholesale-drop-stitch-pool-cost
+      label: Sprievodca veľkoobchodnými nákladmi
+    - href: /guides/inflatable-pool-container-loading-guide
+      label: Sprievodca nakladaním kontajnerov
+    - href: /inflatable-pool-packaging-shipping
+      label: Kalkulačka obalov a kontajnerov
+    - href: /certifications
+      label: Centrum certifikácie
+    - href: /guides
+      label: Všetky návody na obstarávanie
+pressure:
+  title: Tlakové a bezpečnostné špecifikácie
+  intro1: Bazény Drop-Stitch používajú odporúčaný prevádzkový tlak špecifický pre daný model. Bočné steny vzduchovej komory nesú pretlakový ventil; nastavenie odľahčenia a maximálny tlak hustenia sú potvrdené v špecifikácii každého modelu. Skúška výrobného tlaku a netesnosti sa riadi metódou, dobou výdrže a kritériami prijatia dohodnutými v schválenej špecifikácii.
+  intro2: Bazény Drop-Stitch používajú odporúčaný prevádzkový tlak špecifický pre daný model. Nižšie uvedená tabuľka uvádza všetky hodnoty tlaku, ktoré táto stránka zverejňuje, čo to znamená a ich charakter údajov – takže odporúčaný prevádzkový tlak, maximálny hustiaci tlak, prah prepúšťacieho ventilu a referenčný tlak typovej skúšky (Pw) sa nikdy navzájom nezamieňajú.
+  headers:
+    parameter: Parameter
+    value: Zverejnená hodnota
+    nature: Povaha údajov
+    note: Poznámka
+  outro1Prefix: Chcete vidieť, ako ďaleko je dizajn posunutý nad menovitý tlak? Prečítajte si
+  outro1Results: publikoval výsledky deštruktívnych testov
+  outro1Middle: — 8/8 PASS, vrátane prasknutia pri menovitom tlaku 3.18× a 72-hodinového preťaženia vodou 110% — alebo
+  outro1Sop: testovanie SOP
+  outro1After: za nimi. Rozsah certifikácie a čakajúce certifikáty sú uvedené v
+  outro1Cert: certifikačné centrum
+  outro1Suffix: .
+  outro2Prefix: Vyššie uvedené hodnoty tlaku sú publikované základné hodnoty pre štandardné modely bazénov. Potvrďte typový štítok a schválenú špecifikáciu pre presnú SKU a prečítajte si
+  outro2Link: príručka terminológie tlaku a steny
+  outro2Suffix: pred porovnaním návrhov.
+  rows:
+    - parameter: Odporúčaný prevádzkový tlak
+      value: 4–5 PSI
+      nature: Odkaz na štandardnú platformu
+      note: Každodenný inflačný cieľ pre štandardné modely skupiny. Potvrďte presnú SKU na typovom štítku.
+    - parameter: Maximálny hustiaci tlak
+      value: 6 PSI
+      nature: Odkaz na štandardnú platformu
+      note: Praktický uzáver nafukovania – poistný ventil sa automaticky uvoľní nad touto hranicou. Nikdy nepresúvajte infláciu.
+    - parameter: Automatické uvoľnenie pretlakového ventilu
+      value: Above 6 PSI
+      nature: Odkaz na štandardnú platformu
+      note: Chráni pred nadmerným nafúknutím a tepelnou rozťažnosťou; skutočná tolerancia otvorenia je potvrdená pre každý model.
+    - parameter: Referenčný tlak typovej skúšky (Pw) v protokoloch o deštruktívnej skúške
+      value: 8.0 PSI (FB-DSP-400 type-test reference)
+      nature: Odkaz na typový test pre testovaný model
+      note: Referenčný tlak použitý len v správach o deštruktívnej typovej skúške. Nie je to tlak hustenia — odporúčaný prevádzkový tlak je 4–5 PSI.
+    - parameter: Nameraný tlak na jednotku SKU
+      value: Not published per SKU
+      nature: Čaká na technické potvrdenie
+      note: Hodnoty na typovom štítku podľa SKU, tolerancie poistných ventilov a skúšobné tlaky kontroly kvality sú potvrdené v špecifikácii schváleného modelu.
+production:
+  title: Výrobný proces
+  intro: Každý bazén Inflatable Pool Factory prechádza rovnakým výrobným pracovným postupom v piatich krokoch – od tkaniny Drop-Stitch narezanej na CNC až po tlakové testovanie a testovanie tesnosti podľa schválenej výrobnej špecifikácie pred balením.
+  steps:
+    - title: Príprava materiálu a rezanie CNC
+      description: Dvojvrstvová tkanina Drop-Stitch s vysokou hustotou – rovnaká konštrukcia Drop-Stitch používaná v celom našom sortimente bazénov – sa dodáva do rezacích strojov CNC, ktoré presne režú podlahy bazénov, bočné steny a výstužné záplaty podľa technických plánov.
+    - title: Inštalácia ventilov a armatúr
+      description: Presné porty sú vyrazené v určených stenových paneloch, potom sú štandardné porty filtračného čerpadla 38 mm, uzatváracie ventily vody, bezpečnostné ventily proti nadmernému nafúknutiu a vypúšťacie ventily tepelne utesnené proti vnútornému tlaku vzduchu a vody.
+    - title: Montáž panelov a lepenie koľajníc
+      description: Hlavné poschodie a obvodové steny sú spojené do jednej vzduchovej komory so špecializovaným zariadením na tepelné zváranie a všetky hrany a švy obsahujú dvoj- alebo trojvrstvové vystužené koľajnicové pásy PVC, aby odolali vysokému vnútornému tlaku bez deformácie.
+    - title: Integrácia a konečná úprava príslušenstva
+      description: Nasadia sa rukoväte, komponenty opravnej súpravy a voliteľné kryty (napr. viečka z tkaniny Oxford), po ktorej nasleduje vizuálna kontrola švov, tesnení ventilov a rozmerov v porovnaní so schválenou špecifikáciou.
+    - title: Testovanie tlaku a netesnosti
+      description: Dokončené bazény sa nafúknu na menovitý prevádzkový tlak a pred konečným vyfúknutím, čistením a balením sa skontrolujú podľa tlakovej a tesniacej metódy a akceptačných kritérií v schválenej výrobnej špecifikácii.
+videos:
+  title: Videá o produktoch
+  intro: Sledujte, ako sa bazény Drop-Stitch nafúknu do plnej tuhosti a držia tvar pri zaťažení.
+  aria1: Ukážkové video bazéna Inflatable Pool Factory Drop-Stitch 1
+  aria2: Ukážkové video bazéna Inflatable Pool Factory Drop-Stitch 2
+advantages:
+  title: Prečo importovať fondy Drop-Stitch
+  intro: Obchodný prípad pre veľkoobchodné bazénové programy Drop-Stitch verzus pevné akrylové/FRP bazény a základné vinylové nafukovačky.
+  items:
+    - icon: tabler:ship
+      title: 5–10 % objemu prepravy pevného fondu
+      description: Vyfúknutý bazén Drop-Stitch obsahuje iba 5–10 % objemu ekvivalentného bazéna z akrylátu alebo sklolaminátu (FRP) – vyššia účinnosť nakladania kontajnerov 20GP/40HQ a nižšie náklady na skladovanie v zahraničí.
+    - icon: tabler:trending-up
+      title: Polohovanie od strednej do vyššej kategórie
+      description: Väčšia tuhosť a lepšia povrchová úprava ako tenkorozchodné nafukovačky PVC, s konštrukciou navrhnutou na opakované sezónne použitie, vhodné pre rezidenčné terasy, dovolenkové prenájmy (Airbnb), glamping a wellness segmenty.
+    - icon: tabler:plug
+      title: Plug & Play – nízke trenie po predaji
+      description: 'Žiadne výkopové práce, betónové základy alebo montáž rámu: koncoví používatelia rozbalia, nafúknu a začnú plniť v priebehu niekoľkých minút, čo môže znížiť počet sťažností na inštaláciu a náklady na podporu.'
+    - icon: tabler:shopping-cart
+      title: Ekosystém krížového predaja príslušenstva
+      description: Nástupné schodíky, bezpečnostné rebríky, termokryty, dobíjacie čerpadlá a pieskové filtračné systémy môžu zmeniť jednu objednávku bazéna na širší balík na kľúč.
+cta:
+  body: Ceny sú orientačné referenčné ceny za FOB Qingdao. Pre množstevné termíny, zmiešané kontajnery, vlastné veľkosti alebo projekty OEM/ODM si vyžiadajte podrobnú cenovú ponuku.
+  primary: Požiadajte o cenovú ponuku
