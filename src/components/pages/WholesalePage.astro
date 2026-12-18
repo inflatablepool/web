@@ -1,0 +1,177 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+
+const hero = content.hero ?? {};
+const range = content.range ?? {};
+const rows = range.rows ?? [];
+const benefits = content.benefits ?? [];
+const order = content.order ?? {};
+const orderSteps = order.steps ?? [];
+const related = content.related ?? {};
+const relatedItems = related.items ?? [];
+const guides = content.guides ?? {};
+const guideItems = guides.items ?? [];
+const ai = content.ai ?? {};
+
+const withHash = (href: string): string => {
+  if (!href) return '';
+  const [pathPart, hash] = href.split('#');
+  const localized = localizeHref(pathPart, locale);
+  return hash ? `${localized}#${hash}` : localized;
+};
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{hero.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{hero.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{hero.lead}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={localizeHref('/request-quotation', locale)}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-4 h-4" /> {hero.ctaPrimary}
+      </a>
+      <a
+        href={localizeHref('/products/specs', locale)}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:table" class="w-4 h-4" /> {hero.ctaSecondary}
+      </a>
+    </div>
+  </header>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{range.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-2">{range.note1}</p>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{range.note2}</p>
+    <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700 mb-4">
+      <table class="w-full text-sm">
+        <thead>
+          <tr
+            class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400"
+          >
+            <th class="px-4 py-3">{range.columns?.collection}</th>
+            <th class="px-4 py-3">{range.columns?.sizeRange}</th>
+            <th class="px-4 py-3">{range.columns?.wallOptions}</th>
+            <th class="px-4 py-3 text-right">{range.columns?.priceRange}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((row: any, i: number) => (
+              <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                <td class="px-4 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                  <a href={withHash(row.href)} class="hover:text-primary dark:hover:text-sky-400">
+                    {row.name}
+                  </a>
+                </td>
+                <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                  {row.sizes}
+                </td>
+                <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                  {row.wall}
+                </td>
+                <td class="px-4 py-2.5 text-right font-semibold text-gray-900 dark:text-slate-100 border-b border-gray-100 dark:border-slate-800">
+                  {row.price}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="text-sm text-gray-500 dark:text-slate-400">{range.shippingNote}</p>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">{content.benefitsTitle}</h2>
+    <div class="grid sm:grid-cols-2 gap-4">
+      {
+        benefits.map((b: any) => (
+          <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+            <span class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={b.icon} class="w-5 h-5" />
+            </span>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1">{b.title}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{b.description}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+    <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">{order.title}</h2>
+    <ol class="space-y-2 text-sm text-gray-600 dark:text-slate-400">
+      {
+        orderSteps.map((step: any, i: number) => (
+          <li>
+            <strong class="text-gray-900 dark:text-slate-200">{i + 1}.</strong>{' '}
+            {typeof step === 'string' ? (
+              step
+            ) : (
+              <>
+                {step.before}{' '}
+                <a
+                  href={localizeHref('/products/specs', locale)}
+                  class="text-primary dark:text-sky-400 underline underline-offset-2 hover:underline"
+                >
+                  {order.linkLabel}
+                </a>{' '}
+                {step.after}
+              </>
+            )}
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{related.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {
+        relatedItems.map((item: any) => (
+          <a
+            href={localizeHref(item.href, locale)}
+            class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{guides.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {
+        guideItems.map((item: any) => (
+          <a
+            href={localizeHref(item.href, locale)}
+            class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="wholesale" aria-hidden="true">
+  <p>{ai.summary}</p>
+</section>

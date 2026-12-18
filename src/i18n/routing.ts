@@ -13,6 +13,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/private-label',
   '/request-quotation',
   '/oem-odm',
+  '/wholesale',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {
