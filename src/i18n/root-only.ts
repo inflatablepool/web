@@ -17,7 +17,6 @@ export const ROOT_ONLY_ROUTES = [
   '/drop-stitch-pool-materials',
   '/inflatable-pool-water-capacity',
   '/inflatable-pool-packaging-shipping',
-  '/certifications',
   // Quality-control subpages remain EN-only until their localized routes ship.
   '/quality-control/destructive-testing',
   '/quality-control/factory-lab-tests',

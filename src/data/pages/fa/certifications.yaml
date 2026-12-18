@@ -1,0 +1,97 @@
+meta:
+  title: مرکز گواهینامه و آزمایش
+  description: 'همه محصولات Inflatable Pool Factory دارای EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4 هستند. این مرکز همچنین نتایج آزمایش نوع مخرب را برای استخر FB-DSP-400 Drop-Stitch و دامنه صدور گواهینامه صادقانه منتشر می کند: آنچه منتشر شده است، آنچه در انتظار تأیید است.'
+breadcrumb: مرکز صدور گواهینامه
+hero:
+  eyebrow: مرکز صدور گواهینامه
+  title: مرکز گواهینامه و آزمایش
+  lead: آنچه منتشر شده است و آنچه در انتظار تأیید است - به صراحت بیان شده است، زیرا ادعاهای متورم به هیچ کس کمک نمی کند.
+published:
+  title: شواهد آزمون نوع منتشر شده
+  passBadge: 8 / 8 PASS
+  columns:
+    test: مورد آزمایشی
+    result: نتیجه
+  scopeLabel: 'محدوده:'
+  scopeNote: این نتایج فقط مدل، لات و واحدهای آزمایش شده را پوشش می‌دهد. آنها شواهد آزمایش نوع منتشر شده برای FB-DSP-400 (مورد کاتالوگ SR341220) هستند، نه گواهی نامه ای که همه 48 SKU کاتالوگ را پوشش می دهد.
+  ctaResults: مشاهده نتایج و دانلود گزارش های امضا شده
+  ctaSop: تست SOP
+scope:
+  title: حوزه و وضعیت گواهینامه
+  intro: این سایت بین شواهد آزمایشی منتشر شده، مراجع طراحی و گواهی‌ها تمایز قائل می‌شود. موارد با علامت "در انتظار تایید" هیچ سند اصلی منتشر شده، شماره گواهی، دارنده یا دوره اعتبار ندارند — ما آنها را تا زمانی که تأیید نشوند به عنوان گواهی ارائه نمی کنیم.
+  columns:
+    item: مورد
+    reference: Reference
+    status: Status
+    notes: یادداشت‌ها
+  rows:
+    - item: تست نوع مخرب (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: منتشر شده - 8/8 PASS
+      note: هشت مورد مخرب بر روی سه واحد تمام شده ارسال شد. چهار گزارش امضا شده از صفحه نتایج قابل دانلود هستند.
+    - item: EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: تأیید شد - همه محصولات
+      note: هر محصول Inflatable Pool Factory دارای EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4 است. اطلاعات ایمنی همراه با مستندات محصول ارسال می شود. نظارت مداوم بزرگسالان همیشه مورد نیاز است.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گونه اصل، شماره، دارنده یا دوره اعتبار گواهی منتشر نشده است. هیچ صفحه فعلی را به عنوان مدرک گواهینامه CE یا UKCA تلقی نکنید.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گونه اصل، شماره، دارنده یا دوره اعتبار گواهی منتشر نشده است. وضعیت فعلی گواهی را مستقیماً با کارخانه تأیید کنید.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: اسناد مواد و انطباق در برابر بازار هدف در هر پروژه بررسی می‌شود. هیچ گواهی REACH یا RoHS در این سایت منتشر نشده است.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گزارش حسابرسی یا گواهی منتشر نشده است. وضعیت فعلی مطابقت اجتماعی را مستقیماً با کارخانه تأیید کنید.
+requests:
+  title: آنچه می توانید برای پروژه خود درخواست کنید
+  intro: 'اسناد راستی‌آزمایی به مدل و قسمت تولید شما مرتبط است، نه به صفحات بازاریابی. با درخواست یا سفارش خود هر یک از موارد زیر را بخواهید:'
+  items:
+    - چهار گزارش PDF امضا شده از کمپین آزمایش مخرب FB-DSP-400
+    - سوابق داده‌های خام برای لات تولید شما، که با سفارش شما درخواست شده است
+    - مواد و اسناد انطباق با بازار هدف شما بررسی شد
+    - طرح بازرسی QC (روش آزمون، زمان نگهداری، معیارهای پذیرش) برای مدل شما
+    - بازرسی قبل از ارسال شخص ثالث از هر گونه سفارش، با هماهنگی شما
+faq:
+  title: سوالات متداول صدور گواهینامه
+  items:
+    - q: آیا نتایج آزمایش منتشر شده همه 48 SKU کاتالوگ را پوشش می‌دهد؟
+      a: خیر. کمپین منتشر شده شامل یک مدل - FB-DSP-400 (مورد کاتالوگ SR341220، 4 × 3 × 1.2 متر، دیوار Drop-Stitch 20 سانتی متر)، یک قطعه و سه واحد تمام شده است. این شواهد آزمایش نوع منتشر شده برای آن مدل است، نه یک گواهی از کل کاتالوگ. تأیید هر SKU از طریق طرح بازرسی تأیید شده با سفارش شما انجام می شود.
+    - q: آیا استخرهای شما دارای گواهینامه CE هستند؟
+      a: هیچ اصل گواهی، شماره گواهی، دارنده یا دوره اعتبار در این سایت منتشر نشده است، بنابراین ما در اینجا ادعای گواهینامه CE یا UKCA را نداریم. اسناد مواد و انطباق در برابر بازار هدف شما در هر پروژه بررسی می شود. قبل از سفارش مسیر انطباق قابل اجرا برای بازار خود را با ما تأیید کنید.
+    - q: EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4 در این سایت به چه معنا هستند؟
+      a: همه محصولات Inflatable Pool Factory از EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4 عبور می کنند. اطلاعات ایمنی همراه با مستندات محصول ارسال می شود و نظارت مستمر بزرگسالان همیشه مورد نیاز است.
+    - q: آیا می توانم خودم نتایج آزمایش را تأیید کنم؟
+      a: بله. صفحه نتایج آزمایش مخرب تمام هشت مورد را با مقادیر اندازه‌گیری شده فهرست می‌کند و چهار گزارش PDF امضا شده را به هم پیوند می‌دهد و خریداران می‌توانند رکورد داده‌های خام را برای تعداد تولید خود درخواست کنند. بازرسی شخص ثالث قبل از حمل و نقل هر گونه سفارش با هماهنگی شما مورد استقبال قرار می گیرد.
+related:
+  title: صفحات مرتبط
+  items:
+    - title: نتایج آزمایش مخرب
+      body: همه هشت مورد با مقادیر اندازه‌گیری شده و چهار گزارش PDF امضا شده.
+      href: /quality-control/destructive-testing/results
+    - title: چارچوب کنترل کیفیت
+      body: طرح بازرسی، آزمایش فشار و نشت، تأیید سوپاپ و مهر و موم.
+      href: /quality-control
+    - title: مشخصات استخر
+      body: همه 48 SKU استاندارد با اندازه‌ها، دیوارها و قیمت‌های شاخص FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: محدوده و سلب مسئولیت
+  body: این صفحه وضعیت گواهینامه و مدرک آزمایشی Inflatable Pool Factory را که در این سایت منتشر شده است، نشان می‌دهد. نتایج منتشر شده فقط مدل، قطعه و واحدهای آزمایش شده را پوشش می دهد. موارد با علامت "در انتظار تایید" به عنوان گواهی ادعا نمی شوند. مسیرهای انطباق خاص بازار، اسناد و بازرسی شخص ثالث در هر پروژه در اسناد نقل قول و سفارش تأیید می شود.
+cta:
+  body: به گزارش‌های تست امضا شده، داده‌های خام برای لات خود یا بررسی انطباق خاص بازار نیاز دارید؟ با خلاصه پروژه خود بپرسید.
+  primary: درخواست یک نقل قول
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

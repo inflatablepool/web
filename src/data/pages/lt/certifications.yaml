@@ -1,0 +1,97 @@
+meta:
+  title: Sertifikavimo ir testų įrodymų centras
+  description: 'Visi Inflatable Pool Factory produktai atitinka EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4. Šiame centre taip pat skelbiami destruktyvūs FB-DSP-400 Drop-Stitch fondo tipo bandymų rezultatai ir sąžininga sertifikavimo apimtis: kas paskelbta, kas laukiama patikrinimo.'
+breadcrumb: Sertifikavimo centras
+hero:
+  eyebrow: Sertifikavimo centras
+  title: Sertifikavimo ir testų įrodymų centras
+  lead: Kas paskelbta ir kas dar laukia patikrinimo – aiškiai pasakyta, nes išpūstos pretenzijos niekam nepadeda.
+published:
+  title: Paskelbti tipo bandymo įrodymai
+  passBadge: 8 / 8 LAIKYMAS
+  columns:
+    test: Bandomasis elementas
+    result: Rezultatas
+  scopeLabel: 'Taikymo sritis:'
+  scopeNote: Šie rezultatai apima tik išbandytą modelį, partiją ir vienetus. Jie yra paskelbti FB-DSP-400 tipo bandymo įrodymai (katalogo elementas SR341220), o ne sertifikatas, apimantis visus 48 katalogo SKU.
+  ctaResults: Peržiūrėkite rezultatus ir atsisiųskite pasirašytas ataskaitas
+  ctaSop: SOP testavimas
+scope:
+  title: Sertifikavimo apimtis ir būsena
+  intro: Šioje svetainėje išskiriami paskelbti bandymų įrodymai, dizaino nuorodos ir sertifikatai. Prekės, pažymėtos „Laukiama patvirtinimo“, neturi paskelbto originalaus dokumento, sertifikato numerio, turėtojo ar galiojimo laikotarpio – nepateikiame jų kaip sertifikatų, kol jie nėra patikrinti.
+  columns:
+    item: Elementas
+    reference: Reference
+    status: Status
+    notes: Pastabos
+  rows:
+    - item: Ardomojo tipo bandymas (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Paskelbta – 8/8 PASS
+      note: Aštuoni destruktyvūs daiktai perduoti trims baigtiems vienetams; keturias pasirašytas ataskaitas galima atsisiųsti iš rezultatų puslapio.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Išlaikyta – visi produktai
+      note: Kiekvienas Inflatable Pool Factory produktas atitinka EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4. Saugos informacija pateikiama kartu su gaminio dokumentacija. Visada reikalinga nuolatinė suaugusiųjų priežiūra.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Laukiama patvirtinimo
+      note: Neskelbiamas joks sertifikato originalas, numeris, turėtojas ar galiojimo laikas. Nelaikykite jokio dabartinio puslapio kaip CE arba UKCA sertifikato įrodymu.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Laukiama patvirtinimo
+      note: Pažymėjimo originalas, numeris, turėtojas ar galiojimo laikas neskelbiami. Patvirtinkite esamą sertifikavimo būseną tiesiogiai gamykloje.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Laukiama patvirtinimo
+      note: Medžiaga ir atitikties dokumentai peržiūrimi pagal kiekvieno projekto tikslinę rinką; šioje svetainėje nėra paskelbtas REACH arba RoHS sertifikatas.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Laukiama patvirtinimo
+      note: Audito ataskaita ar pažyma neskelbiama. Patvirtinkite esamą socialinio atitikties būseną tiesiogiai gamykloje.
+requests:
+  title: Ko galite prašyti dėl savo projekto
+  intro: 'Patikrinimo dokumentai yra susieti su modeliu ir gamybos partija, o ne su rinkodaros puslapiais. Pateikdami užklausą ar užsakymą teiraukitės bet kurio iš šių dalykų:'
+  items:
+    - Keturios pasirašytos FB-DSP-400 destruktyvaus bandymo kampanijos PDF ataskaitos
+    - Neapdorotų jūsų gamybos partijos duomenų įrašas, pateiktas kartu su užsakymu
+    - Medžiaga ir atitikties dokumentai peržiūrėti pagal jūsų tikslinę rinką
+    - Jūsų modelio kokybės kontrolės planas (bandymo metodas, laikymo laikas, priėmimo kriterijai).
+    - Trečiosios šalies bet kurio užsakymo patikrinimas prieš išsiuntimą, jūsų susitarimu
+faq:
+  title: DUK apie sertifikatą
+  items:
+    - q: Ar paskelbti bandymų rezultatai apima visus 48 katalogo SKU?
+      a: Ne. Paskelbta kampanija apima vieną modelį – FB-DSP-400 (katalogo prekė SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch siena), vieną partiją ir tris gatavus blokus. Tai yra paskelbti to modelio tipo bandymo įrodymai, o ne viso katalogo sertifikatas. SKU tikrinimas atliekamas pagal patikrinimo planą, patvirtintą jūsų užsakyme.
+    - q: Ar jūsų baseinai turi CE sertifikatą?
+      a: Šioje svetainėje neskelbiamas joks sertifikato originalas, sertifikato numeris, turėtojas ar galiojimo laikotarpis, todėl čia nepretenduojame į CE arba UKCA sertifikatą. Kiekvieno projekto medžiaga ir atitikties dokumentai peržiūrimi pagal jūsų tikslinę rinką; prieš užsakydami patvirtinkite savo rinkai taikomą atitikties būdą su mumis.
+    - q: Ką reiškia EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4 šioje svetainėje?
+      a: Visi Inflatable Pool Factory produktai atitinka EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4. Saugos informacija pateikiama kartu su gaminio dokumentacija, todėl visada reikalinga nuolatinė suaugusiųjų priežiūra.
+    - q: Ar galiu pats patikrinti testo rezultatus?
+      a: Taip. Ardomojo bandymo rezultatų puslapyje pateikiami visi aštuoni elementai su išmatuotomis vertėmis ir susietos keturios pasirašytos PDF ataskaitos, o pirkėjai gali paprašyti neapdorotų duomenų įrašo savo gamybos partijai. Trečiosios šalies bet kurio užsakymo patikrinimas prieš išsiuntimą laukiamas jūsų susitarimu.
+related:
+  title: Susiję puslapiai
+  items:
+    - title: Ardomieji bandymų rezultatai
+      body: Visi aštuoni elementai su išmatuotomis vertėmis ir keturios pasirašytos PDF ataskaitos.
+      href: /quality-control/destructive-testing/results
+    - title: Kokybės kontrolės sistema
+      body: Patikrinimo planas, slėgio ir nuotėkio bandymas, vožtuvo ir sandariklio patikra.
+      href: /quality-control
+    - title: Baseino specifikacijos
+      body: Visi 48 standartiniai SKU su dydžiais, sienelėmis ir orientacinėmis FOB Qingdao kainomis.
+      href: /products/specs
+disclaimer:
+  title: Taikymo sritis ir atsisakymas
+  body: Šiame puslapyje nurodoma Inflatable Pool Factory sertifikavimo ir bandymų įrodymų pozicija, paskelbta šioje svetainėje. Paskelbti rezultatai apima tik išbandytą modelį, partiją ir vienetus. Prekės, pažymėtos „Laukiama patvirtinimo“, nėra laikomos sertifikatais; Rinkai būdingi atitikties maršrutai, dokumentacija ir trečiųjų šalių patikra yra patvirtinami kiekvienam projektui pasiūlymo ir užsakymo dokumentuose.
+cta:
+  body: Reikia pasirašytų bandymų ataskaitų, neapdorotų jūsų partijos duomenų arba konkrečios rinkos atitikties peržiūros? Paklauskite savo projekto trumpai.
+  primary: Prašyti citatos
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

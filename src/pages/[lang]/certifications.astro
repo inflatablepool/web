@@ -1,0 +1,20 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/certifications.ts';
+import { languages } from '~/i18n/config';
+import CertificationsPage from '~/components/pages/CertificationsPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'certifications') || getPageContent('en', 'certifications');
+---
+
+<CertificationsPage content={page} locale={locale} />

@@ -1,0 +1,97 @@
+meta:
+  title: Centar za certificiranje i dokaze o ispitivanju
+  description: 'Svi Inflatable Pool Factory proizvodi prolaze EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4. Ovaj centar također objavljuje rezultate destruktivnog ispitivanja tipa za skup FB-DSP-400 Drop-Stitch i pošten opseg certifikacije: što je objavljeno, što čeka provjeru.'
+breadcrumb: Certifikacijski centar
+hero:
+  eyebrow: Certifikacijski centar
+  title: Centar za certificiranje i dokaze o ispitivanju
+  lead: Što je objavljeno i što ostaje na čekanju za provjeru - jasno navedeno, jer napuhane tvrdnje nikome ne pomažu.
+published:
+  title: Objavljeni dokazi tipskog ispitivanja
+  passBadge: 8 / 8 PROLAZ
+  columns:
+    test: Probna stavka
+    result: Rezultat
+  scopeLabel: 'Opseg:'
+  scopeNote: Ovi rezultati pokrivaju samo testirani model, seriju i jedinice. Oni su objavljeni dokazi tipskog ispitivanja za FB-DSP-400 (kataloška stavka SR341220), a ne potvrda koja pokriva svih 48 kataloških SKU-ova.
+  ctaResults: Pogledajte rezultate i preuzmite potpisana izvješća
+  ctaSop: Testiranje SOP-a
+scope:
+  title: Opseg i status certifikacije
+  intro: Ova stranica razlikuje objavljene dokaze ispitivanja, reference dizajna i certifikate. Stavke označene kao "Provjera na čekanju" nemaju objavljen izvorni dokument, broj certifikata, vlasnika ili razdoblje valjanosti — ne predstavljamo ih kao certifikate dok se ne verificiraju.
+  columns:
+    item: Stavka
+    reference: Reference
+    status: Status
+    notes: Bilješke
+  rows:
+    - item: Test destruktivnog tipa (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Objavljeno — PROLAZAK 8/8
+      note: Osam destruktivnih predmeta prošlo je na tri gotove jedinice; četiri potpisana izvješća mogu se preuzeti sa stranice s rezultatima.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Prošlo — svi proizvodi
+      note: Svaki Inflatable Pool Factory proizvod prolazi EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4. Sigurnosne informacije isporučuju se s dokumentacijom proizvoda. Uvijek je potreban stalni nadzor odrasle osobe.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Provjera na čekanju
+      note: Nije objavljen izvornik certifikata, broj, nositelj ili rok valjanosti. Ne smatrajte trenutnu stranicu dokazom CE ili UKCA certifikata.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Provjera na čekanju
+      note: Ne objavljuje se izvornik certifikata, broj, nositelj ili rok valjanosti. Potvrdite trenutačni status certifikacije izravno u tvornici.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Provjera na čekanju
+      note: Dokumentacija o materijalu i sukladnosti pregledava se u odnosu na ciljno tržište po projektu; nijedan REACH ili RoHS certifikat nije objavljen na ovoj stranici.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Provjera na čekanju
+      note: Ne objavljuje se revizorsko izvješće ili potvrda. Potvrdite trenutni status socijalne usklađenosti izravno s tvornicom.
+requests:
+  title: Što možete zatražiti za svoj projekt
+  intro: 'Dokumenti za provjeru vezani su za vaš model i seriju proizvodnje, a ne za marketinške stranice. Uz upit ili narudžbu zatražite nešto od sljedećeg:'
+  items:
+    - Četiri potpisana PDF izvješća o kampanji razornog testiranja FB-DSP-400
+    - Zapis neobrađenih podataka za vašu proizvodnu seriju, zatražen u vašoj narudžbi
+    - Dokumentacija o materijalu i sukladnosti pregledana u odnosu na vaše ciljno tržište
+    - Plan kontrole kvalitete (metoda ispitivanja, vrijeme zadržavanja, kriteriji prihvatljivosti) za vaš model
+    - Provjera treće strane prije otpreme bilo koje narudžbe, prema vašem dogovoru
+faq:
+  title: Česta pitanja o certifikaciji
+  items:
+    - q: Pokrivaju li objavljeni rezultati testiranja svih 48 kataloških SKU-ova?
+      a: Ne. Objavljena kampanja pokriva jedan model — FB-DSP-400 (kataloška stavka SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch zid), jedan lot i tri gotove jedinice. To je objavljeni dokaz o ispitivanju tipa za taj model, a ne potvrda cijelog kataloga. Provjera po SKU-u obavlja se kroz plan inspekcije koji je potvrđen vašom narudžbom.
+    - q: Imaju li vaši bazeni CE certifikat?
+      a: Na ovoj stranici nije objavljen izvornik certifikata, broj certifikata, nositelj ili razdoblje valjanosti, tako da ovdje ne zahtijevamo CE ili UKCA certifikat. Dokumentacija o materijalu i usklađenosti pregledava se prema vašem ciljnom tržištu po projektu; potvrdite s nama primjenjivu rutu sukladnosti za vaše tržište prije naručivanja.
+    - q: Što znače EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4 na ovoj stranici?
+      a: Svi Inflatable Pool Factory proizvodi prolaze EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4. Sigurnosne informacije isporučuju se s dokumentacijom proizvoda i uvijek je potreban stalni nadzor odrasle osobe.
+    - q: Mogu li sam provjeriti rezultate testa?
+      a: Da. Stranica s rezultatima razornog ispitivanja navodi svih osam stavki s izmjerenim vrijednostima i povezuje četiri potpisana PDF izvješća, a kupci mogu zatražiti zapis neobrađenih podataka za vlastitu proizvodnu seriju. Pregled svake narudžbe prije otpreme treće strane je dobrodošao u vašem dogovoru.
+related:
+  title: Povezane stranice
+  items:
+    - title: Destruktivni rezultati testa
+      body: Svih osam stavki s izmjerenim vrijednostima i četiri potpisana PDF izvješća.
+      href: /quality-control/destructive-testing/results
+    - title: Okvir kontrole kvalitete
+      body: Plan inspekcije, ispitivanje tlaka i curenja, provjera ventila i brtvi.
+      href: /quality-control
+    - title: Specifikacije bazena
+      body: Svih 48 standardnih SKU-ova s veličinama, zidovima i indikativnim FOB Qingdao cijenama.
+      href: /products/specs
+disclaimer:
+  title: Opseg i odricanje od odgovornosti
+  body: Ova stranica navodi certifikaciju i poziciju test-dokaza za Inflatable Pool Factory kako je objavljeno na ovoj stranici. Objavljeni rezultati odnose se samo na testirani model, seriju i jedinice. Stavke označene kao "Provjera na čekanju" ne traže se kao certifikati; Rute sukladnosti specifične za tržište, dokumentacija i pregled treće strane potvrđuju se po projektu u dokumentima ponude i narudžbe.
+cta:
+  body: Trebate li potpisana izvješća o ispitivanju, neobrađene podatke za vašu seriju ili pregled usklađenosti s određenim tržištem? Pitajte uz svoj projektni sažetak.
+  primary: Zatražite ponudu
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

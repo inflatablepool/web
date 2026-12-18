@@ -1,0 +1,251 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+import { TYPE_TEST_CAMPAIGN } from '~/data/sku-engineering';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const hero = content.hero ?? {};
+const published = content.published ?? {};
+const scope = content.scope ?? {};
+const scopeRows = scope.rows ?? [];
+const requests = content.requests ?? {};
+const faq = content.faq ?? {};
+const faqItems = faq.items ?? [];
+const related = content.related ?? {};
+const relatedItems = related.items ?? [];
+const disclaimer = content.disclaimer ?? {};
+const cta = content.cta ?? {};
+const ai = content.ai ?? {};
+
+const statusStyles: Record<string, string> = {
+  published: 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300',
+  pending: 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300',
+};
+
+const metadata = {
+  title: `${content.meta?.title ?? 'Certification & Test Evidence Center'} | ${SITE.name}`,
+  description: content.meta?.description ?? '',
+  openGraph: { type: 'website' },
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: content.breadcrumb || 'Certification Center' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <JsonLd
+    data={{
+      '@type': 'WebPage',
+      name: content.meta?.title ?? 'Certification & Test Evidence Center',
+      description: content.meta?.description ?? '',
+      url: `${SITE.site}/${locale === 'en' ? '' : locale + '/'}certifications/`,
+    }}
+  />
+
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{hero.eyebrow}</p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{hero.lead}</p>
+    </header>
+
+    <section id="published-evidence" class="scroll-mt-24 mb-14">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+          {published.title}
+        </h2>
+        <span
+          class="px-2.5 py-1 bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300 text-xs font-semibold rounded-full"
+        >
+          {published.passBadge}
+        </span>
+      </div>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">
+        {TYPE_TEST_CAMPAIGN.model} — {TYPE_TEST_CAMPAIGN.specimen}. Campaign
+        {TYPE_TEST_CAMPAIGN.campaignId}, lot {TYPE_TEST_CAMPAIGN.lot}, {TYPE_TEST_CAMPAIGN.units},
+        {TYPE_TEST_CAMPAIGN.dates}.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700 mb-4">
+        <table class="w-full text-sm">
+          <thead>
+            <tr
+              class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400"
+            >
+              <th class="px-4 py-3">{published.columns?.test}</th>
+              <th class="px-4 py-3">{published.columns?.result}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              TYPE_TEST_CAMPAIGN.items.map((item, i) => (
+                <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                    {item.test}
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 leading-relaxed">
+                    {item.result}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <div class="rounded-xl border border-sky-100 dark:border-sky-800/60 bg-sky-50 dark:bg-sky-900/20 p-4">
+        <p class="text-sm text-sky-900 dark:text-sky-200 leading-relaxed">
+          <strong>{published.scopeLabel}</strong>
+          {published.scopeNote}
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <a
+            href={localizeHref('/quality-control/destructive-testing/results', locale)}
+            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/70 dark:bg-sky-950/40 text-sky-900 dark:text-sky-200 text-xs font-semibold hover:bg-white dark:hover:bg-sky-950/60 transition-colors"
+          >
+            {published.ctaResults}
+            <Icon name="tabler:file-download" class="w-3.5 h-3.5" />
+          </a>
+          <a
+            href={localizeHref('/quality-control/destructive-testing', locale)}
+            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/70 dark:bg-sky-950/40 text-sky-900 dark:text-sky-200 text-xs font-semibold hover:bg-white dark:hover:bg-sky-950/60 transition-colors"
+          >
+            {published.ctaSop}
+            <Icon name="tabler:flask" class="w-3.5 h-3.5" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {scope.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{scope.intro}</p>
+      <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+        <table class="w-full text-sm">
+          <thead>
+            <tr
+              class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400"
+            >
+              <th class="px-4 py-3">{scope.columns?.item}</th>
+              <th class="px-4 py-3">{scope.columns?.reference}</th>
+              <th class="px-4 py-3">{scope.columns?.status}</th>
+              <th class="px-4 py-3">{scope.columns?.notes}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              scopeRows.map((row: any, i: number) => (
+                <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                    {row.item}
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                    {row.reference}
+                  </td>
+                  <td class="px-4 py-3 border-b border-gray-100 dark:border-slate-800">
+                    <span
+                      class={`px-2.5 py-1 text-xs font-medium rounded-full whitespace-nowrap ${statusStyles[row.status]}`}
+                    >
+                      {row.statusLabel}
+                    </span>
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 leading-relaxed">
+                    {row.note}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="buyer-requests" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {requests.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{requests.intro}</p>
+      <ul class="grid sm:grid-cols-2 gap-3">
+        {
+          (requests.items ?? []).map((request: string) => (
+            <li class="flex gap-3 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <Icon name="tabler:circle-check" class="w-5 h-5 flex-shrink-0 text-primary dark:text-sky-400 mt-0.5" />
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{request}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section id="faq" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">{faq.title}</h2>
+      <div class="space-y-3">
+        {
+          faqItems.map((item: any) => (
+            <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+                {item.q}
+                <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                  &#9660;
+                </span>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+                {item.a}
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{related.title}</h2>
+      <div class="grid sm:grid-cols-3 gap-3">
+        {
+          relatedItems.map((item: any) => (
+            <a
+              href={localizeHref(item.href, locale)}
+              class="p-4 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-sky-300 dark:hover:border-sky-700 transition-colors"
+            >
+              <span class="block text-sm font-semibold text-gray-900 dark:text-slate-100">{item.title}</span>
+              <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400 leading-relaxed">{item.body}</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{disclaimer.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{disclaimer.body}</p>
+    </section>
+
+    <section class="mt-12 text-center">
+      <p class="text-lg text-gray-600 dark:text-slate-400 mb-5 max-w-2xl mx-auto">{cta.body}</p>
+      <a
+        href={localizeHref('/request-quotation', locale)}
+        class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-5 h-5" />
+        {cta.primary}
+      </a>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="certifications" aria-hidden="true">
+    <p>{ai.summary}</p>
+  </section>
+
+  <JsonLd type="FAQPage" faqs={faqItems.map((item: any) => ({ q: item.q, a: item.a }))} />
+</Layout>

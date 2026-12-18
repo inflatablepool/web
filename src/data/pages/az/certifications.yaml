@@ -1,0 +1,97 @@
+meta:
+  title: Sertifikatlaşdırma və Test Sübut Mərkəzi
+  description: 'Bütün Inflatable Pool Factory məhsulları EN 16582-1, EN 16582-3, ASTM F2666-26 və ANSI/PHTA/ICC-4-dan keçir. Bu mərkəz, həmçinin FB-DSP-400 Drop-Stitch hovuzu üçün dağıdıcı tip-test nəticələrini və dürüst sertifikatlaşdırma əhatəsini dərc edir: nə dərc olunub, nə yoxlanılacaq.'
+breadcrumb: Sertifikatlaşdırma Mərkəzi
+hero:
+  eyebrow: Sertifikatlaşdırma Mərkəzi
+  title: Sertifikatlaşdırma və Test Sübut Mərkəzi
+  lead: Nə dərc olunub və nələr yoxlanılmaqda qalır — açıq şəkildə ifadə edilir, çünki şişirdilmiş iddialar heç kimə kömək etmir.
+published:
+  title: Yayımlanmış tip testi sübutları
+  passBadge: 8 / 8 KEÇMƏ
+  columns:
+    test: Test elementi
+    result: Nəticə
+  scopeLabel: 'Əhatə dairəsi:'
+  scopeNote: Bu nəticələr yalnız sınaqdan keçirilmiş modeli, lotu və vahidləri əhatə edir. Onlar FB-DSP-400 (kataloq bəndi SR341220) üçün nəşr edilmiş tip test sübutlarıdır, bütün 48 kataloq SKU-larını əhatə edən sertifikat deyil.
+  ctaResults: Nəticələrə baxın və imzalanmış hesabatları endirin
+  ctaSop: SOP sınaqdan keçirilir
+scope:
+  title: Sertifikatlaşdırma sahəsi və statusu
+  intro: Bu sayt dərc edilmiş test sübutları, dizayn istinadları və sertifikatlar arasında fərq qoyur. "Gözlənilən yoxlama" qeyd olunan elementlərin dərc edilmiş orijinal sənədi, sertifikat nömrəsi, sahibi və ya etibarlılıq müddəti yoxdur - onlar yoxlanılana qədər biz onları sertifikat kimi təqdim etmirik.
+  columns:
+    item: Maddə
+    reference: Reference
+    status: Status
+    notes: Qeydlər
+  rows:
+    - item: Dağıdıcı tip testi (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Nəşr olundu — 8/8 PASS
+      note: Səkkiz dağıdıcı maddə üç bitmiş vahidə keçdi; dörd imzalanmış hesabatı nəticələr səhifəsindən yükləmək olar.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Keçildi — bütün məhsullar
+      note: Hər Inflatable Pool Factory məhsulu EN 16582-1, EN 16582-3, ASTM F2666-26 və ANSI/PHTA/ICC-4-dan keçir. Təhlükəsizlik məlumatları məhsul sənədləri ilə birlikdə verilir. Daimi böyüklərin nəzarəti həmişə tələb olunur.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Doğrulama gözlənilir
+      note: Heç bir sertifikatın əsli, nömrəsi, sahibi və ya etibarlılıq müddəti dərc edilmir. Heç bir cari səhifəyə CE və ya UKCA sertifikatının sübutu kimi baxmayın.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Doğrulama gözlənilir
+      note: Heç bir sertifikatın əsli, nömrəsi, sahibi və ya etibarlılıq müddəti dərc edilmir. Cari sertifikatlaşdırma vəziyyətini birbaşa fabriklə təsdiqləyin.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Doğrulama gözlənilir
+      note: Material və uyğunluq sənədləri hər layihə üzrə hədəf bazara uyğun olaraq nəzərdən keçirilir; bu saytda heç bir REACH və ya RoHS sertifikatı dərc edilmir.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Doğrulama gözlənilir
+      note: Heç bir audit hesabatı və ya sertifikat dərc edilmir. Cari sosial uyğunluq vəziyyətini birbaşa fabriklə təsdiqləyin.
+requests:
+  title: Layihəniz üçün nə tələb edə bilərsiniz
+  intro: 'Doğrulama sənədləri marketinq səhifələrinə deyil, modelinizə və istehsal lotunuza bağlıdır. Sorğunuz və ya sifarişinizlə aşağıdakılardan hər hansı birini soruşun:'
+  items:
+    - FB-DSP-400 dağıdıcı sınaq kampaniyasının dörd imzalı PDF hesabatı
+    - Sifarişinizlə birlikdə tələb olunan istehsal lotunuz üçün xam məlumat qeydi
+    - Hədəf bazarınıza uyğun olaraq material və uyğunluq sənədləri nəzərdən keçirilir
+    - Modeliniz üçün QC yoxlama planı (test üsulu, saxlama müddəti, qəbul meyarları)
+    - Sizin razılığınızla hər hansı bir sifarişin üçüncü tərəf tərəfindən göndərilmədən əvvəl yoxlanılması
+faq:
+  title: Sertifikatla bağlı tez-tez verilən suallar
+  items:
+    - q: Dərc edilmiş test nəticələri bütün 48 kataloq SKU-larını əhatə edirmi?
+      a: Xeyr. Nəşr edilmiş kampaniya bir modeli əhatə edir - FB-DSP-400 (kataloq elementi SR341220, 4 × 3 × 1,2 m, 20 sm Drop-Stitch divarı), bir lot və üç hazır vahid. Bu, bütün kataloqun sertifikatı deyil, həmin model üçün çap edilmiş tip test sübutudur. Hər SKU yoxlaması sifarişinizlə təsdiq edilmiş yoxlama planı vasitəsilə həyata keçirilir.
+    - q: Hovuzlarınız CE sertifikatına malikdirmi?
+      a: Bu saytda heç bir sertifikatın əsli, sertifikat nömrəsi, sahibi və ya etibarlılıq müddəti dərc olunmur, ona görə də biz burada CE və ya UKCA sertifikatı tələb etmirik. Material və uyğunluq sənədləri hər bir layihə üzrə hədəf bazarınıza uyğun olaraq nəzərdən keçirilir; sifariş verməzdən əvvəl bizimlə bazarınız üçün müvafiq uyğunluq marşrutunu təsdiqləyin.
+    - q: EN 16582-1, EN 16582-3, ASTM F2666-26 və ANSI/PHTA/ICC-4 bu saytda nə deməkdir?
+      a: Bütün Inflatable Pool Factory məhsulları EN 16582-1, EN 16582-3, ASTM F2666-26 və ANSI/PHTA/ICC-4-dan keçir. Təhlükəsizlik məlumatı məhsul sənədləri ilə birlikdə verilir və daim böyüklərin daimi nəzarəti tələb olunur.
+    - q: Test nəticələrini özüm yoxlaya bilərəmmi?
+      a: Bəli. Dağıdıcı sınaq nəticələri səhifəsində ölçülmüş dəyərləri olan səkkiz elementin hamısını sadalayır və imzalanmış dörd PDF hesabatını əlaqələndirir və alıcılar öz istehsal lotları üçün xam məlumat qeydini tələb edə bilərlər. İstənilən sifarişin üçüncü tərəf tərəfindən göndərilmədən əvvəl yoxlanılması razılaşdırılır.
+related:
+  title: Əlaqədar səhifələr
+  items:
+    - title: Dağıdıcı sınaq nəticələri
+      body: Ölçülən dəyərləri olan səkkiz elementin hamısı və imzalanmış dörd PDF hesabatı.
+      href: /quality-control/destructive-testing/results
+    - title: Keyfiyyətə nəzarət çərçivəsi
+      body: Yoxlama planı, təzyiq və sızma sınağı, klapan və möhürün yoxlanılması.
+      href: /quality-control
+    - title: Hovuz spesifikasiyası
+      body: Ölçüləri, divarları və göstərici FOB Qingdao qiymətləri olan bütün 48 standart SKU.
+      href: /products/specs
+disclaimer:
+  title: Əhatə dairəsi və imtina
+  body: Bu səhifədə Inflatable Pool Factory-nun bu saytda dərc edilmiş sertifikatlaşdırma və sınaq sübut mövqeyi göstərilir. Nəşr edilmiş nəticələr yalnız sınaqdan keçirilmiş modeli, lotu və vahidləri əhatə edir. "Gözlənilən yoxlama" qeyd olunan elementlər sertifikat kimi iddia edilmir; bazara xas uyğunluq marşrutları, sənədlər və üçüncü tərəf yoxlaması hər bir layihə üzrə kotirovka və sifariş sənədlərində təsdiqlənir.
+cta:
+  body: İmzalanmış test hesabatlarına, lotunuz üçün xam dataya və ya bazara xas uyğunluq icmalına ehtiyacınız varmı? Layihə haqqında qısa məlumat soruşun.
+  primary: Sitat tələb edin
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

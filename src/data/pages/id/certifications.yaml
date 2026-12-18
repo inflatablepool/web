@@ -1,0 +1,97 @@
+meta:
+  title: Pusat Sertifikasi & Bukti Uji
+  description: 'Semua produk Inflatable Pool Factory lolos EN 16582-1, EN 16582-3, ASTM F2666-26 dan ANSI/PHTA/ICC-4. Pusat ini juga mempublikasikan hasil pengujian tipe destruktif untuk kumpulan FB-DSP-400 Drop-Stitch dan cakupan sertifikasi yang jujur: apa yang dipublikasikan, apa yang menunggu verifikasi.'
+breadcrumb: Pusat Sertifikasi
+hero:
+  eyebrow: Pusat Sertifikasi
+  title: Pusat Sertifikasi & Bukti Uji
+  lead: Apa yang dipublikasikan dan apa yang masih menunggu verifikasi — dinyatakan dengan jelas, karena klaim yang berlebihan tidak membantu siapa pun.
+published:
+  title: Bukti uji ketik yang dipublikasikan
+  passBadge: 8/8 LULUS
+  columns:
+    test: Item tes
+    result: Hasil
+  scopeLabel: 'Cakupan:'
+  scopeNote: Hasil ini hanya mencakup model, lot, dan unit yang diuji. Mereka menerbitkan bukti uji ketik untuk FB-DSP-400 (item katalog SR341220), bukan sertifikasi yang mencakup seluruh 48 SKU katalog.
+  ctaResults: Lihat hasil & unduh laporan yang ditandatangani
+  ctaSop: SOP Pengujian
+scope:
+  title: Cakupan & status sertifikasi
+  intro: Situs ini membedakan antara bukti pengujian yang dipublikasikan, referensi desain, dan sertifikat. Item bertanda "Verifikasi menunggu keputusan" tidak memiliki dokumen asli, nomor sertifikat, pemegang, atau masa berlaku yang dipublikasikan — kami tidak menampilkannya sebagai sertifikasi hingga item tersebut diverifikasi.
+  columns:
+    item: Barang
+    reference: Reference
+    status: Status
+    notes: Catatan
+  rows:
+    - item: Uji tipe destruktif (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Diterbitkan — 8/8 LULUS
+      note: Delapan item penghancur diteruskan ke tiga unit yang sudah jadi; empat laporan yang ditandatangani dapat diunduh dari halaman hasil.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Lulus — semua produk
+      note: Setiap produk Inflatable Pool Factory melewati EN 16582-1, EN 16582-3, ASTM F2666-26, dan ANSI/PHTA/ICC-4. Informasi keselamatan dikirimkan bersama dokumentasi produk. Pengawasan orang dewasa yang konstan selalu diperlukan.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Verifikasi tertunda
+      note: Tidak ada sertifikat asli, nomor, pemegang atau masa berlaku yang dipublikasikan. Jangan perlakukan halaman apa pun saat ini sebagai bukti sertifikasi CE atau UKCA.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Verifikasi tertunda
+      note: Tidak ada sertifikat asli, nomor, pemegang atau masa berlaku yang dipublikasikan. Konfirmasikan status sertifikasi saat ini langsung ke pabrik.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Verifikasi tertunda
+      note: Dokumentasi material dan kepatuhan ditinjau berdasarkan target pasar per proyek; tidak ada sertifikat REACH atau RoHS yang dipublikasikan di situs ini.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Verifikasi tertunda
+      note: Tidak ada laporan audit atau sertifikat yang dipublikasikan. Konfirmasikan status kepatuhan sosial saat ini secara langsung kepada pabrik.
+requests:
+  title: Apa yang dapat Anda minta untuk proyek Anda
+  intro: 'Dokumen verifikasi terikat pada model dan tempat produksi Anda, bukan pada halaman pemasaran. Mintalah salah satu hal berikut untuk pertanyaan atau pesanan Anda:'
+  items:
+    - Empat laporan PDF yang ditandatangani dari kampanye uji destruktif FB-DSP-400
+    - Catatan data mentah untuk lot produksi Anda, yang diminta bersama pesanan Anda
+    - Dokumentasi material dan kepatuhan ditinjau berdasarkan target pasar Anda
+    - Rencana inspeksi QC (metode pengujian, waktu tunggu, kriteria penerimaan) untuk model Anda
+    - Pemeriksaan pra-pengiriman pihak ketiga atas pesanan apa pun, sesuai pengaturan Anda
+faq:
+  title: FAQ Sertifikasi
+  items:
+    - q: Apakah hasil pengujian yang dipublikasikan mencakup seluruh 48 SKU katalog?
+      a: Tidak. Kampanye yang diterbitkan mencakup satu model — FB-DSP-400 (item katalog SR341220, dinding 4 × 3 × 1,2 m, 20 cm Drop-Stitch), satu lot dan tiga unit jadi. Ini adalah bukti uji ketik yang diterbitkan untuk model itu, bukan sertifikasi seluruh katalog. Verifikasi per SKU ditangani melalui rencana inspeksi yang dikonfirmasi dengan pesanan Anda.
+    - q: Apakah kolam Anda bersertifikat CE?
+      a: Tidak ada sertifikat asli, nomor sertifikat, pemegang atau masa berlaku yang dipublikasikan di situs ini, jadi kami tidak mengklaim sertifikasi CE atau UKCA di sini. Dokumentasi material dan kepatuhan ditinjau berdasarkan target pasar Anda per proyek; konfirmasikan rute kesesuaian yang berlaku untuk pasar Anda dengan kami sebelum memesan.
+    - q: Apa yang dimaksud dengan EN 16582-1, EN 16582-3, ASTM F2666-26 dan ANSI/PHTA/ICC-4 di situs ini?
+      a: Semua produk Inflatable Pool Factory lolos EN 16582-1, EN 16582-3, ASTM F2666-26 dan ANSI/PHTA/ICC-4. Informasi keselamatan disertakan bersama dokumentasi produk, dan pengawasan orang dewasa selalu diperlukan.
+    - q: Dapatkah saya memverifikasi sendiri hasil tesnya?
+      a: Ya. Halaman hasil pengujian destruktif mencantumkan kedelapan item dengan nilai terukur dan menghubungkan empat laporan PDF yang ditandatangani, dan pembeli dapat meminta catatan data mentah untuk lot produksi mereka sendiri. Inspeksi pra-pengiriman pihak ketiga atas pesanan apa pun dapat dilakukan sesuai pengaturan Anda.
+related:
+  title: Halaman terkait
+  items:
+    - title: Hasil tes yang merusak
+      body: Kedelapan item dengan nilai terukur dan empat laporan PDF yang ditandatangani.
+      href: /quality-control/destructive-testing/results
+    - title: Kerangka kendali mutu
+      body: Rencana inspeksi, pengujian tekanan dan kebocoran, verifikasi katup dan segel.
+      href: /quality-control
+    - title: Spesifikasi kolam
+      body: Semua 48 SKU standar dengan ukuran, dinding, dan harga indikatif FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Cakupan dan penafian
+  body: Halaman ini menyatakan posisi sertifikasi dan bukti uji Inflatable Pool Factory sebagaimana dipublikasikan di situs ini. Hasil yang dipublikasikan hanya mencakup model, lot, dan unit yang diuji. Item yang ditandai "Verifikasi tertunda" tidak diklaim sebagai sertifikasi; rute kesesuaian khusus pasar, dokumentasi, dan inspeksi pihak ketiga dikonfirmasi per proyek dalam dokumen penawaran dan pemesanan.
+cta:
+  body: Butuh laporan pengujian yang ditandatangani, data mentah untuk lot Anda, atau tinjauan kepatuhan khusus pasar? Tanyakan dengan ringkasan proyek Anda.
+  primary: Minta Penawaran
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

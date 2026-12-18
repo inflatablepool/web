@@ -1,0 +1,97 @@
+meta:
+  title: Centrum pro certifikaci a testování
+  description: 'Všechny produkty Inflatable Pool Factory vyhovují EN 16582-1, EN 16582-3, ASTM F2666-26 a ANSI/PHTA/ICC-4. Toto centrum také zveřejňuje výsledky destruktivních typových testů pro bazén FB-DSP-400 Drop-Stitch a poctivý rozsah certifikace: co je zveřejněno, co čeká na ověření.'
+breadcrumb: Certifikační centrum
+hero:
+  eyebrow: Certifikační centrum
+  title: Centrum pro certifikaci a testování
+  lead: Co je zveřejněno a co zůstává do ověření – jasně řečeno, protože nafouknutá tvrzení nikomu nepomohou.
+published:
+  title: Zveřejněné důkazy o typové zkoušce
+  passBadge: 8 / 8 PASS
+  columns:
+    test: Testovací položka
+    result: Výsledek
+  scopeLabel: 'Rozsah:'
+  scopeNote: Tyto výsledky pokrývají pouze testovaný model, šarži a jednotky. Jsou to zveřejněné důkazy typového testu pro FB-DSP-400 (katalogová položka SR341220), nikoli certifikace pokrývající všech 48 katalogových SKU.
+  ctaResults: Zobrazit výsledky a stáhnout podepsané přehledy
+  ctaSop: Testování SOP
+scope:
+  title: Rozsah a stav certifikace
+  intro: Tato stránka rozlišuje mezi publikovanými důkazy o zkouškách, designovými referencemi a certifikáty. Položky označené „Čeká na ověření“ nemají zveřejněný původní dokument, číslo certifikátu, držitele ani dobu platnosti — dokud nejsou ověřeny, předkládáme je jako certifikáty.
+  columns:
+    item: Položka
+    reference: Reference
+    status: Status
+    notes: Poznámky
+  rows:
+    - item: Zkouška destruktivního typu (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Zveřejněno — 8/8 PASS
+      note: Osm destruktivních předmětů předáno na tři hotové jednotky; čtyři podepsané zprávy jsou ke stažení ze stránky s výsledky.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Prošlo – všechny produkty
+      note: Každý produkt Inflatable Pool Factory projde EN 16582-1, EN 16582-3, ASTM F2666-26 a ANSI/PHTA/ICC-4. Bezpečnostní informace jsou dodávány s dokumentací k produktu. Vždy je nutný neustálý dohled dospělé osoby.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Čeká na ověření
+      note: Není zveřejněn žádný originál certifikátu, číslo, držitel ani doba platnosti. Žádnou aktuální stránku nepovažujte za důkaz certifikace CE nebo UKCA.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Čeká na ověření
+      note: Není zveřejněn žádný originál certifikátu, číslo, držitel ani doba platnosti. Potvrďte aktuální stav certifikace přímo u výrobce.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Čeká na ověření
+      note: Materiál a dokumentace shody se posuzuje podle cílového trhu na projekt; na těchto stránkách není zveřejněn žádný certifikát REACH ani RoHS.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Čeká na ověření
+      note: Není zveřejněna žádná zpráva o auditu ani certifikát. Potvrďte aktuální status sociálního zabezpečení přímo v továrně.
+requests:
+  title: Co můžete pro svůj projekt požadovat
+  intro: 'Ověřovací dokumenty jsou vázány na váš model a výrobní šarži, nikoli na marketingové stránky. S dotazem nebo objednávkou požádejte o některou z následujících věcí:'
+  items:
+    - Čtyři podepsané zprávy ve formátu PDF z kampaně destruktivního testování FB-DSP-400
+    - Záznam nezpracovaných dat pro vaši výrobní šarži, požadovaný s vaší objednávkou
+    - Materiál a dokumentace shody zkontrolována s ohledem na váš cílový trh
+    - Plán kontroly kvality (testovací metoda, doba zdržení, kritéria přijetí) pro váš model
+    - Kontrola jakékoli objednávky třetí stranou před odesláním podle vaší dohody
+faq:
+  title: Časté dotazy ohledně certifikace
+  items:
+    - q: Pokrývají publikované výsledky testů všech 48 katalogových SKU?
+      a: Ne. Publikovaná kampaň zahrnuje jeden model — FB-DSP-400 (katalogová položka SR341220, 4 × 3 × 1,2 m, 20 cm stěna Drop-Stitch), jednu šarži a tři hotové jednotky. Je to zveřejněný důkaz typové zkoušky pro tento model, nikoli certifikace celého katalogu. Ověření podle SKU se provádí prostřednictvím plánu kontrol potvrzeného s vaší objednávkou.
+    - q: Jsou vaše bazény certifikovány CE?
+      a: Na těchto stránkách není zveřejněn žádný originál certifikátu, číslo certifikátu, držitel ani doba platnosti, takže zde nenárokujeme certifikaci CE nebo UKCA. Dokumentace materiálu a shody se posuzuje podle vašeho cílového trhu pro každý projekt; před objednáním si u nás ověřte příslušnou cestu shody pro váš trh.
+    - q: Co znamenají EN 16582-1, EN 16582-3, ASTM F2666-26 a ANSI/PHTA/ICC-4 na tomto webu?
+      a: Všechny produkty Inflatable Pool Factory vyhovují EN 16582-1, EN 16582-3, ASTM F2666-26 a ANSI/PHTA/ICC-4. Bezpečnostní informace jsou dodávány s dokumentací k produktu a vždy je vyžadován neustálý dohled dospělé osoby.
+    - q: Mohu si výsledky testu ověřit sám?
+      a: Ano. Stránka s výsledky destruktivního testování uvádí všech osm položek s naměřenými hodnotami a propojuje čtyři podepsané zprávy ve formátu PDF a kupující si mohou vyžádat záznam nezpracovaných dat pro svou vlastní výrobní šarži. Kontrola jakékoli objednávky třetí stranou před odesláním je vítána na vaší dohodě.
+related:
+  title: Související stránky
+  items:
+    - title: Výsledky destruktivních testů
+      body: Všech osm položek s naměřenými hodnotami a čtyřmi podepsanými zprávami ve formátu PDF.
+      href: /quality-control/destructive-testing/results
+    - title: Rámec kontroly kvality
+      body: Plán kontrol, testování tlaku a těsnosti, ověření ventilů a těsnění.
+      href: /quality-control
+    - title: Specifikace bazénu
+      body: Všech 48 standardních SKU s velikostmi, stěnami a orientačními cenami FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Rozsah a vyloučení odpovědnosti
+  body: Tato stránka uvádí pozici certifikace a důkazů pro Inflatable Pool Factory zveřejněnou na této stránce. Publikované výsledky pokrývají pouze testovaný model, šarži a jednotky. Položky označené „Čeká na ověření“ nejsou nárokovány jako certifikace; Postupy shody specifické pro daný trh, dokumentace a kontrola třetí stranou jsou potvrzeny pro každý projekt v dokumentaci nabídky a objednávky.
+cta:
+  body: Potřebujete podepsané protokoly o zkouškách, nezpracovaná data pro vaši šarži nebo kontrolu souladu s konkrétním trhem? Zeptejte se se stručným projektem.
+  primary: Vyžádejte si cenovou nabídku
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

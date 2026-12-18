@@ -1,0 +1,97 @@
+meta:
+  title: Certificerings- og testbeviscenter
+  description: 'Alle Inflatable Pool Factory-produkter består EN 16582-1, EN 16582-3, ASTM F2666-26 og ANSI/PHTA/ICC-4. Dette center offentliggør også de destruktive typetestresultater for FB-DSP-400 Drop-Stitch-puljen og det ærlige certificeringsomfang: hvad er offentliggjort, hvad afventer verifikation.'
+breadcrumb: Certificeringscenter
+hero:
+  eyebrow: Certificeringscenter
+  title: Certificerings- og testbeviscenter
+  lead: Hvad der er offentliggjort, og hvad der er tilbage i afventning af bekræftelse – sagt klart, fordi oppustede påstande ikke hjælper nogen.
+published:
+  title: Offentliggjort typetestbevis
+  passBadge: 8/8 PASS
+  columns:
+    test: Testelement
+    result: Resultat
+  scopeLabel: 'Omfang:'
+  scopeNote: Disse resultater dækker kun den testede model, parti og enheder. De er offentliggjorte typetestbeviser for FB-DSP-400 (katalogvare SR341220), ikke en certificering, der dækker alle 48 katalog-SKU'er.
+  ctaResults: Se resultater og download de signerede rapporter
+  ctaSop: Test SOP
+scope:
+  title: Certificeringsomfang og status
+  intro: Dette websted skelner mellem offentliggjorte testbeviser, designreferencer og certifikater. Elementer mærket "Afventer verifikation" har intet offentliggjort originalt dokument, certifikatnummer, indehaver eller gyldighedsperiode – vi præsenterer dem ikke som certificeringer, før de er verificeret.
+  columns:
+    item: Vare
+    reference: Reference
+    status: Status
+    notes: Noter
+  rows:
+    - item: Destruktiv typetest (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Udgivet — 8/8 PASS
+      note: Otte destruktive genstande videregivet til tre færdige enheder; fire signerede rapporter kan downloades fra resultatsiden.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 og ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Bestået – alle produkter
+      note: Hvert Inflatable Pool Factory-produkt består EN 16582-1, EN 16582-3, ASTM F2666-26 og ANSI/PHTA/ICC-4. Sikkerhedsoplysninger følger med produktdokumentationen. Konstant voksenopsyn er altid påkrævet.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Afventer bekræftelse
+      note: Ingen certifikatoriginal, nummer, indehaver eller gyldighedsperiode offentliggøres. Behandl ikke nogen aktuel side som bevis for CE- eller UKCA-certificering.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Afventer bekræftelse
+      note: Ingen certifikatoriginal, nummer, indehaver eller gyldighedsperiode offentliggøres. Bekræft den aktuelle certificeringsstatus direkte hos fabrikken.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Afventer bekræftelse
+      note: Materiale og overholdelsesdokumentation gennemgås i forhold til målmarkedet pr. projekt; der er ikke offentliggjort noget REACH- eller RoHS-certifikat på dette websted.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Afventer bekræftelse
+      note: Ingen revisionsrapport eller certifikat er offentliggjort. Bekræft den aktuelle status for social overensstemmelse direkte med fabrikken.
+requests:
+  title: Hvad du kan anmode om til dit projekt
+  intro: 'Verifikationsdokumenter er knyttet til din model og produktionsparti, ikke til marketingsider. Spørg om et af følgende med din forespørgsel eller ordre:'
+  items:
+    - De fire signerede PDF-rapporter fra FB-DSP-400 destruktive testkampagnen
+    - Rådataposten for dit produktionsparti, der blev anmodet om sammen med din ordre
+    - Materiale og overholdelsesdokumentation gennemgået i forhold til dit målmarked
+    - QC-inspektionsplanen (testmetode, holdetid, acceptkriterier) for din model
+    - Tredjeparts inspektion før afsendelse af enhver ordre efter dit arrangement
+faq:
+  title: Ofte stillede spørgsmål om certificering
+  items:
+    - q: Dækker de offentliggjorte testresultater alle 48 katalog-SKU'er?
+      a: Nej. Den offentliggjorte kampagne dækker én model — FB-DSP-400 (katalogvare SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch væg), et parti og tre færdige enheder. Det er offentliggjort typetestbevis for den model, ikke en certificering af hele kataloget. Per-SKU-verifikation håndteres gennem inspektionsplanen bekræftet med din ordre.
+    - q: Er dine pools CE-certificeret?
+      a: Ingen certifikatoriginal, certifikatnummer, indehaver eller gyldighedsperiode er offentliggjort på dette websted, så vi gør ikke krav på CE- eller UKCA-certificering her. Materiale og overholdelsesdokumentation gennemgås i forhold til dit målmarked pr. projekt; bekræft den gældende overensstemmelsesrute for dit marked med os, før du bestiller.
+    - q: Hvad betyder EN 16582-1, EN 16582-3, ASTM F2666-26 og ANSI/PHTA/ICC-4 på dette websted?
+      a: Alle Inflatable Pool Factory-produkter består EN 16582-1, EN 16582-3, ASTM F2666-26 og ANSI/PHTA/ICC-4. Sikkerhedsoplysninger følger med produktdokumentationen, og konstant opsyn af voksne er altid påkrævet.
+    - q: Kan jeg selv verificere testresultaterne?
+      a: Ja. Resultatsiden for destruktiv test viser alle otte elementer med målte værdier og linker de fire signerede PDF-rapporter, og købere kan anmode om rådataposten for deres eget produktionsparti. Tredjeparts inspektion før forsendelse af enhver ordre er velkommen til dit arrangement.
+related:
+  title: Relaterede sider
+  items:
+    - title: Destruktive testresultater
+      body: Alle otte elementer med målte værdier og de fire signerede PDF-rapporter.
+      href: /quality-control/destructive-testing/results
+    - title: Ramme for kvalitetskontrol
+      body: Inspektionsplan, tryk- og lækagetest, ventil- og tætningsverifikation.
+      href: /quality-control
+    - title: Pool specifikationer
+      body: Alle 48 standard-SKU'er med størrelser, vægge og vejledende FOB Qingdao-priser.
+      href: /products/specs
+disclaimer:
+  title: Omfang og ansvarsfraskrivelse
+  body: Denne side angiver certificerings- og testbevispositionen for Inflatable Pool Factory som offentliggjort på dette websted. Publicerede resultater dækker kun den testede model, parti og enheder. Varer mærket "Afventer verifikation" hævdes ikke som certificeringer; markedsspecifikke overensstemmelsesruter, dokumentation og tredjepartskontrol bekræftes pr. projekt i tilbuds- og ordredokumenterne.
+cta:
+  body: Har du brug for de underskrevne testrapporter, rådata for dit parti eller en markedsspecifik overensstemmelsesgennemgang? Spørg med dit projektkort.
+  primary: Anmod om et tilbud
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

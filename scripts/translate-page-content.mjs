@@ -80,6 +80,8 @@ const SKIP_KEYS = new Set([
   'readMinutes',
   'cluster',
   'kind',
+  'status',
+  'reference',
 ]);
 const BATCH = 24;
 const MAX_CHARS = 4500;

@@ -1,0 +1,97 @@
+meta:
+  title: Centrul de certificare și probe de testare
+  description: 'Toate produsele Inflatable Pool Factory trec EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4. Acest centru publică, de asemenea, rezultatele testelor de tip distructive pentru pool-ul FB-DSP-400 Drop-Stitch și domeniul de certificare onest: ce este publicat, ce este în așteptarea verificării.'
+breadcrumb: Centrul de certificare
+hero:
+  eyebrow: Centrul de certificare
+  title: Centrul de certificare și probe de testare
+  lead: Ceea ce este publicat și ce rămâne în așteptarea verificării - spus clar, deoarece revendicările umflate nu ajută pe nimeni.
+published:
+  title: Dovezile de testare de tip publicate
+  passBadge: 8/8 PASS
+  columns:
+    test: Element de testare
+    result: Rezultat
+  scopeLabel: 'Domeniul de aplicare:'
+  scopeNote: Aceste rezultate acoperă numai modelul, lotul și unitățile testate. Sunt dovezi de testare de tip publicate pentru FB-DSP-400 (articol de catalog SR341220), nu o certificare care acoperă toate cele 48 de SKU-uri din catalog.
+  ctaResults: Vedeți rezultatele și descărcați rapoartele semnate
+  ctaSop: Testarea SOP
+scope:
+  title: Sfera și starea certificării
+  intro: Acest site face distincție între dovezile de testare publicate, referințele de proiectare și certificate. Articolele marcate „În așteptarea verificării” nu au un document original publicat, un număr de certificat, un titular sau o perioadă de valabilitate – nu le prezentăm ca certificări până când nu sunt verificate.
+  columns:
+    item: Articol
+    reference: Reference
+    status: Status
+    notes: Note
+  rows:
+    - item: Test de tip distructiv (FB-DSP-400)
+      reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
+      status: published
+      statusLabel: Publicat — 8/8 PASS
+      note: Opt obiecte distructive au fost transmise pe trei unități terminate; patru rapoarte semnate pot fi descărcate de pe pagina de rezultate.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4
+      reference: Product standards passed by all products
+      status: published
+      statusLabel: Aproape — toate produsele
+      note: Fiecare produs Inflatable Pool Factory trece EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4. Informațiile de siguranță sunt livrate împreună cu documentația produsului. Este întotdeauna necesară supravegherea constantă a unui adult.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Verificare în așteptare
+      note: Nu este publicat niciun certificat original, număr, titular sau perioadă de valabilitate. Nu tratați nicio pagină curentă ca dovadă a certificării CE sau UKCA.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Verificare în așteptare
+      note: Nu este publicat niciun certificat original, număr, titular sau perioadă de valabilitate. Confirmați starea actuală de certificare direct cu fabrica.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Verificare în așteptare
+      note: Materialul și documentația de conformitate sunt revizuite în raport cu piața țintă per proiect; nu este publicat niciun certificat REACH sau RoHS pe acest site.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Verificare în așteptare
+      note: Nu este publicat niciun raport de audit sau certificat. Confirmați starea actuală de conformitate socială direct cu fabrica.
+requests:
+  title: Ce puteți solicita pentru proiectul dvs
+  intro: 'Documentele de verificare sunt legate de modelul și lotul dvs. de producție, nu de paginile de marketing. Solicitați oricare dintre următoarele cu întrebarea sau comanda dvs.:'
+  items:
+    - Cele patru rapoarte PDF semnate ale campaniei de testare distructivă FB-DSP-400
+    - Înregistrarea datelor brute pentru lotul dvs. de producție, solicitată cu comanda dvs
+    - Materialele și documentația de conformitate au fost examinate în raport cu piața dvs. țintă
+    - Planul de inspecție QC (metoda de testare, timp de reținere, criterii de acceptare) pentru modelul dvs.
+    - Inspecția terță parte înainte de expediere a oricărei comenzi, la aranjamentul dvs
+faq:
+  title: Întrebări frecvente privind certificarea
+  items:
+    - q: Rezultatele testelor publicate acoperă toate cele 48 de SKU-uri de catalog?
+      a: Nu. Campania publicată acoperă un model — FB-DSP-400 (articol de catalog SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch perete), un lot și trei unități finite. Este publicată o dovadă a testului de tip pentru acel model, nu o certificare a întregului catalog. Verificarea per-SKU este gestionată prin planul de inspecție confirmat cu comanda dumneavoastră.
+    - q: Piscinele dvs. sunt certificate CE?
+      a: Nu este publicat nici un certificat original, numărul de certificat, deținătorul sau perioada de valabilitate pe acest site, așa că nu revendicăm certificarea CE sau UKCA aici. Materialul și documentația de conformitate sunt revizuite în raport cu piața țintă per proiect; confirmați cu noi calea de conformitate aplicabilă pentru piața dumneavoastră înainte de a comanda.
+    - q: Ce înseamnă EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4 pe acest site?
+      a: Toate produsele Inflatable Pool Factory trec EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4. Informațiile de siguranță sunt livrate împreună cu documentația produsului și este întotdeauna necesară supravegherea constantă a unui adult.
+    - q: Pot verifica singur rezultatele testului?
+      a: Da. Pagina cu rezultatele testelor distructive listează toate cele opt articole cu valori măsurate și leagă cele patru rapoarte PDF semnate, iar cumpărătorii pot solicita înregistrarea datelor brute pentru propriul lot de producție. Inspecția terță parte înainte de expediere a oricărei comenzi este binevenită la aranjamentul dvs.
+related:
+  title: Pagini similare
+  items:
+    - title: Rezultatele testelor distructive
+      body: Toate cele opt articole cu valori măsurate și cele patru rapoarte PDF semnate.
+      href: /quality-control/destructive-testing/results
+    - title: Cadru de control al calității
+      body: Plan de inspecție, testarea presiunii și a scurgerilor, verificarea supapelor și a etanșării.
+      href: /quality-control
+    - title: Specificațiile piscinei
+      body: Toate cele 48 de SKU-uri standard cu dimensiuni, pereți și prețuri orientative FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Domeniul de aplicare și declinarea răspunderii
+  body: Această pagină indică poziția de certificare și dovezi de testare a Inflatable Pool Factory așa cum este publicată pe acest site. Rezultatele publicate acoperă numai modelul, lotul și unitățile testate. Articolele marcate „Verificare în așteptare” nu sunt revendicate ca certificări; Rutele de conformitate specifice pieței, documentația și inspecția de la terți sunt confirmate pe proiect în documentele de ofertă și comandă.
+cta:
+  body: Aveți nevoie de rapoartele de testare semnate, de date brute pentru lotul dvs. sau de o evaluare a conformității specifică pieței? Întrebați cu brief-ul proiectului.
+  primary: Solicitați o cotație
+ai:
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'
