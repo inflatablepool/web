@@ -22,6 +22,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/case-studies',
   '/find-your-pool',
   '/pool-ideas',
+  '/guides',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

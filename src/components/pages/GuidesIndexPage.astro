@@ -1,0 +1,129 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const index = content.index ?? {};
+const clusters = content.clusters ?? {};
+const articles = content.articles ?? [];
+const cta = content.indexCta ?? {};
+
+const clusterOrder = ['factory-oem', 'materials-quality', 'price-logistics'];
+const clusterIcons: Record<string, string> = {
+  'factory-oem': 'tabler:building-factory',
+  'materials-quality': 'tabler:shield-check',
+  'price-logistics': 'tabler:ship',
+};
+const procurement = articles.filter((article: any) => article.kind === 'procurement');
+const consumer = articles.filter((article: any) => article.kind === 'consumer');
+
+const formatDate = (iso: string) =>
+  iso ? new Date(iso).toLocaleDateString(locale, { year: 'numeric', month: 'short', day: 'numeric' }) : '';
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{index.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{index.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{index.lead}</p>
+  </header>
+</section>
+
+<div class="px-4 md:px-6 pb-16 mx-auto max-w-6xl space-y-14">
+  {
+    clusterOrder.map((clusterId) => {
+      const cluster = clusters[clusterId] ?? {};
+      const items = procurement.filter((article: any) => article.cluster === clusterId);
+      return (
+        <section>
+          <div class="flex items-center gap-3 mb-5">
+            <span class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={clusterIcons[clusterId]} class="w-5 h-5" />
+            </span>
+            <div>
+              <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100">{cluster.label}</h2>
+              <p class="text-sm text-gray-500 dark:text-slate-400">{cluster.description}</p>
+            </div>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {items.map((article: any) => (
+              <a
+                href={`/${locale}/guides/${article.slug}/`}
+                class="group p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 hover:border-primary dark:hover:border-sky-500 hover:shadow-lg transition-all flex flex-col"
+              >
+                <h3 class="text-base font-bold text-gray-900 dark:text-slate-100 mb-2 group-hover:text-primary dark:group-hover:text-sky-400 transition-colors">
+                  {article.title}
+                </h3>
+                <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4 flex-1">
+                  {article.description}
+                </p>
+                <div class="flex items-center justify-between text-xs text-gray-500 dark:text-slate-500">
+                  <span>{formatDate(article.updateDate)}</span>
+                  <span class="inline-flex items-center gap-1">
+                    <Icon name="tabler:clock" class="w-3.5 h-3.5" /> {article.readMinutes} min
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      );
+    })
+  }
+
+  <section>
+    <div class="flex items-center gap-3 mb-5">
+      <span
+        class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300"
+      >
+        <Icon name="tabler:pool" class="w-5 h-5" />
+      </span>
+      <div>
+        <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100">{index.consumerTitle}</h2>
+        <p class="text-sm text-gray-500 dark:text-slate-400">{index.consumerDescription}</p>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-4">
+      {
+        consumer.map((article: any) => (
+          <a
+            href={`/${locale}/guides/${article.slug}/`}
+            class="group p-6 rounded-2xl bg-white dark:bg-slate-800/50 border border-gray-200 dark:border-slate-700 hover:border-primary dark:hover:border-sky-500 hover:shadow-lg transition-all flex flex-col"
+          >
+            <h3 class="text-base font-bold text-gray-900 dark:text-slate-100 mb-2 group-hover:text-primary dark:group-hover:text-sky-400 transition-colors">
+              {article.title}
+            </h3>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4 flex-1">{article.description}</p>
+            <span class="text-xs font-medium text-primary dark:text-sky-400 inline-flex items-center gap-1">
+              {index.readLabel} <Icon name="tabler:arrow-right" class="w-3.5 h-3.5" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <div class="p-8 rounded-2xl bg-gray-900 dark:bg-slate-800 text-center">
+    <h2 class="text-2xl font-bold text-white mb-2">{cta.title}</h2>
+    <p class="text-gray-300 dark:text-slate-300 mb-6 max-w-xl mx-auto">{cta.body}</p>
+    <a
+      href={localizeHref('/request-quotation', locale)}
+      class="inline-flex items-center gap-2 px-6 py-3 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all text-sm"
+    >
+      <Icon name="tabler:file-invoice" class="w-4 h-4" />
+      {cta.primary}
+    </a>
+    <p class="mt-4 text-sm text-gray-400">
+      {cta.aiPrefix}{' '}
+      <a
+        href={localizeHref('/ai-answer-center', locale)}
+        class="font-medium text-sky-300 underline underline-offset-2 hover:text-white transition-colors">{cta.aiLink}</a
+      >
+    </p>
+  </div>
+</div>

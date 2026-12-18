@@ -1,0 +1,24 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/guides.ts';
+import { languages } from '~/i18n/config';
+import GuideDetailPage from '~/components/pages/GuideDetailPage.astro';
+
+export async function getStaticPaths() {
+  const en = (__pageData as any)['en/guides'];
+  const articles = en?.articles ?? [];
+  return Object.keys(languages).flatMap((lang) =>
+    articles.map((article: any) => ({ params: { lang, slug: article.slug } }))
+  );
+}
+
+const { lang, slug } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'guides') || getPageContent('en', 'guides');
+---
+
+<GuideDetailPage content={page} locale={locale} slug={slug} />

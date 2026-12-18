@@ -76,6 +76,10 @@ const SKIP_KEYS = new Set([
   'tags',
   'series',
   'relatedGuides',
+  'updateDate',
+  'readMinutes',
+  'cluster',
+  'kind',
 ]);
 const BATCH = 24;
 const MAX_CHARS = 4500;

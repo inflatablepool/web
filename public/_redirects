@@ -17,9 +17,6 @@
 /:lang/products/compare/ /products/compare/ 301
 /:lang/ai-answer-center /ai-answer-center/ 301
 /:lang/ai-answer-center/ /ai-answer-center/ 301
-/:lang/guides /guides/ 301
-/:lang/guides/ /guides/ 301
-/:lang/guides/* /guides/:splat 301
 
 # 2026-12 sweep: remaining root-only EN pages whose /:lang/ URLs previously 404'd.
 /:lang/certifications /certifications/ 301

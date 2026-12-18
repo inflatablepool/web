@@ -1,0 +1,241 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import ExpertCitation from '~/components/common/ExpertCitation.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { localizeHref } from '~/i18n/routing';
+import { SITE } from 'site:config';
+import facts from '~/config/facts.json';
+
+export interface Props {
+  content: any;
+  locale: string;
+  slug: string;
+}
+
+const { content, locale, slug } = Astro.props;
+const article = (content.articles ?? []).find((item: any) => item.slug === slug);
+if (!article) throw new Error(`guide not found: ${slug}`);
+const labels = content.detailLabels ?? {};
+
+const isProcurement = article.kind === 'procurement';
+const clusterLabel = isProcurement ? content.clusters?.[article.cluster]?.label : labels.consumerCluster;
+
+function toId(heading: string, index: number): string {
+  const base = heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return base || `section-${index + 1}`;
+}
+const sections = (article.sections ?? []).map((section: any, index: number) => ({
+  ...section,
+  id: toId(section.heading ?? '', index),
+}));
+
+const formatDate = (iso: string) =>
+  iso ? new Date(iso).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+
+const metadata = {
+  title: `${article.seoTitle || article.title} | ${SITE.name}`,
+  description: article.description ?? '',
+  openGraph: { type: 'article' },
+};
+
+const crumbs = [
+  { name: 'Home', href: `/${locale}/` },
+  { name: content.breadcrumb || 'Guides', href: `/${locale}/guides/` },
+  { name: article.title },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 mx-auto max-w-6xl">
+    <header class="max-w-3xl">
+      <nav class="mb-4 text-sm text-gray-500 dark:text-slate-400">
+        <a href={`/${locale}/guides/`} class="hover:text-primary dark:hover:text-sky-400 font-medium">
+          {content.breadcrumb || 'Guides'}
+        </a>
+        <span class="mx-2">/</span>
+        <span>{clusterLabel}</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold leading-tighter tracking-tighter font-heading">{article.title}</h1>
+      <p class="mt-4 text-lg text-gray-500 dark:text-slate-400 font-medium">{article.description}</p>
+      <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500 dark:text-slate-400">
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:calendar" class="w-4 h-4" />
+          {labels.published}
+          {formatDate(article.publishDate)}
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:refresh" class="w-4 h-4" />
+          {labels.updated}
+          {formatDate(article.updateDate)}
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:clock" class="w-4 h-4" />
+          {article.readMinutes}
+          {labels.minRead}
+        </span>
+      </div>
+    </header>
+  </section>
+
+  <div class="px-4 md:px-6 pb-16 mx-auto max-w-6xl grid lg:grid-cols-[240px_1fr] gap-10">
+    <aside class="hidden lg:block">
+      <div class="sticky top-24">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-3">
+          {labels.onThisPage}
+        </p>
+        <nav class="space-y-1.5 border-l border-gray-200 dark:border-slate-700">
+          {
+            sections.map((section: any) => (
+              <a
+                href={`#${section.id}`}
+                class="block pl-4 py-1 text-sm text-gray-600 dark:text-slate-400 hover:text-primary dark:hover:text-sky-400 border-l-2 border-transparent -ml-px hover:border-primary dark:hover:border-sky-400 transition-colors"
+              >
+                {section.heading}
+              </a>
+            ))
+          }
+          {
+            (article.faq ?? []).length > 0 && (
+              <a
+                href="#faq"
+                class="block pl-4 py-1 text-sm text-gray-600 dark:text-slate-400 hover:text-primary dark:hover:text-sky-400 border-l-2 border-transparent -ml-px hover:border-primary dark:hover:border-sky-400 transition-colors"
+              >
+                FAQ
+              </a>
+            )
+          }
+        </nav>
+        {
+          isProcurement && (
+            <a
+              href={localizeHref('/request-quotation', locale)}
+              class="mt-6 inline-flex items-center gap-2 px-5 py-2.5 bg-gray-900 dark:bg-slate-700 text-white text-sm font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all"
+            >
+              <Icon name="tabler:file-invoice" class="w-4 h-4" /> {labels.requestQuote}
+            </a>
+          )
+        }
+      </div>
+    </aside>
+
+    <article class="max-w-3xl">
+      <div class="p-5 rounded-2xl bg-sky-50 dark:bg-sky-900/20 border border-sky-100 dark:border-sky-800/50 mb-10">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-300 mb-2">TL;DR</p>
+        <p class="text-gray-700 dark:text-slate-300 leading-relaxed">{article.tldr}</p>
+      </div>
+
+      {
+        locale === 'en' && (
+          <ExpertCitation
+            author="Inflatable Pool Factory Pool Team"
+            reviewer={isProcurement ? facts.founder.name : 'Product & Quality Team'}
+            department={isProcurement ? facts.founder.jobTitle : 'Quality & Engineering'}
+            datePublished={formatDate(article.publishDate)}
+            dateUpdated={formatDate(article.updateDate)}
+          />
+        )
+      }
+
+      <div class="space-y-10">
+        {
+          sections.map((section: any) => (
+            <section id={section.id} class="scroll-mt-24">
+              <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-4">
+                {section.heading}
+              </h2>
+              {(section.paragraphs ?? []).map((paragraph: string) => (
+                <p class="text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{paragraph}</p>
+              ))}
+              {(section.bullets ?? []).length > 0 && (
+                <ul class="space-y-2.5">
+                  {section.bullets.map((bullet: string) => (
+                    <li class="flex gap-2.5 text-gray-600 dark:text-slate-400 leading-relaxed">
+                      <Icon
+                        name="tabler:circle-check"
+                        class="w-5 h-5 mt-0.5 text-primary dark:text-sky-400 flex-shrink-0"
+                      />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))
+        }
+      </div>
+
+      {
+        (article.faq ?? []).length > 0 && (
+          <section id="faq" class="mt-12 scroll-mt-24">
+            <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">{labels.faqTitle}</h2>
+            <div class="space-y-3">
+              {article.faq.map((item: any) => (
+                <details class="bg-white dark:bg-slate-800/50 border border-gray-200 dark:border-slate-700 rounded-xl overflow-hidden group">
+                  <summary class="px-5 py-4 font-semibold text-gray-900 dark:text-slate-100 cursor-pointer hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors list-none flex items-center justify-between">
+                    <span>{item.q}</span>
+                    <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">&#9660;</span>
+                  </summary>
+                  <div class="px-5 pb-4">
+                    <p class="text-gray-600 dark:text-slate-400 leading-relaxed">{item.a}</p>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </section>
+        )
+      }
+
+      {
+        isProcurement && (
+          <div class="mt-12 p-6 rounded-2xl bg-gray-900 dark:bg-slate-800 text-center">
+            <h2 class="text-xl font-bold text-white mb-2">{labels.sourcingTitle}</h2>
+            <p class="text-gray-300 dark:text-slate-300 text-sm mb-5 max-w-xl mx-auto">{labels.sourcingBody}</p>
+            <a
+              href={localizeHref('/request-quotation', locale)}
+              class="inline-flex items-center gap-2 px-6 py-3 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all text-sm"
+            >
+              <Icon name="tabler:file-invoice" class="w-4 h-4" /> {labels.requestBulk}
+            </a>
+          </div>
+        )
+      }
+
+      {
+        (article.related ?? []).length > 0 && (
+          <section class="mt-10">
+            <h2 class="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-4">
+              {labels.relatedTitle}
+            </h2>
+            <div class="flex flex-wrap gap-2 text-sm">
+              {article.related.map((item: any) => (
+                <a
+                  href={localizeHref(item.href, locale)}
+                  class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </article>
+  </div>
+
+  <JsonLd
+    type="Article"
+    article={{
+      headline: article.title,
+      description: article.description,
+      datePublished: article.publishDate,
+      dateModified: article.updateDate,
+      authorName: 'Inflatable Pool Factory Team',
+    }}
+    data={{ url: `${SITE.site}/guides/${article.slug}` }}
+  />
+  {(article.faq ?? []).length > 0 && <JsonLd type="FAQPage" faqs={article.faq} />}
+</Layout>

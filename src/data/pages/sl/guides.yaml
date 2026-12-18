@@ -1,0 +1,807 @@
+meta:
+  title: Nabava in tehnični vodniki – Drop-Stitch Pool Sourcing
+  description: 'B2B vodniki za kupce bazenov Drop-Stitch: izbira proizvajalca, OEM v primerjavi z ODM, zasebna blagovna znamka, testiranje tlaka, cene FOB in polnjenje zabojnikov.'
+breadcrumb: Vodniki
+index:
+  eyebrow: Center znanja
+  title: Nabava in tehnični vodniki
+  lead: Natančni odgovori za kupce bazenov Drop-Stitch – nabava, inženiring kakovosti, cene in logistika, ki jih je napisala ekipa, ki proizvaja bazene.
+  consumerTitle: Vodniki za lastnike bazenov
+  consumerDescription: Postavitev, skrb in izbira pravega bazena — za vas in vaše stranke.
+  readLabel: Preberite vodnik
+clusters:
+  factory-oem:
+    label: Tovarniški in OEM izvor
+    description: Kako oceniti proizvajalce, izbirati med proizvodnimi modeli in lansirati blagovno znamko na preverjenih dizajnih.
+  materials-quality:
+    label: Materiali in kakovost
+    description: Inženiring in standardi kakovosti za bazeni Drop-Stitch — specifikacije tlaka, testiranje in pregled.
+  price-logistics:
+    label: Cena in logistika
+    description: Dejanske cene FOB, matematika zemljiških stroškov in načrtovanje zabojnikov za programe veleprodajnih bazenov.
+indexCta:
+  title: Potrebujete odgovore, specifične za vaše naročilo?
+  body: Vsaka ponudba vključuje razčlenjene cene FOB, pakirane teže, dimenzije kartona in načrt nakladanja zabojnika, ki ga je pripravila ekipa naše tovarne Qingdao.
+  primary: Zahtevajte skupno ponudbo
+  aiPrefix: Imate raje hiter odgovor?
+  aiLink: Vprašajte center za odgovore AI
+detailLabels:
+  published: Objavljeno
+  updated: Posodobljeno
+  minRead: min branja
+  onThisPage: Na tej strani
+  faqTitle: Pogosto zastavljena vprašanja
+  requestQuote: Zahtevaj ponudbo
+  sourcingTitle: Iskanje bazenov Drop-Stitch?
+  sourcingBody: Pridobite razčlenjeno ponudbo FOB Qingdao – količinski pogoji in postopek vzorčenja so potrjeni v vaši ponudbi ter načrt nakladanja kontejnerja.
+  requestBulk: Zahtevajte skupno ponudbo
+  relatedTitle: Sorodne strani
+  consumerCluster: Vodniki za potrošnike
+ai:
+  summary: 'Inflatable Pool Factory publishes procurement and technical guides for drop stitch inflatable pool buyers: how to choose a drop stitch pool manufacturer (7 evaluation criteria: factory ownership, drop-stitch engineering, pressure-test QC, MOQ and sampling, material compliance, export experience, design confidentiality); OEM vs ODM manufacturing models; a private label buyer guide (logo printing, custom colors, retail packaging, quantity terms and sample process); inflatable pool pressure testing explained (model-specific operating pressure, relief-valve setting confirmed in the specification, and pressure/leak testing to the approved production specification); wholesale drop stitch pool costs (FOB Qingdao prices from $137.96 to $1,753.74 across round, rectangular and SPA tub series); and container loading planning (packed weights 18.4-250 kg per pool, 20GP vs 40HQ, 5-10% of rigid pool shipping volume). Plus consumer guides on choosing, setting up and maintaining inflatable pools.'
+articles:
+  - slug: how-to-choose-a-drop-stitch-pool-manufacturer
+    kind: procurement
+    cluster: factory-oem
+    title: Kako izbrati proizvajalca bazenov Drop-Stitch
+    seoTitle: 'Kako izbrati proizvajalca bazenov Drop-Stitch: 7 meril za kupce B2B'
+    description: 'Ocenite proizvajalce bazenov Drop-Stitch: tovarniško preverjanje, standardi QC, politika MOQ, izkušnje z vzorčenjem in izvozom.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 8
+    audience: Veleprodajni kupci, uvozniki, lastniki blagovnih znamk in vodje nabave.
+    tldr: 'Proizvajalca bazenov presodite po sedmih preverljivih merilih: dejansko lastništvo tovarne, inženirska globina Drop-Stitch, QC pri tlačnem preizkusu, MOQ in politika vzorčenja, skladnost materialov, izvozna evidenca in zaupnost načrtovanja. Zahtevajte vzorec pred proizvodnjo in poročilo o preskusu padca tlaka, ki navaja metodo, čas zadrževanja in merila sprejemljivosti, preden izdate katero koli naročilo.'
+    sections:
+      - heading: Zakaj je proizvajalec pomembnejši od cene na enoto
+        paragraphs:
+          - Napihljiv bazen Drop-Stitch je tlačna posoda. Zadržuje na tisoče litrov vode za stenami, ki morajo ostati toge pri 4–5 PSI celo sezono, nato pa se zložijo in to ponovijo naslednje leto. Ta zmogljivost izhaja iz kakovosti materiala in proizvodne discipline - ne iz cene na ponudbenem listu.
+          - Dobavitelj, ki je 10 % cenejši, vendar preskoči ojačitev šivov, pošilja brez testiranja napihnjenosti ali laminate z neskladnim PVC, vas bo stal veliko več zaradi garancijskih zahtevkov, povratnih bremenitev in poškodovanih maloprodajnih odnosov, kot so bili kadar koli pokriti prihranki. Izbira proizvajalca je torej najprej odločitev o tveganju in nato odločitev o stroških.
+        bullets: []
+      - heading: '1. merilo: prava tovarna, ne trgovska miza'
+        paragraphs:
+          - 'Trg napihljivih bazenov je poln trgovskih podjetij, ki proizvodne linije drugih tovarn predstavljajo kot svoje. Razlika je pomembna: tovarna nadzoruje lastna vrata QC, dobavne roke in inženirske spremembe; posrednik ne nadzoruje nobenega od njih.'
+          - Neposredno vprašajte, ali ima dobavitelj lasten proizvodni obrat, kje se nahaja in ali lahko linijo med proizvodnjo obiščete ali videopregledate. Pravi proizvajalec bo odgovoril z naslovom, postavitvijo linije in fotografijami dela v teku — in z veseljem načrtoval pregled v živo.
+        bullets: []
+      - heading: 'Merilo 2: Inženirska globina Drop-Stitch'
+        paragraphs:
+          - 'Drop-Stitch je posebna konstrukcija: dve plasti PVC, povezani s tisočimi notranjimi poliestrskimi nitmi, napihnjeni do tlaka, ki ga običajni vinilni bazen nikoli ne bi mogel preživeti. Proizvajalec z resnično zmogljivostjo Drop-Stitch vam lahko pove svoje standardne možnosti debeline stene (Inflatable Pool Factory ponuja 10, 15, 20 in 50 cm), svoj nazivni delovni tlak, svoj največji polnilni tlak in svojo strategijo zaščite pred nadtlakom, ne da bi se posvetoval z "inženirjem".'
+          - Če dobavitelj ne more takoj navesti delovnega tlaka, praga razbremenilnega ventila in preskusnega tlaka, uporabljenega v QC, ne oblikuje izdelka, ki ga prodaja.
+        bullets: []
+      - heading: 'Merilo 3: Preskus tlaka in tesnjenja QC'
+        paragraphs:
+          - Edina najpomembnejša merila kakovosti pri proizvodnji napihljivih bazenov je preskus padca tlaka. Proizvodne bazene je treba napihniti do preskusnega tlaka in zadržati toliko časa, kot je določeno v nabavni pogodbi, da se preveri zrakotesnost, strukturna togost in ničelno puščanje, preden se izpraznijo, očistijo in zapakirajo.
+          - To naj bo pogodbena zahteva, ne ustna. Vprašajte, kako se test beleži, kaj se zgodi z enotami, ki ne uspejo, in ali lahko imenujete tretjega inšpektorja, ki bo spremljal test po vašem naročilu.
+        bullets: []
+      - heading: '4. merilo: MOQ in politika vzorčenja'
+        paragraphs:
+          - Samozavesten proizvajalec vam omogoča, da dokažete kakovost, preden zagotovite količino. Inflatable Pool Factory pregleda vzorčne zahteve za vsak projekt in potrdi vzorčne pogoje, MOQ in količinsko ceno pred naročilom – tako da lahko uvozniki ocenijo trg, preden se zavežejo polnemu zabojniku.
+          - Bodite previdni pri dobaviteljih, ki zahtevajo velika prva naročila brez faze vzorčenja ali ki v prvem e-poštnem sporočilu navedejo eno MOQ in drugo, ko se vključite. Napisani, razčlenjeni MOQ in cenovni pogoji so osnovni preizkus strokovnosti dobavitelja.
+        bullets: []
+      - heading: '5. merilo: Materialna skladnost'
+        paragraphs:
+          - 'Tkanina za bazen mora preživeti izpostavljenost UV-žarkom, kemijo klora in leta upogibanja. Zahtevajte list s specifikacijami materiala: teža tkanine, plasti laminacije, UV stabilizatorji in kemična skladnost. Za trge v EU je skladnost z uredbo REACH pravna zahteva – zahtevajte izjavo in jo hranite v arhivu.'
+          - Bazeni Inflatable Pool Factory uporabljajo dvoslojni Drop-Stitch PVC, ki je odporen na UV žarke – enaka družina materialov, ki se uporablja v visokotlačnih napihljivih strukturah. Specifikacije materialov in razpoložljivi dokumenti o skladnosti se pregledajo glede na ciljni trg in potrdijo za vsak projekt.
+        bullets: []
+      - heading: 'Merilo 6: Izvozne in logistične izkušnje'
+        paragraphs:
+          - Bazen, ki preživi tovarno, mora preživeti tudi ocean. Izkušeni izvozniki pakirajo po specifikacijah kontejnerjev, navajajo standardne Incoterms (Inflatable Pool Factory navaja FOB Qingdao), poznajo pakirano težo in dimenzije kartona vsake SKU in lahko svetujejo glede nakladanja 20GP v primerjavi s 40HQ.
+          - Izpraznjeni bazeni Drop-Stitch vsebujejo samo 5–10 % prostornine enakovrednega togega bazena — vendar le, če dobavitelj dejansko optimizira kartone za polnjenje zabojnikov. Zahtevajte načrt nakladanja s svojo ponudbo.
+        bullets: []
+      - heading: 'Merilo 7: Zaupnost zasnove'
+        paragraphs:
+          - Če kupujete izdelke OEM ali zasebne blagovne znamke, so vaši dizajni, kalupi in barve komercialna sredstva. Resen proizvajalec pisno navede svojo politiko zaupnosti, opredeli, kako se obravnavajo ekskluzivni dizajni za stranke, in sprejme pogodbe NDA kot rutinsko poslovanje.
+        bullets: []
+      - heading: Vprašanja, ki si jih morate zastaviti pred oddajo naročila
+        paragraphs:
+          - 'Uporabite ta seznam ob prvem klicu s katerim koli kandidatom za proizvajalca:'
+        bullets:
+          - Upravljate svojo tovarno? Kje je in ali ga lahko revidiramo?
+          - Kakšni so nazivni delovni, QC-test in najvišji tlaki za ta bazen?
+          - Ali je vsaka proizvodna enota testirana na padec tlaka? Kako dolgo in kako se beleži?
+          - Kakšna je MOQ na izdelek in ali lahko najprej naročimo predprodukcijski vzorec?
+          - Katere specifikacije materiala in dokumente o skladnosti nudite?
+          - Katere Incoterms navajate in kakšne so teža pakiranja in dimenzije kartona?
+          - Ali boste podpisali naš NDA in kakšna je vaša politika glede dizajnov, ki so izključno za stranke?
+      - heading: Bottom Line
+        paragraphs:
+          - Izberite proizvajalca, ki pozdravlja vaš pregled, navaja natančne inženirske številke, testira odobrene specifikacije in vam omogoča, da začnete z majhnimi. Ta kombinacija – preverljiva kakovost in nizko vstopno tveganje – je vredna več kot kateri koli popust na ceno na enoto.
+          - Inflatable Pool Factory izdeluje bazene Drop-Stitch v lastnem obratu Qingdao, tlačne in tesnilne preskuse proizvodnih enot glede na odobreno specifikacijo, potrjuje vzorčne pogoje in količinske cene za vsak projekt, FOB Qingdao. Pošljite RFQ in nas zadržite za vsa merila na tem seznamu.
+        bullets: []
+    faq:
+      - q: Tovarna ali trgovsko podjetje – ali je to res pomembno pri majhnih naročilih?
+        a: Da. Tudi majhno poskusno naročilo je odvisno od tovarniške discipline QC in zaloge materiala. Trgovsko podjetje vam ne more pokazati proizvodne linije v živo, ne more zagotoviti pokritosti s testom in doda plast marže med vami in ljudmi, ki dejansko gradijo bazen.
+      - q: Kako lahko preverim zahtevke za QC, ne da bi letel na Kitajsko?
+        a: Prosite za video sprehod v živo po proizvodnem in inšpekcijskem območju med delovnim časom, vnaprej zahtevajte obliko testnega dnevnika in določite inšpekcijsko agencijo tretje osebe (SGS, Bureau Veritas, TÜV, QIMA), da bo priča testom in pregledala vašo pošiljko, preden zapusti tovarno.
+      - q: Kaj je razumno prvo naročilo?
+        a: Začnite s predprodukcijskim vzorcem, da potrdite kakovost, nato pa se s tovarno dogovorite za količino poskusnega naročila na izdelek. Prava velikost je dovolj velika, da preizkusite prodajni kanal, in dovolj majhna, da omejite tveganje; potrdite v ponudbi.
+    related:
+      - label: OEM / ODM proizvodnja
+        href: /oem-odm
+      - label: Kontrola kakovosti
+        href: /quality-control
+      - label: Proizvodni proces
+        href: /manufacturing
+      - label: Specifikacije bazena in cenik FOB
+        href: /products/specs
+      - label: Zahtevaj ponudbo
+        href: /request-quotation
+  - slug: oem-vs-odm-inflatable-pools
+    kind: procurement
+    cluster: factory-oem
+    title: 'OEM proti ODM napihljivim bazenom: Kateri proizvodni model ustreza vaši znamki'
+    seoTitle: 'OEM vs ODM napihljivi bazeni: razlike, stroški in kako izbrati'
+    description: 'Napihljivi bazeni OEM proti ODM: kdo je lastnik zasnove, kako se razlikujejo stroški in dobavni roki ter kako izbrati pravi proizvodni model.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 7
+    audience: Lastniki blagovnih znamk, veleprodajni kupci in produktni menedžerji ocenjujejo proizvodne modele.
+    tldr: OEM projekti se začnejo z vašo zasnovo in tovarna izdela po vaših specifikacijah; Lastništvo modela in ekskluzivnost sta opredeljeni v pogodbi. Projekti ODM se začnejo s preizkušeno platformo proizvajalca in uporabljajo vašo blagovno znamko. OEM omogoča diferenciacijo in nadzor IP z višjimi stroški in daljšo razvojno potjo; ODM lahko skrajša razvoj in zmanjša tveganje z manj ekskluzivnosti. Številne uspešne blagovne znamke so začele delovati na ODM, nato pa svoje najboljše prodajalce premaknejo na OEM.
+    sections:
+      - heading: Opredelitve
+        paragraphs:
+          - 'OEM (proizvajalec originalne opreme): prinesete dizajn — mere, materiale, barve, postavitev ventilov, embalažo — in tovarna ga proizvede po vaših specifikacijah. Lastništvo dizajna in vsi pogoji ekskluzivnosti so opredeljeni v projektni pogodbi; tovarna je vaš proizvodni partner.'
+          - 'ODM (proizvajalec izvirnega dizajna): tovarna ponuja lastne obstoječe dizajne, vi pa jih izberete, konfigurirate in označite kot blagovno znamko. Platforma proizvajalca je izhodišče; lastništvo, ekskluzivnost in pravice blagovne znamke so opredeljene v projektni pogodbi.'
+        bullets: []
+      - heading: Kako se primerjajo
+        paragraphs:
+          - 'Praktične razlike se kažejo na petih področjih:'
+        bullets:
+          - 'Lastništvo dizajna: projekti OEM lahko določijo dizajn in ekskluzivnost v lasti stranke; Projekti ODM se začnejo na platformi proizvajalca, lastništvo in ekskluzivnost pa sta opredeljena v projektni pogodbi.'
+          - 'Predhodni stroški: OEM zahteva inženiring, delo z orodji ali vzorčenjem in večje obveznosti; Cene ODM iz obstoječega kataloga, s količinskimi pogoji potrjenimi v ponudbi (FOB Qingdao).'
+          - 'Razvojna pot: ODM se začne z obstoječo platformo, medtem ko OEM običajno najprej potrebuje odobritev inženirja in ustrezno stopnjo odobritve vzorca. Čas izdelave je potrjen v ponudbi.'
+          - 'Tveganje: modeli ODM so že preverjeni na trgu in se proizvajajo v velikem obsegu; Zasnove OEM nosijo tveganje prve proizvodnje, ki naj bi ga zmanjšala ustrezna stopnja odobritve.'
+          - 'Diferenciacija: OEM lahko podpira diferenciacijo izdelkov z oblikovanjem po meri; ODM bolj tekmuje z blagovno znamko, kanalom in storitvijo kot z oblikovanjem izdelka.'
+      - heading: Kako OEM izgleda v praksi
+        paragraphs:
+          - 'Tipičen projekt OEM Inflatable Pool Factory poteka v petih korakih: pošljete risbe ali ciljne specifikacije; potrdimo dimenzije, debelino stene (10/15/20/50 cm), materiale in blagovno znamko, nato ponudimo FOB Qingdao z MOQ in dobavni rok; zahteve glede vzorcev in merila za odobritev so potrjeni glede na dogovorjeno specifikacijo; množična proizvodnja poteka v naši tovarni Qingdao z inline pregledom šivov in ventilov; in proizvodne enote pred natovarjanjem posode opravijo preskus tlaka in tesnjenja, opredeljen v odobreni specifikaciji.'
+          - Prilagajanje lahko zajema vse od dimenzij bazena in barv blaga do tiskanja logotipa, nameščenih prevlek, vgrajenih sedežev, 5 mm izoliranega dna, namestitve ventilov in maloprodajne embalaže.
+        bullets: []
+      - heading: Kako ODM izgleda v praksi
+        paragraphs:
+          - Začnete s standardnim katalogom — 48 SKU-jev za okrogle bazene (Ø 2–10 m), pravokotne bazene (2 × 2 × 0,8 m do 6 × 5 × 1,5 m), kvadratne/pravokotne kadi SPA in okrogle kadi SPA — vsak z objavljeno okvirno ceno FOB; količinski pogoji so potrjeni v ponudbi.
+          - 'Od tam uporabite svojo blagovno znamko: tiskanje logotipa na stene in tla, barve tračnic po meri, platnice z blagovno znamko, tiskane škatle in barvne škatle. Projekt se začne z obstoječo platformo, tako da se lahko delo osredotoči na blagovno znamko, konfiguracijo in proizvodni načrt, potrjen v ponudbi.'
+        bullets: []
+      - heading: Kateri model izbrati?
+        paragraphs:
+          - Izberite ODM, če vstopate na trg, preizkušate kanal ali če vaša blagovna znamka tekmuje s ceno in razpoložljivostjo. MOQ, specifična za projekt, preizkušeni dizajni in definirana zagonska pot lahko pomenijo pot do prihodka z manjšim tveganjem.
+          - Izberite OEM, če imate potrjeno povpraševanje in potrebujete upravičljivo razlikovanje – edinstveno velikost, značilen videz, funkcijo, ki jo je težko ponoviti. Predvidite proračun za inženiring in cikel vzorčenja ter zaščitite rezultat s NDA in pogoji ekskluzivnosti oblikovanja.
+          - 'Najpogostejši vzorec je hibrid: lansirajte na ODM, da dokažete trg, nato pretvorite svoja dva ali tri najbolj prodajana v dizajne OEM, ko količine upravičijo naložbo.'
+        bullets: []
+      - heading: Inflatable Pool Factory podpira oboje
+        paragraphs:
+          - Kot proizvajalec neposredno v tovarni Inflatable Pool Factory izvaja projekte ODM in OEM na istih proizvodnih linijah z istimi vrati QC – proizvodne enote, katalog ali po meri, opravijo preskus tlaka in tesnjenja, opredeljen v odobreni specifikaciji pred pošiljanjem. Lastništvo dizajna, zaupnost in vsi pogoji ekskluzivnosti so pisno opredeljeni za vsak projekt; Pogoji NDA so na voljo na zahtevo.
+        bullets: []
+    faq:
+      - q: Ali je ODM samo "bela etiketa"?
+        a: Tesen, a bolj prilagodljiv. Bela etiketa običajno pomeni enake izdelke iz zaloge z natisnjenim logotipom. ODM pri Inflatable Pool Factory zajema tudi izbire konfiguracije – izbiro velikosti, barv, pokrovov, embalaže in možnosti ventilov – preden se uporabi blagovna znamka.
+      - q: Ali lahko dobim ekskluzivnost za dizajn ODM?
+        a: Ekskluzivnost ni standard za dizajne ODM. Vsaka zahteva se pregleda za specifično zasnovo in trg ter pisno potrdi, preden se nanjo zanese. Za projekte OEM so lastništvo dizajna in morebitni pogoji ekskluzivnosti opredeljeni v projektni pogodbi.
+      - q: Ali OEM stane več na enoto?
+        a: Lahko, zaradi vzorcev po meri in materialov, vendar je pogosto razlika v količini majhna - in OEM pogosto optimizira stroške na enoto z odstranitvijo funkcij, ki jih ne potrebujete. Večji stroški OEM so čas in cikel vzorčenja, ne cena na enoto.
+    related:
+      - label: OEM / ODM proizvodnja
+        href: /oem-odm
+      - label: Zbirke zasebnih blagovnih znamk
+        href: /private-label
+      - label: Program veleprodaje
+        href: /wholesale
+      - label: Specifikacije bazena in cenik FOB
+        href: /products/specs
+  - slug: private-label-inflatable-pool-buyers-guide
+    kind: procurement
+    cluster: factory-oem
+    title: 'Napihljivi bazeni zasebne znamke: Vodnik za kupce'
+    seoTitle: 'Napihljivi bazeni zasebne blagovne znamke: Vodnik po predstavitvi blagovne znamke za uvoznike in trgovce na drobno'
+    description: 'Uvedba blagovne znamke napihljivih bazenov zasebne blagovne znamke: možnosti prilagajanja, MOQ in cene, vzorčenje, maloprodajna embalaža in pogoste pasti.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 8
+    audience: Trgovci na drobno, prodajalci v e-trgovini in podjetniki, ki uvajajo blagovno znamko zasebnega bazena.
+    tldr: 'Zasebna blagovna znamka pomeni prodajo preizkušenih modelov bazenov Drop-Stitch pod vašo lastno blagovno znamko: tiskanje logotipa, barve po meri, pokrovi z blagovno znamko in maloprodajna embalaža, ki jih proizvaja uveljavljena tovarna. S Inflatable Pool Factory so zahteve glede vzorcev, določanje količine in vzorčni pogoji potrjeni v ponudbi, embalaža pa se lahko načrtuje za vaš kanal. Uspeh je odvisen od izbire pravih 2–3 SKU-jev, dokončanja veljavne stopnje odobritve in proračuna za celotne stroške iztovarjanja – ne le cene FOB.'
+    sections:
+      - heading: Kaj Private Label pomeni za bazene
+        paragraphs:
+          - 'Izdelke zasebnih blagovnih znamk izdeluje uveljavljena tovarna in se prodajajo pod vašo blagovno znamko. Za napihljive bazene to pomeni izbiro preizkušenih modelov Drop-Stitch iz proizvajalčevega kataloga in uporabo vaše identitete: natisnjeni logotipi, barvne sheme po meri, pokrovi z blagovno znamko in – kritično – maloprodajna embalaža, ki nosi vašo blagovno znamko na polici in paketu.'
+          - Preskočite tveganje pri razvoju izdelka (inženiring je že preverjen na trgu in se proizvaja v velikem obsegu) in namesto tega vlagate v blagovno znamko, kanal in trženje, kjer se dejansko pridobijo marže zasebnih blagovnih znamk.
+        bullets: []
+      - heading: Kaj lahko prilagodite
+        paragraphs:
+          - 'Program zasebne blagovne znamke neposredno v tovarni običajno zajema:'
+        bullets:
+          - Tisk logotipa (sitotisk ali prenos toplote) na stene, tla in pokrove
+          - Barvne barve tkanin za stene Drop-Stitch, tračne trakove in tla
+          - Pritrjene prevleke v barvah po meri, vključno z možnostmi tkanine Oxford
+          - Umetnine iz kartona, barvne škatle, poštna embalaža, priročniki in obešalne oznake
+          - 'Možnosti konfiguracije: vgrajeni sedeži, 5 mm izolirana dna, postavitev ventilov in vrat'
+          - Dodatki v paketu pod vašo blagovno znamko — črpalke, lestve, pokrovi, kompleti za popravilo
+      - heading: MOQ, cene in vzorčna faza
+        paragraphs:
+          - Referenčni cenik Inflatable Pool Factory je kotiran FOB Qingdao v USD; količinska osnova in končna cena sta potrjeni v ponudbi. Standardne kataloške referenčne cene se gibljejo od 137,96 USD za kompakten bazen Ø 2 × 0,5 m do 1600,58 USD za model za dogodke Ø 10 × 1,2 m, s SPA kadmi od 381,36 USD.
+          - Pred količinskim naročilom se zahteve glede vzorcev in merila odobritve potrdijo glede na dogovorjeno specifikacijo. Kjer se uporablja vzorčna stopnja, se tam preveri kakovost tiskanja, natančnost barv in ustreznost embalaže glede na odobreno referenco. Dokončajte veljavno fazo odobritve in množična proizvodnja bo imela nedvoumen referenčni standard.
+        bullets: []
+      - heading: Potek dela zagona
+        paragraphs:
+          - 'Dobro vodena prodajalna zasebne blagovne znamke sledi šestim korakom:'
+        bullets:
+          - 1. Izberite 2–3 SKU-je za svoj prvi izbor – običajno en družinski nabor, en kompakten model, ena premium možnost
+          - 2. Zahtevajte ponudbo s količinskimi pogoji, ceno FOB in razporedom proizvodnje na kos
+          - 3. Pošljite sredstva blagovne znamke in zahteve glede pakiranja; podpišite NDA, če so vaši modeli ekskluzivni
+          - 4. Izpolnite ustrezno odobritev vzorca – preverite tisk, barvo, šive, funkcijo ventila in prileganje škatli
+          - 5. Sprostite množično proizvodnjo z inline QC ter preskusom tlaka in tesnjenja, opredeljenim v odobreni specifikaciji
+          - 6. Rezervirajte pošiljanje (FOB Qingdao), prejmite in lansirajte z embalažo, specifično za kanal
+      - heading: Embalaža odloča o učinkovitosti na policah
+        paragraphs:
+          - 'V vrtni maloprodaji škatla prodaja bazen; v e-trgovini razpakiranje prodaja oceno. Določite embalažo za svoj kanal: natisnjene barvne škatle s fotografijo izdelkov za maloprodajne police, kompaktne poštne škatle, optimizirane za paketna omrežja za spletno prodajo. Teža zapakirane embalaže in dimenzije kartona poganjajo stroške logistike pri pristanku, zato jih uskladite s tovarno – dober proizvajalec navaja natančne specifikacije kartona za SKU.'
+        bullets: []
+      - heading: Napake, ki poniknejo najprej
+        paragraphs:
+          - 'Ponavljajoči se vzorci napak, ki jih vidimo s strani tovarne:'
+        bullets:
+          - Zagon s preveč SKU-ji in porazdelitev pozornosti za odobritev kakovosti na vse
+          - Preskočite stopnjo vzorčenja, da prihranite dva tedna, nato pa odkrijte težave s tiskanjem ali barvo na 500 enotah
+          - V proračun vključite samo ceno FOB in pozabite na prevoz, dajatve, zavarovanje in namembno skladiščenje
+          - Izbira dobavitelja samo na podlagi cene na enoto, brez preverjanja kakovosti s tlakom in dokumentov o skladnosti
+          - Naročanje embalaže po meri pred potrditvijo dimenzij kartona glede na dejanske proizvodne vzorce
+      - heading: Začnite z majhnim, povečajte, kar se prodaja
+        paragraphs:
+          - 'Ekonomika osredotočenosti na nagrajevanje zasebne blagovne znamke: tesen izbor s potrjenimi količinskimi pogoji, lansiran z realističnim časovnim razporedom, vas nauči več kot širok katalog, ki je bil lansiran pozno. Ko veste, kateri model prodaja vaš kanal, razširite ta model – in razmislite o tem, da bi ga preselili v projekt OEM z dogovorjenim obsegom, ko bo obseg to upravičil.'
+        bullets: []
+    faq:
+      - q: Kolikšna je minimalna naložba za linijo zasebnih blagovnih znamk?
+        a: Realno prvo naročilo je odvisno od vašega trga, kanala in tovarniško potrjene MOQ. Najprej preglejte zahteve glede vzorcev, nato pa se dogovorite za poskusno količino za 2–3 SKU-je, plus stroške vzorcev in sliko vaše embalaže. Za točno številko zahtevajte ponudbo.
+      - q: Ali lahko zasebno označim samo embalažo in ne skupine?
+        a: Da – bazeni brez blagovne znamke s kartoni po meri, priročniki in obešenimi oznakami so običajna vstopna raven. Tisk logotipa na samem izdelku je mogoče dodati v naslednji proizvodni seriji, ko je kanal dokazan.
+      - q: Kdo je lastnik blagovne znamke in oglasov?
+        a: Lastništvo blagovne znamke in dodelitev sredstev sta opredeljena v pogodbi o zasebni znamki. V tipičnem projektu tovarna proizvaja, kupec pa ima v lasti blagovno znamko, sezname na tržnici, odnos s strankami in tržna sredstva; posebni pogoji so potrjeni v projektni pogodbi. Ekskluzivni dizajni in barvne sheme za stranke se obravnavajo v skladu s pogoji zaupnosti in ekskluzivnosti, dogovorjenimi za projekt.
+    related:
+      - label: Zbirke zasebnih blagovnih znamk
+        href: /private-label
+      - label: OEM / ODM proizvodnja
+        href: /oem-odm
+      - label: Program veleprodaje
+        href: /wholesale
+      - label: Zahtevaj ponudbo
+        href: /request-quotation
+  - slug: inflatable-pool-pressure-testing-explained
+    kind: procurement
+    cluster: materials-quality
+    title: Kako poteka testiranje tlaka v napihljivem bazenu — in zakaj bi ga morali kupci navesti
+    seoTitle: 'Tlačno testiranje bazena Drop-Stitch: standardi PSI, metode QC in vodnik za kupce'
+    description: 'Kako poteka testiranje tlaka napihljivega bazena: delovni tlak in tlak QC, preverjanje padca tlaka, pregled šivov in ventilov ter zahteve kupca.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 7
+    audience: Veleprodajni kupci, vodje QC in uvozniki, ki določajo standarde kakovosti.
+    tldr: 'Bazen Drop-Stitch je tlačna posoda: ocenjena na 4–5 PSI deluje, z razbremenilnim ventilom, ki se samodejno sprosti nad 6 PSI — praktična kapa za napihovanje; nikoli ne prisilite inflacije mimo nje. Proizvodne enote morajo opraviti preskus padca tlaka, opredeljen v odobreni specifikaciji, z metodo, časom zadrževanja in merili sprejemljivosti, dogovorjenimi pred odpremo. Kupci bi morali ta preizkus zahtevati pogodbeno in ga preveriti s pregledom tretje osebe.'
+    sections:
+      - heading: Bazen je tlačna posoda
+        paragraphs:
+          - Drop-Stitch združuje dve plasti PVC s tisoči notranjih poliestrskih niti. Napihnjene, te niti zaklenejo plasti na določeni razdalji in spremenijo mehko tkanino v toge, samonosne plošče. Ista lastnost, zaradi katere je bazen trd, ga naredi za tlačno posodo - kar pomeni, da njegovo varnost in vzdržljivost ureja tlačno inženirstvo, ne samo debelina tkanine.
+          - Zato resen proizvajalec objavi specifikacijo tlaka in opravi teste, preden bazen sploh vidi vodo.
+        bullets: []
+      - heading: Specifikacija tlaka
+        paragraphs:
+          - 'Osnova inženiringa Inflatable Pool Factory, uporabljena v celotnem katalogu:'
+        bullets:
+          - 'Priporočen delovni tlak: 4–5 PSI — v tem območju so stene toge'
+          - 'Najvišji polnilni tlak: 6 PSI za standardne modele — razbremenilni ventil se samodejno sprosti nad tem pragom; nikoli ne prisilite inflacije mimo nje. Ocene na imenski tablici za model so potrjene v odobreni specifikaciji'
+          - 'Ventil za razbremenitev tlaka: samodejno sprosti nad 6 PSI, ščiti pred prekomerno napihnjenostjo in toplotno ekspanzijo'
+      - heading: Preizkus padca tlaka
+        paragraphs:
+          - 'Po montaži in zaključku se dokončani bazeni napihnejo na nazivni delovni tlak in zadržijo tako dolgo, kot je določeno v odobrenem preskusnem načrtu. Preskus preverja tri stvari hkrati: zrakotesnost šivov in ventilov, strukturno togost pod dolgotrajno obremenitvijo in puščanje skozi čas.'
+          - 'Zakaj je trajanje pomembno: počasno pronicanje na tesnilu ventila lahko prestane hitro preverjanje "načrpaj in stisni", vendar bo čez vikend sploščilo steno kupčevega bazena. Čas zadrževanja, opredeljen v odobreni specifikaciji, je nastavljen tako, da izpostavi napake, ki jih kratki pregledi ne morejo videti. Samo enote, ki vzdržujejo tlak znotraj tolerance, nadaljujejo s praznjenjem, čiščenjem in pakiranjem.'
+        bullets: []
+      - heading: Pregled šivov in ventilov
+        paragraphs:
+          - Preizkušanje tlaka je zadnja vrata, vendar se kakovost gradi navzgor. Med proizvodnjo inline pregled zajema toplotno varjene šive in nameščene komponente – vključno s priključkom filtrske črpalke 38 mm, zapornimi ventili za vodo, varnostnimi ventili za prenapihovanje in odtočnimi ventili – v skladu z odobrenim načrtom pregleda.
+          - Trakovi tirnic — dvo- in troslojni ojačani robovi PVC na šivih — so deležni vizualnega pregleda za kakovost lepljenja, saj so tirnice tam, kjer se koncentrira visok notranji pritisk.
+        bullets: []
+      - heading: Kako naj kupci določijo testiranje
+        paragraphs:
+          - 'Ko oddate OEM ali veleprodajno naročilo, naredite test ekspliciten:'
+        bullets:
+          - V nabavni pogodbi navedite zahtevani čas zadrževanja in merila sprejemljivosti
+          - Vprašajte, kako se beležijo rezultati testov na enoto, in zahtevajte obliko dnevnika z dokumenti QC
+          - 'Določite pravilnik o napakah: enote, ki izgubijo pritisk, se predelajo in ponovno testirajo ali zavržejo – nikoli odpremljene'
+          - Imenujte inšpektorja tretje osebe, da bo priča testiranju vaše proizvodnje
+          - Zahtevajte specifikacijo tlaka (delovanje / QC / maksimum / razbremenitev) na listu s specifikacijami izdelka
+      - heading: Preverjanje trditev dobavitelja
+        paragraphs:
+          - 'Prosite tovarno, da vam omogoči ogled testa v živo med videorevizijo: vidna je vrsta napihnjenih bazenov z merilniki in datiranimi testnimi oznakami, ki jih je težko ponarediti, in vam takoj pove, ali je testiranje sistem ali slogan. Če vam dobavitelj ne more pokazati testnega območja, domnevajte, da testa ne bo.'
+          - 'Močnejši preizkus dobavitelja je, ali lahko pokaže uničujoče rezultate, ne le mimo enot. Naša lastna tovarna objavlja svojo najnovejšo kampanjo uničujočih testov: bazen Drop-Stitch 4 × 3 × 1,2 m, stene 20 cm je prestal vseh osem uničujočih elementov – luščenje premaza, prebadanje pod pritiskom, hladno zgibanje, 48-urno termično lezenje, povečan izbruh pri nazivnem tlaku 3.18×, 72-urno preobremenitev z vodo, 500 udarcev nihala in destruktivni testi ventilov — in štiri podpisana poročila lahko prenesete iz razdelka za nadzor kakovosti na tem mestu. Vprašajte katerega koli bodočega dobavitelja za ekvivalent in primerjajte izmerjene marže, ne tržnih trditev.'
+        bullets: []
+    faq:
+      - q: Ali hiter pregled inflacije ne more ujeti puščanja?
+        a: Ujame samo katastrofalne okvare. Počasno pronicanje na tesnilih ventilov ali mikroluknjicah v varjenih šivih zadrži pritisk nekaj minut, vendar ne več dni. Trajno zadržanje obstaja prav zato, ker lahko kratka preverjanja prenesejo napake, ki jih stranke odkrijejo v drugem tednu.
+      - q: Kako je nastavljen preskusni tlak QC?
+        a: Preskusni tlak, čas zadrževanja in merila sprejemljivosti so opredeljeni v odobreni proizvodni specifikaciji za vsak model. Delovni tlak ostaja 4–5 PSI, razbremenilni ventil pa se samodejno sprosti nad 6 PSI.
+      - q: Ali vsak bazen Inflatable Pool Factory opravi ta test?
+        a: 'Da — kataloške SKU-je, serije zasebnih blagovnih znamk in projekti OEM z dogovorjenim obsegom gredo skozi ista končna vrata QC: napihovanje na preskusni tlak, opredeljen v odobreni specifikaciji, določeno držanje, pregled, nato izpraznitev, čiščenje in pakiranje. Inšpekcija postopka tretje osebe je dobrodošla pri vsakem naročilu.'
+    related:
+      - label: Kontrola kakovosti
+        href: /quality-control
+      - label: Destructive Testing SOP
+        href: /quality-control/destructive-testing
+      - label: Objavljeni rezultati destruktivnega testa
+        href: /quality-control/destructive-testing/results
+      - label: Proizvodni proces
+        href: /manufacturing
+      - label: OEM / ODM proizvodnja
+        href: /oem-odm
+      - label: Specifikacije bazena in cenik FOB
+        href: /products/specs
+  - slug: how-much-does-a-wholesale-drop-stitch-pool-cost
+    kind: procurement
+    cluster: price-logistics
+    title: Koliko stane veleprodajni bazen Drop-Stitch?
+    seoTitle: 'Stroški skupine Drop-Stitch na debelo: Realne cene FOB, stroški iztovarjanja in pravila za določanje cen'
+    description: 'Veleprodajne cene skupine Drop-Stitch: cene na enoto FOB Qingdao glede na serijo in velikost, vključitve, količinske pogoje in stroške iztovarjanja.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 8
+    audience: Veleprodajni kupci, uvozniki in trgovci na drobno izdelujejo cene programa skupnih cen.
+    tldr: Cene standardnega kataloga FOB Qingdao se gibljejo od 137,96 USD (Ø 2 × 0,5 m) do 1753,74 USD (pravokotnik 6 × 5 × 1,5 m), s SPA kadmi od 381,36 USD — navedene v USD s količinskimi pogoji, potrjenimi v ponudbi, vključno s črpalko 1000 W in kompletom za popravilo. Vaš strošek pristanka vključuje čezmorski prevoz, dajatve in namembne stroške, običajno 20–40 % poleg FOB, odvisno od cilja in velikosti naročila. Cena celotne nabavne cene, ne ponudbenega lista.
+    sections:
+      - heading: Kako so strukturirane veleprodajne cene skupine
+        paragraphs:
+          - 'Cene proizvajalca za bazene Drop-Stitch so navedene FOB (Free On Board) v USD. Inflatable Pool Factory navaja FOB Qingdao: cena zajema skupino, standardne vključitve, izvozno pakiranje in dostavo blaga na plovilo vašega špediterja v pristanišču Qingdao. Morski prevoz, zavarovanje, uvozne dajatve in namembni stroški so kupčeva stran Incoterm.'
+          - Drugi ključni izraz je osnova cene. Referenčni seznam Inflatable Pool Factory je okviren; veljavna količinska osnova, vzorčni pogoji in končna cena so potrjeni za postavko v ponudbi. Mešana naročila in poskusne količine je mogoče navesti razčlenjeno.
+        bullets: []
+      - heading: Realne cene FOB po serijah
+        paragraphs:
+          - 'Okrogli bazeni (10/15 cm stene, Ø 2–10 m): 23 SKU-jev od 137,96 USD za kompaktni Ø 2 × 0,5 m (S2005) do 377,64 USD za družinske velikosti Ø 3 × 1,2 m (S3012), 671,10 USD za Ø 5 × 1,2 m (S5012) in do 1.600,58 USD za prireditveni model Ø 10 × 1,2 m (S10012).'
+          - 'Pravokotni bazeni (15/20/50 cm stene, 2 × 2 × 0,8 m do 6 × 5 × 1,5 m): 15 SKU od 285,70 USD (SR220815) do 1753,74 USD (SR561550). Debelina stene je glavno gonilo cene znotraj velikosti - pravokotnik 4 × 3 × 1,2 m znaša 529,31 $ s stenami 20 cm in 1002,50 $ s stenami, ojačanimi 50 cm.'
+          - 'SPA kadi: kvadratne/pravokotne kadi s konstantno temperaturo (7 SKU) od 381,36 USD do 667,06 USD; okrogle SPA kadi (3 SKU) od 390,29 $ do 487,22 $ — vse vključno z vgrajenimi sedeži in 5 mm izoliranim termalnim dnom.'
+        bullets: []
+      - heading: Kaj vključuje cena
+        paragraphs:
+          - 'Preverite vključitve po vrsticah, ko primerjate dobavitelje – premaknejo realno ceno bolj kot naslovno številko:'
+        bullets:
+          - 'Okrogli bazeni: 1000 W električna zračna črpalka visoke moči in vključen komplet za popravilo'
+          - 'Pravokotni bazeni: črpalka 1000 W, pokrov, odporen proti prahu in vodo, ter vključen komplet za popravilo'
+          - 'SPA kadi: vključeni so vgrajeni napihljivi sedeži in 5 mm izolirano termo dno'
+          - 'Proizvodne enote: pred odpremo testirani tlak in tesnost glede na odobrene specifikacije'
+      - heading: Dodatki in paketi
+        paragraphs:
+          - 'Ekonomika dodatne opreme lahko določi vašo maržo. Trenutne cene dodatne opreme FOB: polnilna zračna črpalka 87,84 USD, varnostna lestev s 4 stopnicami 49,74 USD, črpalka s peščenim filtrom FS-12C 174,79 USD, napihljive stopnice za vkrcanje 419,62 USD (1,2 m) in 550,99 USD (1,5 m).'
+          - Paket bazen-plus-lestev-plus-pokrov zviša povprečno vrednost naročila in izloči vaš seznam po dodatni ceni, ki je majhna glede na ceno bazena. Načrtujte svežnje na stopnji ponudbe, tako da bo vse poslano v istem vsebniku.
+        bullets: []
+      - heading: Od FOB do Landed Cost
+        paragraphs:
+          - 'Vaš pravi strošek na enoto je strošek pristanka. Ceni FOB dodajte: pomorski tovor (razdeljen po zabojniku), zavarovanje tovora, uvozne dajatve in davke na destinaciji, pristaniško in carinsko ravnanje ter kopenski tovor do vašega skladišča.'
+          - Kot načrtovana številka, pomorski tovorni promet in namembni stroški običajno dodajo 20–40 % vrednosti FOB za potrošniško blago, odvisno od destinacije, sezone in uporabe zabojnikov. Potrdite stopnjo dajatve za napihljive bazene pri svojem carinskem posredniku, preden se zavežete k maloprodajni ceni.
+        bullets: []
+      - heading: Delovni primer
+        paragraphs:
+          - Vzemite okrogel bazen Ø 3 × 1,2 m (S3012) po 377,64 USD FOB, teža pakiranega 45 kg. Za ilustrativno količino 20 enot je izračun FOB 7.552,80 $ plus vključene črpalke in kompleti za popravilo. Če dodate tovor, zavarovanje, dajatve in ravnanje pri, recimo, 30 %, bodo vaši stroški na enoto pristanka znašali približno 490 USD – številko, ki bi jo morali preveriti s ponudbami tovora in dajatev v živo za vašo dejansko destinacijo.
+          - Ta zemljiška cena je številka, na kateri morajo temeljiti vaša maloprodajna cena, provizije na trgu in ciljne marže. Samo cena FOB vam bo lagala.
+        bullets: []
+      - heading: Kako pridobiti natančno ponudbo
+        paragraphs:
+          - Cenik je izhodišče in ne pogodba. Končna cena je odvisna od količine na SKU, možnosti po meri, pakiranja in trenutne proizvodne sezone. Pošljite svoje ciljne SKU-je, količine, stopnjo prilagajanja in ciljno pristanišče ter zahtevajte razčlenjeno ponudbo FOB s pakiranimi težami, dimenzijami kartona in načrtom nakladanja kontejnerja.
+        bullets: []
+    faq:
+      - q: Kakšne so cene za količine in mešana naročila?
+        a: Referenčne cene so okvirne in veljajo za kos; mešana naročila in poskusne količine so navedene po točkah. Veljavna količinska osnova in končna cena sta potrjeni v vaši ponudbi.
+      - q: So tlačilke in prevleke res vključene?
+        a: Da — vsak okrogel bazen je dobavljen s 1000 W električno črpalko in kompletom za popravilo; pravokotnim bazenom je dodana nepremočljiva prevleka s popolno prekrivnostjo. SPA kadi vključujejo vgrajene sedeže in izolirano termo dno. Vključeni artikli so navedeni po serijah na strani s specifikacijami in razčlenjeni na vsaki ponudbi.
+      - q: Ali se cene med letom spreminjajo?
+        a: Seznam velja za tekočo proizvodno sezono; materialni stroški in trgi prevoza se premikajo. Objavljene cene obravnavajte kot osnovo za načrtovanje proračuna in potrdite končno ceno z našo prodajno ekipo v času ponudbe.
+    related:
+      - label: Specifikacije bazena in cenik FOB
+        href: /products/specs
+      - label: Program veleprodaje
+        href: /wholesale
+      - label: Vodnik za nakladanje zabojnikov
+        href: /guides/inflatable-pool-container-loading-guide
+      - label: Zahtevajte skupno ponudbo
+        href: /request-quotation
+  - slug: inflatable-pool-container-loading-guide
+    kind: procurement
+    cluster: price-logistics
+    title: 'Nakladanje zabojnikov za napihljive bazene: načrtovanje 20GP proti 40HQ'
+    seoTitle: 'Nakladanje zabojnika za napihljiv bazen: pakirane teže, 20GP proti 40HQ, načrti nakladanja'
+    description: 'Načrt nakladanja zabojnikov za naročila napihljivih bazenov: pakirane teže, prihranki pri izpraznjeni prostornini, izbira 20GP proti 40HQ in načrti nakladanja.'
+    publishDate: 2026-10-16
+    updateDate: 2026-10-16
+    readMinutes: 7
+    audience: Uvozniki in vodje logistike načrtujejo skupne pošiljke iz Kitajske.
+    tldr: Praznjeni bazeni Drop-Stitch vsebujejo 5–10 % prostornine enakovrednih togih bazenov, tako da standardna posoda nosi celoten maloprodajni program. Načrtujte glede na težo paketa na SKU (18,4 kg za bazen Ø 2 m do 250 kg za model Ø 10 m), izberite 20GP za poskusna naročila in 40HQ za celotne programe ter vedno zahtevajte načrt nakladanja na ravni kartona s svojo ponudbo FOB.
+    sections:
+      - heading: Zakaj gumenjaki zmagujejo pri logistiki
+        paragraphs:
+          - 'Praznjen bazen Drop-Stitch zavzema približno 5–10 % prostornine pošiljke enakovrednega bazena iz akrila ali steklenih vlaken. To eno samo dejstvo preoblikuje ekonomiko uvoza združevanja: večja učinkovitost obremenitve zabojnikov, nižji tovor na enoto, cenejše skladiščenje na destinaciji in možnost dopolnjevanja v tednih, namesto da bi se zavezali tovoru s ploščadimi in prevelikimi tovori.'
+          - Prav tako pomeni, da se klasična uvozna logika - "lahko in zajetno je drago pošiljati" - obrne v vašo korist. Teža pakiranega blaga, ne prostornina, je običajno pomembna omejitev pri načrtovanju.
+        bullets: []
+      - heading: Pakirane teže po SKU
+        paragraphs:
+          - 'Objavljene pakirane teže iz ponudbenega lista Inflatable Pool Factory, okrogli bazeni: Ø 2 × 0,5 m — 18,4 kg; Ø 3 × 1,2 m — 45 kg; Ø 3,7 × 1,2 m — 58 kg; Ø 4 × 1,2 m — 65 kg; Ø 4,6 × 1,2 m — 78 kg; Ø 5 × 1,2 m — 88 kg; Ø 5,5 × 1,2 m — 102 kg; Ø 6 × 1,2 m — 115 kg; Ø 6 × 1,6 m — 135 kg; Ø 7 × 1,2 m — 130 kg; Ø 7 × 1,5 m — 140 kg; Ø 7,3 × 1,3 m — 160 kg; Ø 10 × 1,2 m — 250 kg.'
+          - Tehtnice s površino tkanine in debelino stene, zato Ø 6 × 1,6 m pri 135 kg odtehta fizično večji premer Ø 7 × 1,2 m pri 130 kg. Za pravokotne modele, modele SPA in modele po meri so pakirane teže potrjene glede na SKU pri ponudbi.
+        bullets: []
+      - heading: 20GP proti 40HQ
+        paragraphs:
+          - Zabojnik 20GP (splošni namen) ponuja približno 33 m³ kubične prostornine z nosilnostjo okoli 21–22 ton; 40HQ (high cube) ponuja približno 76 m³ s primerljivo nosilnostjo. Ker je zbiralnikov veliko, večina uvoznikov doseže koristno obremenitev, preden napolni kocko.
+          - 'Praktični napotki: uporabite 20GP za prvo naročilo ali ozek izbor (na primer 20–40 kosov družinskih bazenov plus dodatki in rezervni kartoni); stopite do 40HQ, ko izvajate celoten program v več serijah. Združevanje naročil za zbiranje z dodatki – lestve, črpalke, peščeni filtri, pokrovi – v istem zabojniku amortizira tovor čez višjo vrednost tovora.'
+        bullets: []
+      - heading: Kako načrtovati nakladanje
+        paragraphs:
+          - 'Zaporedje načrtovanja, ki ga priporočamo kupcem:'
+        bullets:
+          - 1. Popravite mešanico SKU in količino na SKU glede na svojo napoved prodaje
+          - 2. Od tovarne zahtevajte pakirano težo in dimenzije kartona na SKU
+          - 3. Izračunajte bruto težo pošiljke in skupno kocko; primerjajte s tovorom in zmogljivostjo zabojnika
+          - 4. Vprašajte tovarno za načrt nakladanja na ravni kartona (kosi na nivo, kartoni na vrsto, omejitve zlaganja)
+          - 5. Potrdite odpremne oznake, označevanje kartona in kakršno koli paletizacijo pri svojem namembnem skladišču
+          - 6. Rezervirajte pri špediterju pod pogoji FOB Qingdao in uskladite tovarniški datum nakladanja z izklopom plovila
+      - heading: Kaj vpliva na obremenitev
+        paragraphs:
+          - 'Tri spremenljivke spremenijo vaše številke bolj kot karkoli drugega: debelina stene (50-centimetrski stenski pravokotnik zapakira približno dvakrat več tkanine kot njegov 20-centimetrski ekvivalent), format embalaže (barvne škatle in poštne škatle dodajo prostornino v primerjavi s standardnimi izvoznimi škatlami) in združevanje dodatne opreme (peščeni filtri in lestve so gosta, dragocena kockasta polnila).'
+          - Zlasti embalaža po meri mora biti dimenzionirana glede na vsebnik, ne glede na izdelek sam – barvna škatla, ki doda 2 cm na stran, vas lahko stane polno stopnjo nakladanja na stotine kartonov.
+        bullets: []
+      - heading: Pridobite načrt nakladanja s svojo ponudbo
+        paragraphs:
+          - 'Tovarna, ki vsak teden izvaža bazene, vam lahko izroči načrt nakladanja v istem dokumentu kot vaša ponudba FOB. Zahtevajte: teže pakiranih izdelkov, dimenzije kartona, kose na posodo po SKU in primerjavo 20GP proti 40HQ za vašo mešanico. Inflatable Pool Factory to zagotavlja na zahtevo z vsako veleprodajno ponudbo.'
+        bullets: []
+    faq:
+      - q: Koliko bazenov gre v eno posodo?
+        a: Popolnoma je odvisno od mešanice SKU. Kompaktni bazeni Ø 2 m pri 18,4 kg pakiranih omogočajo več sto enot po teži; Prireditveni bazeni Ø 10 m pri 250 kg omogočajo na desetine. Zato je načrt nakladanja na ravni kartona – ne pravilo – edini pošten odgovor, poleg tega pa je na voljo brezplačno s ponudbo.
+      - q: Ali naj pošljem FOB ali CIF?
+        a: FOB Qingdao je standard in osnova za oblikovanje cen Inflatable Pool Factory. Omogoča vam nadzor izbire špediterja in pogosto premaga tovarniško urejen CIF glede stroškov in vidnosti. Če še nimate špediterskega odnosa, prosite za primerjavo CIF in jo primerjajte s ponudbo svojega špediterja.
+      - q: Ali karton potrebuje palete?
+        a: Za večino namembnih skladišč na tla naloženi kartoni povečajo izkoristek kocke. Paletizirajte, če to zahteva vaš 3PL, ali za mešani lomljivi tovor – kocka stroškov palet, zato pred odločitvijo potrdite rokovanje v skladišču.
+    related:
+      - label: Kalkulator embalaže in zabojnikov
+        href: /inflatable-pool-packaging-shipping
+      - label: Specifikacije bazena in cenik FOB
+        href: /products/specs
+      - label: Program veleprodaje
+        href: /wholesale
+      - label: Vodnik po stroških veleprodajnega bazena
+        href: /guides/how-much-does-a-wholesale-drop-stitch-pool-cost
+      - label: Zahtevaj ponudbo
+        href: /request-quotation
+  - slug: how-to-choose-inflatable-pool
+    kind: consumer
+    cluster: consumer
+    title: Kako izbrati napihljiv bazen
+    seoTitle: Kako izbrati napihljiv bazen
+    description: Popoln vodnik za izbiro pravega napihljivega bazena Drop-Stitch glede na velikost vašega dvorišča, družinske potrebe in proračun.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Družine, lastniki stanovanj in prvi kupci bazena.
+    tldr: Izberite svoj bazen glede na površino dvorišča, število uporabnikov in predvideno uporabo. Okrogli bazeni so primerni za družine in sprostitev; pravokotni bazeni so primerni za krožno plavanje. Konstrukcija Drop-Stitch daje toge stene, ki se zložijo za zimsko shranjevanje.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Mnogi kupci izberejo bazen zgolj na podlagi cene, nato pa odkrijejo, da je premajhen, pretežek za vzdrževanje ali izdelan iz lahkega materiala, ki se povesi pod pritiskom vode.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Ujemite velikost in obliko bazena z razpoložljivim prostorom in primerom uporabe ter vztrajajte pri konstrukciji Drop-Stitch z UV-odpornim PVC. Kakovosten napihljiv bazen se postavi v manj kot 30 minutah in traja več let.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - Izmerite razpoložljivo površino tal – pustite 1 meter prostora okoli bazena
+          - 'Izberite obliko: okroglo za družinsko zabavo, pravokotno za plavalne kroge'
+          - 'Preverite višino stene: višje stene zadržijo več vode in so primerne za odrasle'
+          - Preverite konstrukcijo Drop-Stitch za toge, samonosne stene
+          - 'Potrdite, kaj je vključeno: črpalka, komplet za popravilo, pokrov, podloga'
+          - 'Načrtujte nego vode: filtrirna črpalka, kemikalije in testni komplet'
+    faq:
+      - q: Kako velik mora biti družinski bazen?
+        a: Za štiričlansko družino je udoben okrogel bazen premera 3–4 metre ali pravokoten bazen 4 x 2 metra. Večje skupine naj se ustrezno povečajo.
+      - q: Ali so napihljivi bazeni vzdržljivi?
+        a: Da. Bazeni Drop-Stitch z večslojnim PVC ohranijo svojo obliko pod polnim pritiskom vode in so odporni na predrtje in UV-poškodbe. Z osnovno nego zagotavljajo sezone zanesljive uporabe – koliko je odvisno od podnebja, uporabe in pogojev shranjevanja.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: inflatable-pool-setup
+    kind: consumer
+    cluster: consumer
+    title: Postavitev napihljivega bazena v 8 korakih
+    seoTitle: Postavitev napihljivega bazena v 8 korakih
+    description: Vse, kar morate vedeti, da prvič pravilno nastavite svoj napihljiv bazen Inflatable Pool Factory.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Novi lastniki bazenov Inflatable Pool Factory.
+    tldr: Izberite ravna tla, očistite jih odpadkov, položite talno ploščo, napihnite stene na nazivni tlak in napolnite. Skupni čas nastavitve je 15–30 minut plus čas polnjenja.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Prenagljena namestitev na slabem terenu povzroči povešene stene, neravno vodno linijo, puščanje zaradi ostrih predmetov in bazen, ki nikoli ne stoji pravilno.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - 'Sledite celotnemu kontrolnemu seznamu: ravna tla, površina brez smeti, podloga, enakomerno napihnjenost in polnjenje z vodo, ki se ustavi na priporočeni črti.'
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - Izberite trdno, ravno mesto stran od previsnih dreves
+          - Odstranite vse kamne, palice in ostre predmete s področja
+          - Položite priloženo ali ločeno talno ploščo
+          - Odvijte bazen in ga postavite — ko je napolnjen, ga ne morete premakniti
+          - Napihnite stene s priloženo črpalko do nazivne vrednosti PSI
+          - Preverite, ali so vsi ventili zaprti in pritrjeni
+          - Napolnite z vodo do priporočene črte polnjenja (običajno 80–90 %)
+          - Priključite filtrirno črpalko, če je vključena, in jo zaženite za začetni cikel
+    faq:
+      - q: Ali lahko postavim bazen na travo?
+        a: Da, ravna trava dobro deluje. Pokosite ga na kratko, odstranite odrezke in ostanke ter uporabite podlago za zaščito dna bazena.
+      - q: Kako poln naj napolnim bazen?
+        a: Napolnite do 80–90 % višine stene. Prekomerno polnjenje obremenjuje stene; premalo polnjenje zmanjša stabilnost in uporabno globino.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: inflatable-pool-maintenance
+    kind: consumer
+    cluster: consumer
+    title: Nega in vzdrževanje vode v napihljivem bazenu
+    seoTitle: Nega in vzdrževanje vode v napihljivem bazenu
+    description: Kako ohraniti vodo v bazenu čisto, bistro in varno vso sezono z minimalnim naporom.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Vsi lastniki napihljivih bazenov.
+    tldr: Dnevno zaženite filter, ohranjajte klor in pH v območju, posnemite ostanke in pokrijte bazen, ko ne deluje. Odcedite, posušite in zložite za zimsko shranjevanje.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Brez rutine nege voda v bazenu v nekaj dneh postane zelena, kar zahteva popolno menjavo vode, dodatne kemikalije in čiščenje.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Preprosta dnevna in tedenska rutina – filtriranje, testiranje, obdelava, snemanje, pokrivanje – ohranja vodo zdravo več tednov in podaljšuje življenjsko dobo vašega bazena.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - Med sezono filtrirno črpalko zaženite 4–8 ur dnevno
+          - Preizkusite pH in klor 2–3-krat na teden
+          - Vzdržujte pH med 7,2 in 7,6 in klor na 1–3 ppm
+          - Uporabite plavajoči razpršilnik kemikalij za enakomerno doziranje
+          - Dnevno posnemite liste in žuželke; vakuumski sediment tedensko
+          - Pokrijte bazen, ko ga ne uporabljate, da preprečite umazanijo in UV-žarke
+          - 'Ob koncu sezone: odcedite, očistite, popolnoma posušite, izpraznite, zložite in shranite v zaprtih prostorih'
+    faq:
+      - q: Kako pogosto naj menjam vodo?
+        a: Z ustrezno filtracijo in kemično nego lahko voda zdrži 3–6 tednov. Zamenjajte prej, če kljub obdelavi postane motna ali zelena.
+      - q: Ali lahko uporabljam sisteme s slano vodo?
+        a: Majhni napihljivi bazeni običajno uporabljajo klorove tablete. Solni sistemi so možni z združljivo opremo, vendar pred dodajanjem soli potrdite združljivost.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: what-is-a-drop-stitch-inflatable-pool
+    kind: consumer
+    cluster: consumer
+    title: Kaj je napihljiv bazen Drop-Stitch?
+    seoTitle: Kaj je napihljiv bazen Drop-Stitch?
+    description: Preprosta angleška razlaga konstrukcije Drop-Stitch – kako na tisoče notranjih niti naredi steno napihljivega bazena dovolj togo, da lahko ob njej plavate.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Kupci, ki prvič primerjajo vrste bazenov.
+    tldr: Tkanina Drop-Stitch združuje dve zunanji plasti PVC s tisočimi notranjimi nitmi. Napihnjen na 4–5 PSI, ti navoji zaklenejo stene ravne in toge – bližje bazenu s trdo stranjo kot bazenu z obročem za igrače – vendar se bazen še vedno izprazni in zloži za shranjevanje.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Večina ljudi je videla samo obročaste ali mehke napihljive bazene, ki se povesijo, izbočijo in sesedejo. Zaradi te izkušnje je težko verjeti, da lahko napihljiv bazen drži trdno, ravno steno na globini 1,5 metra.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Konstrukcija Drop-Stitch je ista tehnologija, ki se uporablja pri visokotlačnih napihljivih strukturah. Niti omejujejo, kako daleč se lahko stene razširijo, zato pritisk spremeni tkanino v togo ploščo namesto v balon. Bazeni Inflatable Pool Factory delujejo pri 4–5 PSI z razbremenilnim ventilom, ki sprosti nad 6 PSI; proizvodne enote so pred odpremo testirane na tlak in tesnjenje glede na odobrene specifikacije modela.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - 'Zunanji sloji: dve plošči ojačanega, UV-stabiliziranega PVC tvorita stenske površine'
+          - 'Notranji navoji: na tisoče finih poliestrskih niti povezuje plasti v določenih intervalih'
+          - 'Zračna komora: napihovanje komore na 4–5 PSI potegne plasti napete proti nitim, steno pa zaklene ravno'
+          - 'Tog rezultat: stena postane dovolj toga, da se lahko nanjo naslonite, kot bazen s trdo stranjo'
+          - 'Varnostna meja: nikoli ne napihnite nad 6 PSI — razbremenilni ventil se samodejno sprosti nad tem pragom'
+          - 'Shranjevanje: odprite ventile, pustite, da se blago sprosti, in celoten bazen se zloži v vrečko za shranjevanje'
+    faq:
+      - q: Ali je bazen Drop-Stitch res tog?
+        a: Da. Pri nazivnem delovnem tlaku 4–5 PSI stene tvorijo ravno, trdno površino, ki se upira zrušitvi ali upogibu navznoter. Uporabniki se lahko naslonijo na steno bazena; ne sedite, ne stojte ali skačite na platišče, razen če to izrecno dovoljuje dokumentacija modela.
+      - q: Ali zaradi Drop-Stitch bazen postane težji?
+        a: V primerjavi z obročastimi bazeni doda nekaj teže, vendar se teža pakiranih začne okoli 18 kg za najmanjši okrogli model, bazen pa se še vedno zloži v torbo za shranjevanje, ki jo lahko premakne ena oseba.
+      - q: Kaj se zgodi, če preveč napihnem?
+        a: Ventil za razbremenitev tlaka samodejno sprosti zrak nad 6 PSI za zaščito šivov – nikoli ne silite napihovanja čez ta prag.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: drop-stitch-vs-traditional-inflatable-pools
+    kind: consumer
+    cluster: consumer
+    title: Bazeni Drop-Stitch v primerjavi s tradicionalnimi napihljivimi bazeni
+    seoTitle: Bazeni Drop-Stitch v primerjavi s tradicionalnimi napihljivimi bazeni
+    description: Praktične razlike med bazeni Drop-Stitch in napihljivimi bazeni v obliki obroča ali z mehkimi stranicami – stene, globina, vzdržljivost, nastavitev in shranjevanje.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Kupci se odločajo med vrstami bazenov in cenovnimi točkami.
+    tldr: Tradicionalni napihljivi bazeni imajo balonaste stene, ki se pod pritiskom vode izbočijo in omejujejo globino. Bazeni Drop-Stitch držijo ravne, toge stene pri resničnih plavalnih globinah, podpirajo pravilno razbremenitev tlaka in se še vedno izpraznijo za zimsko shranjevanje. Nobena vrsta ne potrebuje orodja ali konstrukcije.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Obročasti bazeni in bazeni z mehkimi stranicami so poceni že v začetku, vendar se pogosto končajo s povešenimi stenami, puščajočimi šivi in ​​eno razočaranje v sezoni. Kupci potem domnevajo, da se vsak napihljiv bazen obnaša enako.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Primerjajte konstrukcijo, ne kategorije. Drop-Stitch stene se napihnejo na 4–5 PSI in se obnašajo kot trde plošče; tradicionalni gumenjaki delujejo pri nizkem tlaku in so odvisni od pritiska vode, da ohranijo svojo obliko. Ta razlika poganja globino, stabilnost stene, vzdržljivost in občutek bazena pri vsakodnevni uporabi.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - 'Konstrukcija stene: Drop-Stitch = dve plasti PVC, povezani z notranjimi navoji; tradicionalno = z zrakom napolnjeni vinilni obroči ali mehke stene brez podpore'
+          - 'Delovni tlak: Drop-Stitch deluje pri 4–5 PSI z razbremenilnim ventilom; obročasti bazeni delujejo pri nizkem tlaku brez pomembne stopnje tlaka'
+          - 'Obnašanje sten: stene Drop-Stitch ostanejo ravne in toge; obročaste stene se izbočijo navzven, ko jih pritiska voda'
+          - 'Dosežna globina: Drop-Stitch podpira 1,2–1,5 m stene za pravo plavanje; obročasti bazeni redko zanesljivo presegajo 0,7–0,8 m'
+          - 'Trdnost sten: stene Drop-Stitch ostanejo čvrste pri normalni uporabi; obročne stene se pod obremenitvijo deformirajo'
+          - 'Vzdržljivost: ojačan večplastni PVC je odporen na vbode in UV žarke; tanek enoslojni vinil je lažje preluknjati'
+          - 'Shranjevanje: obe vrsti se izpraznita — Drop-Stitch se po celoletni vožnji zapakira v vrečko za shranjevanje'
+    faq:
+      - q: Ali so bazeni Drop-Stitch dražji?
+        a: Da, na splošno. Struktura notranjega navoja in ojačani materiali stanejo več kot tanek vinil. V zameno dobite uporabno globino, toge stene in večsezonsko vzdržljivost.
+      - q: Ali je namestitev težja od obročnega bazena?
+        a: Ne. Postavitev je primerljiva — poravnajte tla, odvijte, napihnite s priloženo električno črpalko, napolnite. Pričakujte 15–30 minut plus čas polnjenja.
+      - q: Katera vrsta je varnejša za otroke?
+        a: 'Oba zahtevata isto pravilo: ves čas aktiven nadzor odrasle osebe. Toge stene Drop-Stitch naredijo vstop in izstop bolj predvidljiv, vendar noben napihljiv bazen ne more nadomestiti nadzora.'
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: how-much-space-do-you-need-for-an-inflatable-pool
+    kind: consumer
+    cluster: consumer
+    title: Koliko prostora potrebujete za napihljiv bazen?
+    seoTitle: Koliko prostora potrebujete za napihljiv bazen?
+    description: Odtisi, razdalje in faktorji obremenitve za velikosti bazenov Inflatable Pool Factory – kako izmeriti svoj prostor, preden izberete bazen.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Vsakdo, ki načrtuje prvi bazen na dvorišču, terasi ali vrtu.
+    tldr: 'Načrtujte odtis bazena in vsaj 50 cm čiste, nedrseče steze na vseh straneh in potrdite, da lahko površina prenese vodo: približno 1 tono na kubični meter. Okrogli bazeni Inflatable Pool Factory se raztezajo s premerom 2–10 m, pravokotni bazeni pa se začnejo pri 2 × 2 m.'
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Kupci pogosto izmerijo samo premer bazena, nato pa odkrijejo, da ni prostora za sprehod okoli njega, ni varne vstopne točke in ni drenažne poti - ali še huje, površina ne more prenesti napolnjene teže.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Izmerite uporabno površino, odštejte razdaljo, preverite obremenitev in izberite največji bazen, ki ustreza rezervi. Bazen, ki se pravilno prilega, je varnejši, lažji za vzdrževanje in prijetnejši za uporabo kot največji bazen, ki ga lahko stlačite.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - Izmerite uporabno površino v obe smeri – oris traku na tleh je boljši od ocenjevanja
+          - Odštejte 50 cm prostora na stran za prehode, lestev in varen vstop/izstop
+          - 'Ocenite vodno obremenitev: dolžina × širina × predvidena globina vode daje kubične metre; voda tehta približno 1 tono na kubični meter'
+          - 'Primer: 4 m okrogel bazen, napolnjen do 1,0 m, vsebuje približno 12 m³ vode – približno 12 ton'
+          - Potrdite, da je površina ravna; naklon povzroča neenakomerno vodno črto in obremenitev stene
+          - Načrtujte vir polnjenja in, kar je kritično, drenažno pot za odtočni ventil
+          - 'Ujemite velikost s svojim prostorom: Ø 2–3 m ustreza majhnim terasam; Ø 4–5 m ustreza tipičnim vrtom; 6 m in več potrebuje odprto trato'
+    faq:
+      - q: Kako blizu je lahko bazen ograji ali steni?
+        a: Ohranite vsaj 50 cm, da se lahko sprehodite, očistite in pregledate stene. Lokalna pravila o pregradah lahko zahtevajo tudi razdalje od bazena do ograje – preverite pred nakupom.
+      - q: Ali lahko postavim bazen na balkon ali strešno teraso?
+        a: Samo po pregledu konstrukcijske obremenitve s strani usposobljenega inženirja. Napolnjen bazen zbere več ton na majhnem območju - večina balkonov ni zasnovana za to.
+      - q: Ali večji bazen potrebuje več kemikalij in filtracije?
+        a: Da. Količina vode poganja povpraševanje po kemikalijah, čas delovanja filtra in čas polnjenja/izpusta. Z dimenzioniranjem bazena glede na vašo dejansko uporabo je vzdrževanje obvladljivo.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: placing-an-inflatable-pool-on-a-patio
+    kind: consumer
+    cluster: consumer
+    title: Kaj morate vedeti, preden postavite bazen na teraso ali krov
+    seoTitle: Kaj morate vedeti, preden postavite bazen na teraso ali krov
+    description: Nosilnost, priprava površine, drenaža in zaščita za nadzemne bazene na dvoriščih, krovih in terasah.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Lastniki stanovanj s terasami, terasami ali strešnimi terasami.
+    tldr: Terasa lahko gosti napihljiv bazen le, če konstrukcija nosi napolnjeno težo – približno 1 tono na kubični meter vode – in varno odteka. Pridobite strukturno oceno za vse, kar presega majhen, plitev bazen, zaščitite površino in načrtujte, kam gre voda.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - Terase in krovi so videti ravni in trdni, zato se zdijo kot očitna mesta za bazene. Toda napolnjeni bazeni zgoščajo tone vode v majhnem odtisu, plošče, tlakovci in membrane pa so le redko zasnovani za tako koncentrirano obremenitev.
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Obravnavajte obremenitev kot prvo vprašanje, ne naknadno razmišljanje. Zmogljivost potrdite s kvalificiranim gradbenim inženirjem za vse, kar presega najmanjše bazene, preverite drenažo, zaščitite površinsko obdelavo in zadržite vodo stran od strukture.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - 'Izračunajte napolnjeno težo: dolžina × širina × globina vode v metrih ≈ teža v tonah'
+          - Prosite kvalificiranega inženirja, da preveri strukturo za to koncentrirano obremenitev – ne zanašajte se na "na občutek je trdno"
+          - Raje imejte betonske terase v pritličju kot dvignjene palube; izogibajte se balkonov, razen če jih odobri inženir
+          - Preverite, ali je površina ravna in ali se tlakovci ali deske ne premikajo ali neenakomerno ugrezajo
+          - Uporabite talno ploščo ali zaščitno preprogo, da zaščitite dno bazena in zaključek terase
+          - 'Načrtujte drenažo: izpustni ventil sprosti na stotine litrov - usmerite ga stran od temeljev, sosedov in nevarnosti zdrsa'
+          - Bazen hranite stran od nadzemnih električnih vodov in zagotovite, da bo priključek črpalke suh in zaščiten
+    faq:
+      - q: Ali lahko lesena paluba podpira napihljiv bazen?
+        a: Samo če to preveri inženir. Tudi majhen 2 m velik bazen, napolnjen do 0,5 m, drži približno 1,5 tone. Večina stanovanjskih krovov je ocenjena za ljudi in pohištvo, ne za točkovne obremenitve te velikosti.
+      - q: Ali bo bazen poškodoval površino moje terase?
+        a: Nenehna vlaga, brizganje kemikalij in odrgnina lahko obrabijo nekatere zaključke. Talna plošča ali zaščitna preproga med bazenom in površino zmanjša tveganje; preverite material vaše terase in garancijo.
+      - q: Katera je najvarnejša postavitev bazena na terasi?
+        a: Prizemni beton, raven in brez razpok, s talno ploščo, nedrsečim dostopom, pokritim priključkom črpalke in drenažno potjo, načrtovano pred polnjenjem.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq
+  - slug: inflatable-pools-for-vacation-rentals
+    kind: consumer
+    cluster: consumer
+    title: Ali so napihljivi bazeni primerni za počitniški najem?
+    seoTitle: Ali so napihljivi bazeni primerni za počitniški najem?
+    description: Kaj morajo gostitelji najemnikov preveriti, preden dodajo bazen Drop-Stitch ali SPA kad – goste, predpise, zavarovanje, vzdrževanje in varnost.
+    publishDate: 2026-08-01
+    updateDate: 2026-10-16
+    readMinutes: 5
+    audience: Gostitelji počitniških najemov in upravitelji nepremičnin.
+    tldr: Da, za veliko nepremičnin – s pogoji. Bazen Drop-Stitch se namesti v manj kot eni uri in shrani izven sezone, toda kot gostitelj morate upoštevati pravila nadzora gostov, lokalne predpise o bazenu, razkritje zavarovanja in dnevno nego vode. Družinski bazen, ki ga uporabljajo nenadzorovani gostje, ki najamejo stanovanje, je odgovornost, ne ugodnost.
+    sections:
+      - heading: Težava
+        paragraphs:
+          - 'Bazen povečuje število rezervacij, zato ga gostitelji kupijo, ga uvrstijo na seznam in šele nato odgovorijo na težka vprašanja: pravila o ovirah za najemne nepremičnine, besedilo zavarovanja, kakovost vode med menjavami in kaj se zgodi, če gostje ne upoštevajo pravil nadzora.'
+        bullets: []
+      - heading: Rešitev
+        paragraphs:
+          - Najprej se odločite s kontrolnim seznamom. Potrdite lokalne predpise za bazene pri kratkoročnih najemih, razkrijte bazen svoji zavarovalnici, ga prilagodite nepremičnini, določite čas vzdrževanja med bivanji in zapišite pravila nadzora v vaš seznam in hišni priročnik. Bazeni Inflatable Pool Factory so primerni za to uporabo, ker se hitro postavijo, se izven sezone izpraznijo in ne potrebujejo gradnje.
+        bullets: []
+      - heading: Korak za korakom
+        paragraphs: []
+        bullets:
+          - Preverite lokalne predpise – pravila o pregradah in varnosti za nepremičnine za najem pogosto veljajo za vse bazene, vključno z napihljivimi
+          - Razkrijte skupino svoji zavarovalnici in potrdite svoje besedilo kritja odgovornosti
+          - 'Izberite velikost nepremičnine: Ø 4–5 m okrogla ali 4 × 3 m pravokotna dela za večino 4–8 domov za goste'
+          - 'Proračunsko resnično vzdrževanje: čas delovanja filtracije, testiranje vode med bivanji in čistilno okno ob vsakem obratu'
+          - 'V seznam in hišni priročnik zapišite izrecna pravila za goste: potreben nadzor odrasle osebe, brez otrok brez nadzora, delovni čas bazena'
+          - 'Načrtujte sezono: bazene je mogoče izsušiti, posušiti in shraniti izven sezone — načrtujte kje in kako'
+          - 'Preglejte med postanki: tesnila ventilov, tlak v steni, stabilnost lestve in kakovost vode'
+    faq:
+      - q: Ali potrebujejo napihljive bazene ograjo pri izposoji?
+        a: V mnogih jurisdikcijah da – zahteve glede pregrad za bazene običajno veljajo ne glede na vrsto bazena. Pred namestitvijo preverite lokalno kodo; to je odgovornost gostitelja.
+      - q: Koliko vzdrževanja potrebuje bazen za najem?
+        a: Dnevni zagoni filtrov, testiranje vode med bivanji gostov in čiščenje okna ob vsaki menjavi. Raztopine soli ali težke kemije zahtevajo najprej potrditev opreme.
+      - q: Ali je družinski bazen dovolj za goste, ki plačujejo?
+        a: Za sezonsko, nizkofrekvenčno uporabo lahko deluje. Za nepremičnine z visokim prometom ocenite možnosti komercialnega razreda in specifikacije za zahtevnejšo uporabo, preden se zavežete – glejte našo stran s poslovnimi rešitvami.
+    related:
+      - label: Vsi vodniki za bazene
+        href: /guides
+      - label: Vsi izdelki
+        href: /products
+      - label: Pogosta vprašanja
+        href: /faq

@@ -1,0 +1,36 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'site:config';
+import type { MetaData } from '~/types';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/guides.ts';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import GuidesIndexPage from '~/components/pages/GuidesIndexPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+const t = (key: string) => getUiForLang(locale)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'guides') || getPageContent('en', 'guides');
+const meta = page.meta ?? {};
+
+const metadata = {
+  title: meta.title ? `${meta.title} | ${SITE.name}` : `${SITE.name}`,
+  description: meta.description || '',
+  openGraph: { type: 'website' },
+} as MetaData;
+
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${locale}/` }, { name: page.breadcrumb || 'Guides' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <GuidesIndexPage content={page} locale={locale} />
+</Layout>
