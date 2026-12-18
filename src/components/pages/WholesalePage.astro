@@ -39,13 +39,15 @@ const withHash = (href: string): string => {
         href={localizeHref('/request-quotation', locale)}
         class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
       >
-        <Icon name="tabler:file-invoice" class="w-4 h-4" /> {hero.ctaPrimary}
+        <Icon name="tabler:file-invoice" class="w-4 h-4" />
+        {hero.ctaPrimary}
       </a>
       <a
         href={localizeHref('/products/specs', locale)}
         class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
       >
-        <Icon name="tabler:table" class="w-4 h-4" /> {hero.ctaSecondary}
+        <Icon name="tabler:table" class="w-4 h-4" />
+        {hero.ctaSecondary}
       </a>
     </div>
   </header>
