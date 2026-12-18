@@ -1,0 +1,90 @@
+meta:
+  title: Proces proizvodnje i kontrola kvalitete bazena na napuhavanje
+  description: Saznajte više o proizvodnji bazena na napuhavanje, provjeri materijala, montaži i testiranju proizvoda, sa zahtjevima kvalitete specifičnim za projekt za B2B proizvodnju.
+breadcrumb: Proizvodnja
+hero:
+  eyebrow: Tvornica Qingdao
+  title: Naš proces proizvodnje i inspekcije bazena na napuhavanje
+  lead: Istražite proizvodne korake koji stoje iza naših Drop-Stitch bazena — pregled materijala, CNC rezanje, sklapanje ventila i panela, završna obrada, testiranje i konačno pakiranje. Zahtjevi za materijal i ispitivanje definirani su u odobrenoj specifikaciji proizvoda za svaki B2B OEM ili ODM projekt.
+  ctaPrimary: Zatražite tvorničku ponudu
+  ctaSecondary: Kontrola i testiranje kvalitete
+stepsSection:
+  title: Pet proizvodnih koraka
+  intro: Dvoslojna Drop-Stitch tkanina visoke gustoće — ista konstrukcija Drop-Stitch koja se koristi u cijelom našem asortimanu bazena — transformira se u jednokomorni, samonosivi bazen kroz pet kontroliranih koraka.
+  items:
+    - title: Priprema materijala & CNC rezanje
+      description: Dvoslojna Drop-Stitch tkanina visoke gustoće — ista konstrukcija Drop-Stitch koja se koristi u našem asortimanu bazena — unosi se u CNC strojeve za rezanje koji precizno režu podove bazena, bočne stijenke i zakrpe za pojačanje prema inženjerskim nacrtima.
+    - title: Ugradnja ventila i fitinga
+      description: Precizni priključci su izbušeni u predviđenim zidnim pločama, zatim 38 mm standardni priključci za filter-pumpe, ventili za zatvaranje vode, sigurnosni ventili za prenapuhavanje i odvodni ventili su toplinski zabrtvljeni protiv unutarnjeg pritiska zraka i vode.
+    - title: Sastavljanje ploča i lijepljenje tračnica
+      description: Glavni pod i obodni zidovi spojeni su u jednu zračnu komoru sa specijaliziranom opremom za toplinsko zavarivanje, a svi rubovi i šavovi imaju dvoslojne ili troslojne ojačane trake PVC da izdrže visoki unutarnji pritisak bez deformacije.
+    - title: Integracija i završna obrada dodatne opreme
+      description: Ručke, komponente kompleta za popravak i opcijski poklopci (npr. poklopci od Oxford tkanine) su postavljeni, nakon čega slijedi vizualni pregled šavova, brtvi ventila i dimenzija prema odobrenim specifikacijama.
+    - title: Ispitivanje tlaka i nepropusnosti
+      description: Dovršeni bazeni se napuhavaju na nazivni radni tlak i provjeravaju prema metodi ispitivanja tlaka i nepropusnosti i kriterijima prihvatljivosti u odobrenoj proizvodnoj specifikaciji prije konačnog ispuhavanja, čišćenja i pakiranja.
+requirements:
+  title: Kako se kontroliraju zahtjevi kupaca
+  intro: Za OEM i ODM projekte, odobrena specifikacija je referentna točka za proizvodnju i inspekciju. Primjenjive provjere potvrđuju se prije izdavanja narudžbe.
+  items:
+    - icon: tabler:file-check
+      title: Odobrena specifikacija
+      description: Dimenzije, materijali, boje, robna marka i zahtjevi za pakiranje dokumentirani su prije proizvodnje.
+    - icon: tabler:search
+      title: Provjere u postupku
+      description: Šavovi, ventili, armatura i ključne dimenzije provjeravaju se u određenim fazama.
+    - icon: tabler:gauge
+      title: Kriterij testiranja
+      description: Metoda ispitivanja tlaka/nepropusnosti, vrijeme zadržavanja i kriteriji prihvatljivosti dogovaraju se po proizvodu.
+    - icon: tabler:package-export
+      title: Završna inspekcija
+      description: Gotovi proizvodi, pribor i sadržaj kartona provjeravaju se prema popisu pakiranja.
+pressure:
+  title: Specifikacije tlaka i sigurnosti
+  intro: 'Proizvodni cilj za svaki odobreni proizvod: krute stijenke otporne na curenje pri sigurnom, ponovljivom radnom tlaku s automatskom zaštitom od prekomjernog tlaka.'
+  labels:
+    operating: Preporučeni radni tlak
+    maximum: Maksimalni tlak napuhavanja
+    relief: Automatsko otpuštanje ventila za smanjenje tlaka
+  maximumSuffix: prag automatskog otpuštanja rasteretnog ventila; nikada ne tjerajte inflaciju preko nje
+  abovePrefix: Gore
+evidence:
+  title: Objavljeni dokazi ispitivanja
+  body: Izvan linijskog pregleda, uzorkovana jedinica se namjerno uništava kako bi se dokazao dizajn. Nedavna kampanja ispitivanja tipa na bazenu Drop-Stitch sa stijenkom 4 × 3 × 1,2 m / 20 cm prošla je svih osam razornih točaka — uključujući eksploziju nazivnog tlaka 3.18× i 72-satno preopterećenje vodom 110% — a četiri potpisana izvješća su javna.
+  figures:
+    - alt: Bazen na napuhavanje Drop-Stitch unutar čeličnog kaveza za zadržavanje eksplozije tijekom testa pucanja povišenim pritiskom, s daljinskom konzolom za pucanje i kamerom velike brzine
+      caption: Pojačani test pucanja unutar kaveza za pjeskarenje — tkanina ploče pukla je pri 25,4 PSI (nazivni tlak 3.18×), dok su svaki zavareni i ljepljivi spojevi ostali netaknuti.
+    - alt: Strukturalna ispitna komora s bazenom ispunjenim do 110 posto njegove nazivne vodene linije, vrećama pijeska koje opterećuju rub i vrećom s klatnom na portalu spremnom za njihanje
+      caption: '72-satno hidrostatsko preopterećenje: 10,810 L vode, 150 kg opterećenje ruba i 500 udaraca klatna — konačni nagib stijenke 5.6° u odnosu na ograničenje 10°, nula curenja.'
+  cta: Pogledajte rezultate 8/8 PASS i preuzmite izvješća
+faq:
+  title: FAQ za kupce proizvodnje
+  intro: Odgovori specifični za projekt o inspekciji, dokumentaciji i kontroli proizvodnje.
+  items:
+    - q: Kako se provjeravaju materijali i proizvodni procesi?
+      a: Dolazni materijali, izrada u procesu i gotovi proizvodi provjeravaju se prema odobrenoj specifikaciji. Specifične točke pregleda i kriteriji prihvaćanja potvrđuju se za svaki proizvod i narudžbu.
+    - q: Možemo li uključiti vlastite zahtjeve za inspekciju?
+      a: Da — podijelite standarde, metode ispitivanja ili zahtjeve za pregledom treće strane koje vaše tržište treba tijekom Zahtjeva za ponudu. Potvrdit ćemo koji se zahtjevi mogu uključiti u specifikaciju projekta.
+    - q: Koju evidenciju kupci mogu zahtijevati?
+      a: Dokumentacija ovisi o proizvodu i opsegu projekta. Recite nam što vaš tim za usklađenost ili kupac zahtijeva, a mi ćemo potvrditi dostupne zapise prije proizvodnje.
+    - q: Gdje se odvija proizvodnja?
+      a: Proizvodnja se nalazi u Qingdaou, Shandong, Kina. Naručitelj, mjesto proizvodnje i uvjeti otpreme navedeni su u vašoj ponudi.
+related:
+  title: Srodne B2B stranice
+  items:
+    - label: Kontrola kvalitete
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Program veleprodaje
+      href: /wholesale
+    - label: Cjenik i proces
+      href: /products/specs#production
+guides:
+  title: Vodiči za kupce
+  items:
+    - label: Objašnjenje ispitivanja tlaka
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Odabir proizvođača
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

@@ -1,0 +1,90 @@
+meta:
+  title: Herstellungsprozess und Qualitätskontrolle für aufblasbare Pools
+  description: Erfahren Sie mehr über die Produktion von aufblasbaren Pools, Materialprüfungen, Montage und Produkttests mit projektspezifischen Qualitätsanforderungen für die B2B-Fertigung.
+breadcrumb: Herstellung
+hero:
+  eyebrow: Qingdao-Fabrik
+  title: Unser Herstellungs- und Inspektionsprozess für aufblasbare Pools
+  lead: Entdecken Sie die Produktionsschritte hinter unseren Drop-Stitch-Pools – Materialprüfung, CNC-Zuschnitt, Ventil- und Plattenmontage, Endbearbeitung, Prüfung und Endverpackung. Material- und Testanforderungen werden in der genehmigten Produktspezifikation für jedes B2B-OEM- oder ODM-Projekt definiert.
+  ctaPrimary: Fordern Sie ein Werksangebot an
+  ctaSecondary: Qualitätskontrolle und Tests
+stepsSection:
+  title: Die fünf Produktionsschritte
+  intro: Hochdichtes doppellagiges Drop-Stitch-Gewebe – die gleiche Drop-Stitch-Konstruktion, die in unserem gesamten Poolsortiment verwendet wird – wird durch fünf kontrollierte Schritte in einen selbsttragenden Einkammerpool verwandelt.
+  items:
+    - title: Materialvorbereitung und CNC Schneiden
+      description: Hochdichtes doppellagiges Drop-Stitch-Gewebe – die gleiche Drop-Stitch-Konstruktion, die in unserem gesamten Poolsortiment verwendet wird – wird in CNC-Schneidemaschinen eingespeist, die Poolböden, Seitenwände und Verstärkungsflächen gemäß den technischen Plänen präzise schneiden.
+    - title: Ventil- und Fitting-Installation
+      description: Präzise Anschlüsse werden in die dafür vorgesehenen Wandpaneele gestanzt, dann werden 38 mm-Standard-Filterpumpenanschlüsse, Wasserabsperrventile, Überhitzungssicherheitsventile und Ablassventile gegen internen Luft- und Wasserdruck heißgesiegelt.
+    - title: Plattenmontage und Schienenverklebung
+      description: Der Hauptboden und die Außenwände werden mit speziellen Heißschweißgeräten zu einer einzigen Luftkammer verbunden, und alle Kanten und Nähte sind mit zwei- oder dreilagigen, verstärkten PVC-Schienenbändern versehen, um hohem Innendruck ohne Verformung standzuhalten.
+    - title: Integration und Endbearbeitung von Zubehör
+      description: Griffe, Reparatursatzkomponenten und optionale Abdeckungen (z. B. Oxford-Stoffdeckel) werden montiert, gefolgt von einer Sichtprüfung der Nähte, Ventildichtungen und Abmessungen anhand der genehmigten Spezifikation.
+    - title: Druck- und Leckprüfung
+      description: Fertiggestellte Pools werden auf den Nennbetriebsdruck aufgeblasen und vor dem endgültigen Entleeren, Reinigen und Verpacken anhand der Druck- und Dichtheitstestmethode und der Akzeptanzkriterien in der genehmigten Produktionsspezifikation überprüft.
+requirements:
+  title: Wie Käuferanforderungen kontrolliert werden
+  intro: Bei OEM- und ODM-Projekten ist die genehmigte Spezifikation der Bezugspunkt für Produktion und Inspektion. Die entsprechenden Prüfungen werden vor der Freigabe der Bestellung bestätigt.
+  items:
+    - icon: tabler:file-check
+      title: Genehmigte Spezifikation
+      description: Abmessungen, Materialien, Farben, Marken- und Verpackungsanforderungen werden vor der Produktion dokumentiert.
+    - icon: tabler:search
+      title: In-Prozess-Kontrollen
+      description: Nähte, Ventile, Verstärkungen und Schlüsselmaße werden in definierten Schritten überprüft.
+    - icon: tabler:gauge
+      title: Testkriterien
+      description: Druck-/Lecktestmethode, Haltezeit und Akzeptanzkriterien werden pro Produkt vereinbart.
+    - icon: tabler:package-export
+      title: Endkontrolle
+      description: Fertigwaren, Zubehör und Kartoninhalte werden anhand der Packliste überprüft.
+pressure:
+  title: Druck- und Sicherheitsspezifikationen
+  intro: 'Das Herstellungsziel für jedes zugelassene Produkt: starre, auslaufsichere Wände bei einem sicheren, wiederholbaren Arbeitsdruck mit automatischem Überdruckschutz.'
+  labels:
+    operating: Empfohlener Betriebsdruck
+    maximum: Maximaler Inflationsdruck
+    relief: Automatische Freigabe des Überdruckventils
+  maximumSuffix: die Schwelle für die automatische Freigabe des Überdruckventils; Erzwingen Sie niemals die Inflation
+  abovePrefix: Oben
+evidence:
+  title: Veröffentlichte Testnachweise
+  body: Über die Linieninspektion hinaus wird eine bemusterte Einheit absichtlich zerstört, um das Design zu überprüfen. Eine kürzlich durchgeführte Typtestkampagne des 4 × 3 × 1,2 m / 20 cm großen Drop-Stitch-Pools hat alle acht zerstörerischen Prüfungen bestanden – einschließlich eines 3.18×-Nenndruckstoßes und einer 72-stündigen 110%-Wasserüberlastung – und die vier unterzeichneten Berichte sind öffentlich.
+  figures:
+    - alt: Aufblasbares Drop-Stitch-Becken in einem stählernen Explosionsschutzkäfig während eines Bersttests mit erhöhtem Überdruck, mit einer ferngesteuerten Berstkonsole und einer Hochgeschwindigkeitskamera
+      caption: Step-up-Bersttest im Inneren des Strahlkäfigs – das Plattengewebe riss bei 25,4 PSI (Nenndruck 3.18×), während jede Schweiß- und Klebenaht intakt blieb.
+    - alt: Strukturelle Testbucht mit zu 110 Prozent der Nennwasserlinie gefülltem Becken, Sandsäcken, die den Rand beladen, und einem an einem Portal aufgehängten Pendelsack, der zum Schwingen bereit ist
+      caption: '72 Stunden hydrostatische Überlastung: 10,810 L Wasser, eine 150 kg-Felgenlast und 500 Pendelschläge – endgültige Wandneigung 5.6° gegen einen 10°-Grenzwert, keine Lecks.'
+  cta: Sehen Sie sich die 8/8 PASS-Ergebnisse an und laden Sie die Berichte herunter
+faq:
+  title: FAQ für Fertigungskäufer
+  intro: Projektspezifische Antworten zu Inspektion, Dokumentation und Produktionskontrolle.
+  items:
+    - q: Wie werden Materialien und Produktionsprozesse geprüft?
+      a: Eingehende Materialien, laufende Verarbeitung und fertige Waren werden anhand der genehmigten Spezifikation überprüft. Die spezifischen Prüfpunkte und Abnahmekriterien werden für jedes Produkt und jede Bestellung bestätigt.
+    - q: Können wir unsere eigenen Inspektionsanforderungen einbeziehen?
+      a: Ja – teilen Sie uns während der Angebotsanfrage die Standards, Testmethoden oder Inspektionsanforderungen Dritter mit, die Ihr Markt benötigt. Wir bestätigen Ihnen, welche Anforderungen in die Projektspezifikation aufgenommen werden können.
+    - q: Welche Unterlagen können Käufer anfordern?
+      a: Die Dokumentation hängt vom Produkt und Projektumfang ab. Teilen Sie uns mit, was Ihr Compliance-Team oder Ihr Kunde benötigt, und wir bestätigen die verfügbaren Aufzeichnungen vor der Produktion.
+    - q: Wo findet die Produktion statt?
+      a: Die Produktion befindet sich in Qingdao, Shandong, China. Den Auftraggeber, den Produktionsstandort und die Versandbedingungen entnehmen Sie bitte Ihrem Angebot.
+related:
+  title: Ähnliche B2B-Seiten
+  items:
+    - label: Qualitätskontrolle
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Großhandelsprogramm
+      href: /wholesale
+    - label: Preisliste und Ablauf
+      href: /products/specs#production
+guides:
+  title: Leitfäden für Käufer
+  items:
+    - label: Druckprüfung erklärt
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Auswahl eines Herstellers
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

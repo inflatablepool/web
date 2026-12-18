@@ -107,6 +107,13 @@ const TOKENS = {
   Q125Q: '55°C',
   Q126Q: '150 kg',
   Q127Q: 'WI-QC-DS-2026-001',
+  Q128Q: '38 mm',
+  Q129Q: '10,810 L',
+  Q130Q: '3.18×',
+  Q131Q: '5.6°',
+  Q132Q: '10°',
+  Q133Q: '25.4 PSI',
+  Q134Q: '110%',
 };
 const PROTECT = [
   [/Inflatable Pool Factory/g, 'Q101Q'],
@@ -136,6 +143,13 @@ const PROTECT = [
   [/55°C/g, 'Q125Q'],
   [/150 kg/g, 'Q126Q'],
   [/WI-QC-DS-2026-001/g, 'Q127Q'],
+  [/38 mm/g, 'Q128Q'],
+  [/10,810 L/g, 'Q129Q'],
+  [/3\.18×/g, 'Q130Q'],
+  [/5\.6°/g, 'Q131Q'],
+  [/10°/g, 'Q132Q'],
+  [/25\.4 PSI/g, 'Q133Q'],
+  [/110%/g, 'Q134Q'],
 ];
 
 function protect(text) {

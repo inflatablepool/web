@@ -1,0 +1,90 @@
+meta:
+  title: Puflanadigan hovuz ishlab chiqarish jarayoni va QC
+  description: B2B ishlab chiqarish uchun loyihaga xos sifat talablari bilan puflanadigan hovuz ishlab chiqarish, materiallarni tekshirish, yigʻish va mahsulotni sinovdan oʻtkazish haqida bilib oling.
+breadcrumb: Ishlab chiqarish
+hero:
+  eyebrow: Qingdao fabrikasi
+  title: Bizning puflanadigan hovuzni ishlab chiqarish va tekshirish jarayoni
+  lead: Drop-Stitch hovuzlarimiz ortidagi ishlab chiqarish bosqichlarini oʻrganing — materiallarni tekshirish, CNC kesish, vana va panellarni yigʻish, pardozlash, sinovdan oʻtkazish va yakuniy qadoqlash. Materiallar va sinov talablari har bir B2B OEM yoki ODM loyihasi uchun tasdiqlangan mahsulot spetsifikatsiyasida aniqlanadi.
+  ctaPrimary: Zavod narxini soʻrash
+  ctaSecondary: Sifat nazorati va sinovi
+stepsSection:
+  title: Ishlab chiqarishning besh bosqichi
+  intro: Yuqori zichlikdagi ikki qavatli Drop-Stitch mato — hovuz diapazonimizda ishlatiladigan bir xil Drop-Stitch konstruksiyasi beshta boshqariladigan bosqich orqali bir kamerali, oʻzini oʻzi qoʻllab-quvvatlovchi hovuzga aylantiriladi.
+  items:
+    - title: Materialni tayyorlash va CNC kesish
+      description: Yuqori zichlikdagi ikki qatlamli Drop-Stitch mato — hovuz diapazonimizda qoʻllaniladigan bir xil Drop-Stitch konstruksiyasi — muhandislik loyihalari boʻyicha hovuz pollari, yon devorlari va mustahkamlash yamoqlarini aniq kesuvchi CNC kesish mashinalariga beriladi.
+    - title: Vana va armatura oʻrnatish
+      description: Belgilangan devor panellarida aniq portlar teshiladi, so'ngra 38 mm standart filtr-nasos portlari, suvni o'chirish klapanlari, haddan tashqari inflyatsiya xavfsizlik klapanlari va drenaj klapanlari ichki havo va suv bosimiga qarshi issiqlik bilan muhrlanadi.
+    - title: Panelni yigʻish va temir yoʻlni ulash
+      description: Asosiy qavat va perimetr devorlari maxsus issiqlik payvandlash uskunalari bilan bitta havo kamerasiga birlashtiriladi va barcha qirralar va tikuvlar deformatsiyalarsiz yuqori ichki bosimga bardosh berish uchun ikki yoki uch qatlamli mustahkamlangan PVC relsli bantlarni oladi.
+    - title: Aksessuarlar integratsiyasi va pardozlash
+      description: Tutqichlar, ta'mirlash to'plami komponentlari va ixtiyoriy qopqoqlar (masalan, Oksford mato qopqoqlari) o'rnatiladi, so'ngra tikuvlar, vana muhrlari va o'lchamlari tasdiqlangan spetsifikatsiyaga muvofiq vizual tekshiriladi.
+    - title: Bosim va oqish sinovi
+      description: Bajarilgan hovuzlar nominal ish bosimiga qadar shishiriladi va yakuniy tushirish, tozalash va qadoqlashdan oldin tasdiqlangan ishlab chiqarish spetsifikatsiyasida bosim va oqish-sinov usuli va qabul qilish mezonlariga muvofiq tekshiriladi.
+requirements:
+  title: Xaridor talablari qanday nazorat qilinadi
+  intro: OEM va ODM loyihalari uchun tasdiqlangan spetsifikatsiya ishlab chiqarish va tekshirish uchun mos yozuvlar nuqtasi hisoblanadi. Buyurtma chiqarilishidan oldin tegishli tekshiruvlar tasdiqlanadi.
+  items:
+    - icon: tabler:file-check
+      title: Tasdiqlangan spetsifikatsiya
+      description: Olchamlari, materiallari, ranglari, markalash va qadoqlash talablari ishlab chiqarishdan oldin hujjatlashtirilgan.
+    - icon: tabler:search
+      title: Jarayondagi tekshiruvlar
+      description: Tikuvlar, klapanlar, armatura va asosiy oʻlchamlar belgilangan bosqichlarda tekshiriladi.
+    - icon: tabler:gauge
+      title: Test mezonlari
+      description: Bosim/oqish test usuli, ushlab turish vaqti va qabul qilish mezonlari har bir mahsulot uchun kelishilgan.
+    - icon: tabler:package-export
+      title: Yakuniy tekshirish
+      description: Tayyor mahsulot, aksessuarlar va karton tarkibi qadoqlash roʻyxatiga muvofiq tekshiriladi.
+pressure:
+  title: Bosim va xavfsizlik xususiyatlari
+  intro: 'Har bir tasdiqlangan mahsulot uchun ishlab chiqarish maqsadi: qattiq, oqishga chidamli devorlar, xavfsiz, takrorlanadigan ish bosimi va avtomatik ortiqcha bosimdan himoyalanish.'
+  labels:
+    operating: Tavsiya etilgan ish bosimi
+    maximum: Maksimal inflyatsiya bosimi
+    relief: Bosim o‘chirish klapanini avtomatik bo‘shatish
+  maximumSuffix: bo'shatish klapanining avtomatik bo'shatish chegarasi; hech qachon inflyatsiyani undan o'tishga majburlamang
+  abovePrefix: Yuqorida
+evidence:
+  title: Sinov dalillari nashr etilgan
+  body: Chizma tekshiruvidan tashqari, namuna olingan birlik dizaynni isbotlash uchun ataylab yo'q qilinadi. 4 × 3 × 1,2 m / 20 sm devorli Drop-Stitch hovuzida yaqinda o'tkazilgan turdagi sinov kampaniyasi barcha sakkizta halokatli ob'ektdan, jumladan 3.18× nominal bosimdagi portlashdan va 72 soatlik 110% suvning ortiqcha yukidan o'tdi va imzolangan to'rtta hisobot ochiq.
+  figures:
+    - alt: Po'lat portlashdan himoyalangan qafas ichida yuqori bosimli portlash sinovi paytida, masofaviy portlash konsoli va yuqori tezlikda kamera bilan puflanadigan Drop-Stitch hovuzi
+      caption: Portlatish qafasi ichida bosqichma-bosqich portlash sinovi — panel matosi 25,4 PSI (3.18× nominal bosim)da yorilib ketdi, shu bilan birga har bir payvand choki va yopishtiruvchi tikuvlar saqlanib qoldi.
+    - alt: Hovuz nominal suv liniyasining 110 foizigacha toʻldirilgan konstruktiv sinov maydoni, chetiga yuklangan qum qoplari va suzishga tayyor portalga osilgan mayatnik sumkasi
+      caption: '72 soatlik gidrostatik ortiqcha yuk: 10,810 L suv, 150 kg jant yuki va 500 mayatnik zarbasi - 10° chegarasiga nisbatan oxirgi devor egilishi 5.6°, oqish nolga teng.'
+  cta: 8/8 PASS natijalarini koʻring va hisobotlarni yuklab oling
+faq:
+  title: Ishlab chiqaruvchi xaridorlar haqida tez-tez soʻraladigan savollar
+  intro: Tekshiruv, hujjatlashtirish va ishlab chiqarish nazorati bo'yicha loyihaga oid javoblar.
+  items:
+    - q: Materiallar va ishlab chiqarish jarayonlari qanday tekshiriladi?
+      a: Kirilayotgan materiallar, ishlab chiqarish jarayoni va tayyor mahsulotlar tasdiqlangan spetsifikatsiyaga muvofiq tekshiriladi. Muayyan tekshirish nuqtalari va qabul qilish mezonlari har bir mahsulot va buyurtma uchun tasdiqlangan.
+    - q: Biz oʻz tekshirish talablarimizni kirita olamizmi?
+      a: Ha — RFQ davomida bozoringizga kerak boʻlgan standartlar, sinov usullari yoki uchinchi tomon tekshiruv talablarini baham koʻring. Loyiha spetsifikatsiyasiga qaysi talablar kiritilishi mumkinligini tasdiqlaymiz.
+    - q: Xaridorlar qanday yozuvlarni talab qilishlari mumkin?
+      a: Hujjatlar mahsulot va loyiha hajmiga bogʻliq. Muvofiqlik guruhingiz yoki mijozingiz nimani talab qilayotganini bizga ayting va biz ishlab chiqarishdan oldin mavjud yozuvlarni tasdiqlaymiz.
+    - q: Ishlab chiqarish qayerda amalga oshiriladi?
+      a: Ishlab chiqarish Qingdao, Shandong, Xitoyda joylashgan. Pudratchi tashkilot, ishlab chiqarish joyi va etkazib berish shartlari sizning kotirovkangizda ko'rsatilgan.
+related:
+  title: Tegishli B2B sahifalar
+  items:
+    - label: Sifat nazorati
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Ulgurji savdo dasturi
+      href: /wholesale
+    - label: Narxlar roʻyxati va jarayon
+      href: /products/specs#production
+guides:
+  title: Xaridorlar uchun qoʻllanmalar
+  items:
+    - label: Bosim sinovi tushuntirildi
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Ishlab chiqaruvchini tanlash
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

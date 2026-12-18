@@ -1,0 +1,90 @@
+meta:
+  title: Proces výroby nafukovacieho bazéna a kontrola kvality
+  description: Získajte informácie o výrobe nafukovacích bazénov, kontrolách materiálu, montáži a testovaní produktov s požiadavkami na kvalitu špecifickými pre daný projekt pre B2B výrobu.
+breadcrumb: Výroba
+hero:
+  eyebrow: Továreň Qingdao
+  title: Náš proces výroby a kontroly nafukovacieho bazéna
+  lead: Preskúmajte výrobné kroky za našimi bazénmi Drop-Stitch – kontrola materiálu, rezanie CNC, montáž ventilov a panelov, konečná úprava, testovanie a konečné balenie. Požiadavky na materiál a skúšky sú definované v schválenej špecifikácii produktu pre každý projekt B2B OEM alebo ODM.
+  ctaPrimary: Požiadajte o cenovú ponuku od výrobcu
+  ctaSecondary: Kontrola a testovanie kvality
+stepsSection:
+  title: Päť výrobných krokov
+  intro: Dvojvrstvová tkanina Drop-Stitch s vysokou hustotou – rovnaká konštrukcia Drop-Stitch používaná v celom našom sortimente bazénov – sa pomocou piatich kontrolovaných krokov premení na jednokomorový samonosný bazén.
+  items:
+    - title: Príprava materiálu a rezanie CNC
+      description: Dvojvrstvová tkanina Drop-Stitch s vysokou hustotou – rovnaká konštrukcia Drop-Stitch používaná v celom našom sortimente bazénov – sa dodáva do rezacích strojov CNC, ktoré presne režú podlahy bazénov, bočné steny a výstužné záplaty podľa technických plánov.
+    - title: Inštalácia ventilov a armatúr
+      description: Presné porty sú vyrazené v určených stenových paneloch, potom sú štandardné porty filtračného čerpadla 38 mm, uzatváracie ventily vody, bezpečnostné ventily proti nadmernému nafúknutiu a vypúšťacie ventily tepelne utesnené proti vnútornému tlaku vzduchu a vody.
+    - title: Montáž panelov a lepenie koľajníc
+      description: Hlavné poschodie a obvodové steny sú spojené do jednej vzduchovej komory so špecializovaným zariadením na tepelné zváranie a všetky hrany a švy obsahujú dvoj- alebo trojvrstvové vystužené koľajnicové pásy PVC, aby odolali vysokému vnútornému tlaku bez deformácie.
+    - title: Integrácia a povrchová úprava príslušenstva
+      description: Nasadia sa rukoväte, komponenty opravnej súpravy a voliteľné kryty (napr. viečka z tkaniny Oxford), po ktorej nasleduje vizuálna kontrola švov, tesnení ventilov a rozmerov v porovnaní so schválenou špecifikáciou.
+    - title: Testovanie tlaku a netesnosti
+      description: Dokončené bazény sa nafúknu na menovitý prevádzkový tlak a pred konečným vyfúknutím, čistením a balením sa skontrolujú podľa tlakovej a tesniacej metódy a akceptačných kritérií v schválenej výrobnej špecifikácii.
+requirements:
+  title: Ako sú kontrolované požiadavky kupujúcich
+  intro: Pre projekty OEM a ODM je referenčným bodom pre výrobu a kontrolu schválená špecifikácia. Príslušné kontroly sú potvrdené pred uvoľnením objednávky.
+  items:
+    - icon: tabler:file-check
+      title: Schválená špecifikácia
+      description: Rozmery, materiály, farby, značky a požiadavky na balenie sú zdokumentované pred výrobou.
+    - icon: tabler:search
+      title: Prebiehajúce kontroly
+      description: Švy, ventily, výstuž a kľúčové rozmery sa kontrolujú v definovaných fázach.
+    - icon: tabler:gauge
+      title: Testovacie kritériá
+      description: Skúšobná metóda tlaku/tesnosti, doba výdrže a akceptačné kritériá sú dohodnuté pre každý produkt.
+    - icon: tabler:package-export
+      title: Záverečná kontrola
+      description: Hotový tovar, príslušenstvo a obsah kartónu sa kontroluje podľa baliaceho listu.
+pressure:
+  title: Tlakové a bezpečnostné špecifikácie
+  intro: 'Výrobný cieľ pre každý schválený produkt: pevné, nepriepustné steny pri bezpečnom, opakovateľnom pracovnom tlaku s automatickou ochranou proti pretlaku.'
+  labels:
+    operating: Odporúčaný prevádzkový tlak
+    maximum: Maximálny hustiaci tlak
+    relief: Automatické uvoľnenie pretlakového ventilu
+  maximumSuffix: prah automatického uvoľnenia poistného ventilu; nikdy ju neprekonajte
+  abovePrefix: Vyššie
+evidence:
+  title: Uverejnené dôkazy o testoch
+  body: Po kontrole linky sa vzorkovaná jednotka zničí, aby sa preukázal dizajn. Nedávna typová testovacia kampaň na bazéne Drop-Stitch s rozmermi 4 × 3 × 1,2 m / 20 cm stena prešla všetkými ôsmimi deštruktívnymi položkami – vrátane prasknutia s menovitým tlakom 3.18× a 72-hodinového preťaženia vodou 110% – a štyri podpísané správy sú verejné.
+  figures:
+    - alt: Nafukovací bazén Drop-Stitch v oceľovej ochrannej klietke počas nárazového testu s pretlakom s diaľkovým ovládaním a vysokorýchlostnou kamerou
+      caption: Zvýšený test roztrhnutia vo vnútri tlakovej klietky – tkanina panelu sa pretrhla pri 25,4 PSI (menovitý tlak 3.18×), pričom každý zvar a lepiaci šev zostali nedotknuté.
+    - alt: Konštrukčný testovací priestor s bazénom naplneným na 110 percent menovitej vodorysky, vrecia s pieskom nakladajúce okraj a kyvadlové vrece zavesené na portáli pripravené na hojdanie
+      caption: '72-hodinové hydrostatické preťaženie: 10,810 L vodou, zaťaženie ráfika 150 kg a 500 nárazov kyvadla — konečný sklon steny 5.6° oproti limitu 10°, nulové úniky.'
+  cta: Pozrite si výsledky 8/8 PASS a stiahnite si správy
+faq:
+  title: Časté otázky nákupcov pri výrobe
+  intro: Odpovede špecifické pre projekt o inšpekcii, dokumentácii a kontrole výroby.
+  items:
+    - q: Ako sa kontrolujú materiály a výrobné procesy?
+      a: Vstupné materiály, spracovanie počas procesu a hotové výrobky sa kontrolujú podľa schválenej špecifikácie. Špecifické kontrolné body a akceptačné kritériá sú potvrdené pre každý produkt a objednávku.
+    - q: Môžeme zahrnúť naše vlastné požiadavky na kontrolu?
+      a: Áno – podeľte sa o štandardy, testovacie metódy alebo požiadavky na kontrolu tretích strán, ktoré váš trh potrebuje počas RFQ. Potvrdíme, ktoré požiadavky je možné zapracovať do špecifikácie projektu.
+    - q: Aké záznamy môžu kupujúci požadovať?
+      a: Dokumentácia závisí od produktu a rozsahu projektu. Povedzte nám, čo vyžaduje váš tím pre dodržiavanie predpisov alebo zákazník, a my vám pred výrobou potvrdíme dostupné záznamy.
+    - q: Kde prebieha výroba?
+      a: Výroba sídli v Qingdao, Shandong, Čína. Zmluvná osoba, miesto výroby a prepravné podmienky sú uvedené vo vašej cenovej ponuke.
+related:
+  title: Súvisiace stránky B2B
+  items:
+    - label: Kontrola kvality
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Veľkoobchodný program
+      href: /wholesale
+    - label: Cenník a postup
+      href: /products/specs#production
+guides:
+  title: Sprievodcovia pre kupujúcich
+  items:
+    - label: Vysvetlenie tlakového testovania
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Výber výrobcu
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

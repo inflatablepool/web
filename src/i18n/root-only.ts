@@ -16,7 +16,6 @@ export const ROOT_ONLY_ROUTES = [
   '/find-your-pool',
   '/for-businesses',
   '/guides',
-  '/manufacturing',
   '/news',
   '/pool-ideas',
   '/sample-request',

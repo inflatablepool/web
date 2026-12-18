@@ -1,0 +1,90 @@
+meta:
+  title: Felfújható medence gyártási folyamata és minőségellenőrzése
+  description: Tudjon meg többet a felfújható medence gyártásáról, az anyagellenőrzésről, az összeszerelésről és a terméktesztről, valamint a B2B gyártás projektspecifikus minőségi követelményeiről.
+breadcrumb: Gyártás
+hero:
+  eyebrow: Qingdao gyár
+  title: Felfújható medence gyártási és ellenőrzési folyamatunk
+  lead: Fedezze fel a Drop-Stitch medencéink mögött meghúzódó gyártási lépéseket – anyagellenőrzés, CNC vágás, szelepek és panelek összeszerelése, befejezése, tesztelése és végső csomagolása. Az anyag- és vizsgálati követelmények az egyes B2B OEM vagy ODM projektek jóváhagyott termékleírásában vannak meghatározva.
+  ctaPrimary: Kérjen gyári árajánlatot
+  ctaSecondary: Minőségellenőrzés és tesztelés
+stepsSection:
+  title: Az öt gyártási lépés
+  intro: A nagy sűrűségű, kétrétegű Drop-Stitch szövet – ugyanaz a Drop-Stitch konstrukció, amelyet a medencekínálatunkban használunk – öt szabályozott lépéssel egykamrás, önhordó medencévé alakul.
+  items:
+    - title: Anyag-előkészítés és CNC vágás
+      description: A nagy sűrűségű, kétrétegű Drop-Stitch szövetet – ugyanazt a Drop-Stitch konstrukciót, amelyet medencekínálatunkban használunk – a CNC vágógépekbe táplálnak be, amelyek mérnöki terv szerint pontosan vágják a medencepadlót, az oldalfalakat és a megerősített foltokat.
+    - title: Szelep- és szerelvényszerelés
+      description: A kijelölt falpanelekbe precíz nyílásokat lyukasztanak, majd a 38 mm szabványos szűrőszivattyú-csatlakozókat, a vízelzáró szelepeket, a túlfújó biztonsági szelepeket és a leeresztő szelepeket a helyükön hővel lezárják a belső levegő- és víznyomás ellen.
+    - title: Panel összeszerelés és sínek ragasztása
+      description: A födém és a kerületi falak egyetlen légkamrává egyesülnek speciális hőhegesztő berendezéssel, és minden él és varrat két- vagy háromrétegű megerősített PVC sínszalagot kap, hogy deformáció nélkül ellenálljon a nagy belső nyomásnak.
+    - title: Kiegészítők integrációja és befejezése
+      description: Felszerelték a fogantyúkat, a javítókészlet alkatrészeit és az opcionális burkolatokat (pl. Oxford szövet fedeleket), majd a varratok, szeleptömítések és a méretek szemrevételezése a jóváhagyott specifikáció szerint.
+    - title: Nyomás- és szivárgásteszt
+      description: Az elkészült medencéket a névleges üzemi nyomásra fújják fel, és a végső leeresztés, tisztítás és csomagolás előtt ellenőrzik a nyomás- és szivárgásvizsgálati módszerrel, valamint a jóváhagyott gyártási specifikációban szereplő elfogadási kritériumokkal.
+requirements:
+  title: A vevői követelmények ellenőrzése
+  intro: OEM- és ODM-projektek esetében a jóváhagyott specifikáció a gyártás és az ellenőrzés referenciapontja. Az érvényes csekkeket a megrendelés feladása előtt visszaigazoljuk.
+  items:
+    - icon: tabler:file-check
+      title: Jóváhagyott specifikáció
+      description: A méreteket, az anyagokat, a színeket, a márkajelzést és a csomagolási követelményeket a gyártás előtt dokumentálják.
+    - icon: tabler:search
+      title: Folyamat közbeni ellenőrzések
+      description: A varratok, a szelepek, a megerősítés és a kulcsméretek ellenőrzése meghatározott szakaszokban történik.
+    - icon: tabler:gauge
+      title: Tesztkritériumok
+      description: A nyomás/szivárgás vizsgálati módszere, a tartási idő és az elfogadási kritériumok termékenként megegyeznek.
+    - icon: tabler:package-export
+      title: Végső ellenőrzés
+      description: A késztermékeket, a tartozékokat és a kartonok tartalmát a csomagolási lista alapján ellenőrzik.
+pressure:
+  title: Nyomás- és biztonsági előírások
+  intro: 'Minden jóváhagyott termék gyártási célja: merev, szivárgásmentes falak biztonságos, megismételhető üzemi nyomáson, automatikus túlnyomás elleni védelemmel.'
+  labels:
+    operating: Ajánlott üzemi nyomás
+    maximum: Maximális inflációs nyomás
+    relief: Nyomáscsökkentő szelep automatikus kioldása
+  maximumSuffix: a biztonsági szelep automatikus kioldási küszöbértéke; soha ne kényszerítse túl az inflációt
+  abovePrefix: Fent
+evidence:
+  title: Közzétett vizsgálati bizonyíték
+  body: A vonali ellenőrzésen túl a mintavételezett egységet szándékosan megsemmisítik, hogy igazolják a tervezést. A 4 × 3 × 1,2 m / 20 cm-es falú Drop-Stitch medencén a közelmúltban végzett típusteszt kampány mind a nyolc pusztító elemnek megfelelt – beleértve a 3.18× névleges nyomású robbanást és a 72 órás 110% víztúlterhelést –, és a négy aláírt jelentés nyilvános.
+  figures:
+    - alt: Felfújható Drop-Stitch medence egy acél robbanásgátló ketrecben egy fokozott túlnyomásos robbantási teszt során, távoli robbanókonzollal és nagy sebességű kamerával
+      caption: Fokozatosan felrobbanási teszt a robbantási ketrecben – a panelszövet 25,4 PSI-nál (3.18× névleges nyomás) elszakadt, miközben minden hegesztési és ragasztóvarrat sértetlen maradt.
+    - alt: Szerkezeti próbatér, ahol a medence a névleges vízvonalának 110 százalékáig meg van töltve, homokzsákok terhelik a peremet és egy portálon felfüggesztett lengőtáska lendítésre készen
+      caption: '72 órás hidrosztatikus túlterhelés: 10,810 L víz, 150 kg felniterhelés és 500 ingaütés – 5.6° végső faldőlés a 10° határértékhez képest, nulla szivárgás.'
+  cta: Tekintse meg a 8/8 PASS eredményeit és töltse le a jelentéseket
+faq:
+  title: Gyártóvásárlói GYIK
+  intro: Projektspecifikus válaszok az ellenőrzésről, a dokumentációról és a gyártásellenőrzésről.
+  items:
+    - q: Hogyan történik az anyagok és a gyártási folyamatok ellenőrzése?
+      a: A beérkező anyagokat, a folyamatban lévő gyártást és a késztermékeket a jóváhagyott specifikáció szerint ellenőrzik. A konkrét ellenőrzési pontok és átvételi kritériumok minden terméknél és megrendelésnél visszaigazolásra kerülnek.
+    - q: Beépíthetjük saját ellenőrzési követelményeinket?
+      a: Igen – ossza meg a szabványokat, a vizsgálati módszereket vagy a harmadik fél által végzett vizsgálati követelményeket az ajánlatkérési folyamat során. Megerősítjük, hogy mely követelmények illeszthetők be a projektleírásba.
+    - q: Milyen nyilvántartást kérhetnek a vásárlók?
+      a: A dokumentáció a terméktől és a projekt terjedelmétől függ. Mondja el nekünk, hogy a megfelelőségi csapata vagy ügyfele mire van szüksége, és mi megerősítjük a rendelkezésre álló nyilvántartásokat a gyártás előtt.
+    - q: Hol zajlik a gyártás?
+      a: A gyártás székhelye Qingdao, Shandong, Kína. A szerződő felet, a gyártási helyet és a szállítási feltételeket az árajánlat tartalmazza.
+related:
+  title: Kapcsolódó B2B oldalak
+  items:
+    - label: Minőségellenőrzés
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Nagykereskedelmi program
+      href: /wholesale
+    - label: Árlista és folyamat
+      href: /products/specs#production
+guides:
+  title: Útmutató vásárlóknak
+  items:
+    - label: Nyomásvizsgálat magyarázata
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Gyártó kiválasztása
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

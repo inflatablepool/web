@@ -1,0 +1,90 @@
+meta:
+  title: Processo de fabricação de piscinas infláveis e controle de qualidade
+  description: Aprenda sobre a produção de piscinas infláveis, verificações de materiais, montagem e testes de produtos, com requisitos de qualidade específicos do projeto para fabricação B2B.
+breadcrumb: Fabricação
+hero:
+  eyebrow: Fábrica de Qingdao
+  title: Nosso processo de fabricação e inspeção de piscinas infláveis
+  lead: Explore as etapas de produção por trás de nossas piscinas Drop-Stitch – inspeção de material, corte CNC, montagem de válvulas e painéis, acabamento, testes e embalagem final. Os requisitos de material e teste são definidos na especificação de produto aprovada para cada projeto B2B OEM ou ODM.
+  ctaPrimary: Solicite um orçamento de fábrica
+  ctaSecondary: Controle e testes de qualidade
+stepsSection:
+  title: As cinco etapas da produção
+  intro: O tecido Drop-Stitch de camada dupla de alta densidade - a mesma construção Drop-Stitch usada em nossa linha de piscinas - é transformado em uma piscina autoportante de câmara única por meio de cinco etapas controladas.
+  items:
+    - title: Preparação de material e corte CNC
+      description: O tecido Drop-Stitch de camada dupla de alta densidade - a mesma construção Drop-Stitch usada em nossa linha de piscinas - é alimentado em máquinas de corte CNC que cortam com precisão pisos de piscinas, paredes laterais e remendos de reforço de acordo com projetos de engenharia.
+    - title: Instalação de válvulas e conexões
+      description: As portas precisas são perfuradas nos painéis de parede designados e, em seguida, as portas da bomba de filtro padrão 38 mm, as válvulas de corte de água, as válvulas de segurança contra inflação excessiva e as válvulas de drenagem são seladas termicamente no lugar contra a pressão interna do ar e da água.
+    - title: Montagem de painel e colagem de trilhos
+      description: O piso principal e as paredes perimetrais são unidos em uma única câmara de ar com equipamento especializado de soldagem térmica, e todas as bordas e costuras recebem faixas de trilho PVC reforçadas com camada dupla ou tripla para suportar alta pressão interna sem deformação.
+    - title: Integração e acabamento de acessórios
+      description: Alças, componentes do kit de reparo e tampas opcionais (por exemplo, tampas de tecido Oxford) são instaladas, seguidas de inspeção visual de costuras, vedações de válvulas e dimensões de acordo com a especificação aprovada.
+    - title: Testes de pressão e vazamento
+      description: As piscinas concluídas são infladas até a pressão operacional nominal e verificadas em relação ao método de teste de pressão e vazamento e aos critérios de aceitação na especificação de produção aprovada antes do esvaziamento, limpeza e embalagem finais.
+requirements:
+  title: Como os requisitos do comprador são controlados
+  intro: Para projetos OEM e ODM, a especificação aprovada é o ponto de referência para produção e inspeção. As verificações aplicáveis ​​são confirmadas antes da liberação do pedido.
+  items:
+    - icon: tabler:file-check
+      title: Especificação Aprovada
+      description: Dimensões, materiais, cores, marca e requisitos de embalagem são documentados antes da produção.
+    - icon: tabler:search
+      title: Verificações em processo
+      description: As costuras, válvulas, armaduras e dimensões principais são verificadas em etapas definidas.
+    - icon: tabler:gauge
+      title: Critérios de teste
+      description: Método de teste de pressão/vazamento, tempo de espera e critérios de aceitação são acordados por produto.
+    - icon: tabler:package-export
+      title: Inspeção Final
+      description: Produtos acabados, acessórios e conteúdo da caixa são verificados em relação à lista de embalagem.
+pressure:
+  title: Especificações de pressão e segurança
+  intro: 'A meta de fabricação de cada produto aprovado: paredes rígidas e resistentes a vazamentos, com pressão de trabalho segura e repetível, com proteção automática contra sobrepressão.'
+  labels:
+    operating: Pressão operacional recomendada
+    maximum: Pressão máxima de inflação
+    relief: Liberação automática da válvula de alívio de pressão
+  maximumSuffix: o limite de liberação automática da válvula de alívio; nunca force a inflação a ultrapassá-la
+  abovePrefix: Acima
+evidence:
+  title: Evidências de testes publicadas
+  body: Além da inspeção de linha, uma unidade amostrada é destruída propositalmente para comprovar o projeto. Uma recente campanha de teste de tipo na piscina Drop-Stitch com parede de 4 × 3 × 1,2 m / 20 cm passou em todos os oito itens destrutivos - incluindo uma explosão de pressão nominal do 3.18× e uma sobrecarga de água do 110% de 72 horas - e os quatro relatórios assinados são públicos.
+  figures:
+    - alt: Piscina inflável Drop-Stitch dentro de uma gaiola de contenção de explosão de aço durante um teste de ruptura de sobrepressão intensificado, com um console de explosão remoto e câmera de alta velocidade
+      caption: Teste de ruptura intensificado dentro da gaiola de explosão - o tecido do painel rompeu a 25,4 PSI (pressão nominal 3.18×) enquanto todas as soldas e costuras adesivas permaneceram intactas.
+    - alt: Baía de testes estruturais com a piscina cheia até 110% de sua linha de água nominal, sacos de areia carregando a borda e um saco de pêndulo suspenso no pórtico pronto para balançar
+      caption: 'Sobrecarga hidrostática de 72 horas: 10,810 L de água, carga de aro 150 kg e 500 impactos de pêndulo – inclinação final da parede 5.6° contra um limite 10°, zero vazamentos.'
+  cta: Veja os resultados do PASS 8/8 e baixe os relatórios
+faq:
+  title: Perguntas frequentes do comprador de manufatura
+  intro: Respostas específicas do projeto sobre inspeção, documentação e controle de produção.
+  items:
+    - q: Como são inspecionados os materiais e os processos de produção?
+      a: Os materiais recebidos, a mão de obra em processo e os produtos acabados são verificados em relação às especificações aprovadas. Os pontos de inspeção específicos e critérios de aceitação são confirmados para cada produto e pedido.
+    - q: Podemos incluir nossos próprios requisitos de inspeção?
+      a: Sim — compartilhe os padrões, métodos de teste ou requisitos de inspeção de terceiros que seu mercado precisa durante a RFQ. Confirmaremos quais requisitos podem ser incorporados na especificação do projeto.
+    - q: Quais registros os compradores podem solicitar?
+      a: A documentação depende do escopo do produto e do projeto. Diga-nos o que sua equipe de compliance ou cliente exige e confirmaremos os registros disponíveis antes da produção.
+    - q: Onde ocorre a produção?
+      a: A produção é baseada em Qingdao, Shandong, China. A entidade contratante, o local de produção e as condições de envio estão indicados no seu orçamento.
+related:
+  title: Páginas B2B relacionadas
+  items:
+    - label: Controle de qualidade
+      href: /quality-control
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Programa de atacado
+      href: /wholesale
+    - label: Lista de preços e processo
+      href: /products/specs#production
+guides:
+  title: Guias para compradores
+  items:
+    - label: Teste de pressão explicado
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Escolhendo um fabricante
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

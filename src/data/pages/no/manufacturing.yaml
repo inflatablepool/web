@@ -1,0 +1,90 @@
+meta:
+  title: Produksjonsprosess og kvalitetskontroll for oppblåsbare bassenger
+  description: Lær om produksjon av oppblåsbare bassenger, materialsjekker, montering og produkttesting, med prosjektspesifikke kvalitetskrav for B2B-produksjon.
+breadcrumb: Produksjon
+hero:
+  eyebrow: Qingdao-fabrikken
+  title: Produksjons- og inspeksjonsprosessen for oppblåsbare bassenger
+  lead: Utforsk produksjonstrinnene bak våre Drop-Stitch-bassenger – materialinspeksjon, CNC-skjæring, montering av ventiler og paneler, etterbehandling, testing og sluttpakking. Materiale- og testkrav er definert i den godkjente produktspesifikasjonen for hvert B2B OEM- eller ODM-prosjekt.
+  ctaPrimary: Be om et fabrikktilbud
+  ctaSecondary: Kvalitetskontroll og testing
+stepsSection:
+  title: De fem produksjonstrinn
+  intro: Dobbeltlags Drop-Stitch-stoff med høy tetthet – den samme Drop-Stitch-konstruksjonen som brukes på tvers av bassengutvalget vårt – forvandles til et enkeltkammer, selvbærende basseng gjennom fem kontrollerte trinn.
+  items:
+    - title: Materialforberedelse og CNC-skjæring
+      description: Dobbeltlags Drop-Stitch-stoff med høy tetthet – den samme Drop-Stitch-konstruksjonen som brukes på tvers av bassengutvalget vårt – mates inn i CNC-skjæremaskiner som nøyaktig skjærer bassenggulv, sidevegger og forsterkningslapper i henhold til tekniske tegninger.
+    - title: Ventil- og monteringsinstallasjon
+      description: Nøyaktige porter er stanset inn i de angitte veggpanelene, deretter er 38 mm standard filterpumpeporter, vannavstengningsventiler, sikkerhetsventiler for overoppblåsing og dreneringsventiler varmeforseglet mot internt luft- og vanntrykk.
+    - title: Panelmontering og skinneliming
+      description: Hovedgulvet og omkretsveggene er sammenføyd til et enkelt luftkammer med spesialisert varmesveiseutstyr, og alle kanter og sømmer mottar dobbelt- eller trelags forsterkede PVC-skinnebånd for å tåle høyt internt trykk uten deformasjon.
+    - title: Integrasjon og etterbehandling av tilbehør
+      description: Håndtak, reparasjonssettkomponenter og valgfrie deksler (f.eks. Oxford-stofflokk) er montert, etterfulgt av visuell inspeksjon av sømmer, ventiltetninger og dimensjoner mot godkjent spesifikasjon.
+    - title: Trykk- og lekkasjetesting
+      description: Fullførte bassenger blåses opp til det nominelle driftstrykket og kontrolleres mot trykk- og lekkasjetestmetoden og akseptkriteriene i den godkjente produksjonsspesifikasjonen før endelig uttømning, rengjøring og pakking.
+requirements:
+  title: Hvordan kjøperens krav kontrolleres
+  intro: For OEM- og ODM-prosjekter er den godkjente spesifikasjonen referansepunktet for produksjon og inspeksjon. De gjeldende sjekkene bekreftes før bestillingen frigis.
+  items:
+    - icon: tabler:file-check
+      title: Godkjent spesifikasjon
+      description: Dimensjoner, materialer, farger, merkevarebygging og pakkingskrav er dokumentert før produksjon.
+    - icon: tabler:search
+      title: Kontroller under prosess
+      description: Sømmer, ventiler, armering og nøkkeldimensjoner kontrolleres på definerte stadier.
+    - icon: tabler:gauge
+      title: Testkriterier
+      description: Trykk/lekkasjetestmetode, holdetid og akseptkriterier avtales per produkt.
+    - icon: tabler:package-export
+      title: Slutt inspeksjon
+      description: Ferdige varer, tilbehør og kartonginnhold kontrolleres mot pakkelisten.
+pressure:
+  title: Spesifikasjoner for trykk og sikkerhet
+  intro: 'Produksjonsmålet for hvert godkjent produkt: stive, lekkasjebestandige vegger ved et sikkert, repeterbart arbeidstrykk med automatisk overtrykksbeskyttelse.'
+  labels:
+    operating: Anbefalt driftstrykk
+    maximum: Maksimalt inflasjonstrykk
+    relief: Automatisk utløsning av trykkavlastningsventil
+  maximumSuffix: avlastningsventilens autoutløsningsterskel; tving aldri inflasjonen forbi det
+  abovePrefix: Ovenfor
+evidence:
+  title: Publisert testbevis
+  body: Utover linjeinspeksjon, blir en samplet enhet ødelagt med vilje for å bevise designet. En nylig typetestkampanje på Drop-Stitch-bassenget på 4 × 3 × 1,2 m / 20 cm-vegg passerte alle de åtte destruktive elementene – inkludert en 3.18× nominell trykkutbrudd og en 72-timers 110% vannoverbelastning – og de fire signerte rapportene er offentlige.
+  figures:
+    - alt: Uppblåsbart Drop-Stitch-basseng inne i et stålbur under en eksplosjonstest med overtrykk, med en ekstern eksplosjonskonsoll og høyhastighetskamera
+      caption: Step-up sprengtest inne i sprengningsburet – panelstoffet sprakk ved 25,4 PSI (3.18× nominell trykk) mens hver sveise- og limsøm forble intakt.
+    - alt: Strukturelt testrom med bassenget fylt til 110 prosent av den nominelle vannlinjen, sandsekker som laster kanten og en pendelpose som er opphengt i portalen klar til å svinge
+      caption: '72-timers hydrostatisk overbelastning: 10,810 L med vann, en 150 kg-felgbelastning og 500 pendelstøt – endelig veggtilt 5.6° mot en 10°-grense, null lekkasjer.'
+  cta: Se 8/8 PASS-resultatene og last ned rapportene
+faq:
+  title: Vanlige spørsmål om produksjonskjøper
+  intro: Prosjektspesifikke svar om inspeksjon, dokumentasjon og produksjonskontroll.
+  items:
+    - q: Hvordan inspiseres materialer og produksjonsprosesser?
+      a: Innkommende materialer, utførelse i prosess og ferdige varer kontrolleres mot godkjent spesifikasjon. De spesifikke inspeksjonspunktene og akseptkriteriene bekreftes for hvert produkt og hver ordre.
+    - q: Kan vi inkludere våre egne inspeksjonskrav?
+      a: Ja – del standardene, testmetodene eller tredjeparts inspeksjonskrav som markedet ditt trenger under tilbudsforespørselen. Vi vil bekrefte hvilke krav som kan innarbeides i prosjektspesifikasjonen.
+    - q: Hvilke dokumenter kan kjøpere be om?
+      a: Dokumentasjon avhenger av produktet og prosjektets omfang. Fortell oss hva compliance-teamet eller kunden din krever, og vi vil bekrefte de tilgjengelige registreringene før produksjon.
+    - q: Hvor foregår produksjonen?
+      a: Produksjonen er basert i Qingdao, Shandong, Kina. Oppdragsgiver, produksjonssted og fraktbetingelser er oppgitt i tilbudet ditt.
+related:
+  title: Relaterte B2B-sider
+  items:
+    - label: Kvalitetskontroll
+      href: /quality-control
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Engrossalgsprogram
+      href: /wholesale
+    - label: Prisliste og prosess
+      href: /products/specs#production
+guides:
+  title: Veiledninger for kjøpere
+  items:
+    - label: Trykktesting forklart
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Velge en produsent
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'

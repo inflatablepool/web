@@ -1,0 +1,90 @@
+meta:
+  title: Proses Pembuatan & QC Kolam Tiup
+  description: Pelajari tentang produksi kolam tiup, pemeriksaan material, perakitan, dan pengujian produk, dengan persyaratan kualitas khusus proyek untuk manufaktur B2B.
+breadcrumb: Manufaktur
+hero:
+  eyebrow: Pabrik Qingdao
+  title: Proses Pembuatan dan Inspeksi Kolam Tiup Kami
+  lead: Jelajahi langkah-langkah produksi di balik kumpulan Drop-Stitch kami — inspeksi material, pemotongan CNC, perakitan katup dan panel, penyelesaian akhir, pengujian, dan pengepakan akhir. Persyaratan material dan pengujian ditentukan dalam spesifikasi produk yang disetujui untuk setiap proyek OEM atau ODM B2B.
+  ctaPrimary: Minta Penawaran Pabrik
+  ctaSecondary: Kontrol & Pengujian Mutu
+stepsSection:
+  title: Lima Langkah Produksi
+  intro: Kain Drop-Stitch dua lapis dengan kepadatan tinggi — konstruksi Drop-Stitch yang sama dengan yang digunakan di seluruh rangkaian kolam kami — diubah menjadi kolam mandiri dengan satu ruang melalui lima langkah terkontrol.
+  items:
+    - title: Persiapan Bahan & Pemotongan CNC
+      description: Kain Drop-Stitch lapis ganda berdensitas tinggi — konstruksi Drop-Stitch yang sama dengan yang digunakan di seluruh rangkaian produk kolam kami — dimasukkan ke dalam mesin pemotong CNC yang secara tepat memotong lantai kolam, dinding samping, dan tambalan penguat sesuai cetak biru teknik.
+    - title: Pemasangan Katup & Fitting
+      description: Port yang tepat dilubangi pada panel dinding yang ditentukan, kemudian port pompa filter standar 38 mm, katup penutup air, katup pengaman inflasi berlebih, dan katup pembuangan disegel dengan panas pada tempatnya terhadap tekanan udara dan air internal.
+    - title: Perakitan Panel & Pengikatan Rel
+      description: Lantai utama dan dinding perimeter digabungkan menjadi satu ruang udara dengan peralatan las panas khusus, dan semua tepi dan lapisan menerima pita rel PVC yang diperkuat dua atau tiga lapis untuk menahan tekanan internal yang tinggi tanpa deformasi.
+    - title: Integrasi & Penyelesaian Aksesori
+      description: Pegangan, komponen kit perbaikan, dan penutup opsional (misalnya penutup kain Oxford) dipasang, diikuti dengan inspeksi visual terhadap jahitan, segel katup, dan dimensi terhadap spesifikasi yang disetujui.
+    - title: Pengujian Tekanan & Kebocoran
+      description: Kolam yang telah selesai dipompa hingga mencapai tekanan pengoperasian terukur dan diperiksa berdasarkan metode uji tekanan dan kebocoran serta kriteria penerimaan dalam spesifikasi produksi yang disetujui sebelum pengempisan akhir, pembersihan, dan pengemasan.
+requirements:
+  title: Bagaimana Persyaratan Pembeli Dikendalikan
+  intro: Untuk proyek OEM dan ODM, spesifikasi yang disetujui adalah titik referensi untuk produksi dan inspeksi. Pengecekan yang berlaku dikonfirmasi sebelum pesanan dilepaskan.
+  items:
+    - icon: tabler:file-check
+      title: Spesifikasi yang Disetujui
+      description: Dimensi, bahan, warna, merek, dan persyaratan pengepakan didokumentasikan sebelum produksi.
+    - icon: tabler:search
+      title: Pemeriksaan Dalam Proses
+      description: Lapisan, katup, tulangan, dan dimensi kunci diperiksa pada tahap yang ditentukan.
+    - icon: tabler:gauge
+      title: Kriteria Tes
+      description: Metode uji tekanan/kebocoran, waktu tahan dan kriteria penerimaan disepakati per produk.
+    - icon: tabler:package-export
+      title: Pemeriksaan Akhir
+      description: Barang jadi, aksesori, dan isi karton diperiksa sesuai dengan daftar kemasan.
+pressure:
+  title: Spesifikasi Tekanan & Keamanan
+  intro: 'Target produksi untuk setiap produk yang disetujui: dinding kaku dan anti bocor pada tekanan kerja yang aman dan berulang dengan perlindungan tekanan berlebih otomatis.'
+  labels:
+    operating: Tekanan pengoperasian yang disarankan
+    maximum: Tekanan inflasi maksimum
+    relief: Pelepasan otomatis katup pelepas tekanan
+  maximumSuffix: ambang batas pelepasan otomatis katup pelepas; jangan pernah memaksakan inflasi melewatinya
+  abovePrefix: Di atas
+evidence:
+  title: Bukti tes yang dipublikasikan
+  body: Di luar pemeriksaan garis, unit sampel sengaja dimusnahkan untuk membuktikan desainnya. Kampanye uji ketik baru-baru ini pada kolam Drop-Stitch berdinding 4 × 3 × 1,2 m / 20 cm berhasil melewati delapan item yang merusak — termasuk ledakan tekanan terukur 3.18× dan kelebihan air 110% selama 72 jam — dan empat laporan yang ditandatangani bersifat publik.
+  figures:
+    - alt: Kolam Drop-Stitch tiup di dalam sangkar penahan ledakan baja selama uji ledakan tekanan berlebih, dengan konsol ledakan jarak jauh dan kamera berkecepatan tinggi
+      caption: Uji ledakan bertahap di dalam sangkar ledakan — kain panel pecah pada 25,4 PSI (tekanan terukur 3.18×) sementara setiap lapisan las dan perekat tetap utuh.
+    - alt: Teluk uji struktural dengan kolam terisi hingga 110 persen dari batas permukaan air, karung pasir yang memuat tepinya, dan tas pendulum bersuspensi gantry yang siap diayunkan
+      caption: 'Kelebihan beban hidrostatis selama 72 jam: air sebesar 10,810 L, beban pelek sebesar 150 kg, dan dampak pendulum sebesar 500 — kemiringan akhir dinding 5.6° terhadap batas 10°, tidak ada kebocoran.'
+  cta: Lihat Hasil LULUS 8/8 & Unduh Laporannya
+faq:
+  title: FAQ Pembeli Manufaktur
+  intro: Jawaban khusus proyek mengenai inspeksi, dokumentasi, dan pengendalian produksi.
+  items:
+    - q: Bagaimana bahan dan proses produksi diperiksa?
+      a: Bahan yang masuk, pengerjaan dalam proses, dan barang jadi diperiksa berdasarkan spesifikasi yang disetujui. Poin pemeriksaan spesifik dan kriteria penerimaan dikonfirmasi untuk setiap produk dan pesanan.
+    - q: Dapatkah kami menyertakan persyaratan inspeksi kami sendiri?
+      a: Ya — bagikan standar, metode pengujian, atau persyaratan inspeksi pihak ketiga yang dibutuhkan pasar Anda selama RFQ. Kami akan mengonfirmasi persyaratan mana yang dapat dimasukkan ke dalam spesifikasi proyek.
+    - q: Catatan apa yang dapat diminta pembeli?
+      a: Dokumentasi bergantung pada produk dan cakupan proyek. Beri tahu kami apa yang dibutuhkan tim kepatuhan atau pelanggan Anda, dan kami akan mengonfirmasi catatan yang tersedia sebelum produksi.
+    - q: Di mana produksi dilakukan?
+      a: Produksi berbasis di Qingdao, Shandong, Cina. Entitas yang mengontrak, lokasi produksi, dan ketentuan pengiriman dinyatakan dalam penawaran Anda.
+related:
+  title: Halaman B2B Terkait
+  items:
+    - label: Kontrol Kualitas
+      href: /quality-control
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Program Grosir
+      href: /wholesale
+    - label: Daftar Harga & Proses
+      href: /products/specs#production
+guides:
+  title: Panduan untuk Pembeli
+  items:
+    - label: Pengujian Tekanan Dijelaskan
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Memilih Produsen
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory drop-stitch pool manufacturing process at the Qingdao factory, five controlled steps: (1) material preparation and CNC cutting of high-density double-layer drop-stitch fabric — the same drop-stitch construction used across the pool range — for floors, walls and reinforcement patches; (2) valve and fitting installation — 38 mm standard filter-pump ports, water shut-off valves, over-inflation safety valves and drain valves heat-sealed for leak resistance; (3) panel assembly and rail bonding into a single air chamber with double/triple-layer reinforced PVC rail bands; (4) accessory integration and finishing with full seam, valve and dimension inspection; (5) pressure and leak testing against the method, hold time and acceptance criteria agreed in the approved production specification before deflating, cleaning and packaging. Model pressure targets and relief-valve settings are confirmed in the product specification. 48 SKUs across round, rectangular and hot tub collections. Beyond line inspection, the factory publishes destructive type-test evidence: campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (coating peel 136.5–149.4 N/5 cm with cohesive failure, 406–425 N puncture, 25.4 PSI burst = 3.18x rated pressure with seams intact, 72-hour 110% water overload at 5.6 deg tilt, 500 pendulum impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N), and the four signed reports are downloadable on the destructive-testing results page.'
