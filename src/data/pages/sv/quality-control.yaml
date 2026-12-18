@@ -1,0 +1,118 @@
+meta:
+  title: Uppblåsbar pool kvalitetskontroll och testning
+  description: 'Kvalitetskontroll för uppblåsbar pool: tryck- och läckagetestning, söm- och ventilkontroller, dimensions- och packningsverifiering, med metoder bekräftade per projekt.'
+breadcrumb: Kvalitetskontroll
+hero:
+  eyebrow: Kvalitetskontroll
+  title: Kvalitetskontroll och testning för uppblåsbara pooler
+  lead: Varje projekt startar med en överenskommen inspektionsplan. Den här sidan beskriver QC-ramverket vi tillämpar för Drop-Stitch-poolproduktion; testmetoder, hålltider, acceptanskriterier och överensstämmelsedokumentation bekräftas för varje produkt och marknad i den godkända specifikationen.
+  ctaPrimary: Begär en offert
+  ctaSecondary: Tillverkningsprocess
+checks:
+  title: Sex QC-kontrollpunkter
+  intro: Kvalitetskontroll är planerad som en sekvens av kontroller över hela produktionen, som avslutas med verifiering av färdig produkt. Tillämpliga kontrollpunkter bekräftas i den godkända kontrollplanen.
+  items:
+    - icon: tabler:gauge
+      title: Tryck- och läckagetest
+      description: Tryck- och läckagetestning utförs enligt den metod, hålltid och acceptanskriterier som överenskommits i den godkända produktionsspecifikationen.
+    - icon: tabler:circle-dot
+      title: Verifiering av ventil och tätning
+      description: Filter-pumpportar, avstängningsventiler, dräneringsventiler och säkerhetsventiler för överuppblåsning kontrolleras med avseende på luft- och vattentäthet enligt överenskommen inspektionsplan efter värmeförsegling.
+    - icon: tabler:search
+      title: Sömmar och rälsinspektion
+      description: Svetsade sömmar, förstärkta rälsband och hörn inspekteras som en del av den överenskomna inspektionsplanen för kontinuitet, planhet och specifikationer.
+    - icon: tabler:ruler-measure
+      title: Dimensionskontroll
+      description: Färdig höjd, diameter och fyrkant kontrolleras mot de godkända tekniska ritningarna eller specifikationen.
+    - icon: tabler:shield
+      title: Materialöverensstämmelse
+      description: Materialalternativ, inklusive UV-beständig dubbelskikts Drop-Stitch PVC, granskas mot målmarknadens krav. Efterlevnadsdokumentation bekräftas per projekt.
+    - icon: tabler:package-export
+      title: Kontroll av packning och lastning
+      description: Inneslutningar (pump, reparationssats och lock där tillämpligt) verifieras mot den godkända packlistan innan kartongförsegling och laddning av behållare.
+pressure:
+  title: Tryckteststandarder
+  intro: Tryckmål bekräftas per modell i den godkända specifikationen. Värdena nedan beskriver standardplattformen och ersätter inte projektspecifikationen.
+  labels:
+    operating: Rekommenderat drifttryck
+    maximum: Maximalt uppblåsningstryck
+    relief: Automatisk utlösning av övertrycksventil
+  maximumSuffix: tröskeln för automatisk utlösning av övertrycksventilen; tvinga aldrig inflationen förbi
+  abovePrefix: Ovan
+claims:
+  title: Prestandanspråk och bevis
+  intro: Tabell visar hur standardplattformsanspråk verifieras och var deras gränser går. Modellspecifika värden och dokumentation bekräftas i den godkända specifikationen.
+  columns:
+    claim: Anspråk
+    applies: Gäller
+    verification: Test/verifiering
+    result: Resultat
+    limitations: Användningsbegränsningar
+  rows:
+    - claim: Styva väggar vid märktryck
+      applies: Drop-Stitch poolmodeller
+      verification: Kontroll av tryck och läckage mot den godkända modellspecifikationen
+      result: Enheter släpps endast när de uppfyller den överenskomna specifikationen
+      limitations: Styvhet beror på uppblåsning till det tryck som anges för varje modell — se produktdokumentationen
+    - claim: Modellspecifikt drifttryck
+      applies: Drop-Stitch poolmodeller
+      verification: Tryckmål, övertrycksventilinställning och testkriterier bekräftas i modellspecifikationen
+      result: Tillverkning och inspektion använder det godkända tryckmålet
+      limitations: Överskrid inte det nominella trycket för varje modell; högre tryck ökar inte styvheten säkert
+    - claim: Inflationstid angiven per modell
+      applies: Standardmodeller
+      verification: Mätt med angiven pump och bekräftad i produktdokumentationen
+      result: Uppblåsningstiden beror på modellstorlek, pump och omgivningsförhållanden
+      limitations: Utesluter förberedelse och vattenpåfyllning – fyllningstiden varierar med poolens kapacitet och vattentillförsel
+    - claim: Drop-Stitch väggkonstruktion
+      applies: Drop-Stitch-samlingar
+      verification: Konstruktionen specificeras i den godkända materialförteckningen och visas i produktvideor där sådana finns
+      result: Väggkonstruktionen följer den godkända produktspecifikationen
+      limitations: Väggar är inte designade för att sitta, stå eller hoppa om inte modelldokumentationen uttryckligen tillåter det. Följ alltid produktmanualen och platsspecifika säkerhetskrav.
+    - claim: UV-beständig dubbelskikts PVC
+      applies: Drop-Stitch poolmodeller
+      verification: Materialspecifikation och leverantörsdokumentation granskas per projekt
+      result: Materialalternativ bekräftas mot målmarknadskrav
+      limitations: Täck över poolen när den inte används för längsta materiallivslängd; förvara torrt och skyddat från sol under lågsäsong
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 och ANSI/PHTA/ICC-4
+      applies: Alla produkter
+      verification: Säkerhetsinformation levereras med produktdokumentationen
+      result: Alla Inflatable Pool Factory-produkter klarar EN 16582-1, EN 16582-3, ASTM F2666-26 och ANSI/PHTA/ICC-4
+      limitations: Konstant vuxenövervakning krävs alltid
+videos:
+  before: Demovideor för inflation och stelhet publiceras på
+  linkLabel: Produktvideor
+  after: Säkerhets- och användningsdokumentation på modellnivå tillhandahålls med varje produkt.
+destructive:
+  title: 'Destruktiv testning: hur designen bevisas'
+  body: 'Utöver de oförstörande kontrollerna ovan, kvalificerar en SOP för kontrollerad destruktiv testning (QMS-dokument WI-QC-DS-2026-001) själva designen på provade enheter: bastygets avskalning, punktering och −18°C viktest; ett 55°C / 1.5× nominellt tryck 48-timmars kryptest och step-up sprängtest (≥1.5× nominellt tryck); och fullt vatten strukturella tester - 72-timmars hydrostatisk överbelastning, en 150 kg fälglast, 500 pendelstötar och destruktiva ventildragtester. Fel skickas till en namngiven ägare med en korrigerande åtgärd inom 48 timmar.'
+  cta1: Läs SOP för destruktiv testning
+  cta2: Publicerade testresultat (PDF)
+  cta3: 'Fabrikslaboratorietester: Peel, Burst, Tensile (Felizbay Campaign)'
+afterSales:
+  title: Åtagande efter försäljning
+  body: Standardbeställningar inkluderar ett reparationspaket för fältfixar. Reservdelar och ersättningskomponenter finns tillgängliga via vårt supportteam på info@inflatablepoolfactory.com; tillgänglighet och villkor bekräftas med din beställning. Grossist- och OEM-partner kan diskutera reservdelsplanering med sin beställning.
+related:
+  title: Relaterade B2B-sidor
+  items:
+    - label: Tillverkningsprocess
+      href: /manufacturing
+    - label: Grosshandelsprogram
+      href: /wholesale
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Factory Lab Tests (videor och rapporter)
+      href: /quality-control/factory-lab-tests
+    - label: Fullständiga specifikationer
+      href: /products/specs#pressure
+guides:
+  title: Guider för köpare
+  items:
+    - label: Trycktestning förklaras
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Certifieringscenter
+      href: /certifications
+    - label: Välja en tillverkare
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

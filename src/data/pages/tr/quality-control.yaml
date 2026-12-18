@@ -1,0 +1,118 @@
+meta:
+  title: Şişme Havuz Kalite Kontrolü ve Testi
+  description: 'Şişme havuz kalite kontrolü: basınç ve sızıntı testi, dikiş ve valf kontrolleri, boyut ve salmastra doğrulaması, proje başına onaylanan yöntemlerle.'
+breadcrumb: Kalite Kontrol
+hero:
+  eyebrow: Kalite Kontrol
+  title: Şişme Havuzlar için Kalite Kontrol ve Test
+  lead: Her proje üzerinde anlaşmaya varılan bir denetim planıyla başlar. Bu sayfada Drop-Stitch havuz üretimine uyguladığımız QC çerçevesi açıklanmaktadır; Onaylanan spesifikasyonda her ürün ve pazar için test yöntemleri, bekletme süreleri, kabul kriterleri ve uyumluluk belgeleri doğrulanır.
+  ctaPrimary: Teklif İste
+  ctaSecondary: Üretim Süreci
+checks:
+  title: Altı Kalite Kontrol Noktası
+  intro: Kalite kontrolü, üretim genelinde bir dizi kontrol olarak planlanır ve bitmiş ürün doğrulamasıyla sona erer. Geçerli kontrol noktaları onaylı denetim planında teyit edilir.
+  items:
+    - icon: tabler:gauge
+      title: Basınç ve Sızıntı Testi
+      description: Basınç ve sızıntı testleri, onaylı üretim spesifikasyonunda kararlaştırılan yöntem, bekletme süresi ve kabul kriterlerine göre gerçekleştirilir.
+    - icon: tabler:circle-dot
+      title: Vana ve Conta Doğrulaması
+      description: Filtre pompası portları, kapatma vanaları, drenaj vanaları ve aşırı şişirme emniyet vanaları, ısıyla yapıştırmanın ardından kararlaştırılan denetim planına göre hava ve su sızdırmazlık açısından kontrol edilir.
+    - icon: tabler:search
+      title: Dikiş ve Ray Denetimi
+      description: Kaynak dikişleri, takviyeli ray bantları ve köşeler, süreklilik, düzlük ve spesifikasyonlara uygunluk açısından mutabakata varılan denetim planının bir parçası olarak denetlenir.
+    - icon: tabler:ruler-measure
+      title: Boyutsal Kontrol
+      description: Bitmiş yükseklik, çap ve karelik, onaylanmış mühendislik çizimlerine veya spesifikasyona göre kontrol edilir.
+    - icon: tabler:shield
+      title: Materyal Uyumluluğu
+      description: UV'ye dayanıklı çift katmanlı Drop-Stitch PVC dahil olmak üzere malzeme seçenekleri, hedef pazar gereksinimlerine göre gözden geçirilir. Uyumluluk belgeleri proje başına onaylanır.
+    - icon: tabler:package-export
+      title: Paketleme ve Yükleme Kontrolü
+      description: Kalıntılar (pompa, tamir seti ve varsa kapaklar), karton mühürleme ve kap yükleme öncesinde onaylı paketleme listesine göre doğrulanır.
+pressure:
+  title: Basınç Testi Standartları
+  intro: Basınç hedefleri, onaylanmış spesifikasyonda model başına onaylanmıştır. Aşağıdaki değerler standart platformu tanımlar ve proje spesifikasyonunun yerine geçmez.
+  labels:
+    operating: Önerilen çalışma basıncı
+    maximum: Maksimum şişirme basıncı
+    relief: Basınç tahliye valfi otomatik serbest bırakma
+  maximumSuffix: tahliye valfi otomatik serbest bırakma eşiği; asla enflasyonu bunun ötesine zorlamayın
+  abovePrefix: Yukarıda
+claims:
+  title: Performans İddiaları ve Kanıtları
+  intro: Tablo, standart platform taleplerinin nasıl doğrulandığını ve sınırlarının nerede olduğunu gösterir. Modele özgü değerler ve belgeler, onaylı spesifikasyonda onaylanmıştır.
+  columns:
+    claim: Talep
+    applies: Şuna Uygulanır
+    verification: Test / Doğrulama
+    result: Sonuç
+    limitations: Kullanım Sınırlamaları
+  rows:
+    - claim: Nominal basınçta sert duvarlar
+      applies: Drop-Stitch havuz modelleri
+      verification: Onaylı model spesifikasyonuna göre basınç ve sızıntı kontrolü
+      result: Birimler yalnızca üzerinde anlaşmaya varılan spesifikasyonları karşıladıklarında piyasaya sürülür
+      limitations: Sertlik, her model için belirtilen basınca kadar şişirilmeye bağlıdır — ürün belgelerine bakın
+    - claim: Modele özgü çalışma basıncı
+      applies: Drop-Stitch havuz modelleri
+      verification: Basınç hedefi, tahliye valfi ayarı ve test kriterleri model spesifikasyonunda onaylanmıştır
+      result: Üretim ve denetim, onaylanmış basınç hedefini kullanır
+      limitations: Her model için nominal basıncı aşmayın; daha yüksek basınç sertliği güvenli bir şekilde artırmaz
+    - claim: Model başına belirtilen şişirme süresi
+      applies: Standart modeller
+      verification: Belirtilen pompayla ölçülmüştür ve ürün belgelerinde onaylanmıştır
+      result: Şişme süresi model boyutuna, pompaya ve ortam koşullarına bağlıdır
+      limitations: Saha hazırlığı ve su doldurmayı hariç tutar — doldurma süresi havuz kapasitesine ve su kaynağına göre değişir
+    - claim: Drop-Stitch duvar yapısı
+      applies: Drop-Stitch koleksiyonları
+      verification: Yapımı, onaylanmış malzeme listesinde belirtilmiş ve mevcut olduğunda ürün videolarında gösterilmiştir.
+      result: Duvar yapısı onaylanmış ürün spesifikasyonuna uygundur
+      limitations: Duvarlar, model belgeleri açıkça izin vermediği sürece oturmak, ayakta durmak veya zıplamak için tasarlanmamıştır. Her zaman ürün kılavuzuna ve sahaya özel güvenlik gerekliliklerine uyun.
+    - claim: UV'ye dayanıklı çift katmanlı PVC
+      applies: Drop-Stitch havuz modelleri
+      verification: Malzeme spesifikasyonları ve tedarikçi dokümantasyonu proje başına gözden geçirildi
+      result: Malzeme seçenekleri, hedef pazar gereksinimlerine göre onaylandı
+      limitations: En uzun malzeme ömrü için havuzun kullanılmadığı zamanlarda üzerini kapatın; sezon dışı dönemde kuru ve güneşten uzak bir yerde saklayın
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4
+      applies: Tüm ürünler
+      verification: Güvenlik bilgileri ürün belgeleriyle birlikte gönderilir
+      result: Tüm Inflatable Pool Factory ürünleri EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4'yu geçer
+      limitations: Sürekli yetişkin gözetimi her zaman gereklidir
+videos:
+  before: 'Enflasyon ve katılığa ilişkin demo videolar şu adreste yayınlanmaktadır:'
+  linkLabel: Ürün Videoları
+  after: Model düzeyinde güvenlik ve kullanım belgeleri her ürünle birlikte sağlanır.
+destructive:
+  title: 'Yıkıcı Test: Tasarım Nasıl Kanıtlanır?'
+  body: "Yukarıdaki tahribatsız kontrollerin ötesinde, kontrollü bir tahribatlı test SOP'si (QMS belgesi WI-QC-DS-2026-001), tasarımın kendisini örneklenmiş birimlere göre nitelendirir: temel kumaş soyma, delinme ve −18°C katlama testleri; 55°C / 1.5× nominal basınçta 48 saatlik sürünme testi ve kademeli patlama testi (≥1.5× nominal basınç); ve tam su yapısal testleri — 72 saatlik hidrostatik aşırı yük, 150 kg jant yükü, 500 sarkaç darbesi ve yıkıcı valf çekme testleri. Arızalar, 48 saat içinde düzeltici eylem düzenlenerek adı geçen sahibine yönlendirilir."
+  cta1: Yıkıcı Test SÇP'sini okuyun
+  cta2: Yayınlanmış Test Sonuçları (PDF)
+  cta3: 'Fabrika Laboratuvar Testleri: Soyulma, Patlama, Çekme (Felizbay Kampanyası)'
+afterSales:
+  title: Satış Sonrası Taahhüt
+  body: Standart siparişler saha onarımları için bir tamir seti içerir. Yedek parçalara ve yedek bileşenlere info@inflatablepoolfactory.com adresindeki destek ekibimiz aracılığıyla ulaşabilirsiniz; Stok durumu ve koşullar siparişinizle birlikte onaylanır. Toptan satış ve OEM ortakları, yedek parça planlamasını siparişleriyle birlikte görüşebilirler.
+related:
+  title: İlgili B2B Sayfaları
+  items:
+    - label: Üretim Süreci
+      href: /manufacturing
+    - label: Toptan Satış Programı
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Fabrika Laboratuvar Testleri (Videolar ve Raporlar)
+      href: /quality-control/factory-lab-tests
+    - label: Tüm Özellikler
+      href: /products/specs#pressure
+guides:
+  title: Alıcılar için Kılavuzlar
+  items:
+    - label: Basınç Testinin Açıklaması
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Sertifika Merkezi
+      href: /certifications
+    - label: Bir Üretici Seçmek
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

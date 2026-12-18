@@ -1,0 +1,118 @@
+meta:
+  title: Үрленетін бассейннің сапасын бақылау және сынау
+  description: 'Үлдірілетін бассейннің сапасын бақылау: қысым мен ағып кетуді сынау, тігістер мен клапандарды тексеру, өлшемді және орамды тексеру, әр жоба бойынша расталған әдістермен.'
+breadcrumb: Сапаны бақылау
+hero:
+  eyebrow: Сапаны бақылау
+  title: Үрленетін бассейндердің сапасын бақылау және сынау
+  lead: Әр жоба келісілген тексеру жоспарынан басталады. Бұл бетте Drop-Stitch пул өндірісіне қолданылатын QC құрылымы сипатталады; сынақ әдістері, ұстау уақыттары, қабылдау критерийлері және сәйкестік құжаттамасы әрбір өнім мен нарық үшін бекітілген спецификацияда расталады.
+  ctaPrimary: Баға ұсынысын сұрау
+  ctaSecondary: Өндіріс процесі
+checks:
+  title: Алты QC бақылау пункті
+  intro: Сапаны бақылау дайын өнімді тексерумен аяқталатын өндіріс бойынша тексерулер тізбегі ретінде жоспарланған. Қолданылатын өткізу пункттері бекітілген тексеру жоспарында расталады.
+  items:
+    - icon: tabler:gauge
+      title: Қысым және ағу сынағы
+      description: Қысымға және ағып кетуге сынау бекітілген өндірістік сипаттамада келісілген әдіске, ұстау уақыты мен қабылдау критерийлеріне сәйкес орындалады.
+    - icon: tabler:circle-dot
+      title: Клапан мен тығыздағышты тексеру
+      description: Сүзгі-сорғы порттары, өшіру клапандары, ағызу клапандары және шамадан тыс үрлеу сақтандырғыш клапандары жылумен нығыздаудан кейін келісілген тексеру жоспарына сәйкес ауа мен су өткізбеушілікке тексеріледі.
+    - icon: tabler:search
+      title: Жік пен рельсті тексеру
+      description: Дәнекерленген тігістер, күшейтілген рельс жолақтары және бұрыштар үздіксіздік, тегістік және спецификацияға сәйкестік үшін келісілген тексеру жоспарының бөлігі ретінде тексеріледі.
+    - icon: tabler:ruler-measure
+      title: Өлшемді басқару
+      description: Дайын биіктік, диаметр және шаршы бекітілген инженерлік сызбаларға немесе техникалық сипаттамаларға сәйкес тексеріледі.
+    - icon: tabler:shield
+      title: Материалдық сәйкестік
+      description: Ультракүлгін сәулелеріне төзімді қос қабатты Drop-Stitch PVC қоса, материал опциялары мақсатты нарық талаптарына сәйкес қаралады. Сәйкестік құжаттамасы жоба бойынша расталады.
+    - icon: tabler:package-export
+      title: Орау және тиеу тексеру
+      description: Қосымшалар (сорғы, жөндеу жинағы және қажет болса қақпақтар) картонды тығыздау және контейнерді тиеу алдында бекітілген орау тізімімен салыстырылады.
+pressure:
+  title: Қысымға сынау стандарттары
+  intro: Қысым көрсеткіштері бекітілген спецификацияда әр модель үшін расталады. Төмендегі мәндер стандартты платформаны сипаттайды және жоба спецификациясын алмастырмайды.
+  labels:
+    operating: Ұсынылатын жұмыс қысымы
+    maximum: Ең жоғары инфляция қысымы
+    relief: Қысым түсіру клапаны автоматты босату
+  maximumSuffix: босату клапанының автоматты босату шегі; ешқашан инфляцияны одан әрі мәжбүрлемеңіз
+  abovePrefix: Жоғарыда
+claims:
+  title: Өнімділік туралы шағымдар және дәлелдер
+  intro: Кесте стандартты платформа шағымдарының қалай тексерілетінін және олардың шектеулерінің қайда екенін көрсетеді. Үлгіге тән мәндер мен құжаттама бекітілген спецификацияда расталады.
+  columns:
+    claim: Шағым
+    applies: Қолданылады
+    verification: Тест / Тексеру
+    result: Нәтиже
+    limitations: Шектеулерді пайдалану
+  rows:
+    - claim: Номиналды қысымдағы қатты қабырғалар
+      applies: Drop-Stitch пул үлгілері
+      verification: Мақұлданған үлгі сипаттамасына сәйкес қысым мен ағып кетуді тексеру
+      result: Бірліктер келісілген спецификацияға сай болғанда ғана шығарылады
+      limitations: Қаттылық әр модель үшін белгіленген қысымға дейін үрлеуге байланысты — өнім құжаттамасын қараңыз
+    - claim: Үлгіге тән жұмыс қысымы
+      applies: Drop-Stitch пул үлгілері
+      verification: Қысым мақсаты, босату клапанының параметрі және сынақ критерийлері үлгі сипаттамасында расталған
+      result: Өндіріс және тексеру бекітілген қысым мақсатын пайдаланады
+      limitations: Әр үлгі үшін номиналды қысымнан асырмаңыз; жоғары қысым қаттылықты қауіпсіз түрде арттырмайды
+    - claim: Үлгі бойынша көрсетілген инфляция уақыты
+      applies: Стандартты үлгілер
+      verification: Көрсетілген сорғымен өлшенген және өнім құжаттамасында расталған
+      result: Инфляция уақыты үлгі өлшеміне, сорғыға және қоршаған орта жағдайларына байланысты
+      limitations: Алаңды дайындау және суды толтыру кірмейді — толтыру уақыты бассейннің сыйымдылығы мен сумен қамтамасыз етілуіне байланысты өзгереді
+    - claim: Drop-Stitch қабырға құрылысы
+      applies: Drop-Stitch жинақтары
+      verification: Құрылыс мақұлданған материалдар тізімінде көрсетілген және қолжетімді болса, өнім бейнелерінде көрсетілген
+      result: Қабырға құрылысы бекітілген өнім сипаттамасына сәйкес келеді
+      limitations: Қабырғалар отыруға, тұруға немесе секіруге арналмаған, егер үлгі құжаттамасы оған нақты рұқсат бермесе. Әрқашан өнім нұсқаулығын және сайтқа арналған қауіпсіздік талаптарын орындаңыз.
+    - claim: УК-қа төзімді екі қабатты PVC
+      applies: Drop-Stitch пул үлгілері
+      verification: Материалдың спецификациясы және жеткізуші құжаттамасы жоба бойынша қаралды
+      result: Материал опциялары мақсатты нарық талаптарына сәйкес расталады
+      limitations: Материалдың ең ұзақ қызмет ету мерзімі үшін пайдаланбаған кезде бассейнді жабыңыз; құрғақ жерде және маусымнан тыс жерде сақтаңыз
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: Барлық өнімдер
+      verification: Қауіпсіздік ақпараты өнім құжаттамасымен бірге жеткізіледі
+      result: Барлық Inflatable Pool Factory өнімдері EN 16582-1, EN 16582-3, ASTM F2666-26 және ANSI/PHTA/ICC-4 арқылы өтеді
+      limitations: Үнемі ересектердің қадағалауы қажет
+videos:
+  before: Инфляцияға және қатаңдыққа арналған демо-бейнелер мына сайтта жарияланған
+  linkLabel: Өнім бейнелері
+  after: Үлгі деңгейіндегі қауіпсіздік және пайдалану құжаттамасы әрбір өніммен бірге беріледі.
+destructive:
+  title: 'Дструктивті сынақ: дизайн қалай дәлелденген'
+  body: 'Жоғарыдағы бұзылмайтын тексерулерден басқа, бақыланатын зақымдаушы сынау SOP (WI-QC-DS-2026-001 QMS құжаты) үлгіленген бірліктерде дизайнның өзін сәйкестендіреді: негізгі матаны тазарту, пункциялау және −18°C бүктеу сынақтары; a 55°C / 1.5× номиналды қысымның 48 сағаттық сусымалы сынағы және жоғарылататын жарылу сынағы (≥1.5× номиналды қысым); және толық судағы құрылымдық сынақтар — 72 сағаттық гидростатикалық шамадан тыс жүктеме, 150 kg жиек жүктемесі, 500 маятник соққылары және бұзушы клапандарды тарту сынақтары. Сәтсіздіктер 48 сағат ішінде шығарылған түзету әрекетімен аталған иесіне жіберіледі.'
+  cta1: Дструктивті сынақтың SOP нұсқасын оқыңыз
+  cta2: Жарияланған сынақ нәтижелері (PDF)
+  cta3: 'Зауыттық зертханалық сынақтар: қабыршақтану, жарылу, созылу (Фелизбай науқаны)'
+afterSales:
+  title: Сатудан кейінгі міндеттеме
+  body: Стандартты тапсырыстар өрісті түзетуге арналған жөндеу жинағын қамтиды. Қосалқы бөлшектер мен ауыстыру компоненттерін info@inflatablepoolfactory.com мекенжайы бойынша қолдау көрсету тобымыз арқылы алуға болады; қол жетімділігі мен шарттары тапсырысыңызбен расталады. Көтерме және OEM серіктестері тапсырыстарымен қосалқы бөлшектерді жоспарлауды талқылай алады.
+related:
+  title: Қатысты B2B беттері
+  items:
+    - label: Өндіріс процесі
+      href: /manufacturing
+    - label: Көтерме сауда бағдарламасы
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Зауыттық зертханалық сынақтар (бейнелер мен есептер)
+      href: /quality-control/factory-lab-tests
+    - label: Толық техникалық сипаттамалар
+      href: /products/specs#pressure
+guides:
+  title: Сатып алушыларға арналған нұсқаулық
+  items:
+    - label: Қысым сынағы түсіндірілді
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Сертификаттау орталығы
+      href: /certifications
+    - label: Өндірушіні таңдау
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

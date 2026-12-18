@@ -1,0 +1,118 @@
+meta:
+  title: Pripučiamų baseinų kokybės kontrolė ir bandymai
+  description: 'Pripučiamo baseino kokybės kontrolė: slėgio ir nuotėkio bandymas, siūlių ir vožtuvų patikra, matmenų ir sandarinimo patikra, metodai patvirtinti pagal projektą.'
+breadcrumb: Kokybės kontrolė
+hero:
+  eyebrow: Kokybės kontrolė
+  title: Pripučiamų baseinų kokybės kontrolė ir bandymai
+  lead: Kiekvienas projektas prasideda suderintu patikrinimo planu. Šiame puslapyje aprašoma QC sistema, kurią taikome Drop-Stitch telkinio gamybai; kiekvieno gaminio ir rinkos bandymo metodai, laikymo laikas, priėmimo kriterijai ir atitikties dokumentai patvirtinami patvirtintoje specifikacijoje.
+  ctaPrimary: Prašyti kainos pasiūlymo
+  ctaSecondary: Gamybos procesas
+checks:
+  title: Šeši kokybės kontrolės taškai
+  intro: Kokybės kontrolė planuojama kaip gamybos patikrinimų seka, baigiant gatavo produkto patikra. Taikomi patikros punktai yra patvirtinti patvirtintame patikrinimo plane.
+  items:
+    - icon: tabler:gauge
+      title: Slėgio ir nuotėkio bandymas
+      description: Slėgio ir nuotėkio bandymai atliekami pagal patvirtintoje gamybos specifikacijoje sutartą metodą, laikymo laiką ir priėmimo kriterijus.
+    - icon: tabler:circle-dot
+      title: Vožtuvų ir sandariklių patikra
+      description: Filtrų siurblio prievadai, uždarymo vožtuvai, išleidimo vožtuvai ir per didelio pripūtimo apsauginiai vožtuvai yra tikrinami dėl oro ir vandens sandarumo pagal sutartą patikros planą po terminio sandarinimo.
+    - icon: tabler:search
+      title: Siūlių ir bėgių apžiūra
+      description: Suvirintos siūlės, sustiprintos bėgių juostos ir kampai tikrinami pagal sutartą patikros planą dėl tęstinumo, lygumo ir specifikacijų laikymosi.
+    - icon: tabler:ruler-measure
+      title: Matmenų valdymas
+      description: Pagamintas aukštis, skersmuo ir kvadratiškumas tikrinami pagal patvirtintus inžinerinius brėžinius arba specifikaciją.
+    - icon: tabler:shield
+      title: Medžiagos atitiktis
+      description: Medžiagų parinktys, įskaitant UV atsparų dvigubą sluoksnį Drop-Stitch PVC, peržiūrimos pagal tikslinės rinkos reikalavimus. Atitikties dokumentai tvirtinami kiekvienam projektui.
+    - icon: tabler:package-export
+      title: Pakavimo ir pakrovimo patikrinimas
+      description: Prieš sandarinant dėžutę ir pakraunant konteinerius, intarpai (siurblys, remonto rinkinys ir dangteliai, jei taikoma) patikrinami pagal patvirtintą pakuočių sąrašą.
+pressure:
+  title: Slėgio bandymo standartai
+  intro: Slėgio tikslai yra patvirtinti kiekvienam modeliui patvirtintoje specifikacijoje. Toliau pateiktos reikšmės apibūdina standartinę platformą ir nepakeičia projekto specifikacijos.
+  labels:
+    operating: Rekomenduojamas darbinis slėgis
+    maximum: Didžiausias infliacijos slėgis
+    relief: Automatinis slėgio mažinimo vožtuvas
+  maximumSuffix: apleidimo vožtuvo automatinio atleidimo slenkstis; Niekada nepraleiskite infliacijos
+  abovePrefix: Aukščiau
+claims:
+  title: Teiginiai dėl veiklos rezultatų ir įrodymai
+  intro: Lentelėje parodyta, kaip tikrinamos standartinės platformos pretenzijos ir kur yra jų ribos. Konkrečios modelio vertės ir dokumentai patvirtinti patvirtintoje specifikacijoje.
+  columns:
+    claim: Ieškinys
+    applies: Taikoma
+    verification: Bandymas / patikrinimas
+    result: Rezultatas
+    limitations: Naudojimo apribojimai
+  rows:
+    - claim: Standžios sienos esant vardiniam slėgiui
+      applies: Drop-Stitch baseino modeliai
+      verification: Slėgio ir nuotėkio patikrinimas pagal patvirtintą modelio specifikaciją
+      result: Vienetai išleidžiami tik tada, kai jie atitinka sutartas specifikacijas
+      limitations: Standumas priklauso nuo pripūtimo iki kiekvienam modeliui nurodyto slėgio – žr. gaminio dokumentaciją
+    - claim: Modeliui būdingas darbinis slėgis
+      applies: Drop-Stitch baseino modeliai
+      verification: Tikslinis slėgis, apsauginio vožtuvo nustatymas ir bandymo kriterijai patvirtinti modelio specifikacijoje
+      result: Gamyboje ir tikrinant naudojamas patvirtintas tikslinis slėgis
+      limitations: Neviršykite kiekvieno modelio vardinio slėgio; didesnis slėgis nepadidina standumo saugiai
+    - claim: Kiekvienam modeliui nurodytas infliacijos laikas
+      applies: Standartiniai modeliai
+      verification: Išmatuota su nurodytu siurbliu ir patvirtinta gaminio dokumentacijoje
+      result: Pripūtimo laikas priklauso nuo modelio dydžio, siurblio ir aplinkos sąlygų
+      limitations: Neįtraukiamas aikštelės paruošimas ir vandens užpildymas – užpildymo laikas priklauso nuo baseino talpos ir vandens tiekimo
+    - claim: Drop-Stitch sienų konstrukcija
+      applies: Drop-Stitch kolekcijos
+      verification: Statyba nurodyta patvirtintoje medžiagų sąskaitoje ir parodyta gaminio vaizdo įrašuose, kur galima
+      result: Sienos konstrukcija atitinka patvirtintą gaminio specifikaciją
+      limitations: Sienos nėra skirtos sėdėti, stovėti ar šokinėti, nebent tai aiškiai leidžiama modelio dokumentacijoje. Visada laikykitės gaminio vadovo ir konkrečios vietos saugos reikalavimų.
+    - claim: UV atsparus dvisluoksnis PVC
+      applies: Drop-Stitch baseino modeliai
+      verification: Medžiagos specifikacijos ir tiekėjo dokumentai peržiūrėti kiekvienam projektui
+      result: Medžiagos pasirinkimai patvirtinami pagal tikslinės rinkos reikalavimus
+      limitations: Uždenkite baseiną, kai jis nenaudojamas, kad būtų ilgiausias medžiagos eksploatavimo laikas; ne sezono metu laikykite sausoje ir atokiau nuo saulės
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4
+      applies: Visi produktai
+      verification: Saugos informacija pateikiama kartu su gaminio dokumentacija
+      result: Visi Inflatable Pool Factory produktai atitinka EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4
+      limitations: Visada reikalinga nuolatinė suaugusiųjų priežiūra
+videos:
+  before: Infliacijos ir nelankstumo demonstraciniai vaizdo įrašai skelbiami adresu
+  linkLabel: Produkto vaizdo įrašai
+  after: Su kiekvienu gaminiu pateikiama modelio lygio saugos ir naudojimo dokumentacija.
+destructive:
+  title: 'Ardomasis bandymas: kaip įrodomas dizainas'
+  body: 'Be pirmiau nurodytų neardomųjų patikrų, kontroliuojamas ardomasis bandymas SOP (QMS dokumentas WI-QC-DS-2026-001) atitinka atrinktų vienetų dizainą: pagrindinio audinio nulupimo, pradūrimo ir −18°C sulenkimo bandymus; 55°C / 1.5× vardinio slėgio 48 valandų valkšnumo bandymas ir laipsniško sprogimo bandymas (≥1.5× vardinis slėgis); ir viso vandens konstrukcijos bandymai – 72 valandų hidrostatinė perkrova, 150 kg ratlankio apkrova, 500 švytuoklės smūgių ir ardomojo vožtuvo traukimo bandymai. Gedimai perduodami įvardytam savininkui ir per 48 valandas pateikiami korekciniai veiksmai.'
+  cta1: Perskaitykite destruktyvaus bandymo SOP
+  cta2: Paskelbti testo rezultatai (PDF)
+  cta3: 'Gamykliniai laboratoriniai testai: lupimasis, plyšimas, tempimas (Felizbay kampanija)'
+afterSales:
+  title: Įsipareigojimas po pardavimo
+  body: Į standartinius užsakymus įtrauktas remonto rinkinys, skirtas pataisyti vietoje. Atsarginių dalių ir pakaitinių komponentų galite gauti per mūsų palaikymo komandą adresu info@inflatablepoolfactory.com; prieinamumas ir sąlygos patvirtinami jūsų užsakyme. Didmeninės prekybos ir OEM partneriai gali aptarti atsarginių dalių planavimą su savo užsakymu.
+related:
+  title: Susiję B2B puslapiai
+  items:
+    - label: Gamybos procesas
+      href: /manufacturing
+    - label: Didmeninės prekybos programa
+      href: /wholesale
+    - label: OĮG / ODM
+      href: /oem-odm
+    - label: Gamykliniai laboratorijos testai (vaizdo įrašai ir ataskaitos)
+      href: /quality-control/factory-lab-tests
+    - label: Visos specifikacijos
+      href: /products/specs#pressure
+guides:
+  title: Vadovai pirkėjams
+  items:
+    - label: Slėgio bandymo paaiškinimas
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Sertifikavimo centras
+      href: /certifications
+    - label: Gamintojo pasirinkimas
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

@@ -1,0 +1,118 @@
+meta:
+  title: Kawalan & Ujian Kualiti Kolam Kembung
+  description: 'Kawalan kualiti kolam kembung: ujian tekanan dan kebocoran, pemeriksaan jahitan dan injap, pengesahan dimensi dan pembungkusan, dengan kaedah disahkan setiap projek.'
+breadcrumb: Kawalan Kualiti
+hero:
+  eyebrow: Kawalan Kualiti
+  title: Kawalan Kualiti & Ujian untuk Kolam Kembung
+  lead: Setiap projek bermula dengan pelan pemeriksaan yang dipersetujui. Halaman ini menerangkan rangka kerja QC yang kami gunakan untuk pengeluaran kumpulan Drop-Stitch; kaedah ujian, masa tahan, kriteria penerimaan dan dokumentasi pematuhan disahkan untuk setiap produk dan pasaran dalam spesifikasi yang diluluskan.
+  ctaPrimary: Minta Sebut Harga
+  ctaSecondary: Proses Pengilangan
+checks:
+  title: Enam Pusat Pemeriksaan QC
+  intro: Kawalan kualiti dirancang sebagai urutan semakan merentas pengeluaran, berakhir dengan pengesahan produk siap. Pusat pemeriksaan yang berkenaan disahkan dalam pelan pemeriksaan yang diluluskan.
+  items:
+    - icon: tabler:gauge
+      title: Ujian Tekanan & Kebocoran
+      description: Ujian tekanan dan kebocoran dilakukan mengikut kaedah, masa tahan dan kriteria penerimaan yang dipersetujui dalam spesifikasi pengeluaran yang diluluskan.
+    - icon: tabler:circle-dot
+      title: Pengesahan Injap & Pengedap
+      description: Pelabuhan pam penapis, injap tutup, injap longkang dan injap keselamatan terlebih inflasi diperiksa untuk kesesakan udara dan air mengikut pelan pemeriksaan yang dipersetujui selepas pengedap haba.
+    - icon: tabler:search
+      title: Pemeriksaan Jahitan & Rel
+      description: Jahitan dikimpal, jalur rel bertetulang dan penjuru diperiksa sebagai sebahagian daripada pelan pemeriksaan yang dipersetujui untuk kesinambungan, kerataan dan pematuhan spesifikasi.
+    - icon: tabler:ruler-measure
+      title: Kawalan Dimensi
+      description: Ketinggian, diameter dan kepersegian yang telah siap disemak mengikut lukisan atau spesifikasi kejuruteraan yang diluluskan.
+    - icon: tabler:shield
+      title: Pematuhan Bahan
+      description: Pilihan bahan, termasuk tahan UV dua lapisan Drop-Stitch PVC, disemak mengikut keperluan pasaran sasaran. Dokumentasi pematuhan disahkan setiap projek.
+    - icon: tabler:package-export
+      title: Pemeriksaan Pembungkusan & Pemuatan
+      description: Kemasukan (pam, kit pembaikan dan penutup jika berkenaan) disahkan terhadap senarai pembungkusan yang diluluskan sebelum pengedap karton dan pemuatan kontena.
+pressure:
+  title: Piawaian Ujian Tekanan
+  intro: Sasaran tekanan disahkan setiap model dalam spesifikasi yang diluluskan. Nilai di bawah menerangkan platform standard dan tidak menggantikan spesifikasi projek.
+  labels:
+    operating: Tekanan operasi yang disyorkan
+    maximum: Tekanan inflasi maksimum
+    relief: Pelepasan automatik injap pelepas tekanan
+  maximumSuffix: ambang pelepasan automatik injap pelega; jangan sekali-kali memaksa inflasi melepasinya
+  abovePrefix: Di atas
+claims:
+  title: Tuntutan & Bukti Prestasi
+  intro: Jadual menunjukkan cara tuntutan platform standard disahkan dan di mana hadnya. Nilai dan dokumentasi khusus model disahkan dalam spesifikasi yang diluluskan.
+  columns:
+    claim: Tuntutan
+    applies: Terpakai Pada
+    verification: Ujian / Pengesahan
+    result: Keputusan
+    limitations: Penggunaan Had
+  rows:
+    - claim: Dinding tegar pada tekanan terkadar
+      applies: Model kumpulan Drop-Stitch
+      verification: Pemeriksaan tekanan dan kebocoran terhadap spesifikasi model yang diluluskan
+      result: Unit dikeluarkan hanya apabila ia memenuhi spesifikasi yang dipersetujui
+      limitations: Ketegaran bergantung pada mengembung kepada tekanan yang ditentukan untuk setiap model — lihat dokumentasi produk
+    - claim: Tekanan operasi khusus model
+      applies: Model kumpulan Drop-Stitch
+      verification: Sasaran tekanan, tetapan injap pelega dan kriteria ujian disahkan dalam spesifikasi model
+      result: Pengeluaran dan pemeriksaan menggunakan sasaran tekanan yang diluluskan
+      limitations: Jangan melebihi tekanan terkadar untuk setiap model; tekanan yang lebih tinggi tidak meningkatkan kekakuan dengan selamat
+    - claim: Masa inflasi dinyatakan setiap model
+      applies: Model standard
+      verification: Diukur dengan pam yang ditentukan dan disahkan dalam dokumentasi produk
+      result: Masa inflasi bergantung pada saiz model, pam dan keadaan ambien
+      limitations: Tidak termasuk penyediaan tapak dan pengisian air — masa pengisian berbeza-beza mengikut kapasiti kolam dan bekalan air
+    - claim: Drop-Stitch pembinaan dinding
+      applies: Koleksi Drop-Stitch
+      verification: Pembinaan dinyatakan dalam bil bahan yang diluluskan dan ditunjukkan dalam video produk jika tersedia
+      result: Pembinaan dinding mengikut spesifikasi produk yang diluluskan
+      limitations: Dinding tidak direka bentuk untuk duduk, berdiri atau melompat melainkan dokumentasi model secara eksplisit membenarkannya. Sentiasa ikuti manual produk dan keperluan keselamatan khusus tapak.
+    - claim: Tahan UV dua lapisan PVC
+      applies: Model kumpulan Drop-Stitch
+      verification: Spesifikasi bahan dan dokumentasi pembekal disemak setiap projek
+      result: Pilihan bahan disahkan terhadap keperluan pasaran sasaran
+      limitations: Tutup kolam apabila tidak digunakan untuk hayat material paling lama; simpan kering dan jauh dari matahari di luar musim
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: Semua produk
+      verification: Maklumat keselamatan dihantar bersama dokumentasi produk
+      result: Semua produk Inflatable Pool Factory melepasi EN 16582-1, EN 16582-3, ASTM F2666-26 dan ANSI/PHTA/ICC-4
+      limitations: Pengawasan orang dewasa yang berterusan sentiasa diperlukan
+videos:
+  before: Video demo untuk inflasi dan ketegaran diterbitkan di
+  linkLabel: Video Produk
+  after: Dokumentasi keselamatan dan penggunaan peringkat model disediakan dengan setiap produk.
+destructive:
+  title: 'Ujian Memusnahkan: Cara Reka Bentuk Terbukti'
+  body: 'Di sebalik semakan tidak merosakkan di atas, SOP ujian merosakkan terkawal (dokumen QMS WI-QC-DS-2026-001) melayakkan reka bentuk itu sendiri pada unit sampel: ujian pengelupasan asas fabrik, tusukan dan lipatan −18°C; ujian rayapan 48 jam tekanan terkadar 55°C / 1.5× dan ujian pecah langkah (tekanan undian ≥1.5×); dan ujian struktur air penuh — beban hidrostatik 72 jam, beban rim 150 kg, 500 hentaman bandul dan ujian tarik injap yang merosakkan. Kegagalan dihalakan kepada pemilik yang dinamakan dengan tindakan pembetulan yang dikeluarkan dalam masa 48 jam.'
+  cta1: Baca SOP Ujian Merosakkan
+  cta2: Keputusan Ujian Terbitan (PDF)
+  cta3: 'Ujian Makmal Kilang: Kupas, Pecah, Tegangan (Kempen Felizbay)'
+afterSales:
+  title: Komitmen Selepas Jualan
+  body: Pesanan standard termasuk kit pembaikan untuk pembaikan medan. Alat ganti dan komponen gantian tersedia melalui pasukan sokongan kami di info@inflatablepoolfactory.com; ketersediaan dan syarat disahkan dengan pesanan anda. Rakan kongsi borong dan OEM boleh membincangkan perancangan alat ganti dengan pesanan mereka.
+related:
+  title: Halaman B2B Berkaitan
+  items:
+    - label: Proses Pengilangan
+      href: /manufacturing
+    - label: Program Borong
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Ujian Makmal Kilang (Video & Laporan)
+      href: /quality-control/factory-lab-tests
+    - label: Spesifikasi Penuh
+      href: /products/specs#pressure
+guides:
+  title: Panduan untuk Pembeli
+  items:
+    - label: Ujian Tekanan Diterangkan
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Pusat Pensijilan
+      href: /certifications
+    - label: Memilih Pengeluar
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

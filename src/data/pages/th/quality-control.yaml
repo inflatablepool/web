@@ -1,0 +1,118 @@
+meta:
+  title: การควบคุมและทดสอบคุณภาพสระน้ำเป่าลม
+  description: 'การควบคุมคุณภาพสระน้ำเป่าลม: การทดสอบแรงดันและการรั่วไหล การตรวจสอบตะเข็บและวาล์ว การตรวจสอบขนาดและการบรรจุ ด้วยวิธีการที่ยืนยันในแต่ละโครงการ'
+breadcrumb: การควบคุมคุณภาพ
+hero:
+  eyebrow: การควบคุมคุณภาพ
+  title: การควบคุมคุณภาพและการทดสอบสำหรับสระน้ำเป่าลม
+  lead: แต่ละโครงการเริ่มต้นด้วยแผนการตรวจสอบที่ตกลงกันไว้ หน้านี้อธิบายกรอบงาน QC ที่เราใช้กับการผลิตพูล Drop-Stitch วิธีทดสอบ เวลารอ เกณฑ์การยอมรับ และเอกสารการปฏิบัติตามข้อกำหนดได้รับการยืนยันสำหรับแต่ละผลิตภัณฑ์และตลาดในข้อกำหนดที่ได้รับอนุมัติ
+  ctaPrimary: ขอใบเสนอราคา
+  ctaSecondary: กระบวนการผลิต
+checks:
+  title: จุดตรวจ QC หกจุด
+  intro: มีการวางแผนการควบคุมคุณภาพตามลำดับการตรวจสอบตลอดการผลิต ซึ่งลงท้ายด้วยการตรวจสอบผลิตภัณฑ์สำเร็จรูป จุดตรวจที่เกี่ยวข้องได้รับการยืนยันในแผนการตรวจสอบที่ได้รับอนุมัติ
+  items:
+    - icon: tabler:gauge
+      title: การทดสอบแรงดันและการรั่ว
+      description: มีการทดสอบแรงดันและการรั่วไหลตามวิธีการ เวลาคงค้าง และเกณฑ์การยอมรับที่ตกลงไว้ในข้อกำหนดการผลิตที่ได้รับอนุมัติ
+    - icon: tabler:circle-dot
+      title: การตรวจสอบวาล์วและซีล
+      description: พอร์ตของปั๊มกรอง วาล์วปิด วาล์วระบายน้ำ และวาล์วนิรภัยที่สูบลมเกินจะได้รับการตรวจสอบความหนาแน่นของอากาศและน้ำตามแผนการตรวจสอบที่ตกลงไว้หลังจากการปิดผนึกด้วยความร้อน
+    - icon: tabler:search
+      title: การตรวจสอบตะเข็บและราง
+      description: รอยเชื่อม แถบรางเสริมแรง และมุมได้รับการตรวจสอบโดยเป็นส่วนหนึ่งของแผนการตรวจสอบที่ตกลงกันไว้เพื่อความต่อเนื่อง ความเรียบ และการยึดตามข้อกำหนด
+    - icon: tabler:ruler-measure
+      title: การควบคุมมิติ
+      description: มีการตรวจสอบความสูง เส้นผ่านศูนย์กลาง และความเหลี่ยมที่เสร็จสิ้นแล้วโดยเทียบกับแบบหรือข้อกำหนดทางวิศวกรรมที่ได้รับอนุมัติ
+    - icon: tabler:shield
+      title: การปฏิบัติตามข้อกำหนดของวัสดุ
+      description: ตัวเลือกวัสดุ รวมถึง Drop-Stitch PVC สองชั้นที่ทนทานต่อรังสียูวี ได้รับการตรวจสอบโดยเทียบกับข้อกำหนดของตลาดเป้าหมาย เอกสารการปฏิบัติตามข้อกำหนดได้รับการยืนยันตามโครงการ
+    - icon: tabler:package-export
+      title: การตรวจสอบการบรรจุและการโหลด
+      description: สิ่งที่รวมอยู่ในนั้น (ปั๊ม ชุดซ่อม และฝาครอบ หากมี) ได้รับการตรวจสอบกับรายการบรรจุภัณฑ์ที่ได้รับอนุมัติก่อนการปิดผนึกกล่องและการบรรจุภาชนะ
+pressure:
+  title: มาตรฐานการทดสอบแรงดัน
+  intro: เป้าหมายแรงกดได้รับการยืนยันต่อรุ่นในสเปคที่ได้รับอนุมัติ ค่าด้านล่างอธิบายแพลตฟอร์มมาตรฐานและไม่ได้แทนที่ข้อกำหนดเฉพาะของโครงการ
+  labels:
+    operating: แรงดันใช้งานที่แนะนำ
+    maximum: แรงดันลมสูงสุด
+    relief: วาล์วระบายแรงดันปล่อยอัตโนมัติ
+  maximumSuffix: เกณฑ์การปล่อยวาล์วระบายอัตโนมัติ อย่าบังคับอัตราเงินเฟ้อให้ผ่านพ้นไป
+  abovePrefix: ข้างบน
+claims:
+  title: การกล่าวอ้างประสิทธิภาพและหลักฐาน
+  intro: ตารางแสดงวิธีการตรวจสอบการอ้างสิทธิ์แพลตฟอร์มมาตรฐานและขีดจำกัด ค่าและเอกสารประกอบเฉพาะรุ่นได้รับการยืนยันในข้อกำหนดจำเพาะที่ได้รับอนุมัติ
+  columns:
+    claim: การเรียกร้อง
+    applies: ใช้กับ
+    verification: ทดสอบ / ยืนยัน
+    result: ผลลัพธ์
+    limitations: ใช้ข้อจำกัด
+  rows:
+    - claim: ผนังแข็งที่แรงดันที่กำหนด
+      applies: รุ่นพูล Drop-Stitch
+      verification: ตรวจสอบแรงดันและรอยรั่วตามข้อกำหนดรุ่นที่ได้รับอนุมัติ
+      result: ยูนิตจะปล่อยออกมาเมื่อมีคุณสมบัติตรงตามข้อกำหนดที่ตกลงกันไว้เท่านั้น
+      limitations: ความแข็งแกร่งขึ้นอยู่กับแรงดันลมที่ระบุสำหรับแต่ละรุ่น — ดูเอกสารประกอบของผลิตภัณฑ์
+    - claim: แรงดันใช้งานเฉพาะรุ่น
+      applies: รุ่นพูล Drop-Stitch
+      verification: เป้าหมายความดัน การตั้งค่าวาล์วระบาย และเกณฑ์การทดสอบได้รับการยืนยันในข้อกำหนดเฉพาะของรุ่น
+      result: การผลิตและการตรวจสอบใช้เป้าหมายแรงดันที่ได้รับอนุมัติ
+      limitations: อย่าให้แรงดันเกินพิกัดสำหรับแต่ละรุ่น แรงดันสูงไม่ได้เพิ่มความแข็งอย่างปลอดภัย
+    - claim: เวลาเงินเฟ้อที่ระบุต่อรุ่น
+      applies: รุ่นมาตรฐาน
+      verification: วัดด้วยปั๊มที่ระบุและยืนยันในเอกสารประกอบผลิตภัณฑ์
+      result: เวลาการเติมลมขึ้นอยู่กับขนาดรุ่น ปั๊ม และสภาวะแวดล้อม
+      limitations: ไม่รวมการเตรียมสถานที่และการเติมน้ำ — เวลาในการเติมจะแตกต่างกันไปตามความจุของสระน้ำและการจ่ายน้ำ
+    - claim: โครงสร้างผนัง Drop-Stitch
+      applies: คอลเลกชัน Drop-Stitch
+      verification: การก่อสร้างระบุไว้ในรายการวัสดุที่ได้รับอนุมัติและแสดงในวิดีโอผลิตภัณฑ์หากมี
+      result: โครงสร้างผนังเป็นไปตามข้อกำหนดของผลิตภัณฑ์ที่ได้รับอนุมัติ
+      limitations: กำแพงไม่ได้ออกแบบมาสำหรับการนั่ง ยืน หรือกระโดด เว้นแต่ในเอกสารประกอบรุ่นจะอนุญาตอย่างชัดเจน ปฏิบัติตามคู่มือผลิตภัณฑ์และข้อกำหนดด้านความปลอดภัยเฉพาะสถานที่เสมอ
+    - claim: PVC สองชั้นทนรังสียูวี
+      applies: รุ่นพูล Drop-Stitch
+      verification: ตรวจสอบข้อกำหนดวัสดุและเอกสารประกอบของซัพพลายเออร์ตามโครงการ
+      result: ตัวเลือกวัสดุได้รับการยืนยันตามข้อกำหนดของตลาดเป้าหมาย
+      limitations: ปิดสระเมื่อไม่ได้ใช้งานเพื่ออายุการใช้งานของวัสดุที่ยาวนานที่สุด เก็บให้แห้งและพ้นแสงแดดในช่วงนอกฤดู
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: สินค้าทั้งหมด
+      verification: ข้อมูลด้านความปลอดภัยมาพร้อมกับเอกสารประกอบของผลิตภัณฑ์
+      result: ผลิตภัณฑ์ Inflatable Pool Factory ทั้งหมดผ่าน EN 16582-1, EN 16582-3, ASTM F2666-26 และ ANSI/PHTA/ICC-4
+      limitations: ต้องมีผู้ใหญ่คอยดูแลอยู่เสมอ
+videos:
+  before: เผยแพร่วิดีโอสาธิตเกี่ยวกับอัตราเงินเฟ้อและความแข็งแกร่งได้ที่
+  linkLabel: วิดีโอผลิตภัณฑ์
+  after: มีเอกสารประกอบด้านความปลอดภัยและการใช้งานระดับรุ่นมาพร้อมกับผลิตภัณฑ์แต่ละรายการ
+destructive:
+  title: 'การทดสอบเชิงทำลาย: การออกแบบได้รับการพิสูจน์อย่างไร'
+  body: 'นอกเหนือจากการตรวจสอบโดยไม่ทำลายข้างต้นแล้ว SOP การทดสอบการทำลายล้างแบบควบคุม (เอกสาร QMS WI-QC-DS-2026-001) ยังรับรองการออกแบบในหน่วยตัวอย่าง: การทดสอบการลอกผ้าฐาน การเจาะและการพับ −18°C; การทดสอบการคืบของแรงดันพิกัด 55°C / 1.5× เป็นเวลา 48 ชั่วโมง และการทดสอบการระเบิดแบบสเต็ปอัพ (แรงดันพิกัด ≥1.5×); และการทดสอบโครงสร้างน้ำแบบเต็ม — ภาวะโอเวอร์โหลดของอุทกสถิตเป็นเวลา 72 ชั่วโมง, ภาระที่ขอบ 150 kg, การกระแทกลูกตุ้ม 500 ครั้ง และการทดสอบแรงดึงของวาล์วแบบทำลาย ความล้มเหลวจะถูกส่งไปยังเจ้าของที่ระบุชื่อพร้อมการดำเนินการแก้ไขที่ออกให้ภายใน 48 ชั่วโมง'
+  cta1: อ่าน SOP การทดสอบแบบทำลายล้าง
+  cta2: ผลการทดสอบที่เผยแพร่ (PDF)
+  cta3: 'การทดสอบในห้องปฏิบัติการของโรงงาน: การลอก การระเบิด แรงดึง (แคมเปญ Felizbay)'
+afterSales:
+  title: ความมุ่งมั่นหลังการขาย
+  body: คำสั่งซื้อมาตรฐานประกอบด้วยชุดซ่อมสำหรับการแก้ไขภาคสนาม อะไหล่และส่วนประกอบทดแทนมีจำหน่ายผ่านทีมสนับสนุนของเราที่ info@inflatablepoolfactory.com ความพร้อมใช้งานและข้อกำหนดได้รับการยืนยันพร้อมกับคำสั่งซื้อของคุณ คู่ค้าขายส่งและ OEM สามารถหารือเกี่ยวกับการวางแผนชิ้นส่วนอะไหล่พร้อมกับคำสั่งซื้อของตนได้
+related:
+  title: หน้า B2B ที่เกี่ยวข้อง
+  items:
+    - label: กระบวนการผลิต
+      href: /manufacturing
+    - label: โปรแกรมขายส่ง
+      href: /wholesale
+    - label: โออีเอ็ม/โอดีเอ็ม
+      href: /oem-odm
+    - label: การทดสอบในห้องปฏิบัติการของโรงงาน (วิดีโอและรายงาน)
+      href: /quality-control/factory-lab-tests
+    - label: ข้อมูลจำเพาะแบบเต็ม
+      href: /products/specs#pressure
+guides:
+  title: คำแนะนำสำหรับผู้ซื้อ
+  items:
+    - label: อธิบายการทดสอบแรงดัน
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: ศูนย์รับรอง
+      href: /certifications
+    - label: การเลือกผู้ผลิต
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

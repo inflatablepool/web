@@ -1,0 +1,118 @@
+meta:
+  title: בקרת איכות ובדיקות של בריכה מתנפחת
+  description: 'בקרת איכות בריכה מתנפחת: בדיקת לחץ ודליפה, בדיקות תפרים ושסתומים, אימות מימד ואריזה, עם שיטות מאושרות לפי פרויקט.'
+breadcrumb: בקרת איכות
+hero:
+  eyebrow: בקרת איכות
+  title: בקרת איכות ובדיקות עבור בריכות מתנפחות
+  lead: כל פרויקט מתחיל בתוכנית בדיקה מוסכמת. דף זה מתאר את מסגרת ה-QC שאנו מיישמים לייצור מאגר Drop-Stitch; שיטות בדיקה, זמני החזקה, קריטריוני קבלה ותיעוד תאימות מאושרים עבור כל מוצר ושוק במפרט המאושר.
+  ctaPrimary: בקש הצעת מחיר
+  ctaSecondary: תהליך ייצור
+checks:
+  title: שש מחסומי QC
+  intro: בקרת איכות מתוכננת כרצף של בדיקות לאורך הייצור, המסתיימת באימות המוצר המוגמר. המחסומים הרלוונטיים מאושרים בתוכנית הבידוק המאושרת.
+  items:
+    - icon: tabler:gauge
+      title: בדיקת לחץ ודליפה
+      description: בדיקת לחץ ודליפה מתבצעת לפי השיטה, זמן ההחזקה וקריטריוני הקבלה המוסכמים במפרט הייצור המאושר.
+    - icon: tabler:circle-dot
+      title: אימות שסתום ואטימה
+      description: יציאות משאבת מסנן, שסתומי סגירה, שסתומי ניקוז ושסתומי בטיחות לניפוח יתר נבדקים לאטימות אוויר ומים לפי תוכנית הבדיקה המוסכמת לאחר איטום חום.
+    - icon: tabler:search
+      title: בדיקת תפר ומסילה
+      description: תפרים מרותכים, פסי מסילה מחוזקים ופינות נבדקים כחלק מתוכנית הבדיקה המוסכמת להמשכיות, שטוחות ועמידה במפרט.
+    - icon: tabler:ruler-measure
+      title: בקרת מימד
+      description: גובה, קוטר וריבוע מוגמרים נבדקים מול השרטוטים או המפרט ההנדסי המאושר.
+    - icon: tabler:shield
+      title: תאימות לחומרים
+      description: אפשרויות חומר, כולל Drop-Stitch PVC שכבתית עמידה בפני UV, נבדקות מול דרישות שוק היעד. תיעוד תאימות מאושר לכל פרויקט.
+    - icon: tabler:package-export
+      title: בדיקת אריזה וטעינה
+      description: תכלילים (משאבה, ערכת תיקון וכיסויים במידת האפשר) מאומתים מול רשימת האריזה המאושרת לפני איטום הקרטון והעמסת מיכל.
+pressure:
+  title: תקני בדיקת לחץ
+  intro: יעדי לחץ מאושרים לכל דגם במפרט המאושר. הערכים להלן מתארים את הפלטפורמה הסטנדרטית ואינם מחליפים את מפרט הפרויקט.
+  labels:
+    operating: לחץ הפעלה מומלץ
+    maximum: לחץ ניפוח מקסימלי
+    relief: שחרור אוטומטי של שסתום שחרור לחץ
+  maximumSuffix: סף השחרור האוטומטי של שסתום ההקלה; לעולם אל תכריח את האינפלציה לעבור אותה
+  abovePrefix: למעלה
+claims:
+  title: תביעות ביצועים והוכחות
+  intro: הטבלה מראה כיצד תביעות פלטפורמה סטנדרטיות מאומתות והיכן הגבולות שלהן. ערכים ותיעוד ספציפיים לדגם מאושרים במפרט המאושר.
+  columns:
+    claim: תביעה
+    applies: חל על
+    verification: בדיקה / אימות
+    result: תוצאה
+    limitations: השתמש בהגבלות
+  rows:
+    - claim: קירות קשיחים בלחץ מדורג
+      applies: דגמי בריכות Drop-Stitch
+      verification: בדיקת לחץ ודליפה מול מפרט הדגם המאושר
+      result: יחידות משוחררות רק כשהן עומדות במפרט המוסכם
+      limitations: הקשיחות תלויה בניפוח ללחץ שצוין עבור כל דגם - ראה תיעוד המוצר
+    - claim: לחץ הפעלה ספציפי לדגם
+      applies: דגמי בריכות Drop-Stitch
+      verification: יעד הלחץ, הגדרת שסתום ההקלה וקריטריוני הבדיקה מאושרים במפרט הדגם
+      result: ייצור ובדיקה משתמשים ביעד הלחץ המאושר
+      limitations: אל תחרוג מהלחץ המדורג עבור כל דגם; לחץ גבוה יותר אינו מגביר את הנוקשות בבטחה
+    - claim: זמן האינפלציה נקוב לפי דגם
+      applies: דגמים סטנדרטיים
+      verification: נמדד עם המשאבה שצוינה ואושר בתיעוד המוצר
+      result: זמן הניפוח תלוי בגודל הדגם, המשאבה ותנאי הסביבה
+      limitations: לא כולל הכנת האתר ומילוי מים - זמן המילוי משתנה בהתאם לקיבולת הבריכה ואספקת המים
+    - claim: בניית קיר Drop-Stitch
+      applies: אוספי Drop-Stitch
+      verification: הבנייה מצוינת בכתב החומרים המאושר ומוצגת בסרטוני מוצר כאשר היא זמינה
+      result: בניית הקיר פועלת בהתאם למפרט המוצר המאושר
+      limitations: קירות אינם מיועדים לישיבה, עמידה או קפיצה אלא אם תיעוד הדגם מתיר זאת במפורש. פעל תמיד לפי מדריך המוצר ודרישות הבטיחות הספציפיות לאתר.
+    - claim: שכבה כפולה PVC עמידה בפני UV
+      applies: דגמי בריכות Drop-Stitch
+      verification: מפרט חומר ותיעוד ספק נבדק לפי פרויקט
+      result: אפשרויות חומר מאושרות מול דרישות שוק היעד
+      limitations: כסו את הבריכה כאשר אינה בשימוש למשך חיי החומר הארוכים ביותר; לאחסן יבש ומחוץ לשמש מחוץ לעונה
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 ו-ANSI/PHTA/ICC-4
+      applies: כל המוצרים
+      verification: מידע בטיחות נשלח עם תיעוד המוצר
+      result: כל מוצרי Inflatable Pool Factory עוברים את EN 16582-1, EN 16582-3, ASTM F2666-26 ו-ANSI/PHTA/ICC-4
+      limitations: תמיד נדרשת השגחת מבוגרים מתמדת
+videos:
+  before: סרטוני הדגמה לאינפלציה ונוקשות מתפרסמים ב
+  linkLabel: סרטוני מוצר
+  after: תיעוד בטיחות ושימוש ברמת הדגם מסופק עם כל מוצר.
+destructive:
+  title: 'בדיקה הרסנית: כיצד מוכח העיצוב'
+  body: 'מעבר לבדיקות הלא-הרסניות לעיל, SOP לבדיקה הרסנית מבוקרת (מסמך QMS WI-QC-DS-2026-001) מכשיר את העיצוב עצמו ביחידות שנדגמו: בדיקות קילוף, ניקוב ו-−18°C של בד בסיס; בדיקת זחילה בלחץ מדורג 55°C / 1.5× של 48 שעות ובדיקת התפרצות מדרגה (לחץ מדורג ≥1.5×); ובדיקות מבניות במים מלאים - עומס יתר הידרוסטטי של 72 שעות, עומס חישוק 150 kg, 500 פגיעות של מטוטלת ובדיקות משיכת שסתומים הרסניות. כשלים מנותבים לבעלים עם שם פעולה מתקנת תוך 48 שעות.'
+  cta1: קרא את ה-SOP של בדיקות הרסניות
+  cta2: תוצאות בדיקה שפורסמו (PDF)
+  cta3: 'בדיקות מעבדה במפעל: קילוף, פרץ, מתיחה (קמפיין Felizbay)'
+afterSales:
+  title: התחייבות לאחר המכירה
+  body: הזמנות סטנדרטיות כוללות ערכת תיקון לתיקוני שטח. חלקי חילוף ורכיבי חילוף זמינים דרך צוות התמיכה שלנו בכתובת info@inflatablepoolfactory.com; הזמינות והתנאים מאושרים עם ההזמנה שלך. שותפים סיטונאיים ו-OEM יכולים לדון בתכנון חלקי חילוף עם ההזמנה שלהם.
+related:
+  title: דפי B2B קשורים
+  items:
+    - label: תהליך ייצור
+      href: /manufacturing
+    - label: תוכנית סיטונאות
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: בדיקות מעבדה במפעל (סרטונים ודוחות)
+      href: /quality-control/factory-lab-tests
+    - label: מפרט מלא
+      href: /products/specs#pressure
+guides:
+  title: מדריכים לקונים
+  items:
+    - label: הסבר על בדיקת לחץ
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: מרכז הסמכה
+      href: /certifications
+    - label: בחירת יצרן
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

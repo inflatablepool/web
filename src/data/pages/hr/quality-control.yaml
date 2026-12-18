@@ -1,0 +1,118 @@
+meta:
+  title: Kontrola i testiranje kvalitete bazena na napuhavanje
+  description: 'Kontrola kvalitete bazena na napuhavanje: ispitivanje tlaka i curenja, provjera spojeva i ventila, provjera dimenzija i pakiranja, s metodama potvrđenim po projektu.'
+breadcrumb: Kontrola kvalitete
+hero:
+  eyebrow: Kontrola kvalitete
+  title: Kontrola i testiranje kvalitete za bazene na napuhavanje
+  lead: Svaki projekt počinje s dogovorenim planom inspekcije. Ova stranica opisuje QC okvir koji primjenjujemo na proizvodnju skupa Drop-Stitch; metode ispitivanja, vremena zadržavanja, kriteriji prihvaćanja i dokumentacija o sukladnosti potvrđeni su za svaki proizvod i tržište u odobrenoj specifikaciji.
+  ctaPrimary: Zatražite ponudu
+  ctaSecondary: Proizvodni proces
+checks:
+  title: Šest QC kontrolnih točaka
+  intro: Kontrola kvalitete planirana je kao slijed provjera u cijeloj proizvodnji, završavajući provjerom gotovog proizvoda. Primjenjive kontrolne točke potvrđene su u odobrenom planu inspekcije.
+  items:
+    - icon: tabler:gauge
+      title: Ispitivanje tlaka i nepropusnosti
+      description: Ispitivanje tlaka i nepropusnosti provodi se prema metodi, vremenu zadržavanja i kriterijima prihvatljivosti dogovorenim u odobrenoj proizvodnoj specifikaciji.
+    - icon: tabler:circle-dot
+      title: Provjera ventila i brtvila
+      description: Priključci filtarske pumpe, ventili za zatvaranje, odvodni ventili i sigurnosni ventili za prenapuhavanje provjeravaju se na nepropusnost za zrak i vodu u skladu s dogovorenim planom inspekcije nakon toplinskog brtvljenja.
+    - icon: tabler:search
+      title: Provjera šavova i tračnica
+      description: Zavareni šavovi, ojačane tračnice i uglovi provjeravaju se kao dio dogovorenog plana inspekcije za kontinuitet, ravnost i pridržavanje specifikacija.
+    - icon: tabler:ruler-measure
+      title: Kontrola dimenzija
+      description: Gotova visina, promjer i pravokutnost provjeravaju se prema odobrenim inženjerskim nacrtima ili specifikacijama.
+    - icon: tabler:shield
+      title: Usklađenost materijala
+      description: Opcije materijala, uključujući dvoslojni Drop-Stitch PVC otporan na UV zračenje, provjeravaju se prema zahtjevima ciljnog tržišta. Dokumentacija o sukladnosti potvrđuje se po projektu.
+    - icon: tabler:package-export
+      title: Provjera pakiranja i utovara
+      description: Uključci (pumpa, kit za popravak i poklopci gdje su primjenjivi) provjeravaju se prema odobrenom popisu pakiranja prije zatvaranja kartona i utovara spremnika.
+pressure:
+  title: Standardi ispitivanja tlaka
+  intro: Ciljni tlakovi potvrđeni su po modelu u odobrenoj specifikaciji. Vrijednosti ispod opisuju standardnu ​​platformu i ne zamjenjuju specifikaciju projekta.
+  labels:
+    operating: Preporučeni radni tlak
+    maximum: Maksimalni tlak napuhavanja
+    relief: Automatsko otpuštanje ventila za smanjenje tlaka
+  maximumSuffix: prag automatskog otpuštanja rasteretnog ventila; nikada ne tjerajte inflaciju preko nje
+  abovePrefix: Gore
+claims:
+  title: Tvrdnje o učinku i dokazi
+  intro: Tablica pokazuje kako se provjeravaju zahtjevi standardne platforme i gdje su njihova ograničenja. Vrijednosti i dokumentacija specifične za model potvrđene su u odobrenoj specifikaciji.
+  columns:
+    claim: Zahtjev
+    applies: Odnosi se na
+    verification: Test/Provjera
+    result: Rezultat
+    limitations: Ograničenja korištenja
+  rows:
+    - claim: Krute stijenke pri nazivnom tlaku
+      applies: Drop-Stitch modeli bazena
+      verification: Provjera tlaka i curenja prema odobrenim specifikacijama modela
+      result: Jedinice se puštaju u promet samo kada zadovolje dogovorenu specifikaciju
+      limitations: Rigidnost ovisi o napuhavanju do tlaka navedenog za svaki model — pogledajte dokumentaciju proizvoda
+    - claim: Radni tlak specifičan za model
+      applies: Drop-Stitch modeli bazena
+      verification: Ciljni tlak, postavka sigurnosnog ventila i kriteriji ispitivanja potvrđeni su u specifikaciji modela
+      result: Proizvodnja i inspekcija koriste odobreni ciljani tlak
+      limitations: Nemojte prekoračiti nazivni tlak za svaki model; viši tlak ne povećava sigurno krutost
+    - claim: Vrijeme napuhavanja navedeno po modelu
+      applies: Standardni modeli
+      verification: Izmjereno s navedenom pumpom i potvrđeno u dokumentaciji proizvoda
+      result: Vrijeme napuhavanja ovisi o veličini modela, pumpi i uvjetima okoline
+      limitations: Isključuje pripremu lokacije i punjenje vodom — vrijeme punjenja ovisi o kapacitetu bazena i opskrbi vodom
+    - claim: Drop-Stitch zidna konstrukcija
+      applies: Zbirke Drop-Stitch
+      verification: Konstrukcija je navedena u odobrenom popisu materijala i prikazana u videozapisima proizvoda gdje su dostupni
+      result: Konstrukcija zida slijedi odobrenu specifikaciju proizvoda
+      limitations: Zidovi nisu dizajnirani za sjedenje, stajanje ili skakanje osim ako dokumentacija modela to izričito dopušta. Uvijek slijedite priručnik za proizvod i sigurnosne zahtjeve specifične za mjesto.
+    - claim: Dvoslojni PVC otporan na UV zrake
+      applies: Drop-Stitch modeli bazena
+      verification: Specifikacija materijala i dokumentacija dobavljača pregledani po projektu
+      result: Opcije materijala potvrđene su prema zahtjevima ciljnog tržišta
+      limitations: Pokrijte bazen kada se ne koristi za najdulji životni vijek materijala; izvan sezone čuvajte na suhom i izvan sunca
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: Svi proizvodi
+      verification: Sigurnosne informacije isporučuju se s dokumentacijom proizvoda
+      result: Svi Inflatable Pool Factory proizvodi prolaze EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4
+      limitations: Uvijek je potreban stalni nadzor odrasle osobe
+videos:
+  before: Demo video zapisi za napuhavanje i krutost objavljeni su na
+  linkLabel: Videozapisi proizvoda
+  after: Dokumentacija o sigurnosti i uporabi na razini modela priložena je uz svaki proizvod.
+destructive:
+  title: 'Destruktivno testiranje: Kako je dizajn dokazan'
+  body: 'Osim gore navedenih provjera bez razaranja, SOP za kontrolirano ispitivanje razaranjem (QMS dokument WI-QC-DS-2026-001) kvalificira sam dizajn na uzorkovanim jedinicama: test ljuštenja, probijanja i −18°C savijanja osnovne tkanine; 48-satno ispitivanje puzanja 55°C / 1.5× nazivnog tlaka i ispitivanje pucanja s povećanjem (≥1.5× nazivni tlak); i testovi konstrukcije u punoj vodi — 72-satno hidrostatsko preopterećenje, opterećenje ruba 150 kg, 500 udaraca njihala i destruktivni testovi povlačenja ventila. Kvarovi se usmjeravaju imenovanom vlasniku s korektivnom radnjom izdanom u roku od 48 sati.'
+  cta1: Pročitajte SOP za destruktivno ispitivanje
+  cta2: Objavljeni rezultati testa (PDF)
+  cta3: 'Tvornički laboratorijski testovi: ljuštenje, pucanje, rastezanje (Felizbay kampanja)'
+afterSales:
+  title: Obveza nakon prodaje
+  body: Standardne narudžbe uključuju komplet za popravak za popravke na terenu. Rezervni dijelovi i zamjenske komponente dostupni su putem našeg tima za podršku na info@inflatablepoolfactory.com; dostupnost i uvjeti potvrđeni su vašom narudžbom. Veleprodajni i OEM partneri mogu razgovarati o planiranju rezervnih dijelova uz svoju narudžbu.
+related:
+  title: Srodne B2B stranice
+  items:
+    - label: Proizvodni proces
+      href: /manufacturing
+    - label: Program veleprodaje
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Tvornički laboratorijski testovi (video zapisi i izvješća)
+      href: /quality-control/factory-lab-tests
+    - label: Potpune specifikacije
+      href: /products/specs#pressure
+guides:
+  title: Vodiči za kupce
+  items:
+    - label: Objašnjenje ispitivanja tlaka
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Certifikacijski centar
+      href: /certifications
+    - label: Odabir proizvođača
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

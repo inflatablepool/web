@@ -1,0 +1,118 @@
+meta:
+  title: مراقبة جودة حمامات السباحة القابلة للنفخ واختبارها
+  description: 'مراقبة جودة حوض السباحة القابل للنفخ: اختبار الضغط والتسرب، وفحص اللحامات والصمامات، والتحقق من الأبعاد والتعبئة، مع الأساليب المؤكدة لكل مشروع.'
+breadcrumb: مراقبة الجودة
+hero:
+  eyebrow: مراقبة الجودة
+  title: مراقبة الجودة واختبار حمامات السباحة القابلة للنفخ
+  lead: يبدأ كل مشروع بخطة تفتيش متفق عليها. تصف هذه الصفحة إطار مراقبة الجودة الذي نطبقه على إنتاج حوض السباحة Drop-Stitch؛ يتم تأكيد طرق الاختبار وأوقات الانتظار ومعايير القبول ووثائق الامتثال لكل منتج وسوق في المواصفات المعتمدة.
+  ctaPrimary: اطلب عرض أسعار
+  ctaSecondary: عملية التصنيع
+checks:
+  title: ست نقاط تفتيش لمراقبة الجودة
+  intro: يتم التخطيط لمراقبة الجودة كسلسلة من عمليات الفحص عبر الإنتاج، وتنتهي بالتحقق من المنتج النهائي. يتم تأكيد نقاط التفتيش المعمول بها في خطة التفتيش المعتمدة.
+  items:
+    - icon: tabler:gauge
+      title: اختبار الضغط والتسرب
+      description: يتم إجراء اختبار الضغط والتسرب على الطريقة ووقت الاحتفاظ ومعايير القبول المتفق عليها في مواصفات الإنتاج المعتمدة.
+    - icon: tabler:circle-dot
+      title: التحقق من الصمامات والختم
+      description: يتم فحص منافذ مضخة الترشيح، وصمامات الإغلاق، وصمامات الصرف، وصمامات الأمان للتضخم الزائد للتأكد من إحكام الهواء والماء وفقًا لخطة الفحص المتفق عليها بعد الختم الحراري.
+    - icon: tabler:search
+      title: فحص الدرزات والسكك الحديدية
+      description: يتم فحص اللحامات الملحومة وأشرطة السكك الحديدية والزوايا كجزء من خطة التفتيش المتفق عليها من أجل الاستمرارية والتسطيح والالتزام بالمواصفات.
+    - icon: tabler:ruler-measure
+      title: التحكم في الأبعاد
+      description: يتم فحص الارتفاع النهائي والقطر والتربيع وفقًا للرسومات أو المواصفات الهندسية المعتمدة.
+    - icon: tabler:shield
+      title: الامتثال للمواد
+      description: تتم مراجعة خيارات المواد، بما في ذلك الطبقة المزدوجة المقاومة للأشعة فوق البنفسجية Drop-Stitch PVC، وفقًا لمتطلبات السوق المستهدفة. يتم تأكيد وثائق الامتثال لكل مشروع.
+    - icon: tabler:package-export
+      title: فحص التعبئة والتحميل
+      description: يتم التحقق من الادراج (المضخة ومجموعة الإصلاح والأغطية حيثما ينطبق ذلك) وفقًا لقائمة التعبئة المعتمدة قبل ختم الكرتون وتحميل الحاوية.
+pressure:
+  title: معايير اختبار الضغط
+  intro: يتم تأكيد أهداف الضغط لكل نموذج في المواصفات المعتمدة. تصف القيم أدناه النظام الأساسي القياسي ولا تحل محل مواصفات المشروع.
+  labels:
+    operating: ضغط التشغيل الموصى به
+    maximum: الحد الأقصى لضغط النفخ
+    relief: التحرير التلقائي لصمام تخفيف الضغط
+  maximumSuffix: عتبة التحرير التلقائي لصمام التنفيس؛ لا تجبر التضخم على تجاوزه أبدًا
+  abovePrefix: أعلاه
+claims:
+  title: مطالبات وأدلة الأداء
+  intro: يوضح الجدول كيفية التحقق من مطالبات النظام الأساسي القياسية وحدودها. يتم تأكيد القيم والوثائق الخاصة بالنموذج في المواصفات المعتمدة.
+  columns:
+    claim: إدعاء
+    applies: ينطبق على
+    verification: الاختبار / التحقق
+    result: النتيجة
+    limitations: قيود الاستخدام
+  rows:
+    - claim: جدران صلبة عند الضغط المقدر
+      applies: نماذج حمامات السباحة Drop-Stitch
+      verification: فحص الضغط والتسرب وفقًا لمواصفات الطراز المعتمد
+      result: لا يتم إصدار الوحدات إلا عندما تستوفي المواصفات المتفق عليها
+      limitations: تعتمد الصلابة على النفخ إلى الضغط المحدد لكل نموذج - راجع وثائق المنتج
+    - claim: ضغط التشغيل الخاص بالنموذج
+      applies: نماذج حمامات السباحة Drop-Stitch
+      verification: تم تأكيد هدف الضغط وإعداد صمام التنفيس ومعايير الاختبار في مواصفات النموذج
+      result: يستخدم الإنتاج والفحص هدف الضغط المعتمد
+      limitations: لا تتجاوز الضغط المقدر لكل نموذج؛ الضغط العالي لا يزيد من الصلابة بشكل آمن
+    - claim: وقت التضخم المذكور لكل نموذج
+      applies: النماذج القياسية
+      verification: تم القياس باستخدام المضخة المحددة وتم تأكيده في وثائق المنتج
+      result: يعتمد وقت النفخ على حجم النموذج والمضخة والظروف المحيطة
+      limitations: لا يشمل إعداد الموقع وتعبئة المياه — يختلف وقت التعبئة باختلاف سعة حوض السباحة وإمدادات المياه
+    - claim: بناء الجدار Drop-Stitch
+      applies: مجموعات Drop-Stitch
+      verification: يتم تحديد البناء في فاتورة المواد المعتمدة ويظهر في مقاطع فيديو المنتج حيثما كان ذلك متاحًا
+      result: يتبع بناء الجدار مواصفات المنتج المعتمدة
+      limitations: الجدران غير مصممة للجلوس أو الوقوف أو القفز ما لم تسمح الوثائق النموذجية بذلك صراحة. اتبع دائمًا دليل المنتج ومتطلبات السلامة الخاصة بالموقع.
+    - claim: طبقة مزدوجة PVC مقاومة للأشعة فوق البنفسجية
+      applies: نماذج حمامات السباحة Drop-Stitch
+      verification: مراجعة مواصفات المواد ووثائق المورد لكل مشروع
+      result: يتم تأكيد خيارات المواد وفقًا لمتطلبات السوق المستهدفة
+      limitations: قم بتغطية حوض السباحة عند عدم استخدامه لأطول عمر مادي؛ تخزين جاف وبعيدا عن الشمس في غير موسمها
+    - claim: EN 16582-1، EN 16582-3، ASTM F2666-26 وANSI/PHTA/ICC-4
+      applies: جميع المنتجات
+      verification: يتم تضمين معلومات السلامة مع وثائق المنتج
+      result: تجتاز جميع منتجات Inflatable Pool Factory EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4
+      limitations: يلزم دائمًا الإشراف المستمر من قبل البالغين
+videos:
+  before: تم نشر مقاطع فيديو تجريبية للتضخم والصلابة في
+  linkLabel: فيديوهات المنتج
+  after: يتم توفير وثائق السلامة والاستخدام على مستوى النموذج مع كل منتج.
+destructive:
+  title: 'الاختبار المدمر: كيف يتم إثبات التصميم'
+  body: 'إلى جانب عمليات الفحص غير المدمرة المذكورة أعلاه، فإن إجراء التشغيل المعياري (SOP) للاختبار المدمر الخاضع للرقابة (وثيقة نظام إدارة الجودة WI-QC-DS-2026-001) يؤهل التصميم نفسه على وحدات العينات: اختبارات تقشير النسيج الأساسي، والثقب، واختبارات الطي −18°C؛ اختبار 55°C / 1.5× للضغط المقدر لمدة 48 ساعة واختبار الاندفاع التصاعدي (الضغط المقنن ≥1.5×)؛ والاختبارات الهيكلية للمياه الكاملة - الحمل الهيدروستاتيكي الزائد لمدة 72 ساعة، وحمل حافة 150 kg، و500 تأثير بندول واختبارات سحب الصمامات المدمرة. يتم توجيه حالات الفشل إلى مالك محدد مع إصدار إجراء تصحيحي خلال 48 ساعة.'
+  cta1: اقرأ الإجراء التشغيلي الموحد للاختبار المدمر
+  cta2: نتائج الاختبار المنشورة (PDF)
+  cta3: 'اختبارات معمل المصنع: التقشير، الانفجار، الشد (حملة فيليزباي)'
+afterSales:
+  title: التزام ما بعد البيع
+  body: تتضمن الطلبات القياسية مجموعة أدوات إصلاح للإصلاحات الميدانية. تتوفر قطع الغيار والمكونات البديلة من خلال فريق الدعم لدينا على info@inflatablepoolfactory.com؛ يتم تأكيد التوفر والشروط مع طلبك. يمكن لشركاء البيع بالجملة وتصنيع المعدات الأصلية مناقشة تخطيط قطع الغيار مع طلباتهم.
+related:
+  title: صفحات B2B ذات الصلة
+  items:
+    - label: عملية التصنيع
+      href: /manufacturing
+    - label: برنامج الجملة
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: الاختبارات المعملية للمصنع (فيديو وتقارير)
+      href: /quality-control/factory-lab-tests
+    - label: المواصفات الكاملة
+      href: /products/specs#pressure
+guides:
+  title: أدلة للمشترين
+  items:
+    - label: شرح اختبار الضغط
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: مركز الشهادات
+      href: /certifications
+    - label: اختيار الشركة المصنعة
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

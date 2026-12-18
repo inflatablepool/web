@@ -1,0 +1,118 @@
+meta:
+  title: Kwaliteitscontrole en testen van opblaasbare zwembaden
+  description: 'Kwaliteitscontrole van opblaasbare zwembaden: druk- en lektesten, controles van naden en kleppen, verificatie van afmetingen en pakking, met methoden bevestigd per project.'
+breadcrumb: Kwaliteitscontrole
+hero:
+  eyebrow: Kwaliteitscontrole
+  title: Kwaliteitscontrole en testen voor opblaasbare zwembaden
+  lead: Elk project begint met een afgesproken inspectieplan. Deze pagina beschrijft het QC-framework dat we toepassen op de productie van Drop-Stitch-zwembaden; testmethoden, wachttijden, acceptatiecriteria en conformiteitsdocumentatie worden voor elk product en elke markt bevestigd in de goedgekeurde specificatie.
+  ctaPrimary: Vraag een offerte aan
+  ctaSecondary: Productieproces
+checks:
+  title: Zes kwaliteitscontrolepunten
+  intro: Kwaliteitscontrole is gepland als een reeks controles gedurende de hele productie, eindigend met verificatie van het eindproduct. De toepasselijke controlepunten worden bevestigd in het goedgekeurde inspectieplan.
+  items:
+    - icon: tabler:gauge
+      title: Druk- en lektest
+      description: Druk- en lektesten worden uitgevoerd volgens de methode, houdtijd en acceptatiecriteria die zijn overeengekomen in de goedgekeurde productiespecificatie.
+    - icon: tabler:circle-dot
+      title: Klep- en afdichtingverificatie
+      description: Filterpomppoorten, afsluiters, aftapkranen en veiligheidskleppen voor overmatig oppompen worden na het heatsealen gecontroleerd op lucht- en waterdichtheid volgens het overeengekomen inspectieplan.
+    - icon: tabler:search
+      title: Naad- en railinspectie
+      description: Lasnaden, versterkte railbanden en hoeken worden geïnspecteerd als onderdeel van het overeengekomen inspectieplan op continuïteit, vlakheid en naleving van de specificaties.
+    - icon: tabler:ruler-measure
+      title: Dimensionale controle
+      description: De afgewerkte hoogte, diameter en haaksheid worden gecontroleerd aan de hand van de goedgekeurde technische tekeningen of specificatie.
+    - icon: tabler:shield
+      title: Materiaalconformiteit
+      description: Materiaalopties, waaronder de UV-bestendige dubbellaagse Drop-Stitch PVC, worden beoordeeld aan de hand van de eisen van de doelgroep. Nalevingsdocumentatie wordt per project bevestigd.
+    - icon: tabler:package-export
+      title: Inpak- en laadcontrole
+      description: Inclusies (pomp, reparatieset en deksels waar van toepassing) worden gecontroleerd aan de hand van de goedgekeurde paklijst voordat de doos wordt verzegeld en de container wordt geladen.
+pressure:
+  title: Druktestnormen
+  intro: Drukdoelen worden per model bevestigd in de goedgekeurde specificatie. De onderstaande waarden beschrijven het standaardplatform en vervangen niet de projectspecificatie.
+  labels:
+    operating: Aanbevolen werkdruk
+    maximum: Maximale bandenspanning
+    relief: Automatische overdrukklep
+  maximumSuffix: de drempelwaarde voor automatisch ontgrendelen van de ontlastklep; dwing de inflatie er nooit voorbij
+  abovePrefix: Hierboven
+claims:
+  title: Prestatieclaims en bewijsmateriaal
+  intro: De tabel laat zien hoe standaardplatformclaims worden geverifieerd en waar hun limieten liggen. Modelspecifieke waarden en documentatie worden bevestigd in de goedgekeurde specificatie.
+  columns:
+    claim: Claim
+    applies: Van toepassing op
+    verification: Test / Verificatie
+    result: Resultaat
+    limitations: Gebruiksbeperkingen
+  rows:
+    - claim: Stijve wanden bij nominale druk
+      applies: Drop-Stitch zwembadmodellen
+      verification: Druk- en lekcontrole aan de hand van de goedgekeurde modelspecificatie
+      result: Eenheden worden alleen vrijgegeven als ze aan de overeengekomen specificatie voldoen
+      limitations: De stijfheid hangt af van het oppompen tot de voor elk model gespecificeerde druk — zie productdocumentatie
+    - claim: Modelspecifieke werkdruk
+      applies: Drop-Stitch zwembadmodellen
+      verification: Drukdoel, instelling van de overdrukklep en testcriteria worden bevestigd in de modelspecificatie
+      result: Bij productie en inspectie wordt gebruik gemaakt van het goedgekeurde drukdoel
+      limitations: Overschrijd de nominale druk voor elk model niet; hogere druk verhoogt de stijfheid niet veilig
+    - claim: Opblaastijd vermeld per model
+      applies: Standaardmodellen
+      verification: Gemeten met de gespecificeerde pomp en bevestigd in de productdocumentatie
+      result: De opblaastijd is afhankelijk van de modelgrootte, de pomp en de omgevingsomstandigheden
+      limitations: Exclusief voorbereiding van de locatie en het vullen met water. De vultijd is afhankelijk van de zwembadcapaciteit en de watervoorziening
+    - claim: Drop-Stitch wandconstructie
+      applies: Drop-Stitch-collecties
+      verification: De constructie wordt gespecificeerd in de goedgekeurde stuklijst en getoond in productvideo's, indien beschikbaar
+      result: Wandconstructie volgt de goedgekeurde productspecificatie
+      limitations: Muren zijn niet ontworpen om te zitten, staan of springen, tenzij de modeldocumentatie dit expliciet toestaat. Volg altijd de producthandleiding en de locatiespecifieke veiligheidseisen.
+    - claim: UV-bestendige dubbellaagse PVC
+      applies: Drop-Stitch zwembadmodellen
+      verification: Materiaalspecificatie en leveranciersdocumentatie beoordeeld per project
+      result: Materiaalopties worden bevestigd op basis van de vereisten van de doelmarkt
+      limitations: Bedek het zwembad wanneer het niet in gebruik is, voor de langste levensduur van het materiaal; buiten het seizoen droog en uit de zon bewaren
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: Alle producten
+      verification: Veiligheidsinformatie wordt meegeleverd met de productdocumentatie
+      result: Alle Inflatable Pool Factory-producten voldoen aan de EN 16582-1, EN 16582-3, ASTM F2666-26 en ANSI/PHTA/ICC-4
+      limitations: Constant toezicht van een volwassene is altijd vereist
+videos:
+  before: Demovideo's voor inflatie en stijfheid zijn gepubliceerd op
+  linkLabel: Productvideo's
+  after: Bij elk product wordt veiligheids- en gebruiksdocumentatie op modelniveau geleverd.
+destructive:
+  title: 'Destructief testen: hoe het ontwerp is bewezen'
+  body: 'Naast de bovenstaande niet-destructieve controles kwalificeert een gecontroleerde destructieve test-SOP (QMS-document WI-QC-DS-2026-001) het ontwerp zelf op bemonsterde eenheden: afpel-, lek- en −18°C-vouwtests van het basisweefsel; een 55°C / 1.5× nominale druk kruiptest en step-up barsttest van 48 uur (≥1.5× nominale druk); en structurele tests onder volledig water - 72 uur durende hydrostatische overbelasting, een 150 kg-velgbelasting, 500 slingerstoten en destructieve kleptrektests. Storingen worden doorgestuurd naar een genoemde eigenaar, waarna binnen 48 uur een corrigerende actie wordt ondernomen.'
+  cta1: Lees de SOP voor destructief testen
+  cta2: Gepubliceerde testresultaten (PDF)
+  cta3: 'Fabriekslaboratoriumtests: afpellen, barsten, treksterkte (Felizbay-campagne)'
+afterSales:
+  title: Verplichting na verkoop
+  body: Standaardbestellingen bevatten een reparatieset voor reparaties ter plaatse. Reserveonderdelen en vervangende componenten zijn verkrijgbaar via ons ondersteuningsteam op info@inflatablepoolfactory.com; beschikbaarheid en voorwaarden worden bevestigd bij uw bestelling. Groothandel- en OEM-partners kunnen bij hun bestelling de planning van reserveonderdelen bespreken.
+related:
+  title: Gerelateerde B2B-pagina's
+  items:
+    - label: Productieproces
+      href: /manufacturing
+    - label: Groothandelprogramma
+      href: /wholesale
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Fabriekslaboratoriumtests (video's en rapporten)
+      href: /quality-control/factory-lab-tests
+    - label: Volledige specificaties
+      href: /products/specs#pressure
+guides:
+  title: Gidsen voor kopers
+  items:
+    - label: Druktesten uitgelegd
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Certificatiecentrum
+      href: /certifications
+    - label: Een fabrikant kiezen
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

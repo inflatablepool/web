@@ -1,0 +1,118 @@
+meta:
+  title: Controllo qualità e test delle piscine gonfiabili
+  description: 'Controllo qualità piscine gonfiabili: prove di pressione e tenuta, controlli di giunture e valvole, verifica dimensionale e di imballaggio, con metodi confermati per progetto.'
+breadcrumb: Controllo qualità
+hero:
+  eyebrow: Controllo qualità
+  title: Controllo qualità e test per piscine gonfiabili
+  lead: Ogni progetto inizia con un piano di ispezione concordato. Questa pagina descrive il quadro di controllo qualità che applichiamo alla produzione del pool Drop-Stitch; i metodi di prova, i tempi di attesa, i criteri di accettazione e la documentazione di conformità sono confermati per ciascun prodotto e mercato nella specifica approvata.
+  ctaPrimary: Richiedi un preventivo
+  ctaSecondary: Processo di produzione
+checks:
+  title: Sei checkpoint QC
+  intro: Il controllo qualità è pianificato come una sequenza di controlli lungo tutta la produzione, che termina con la verifica del prodotto finito. I punti di controllo applicabili sono confermati nel piano di ispezione approvato.
+  items:
+    - icon: tabler:gauge
+      title: Test di pressione e perdite
+      description: I test di pressione e tenuta vengono eseguiti in base al metodo, al tempo di attesa e ai criteri di accettazione concordati nelle specifiche di produzione approvate.
+    - icon: tabler:circle-dot
+      title: Verifica di valvole e guarnizioni
+      description: Le porte della pompa del filtro, le valvole di intercettazione, le valvole di scarico e le valvole di sicurezza di gonfiaggio eccessivo vengono controllate per verificarne la tenuta all'aria e all'acqua secondo il piano di ispezione concordato dopo la termosaldatura.
+    - icon: tabler:search
+      title: Ispezione di giunture e rotaie
+      description: Le saldature, le fasce rinforzate delle rotaie e gli angoli vengono ispezionati come parte del piano di ispezione concordato per verificarne la continuità, la planarità e l'aderenza alle specifiche.
+    - icon: tabler:ruler-measure
+      title: Controllo dimensionale
+      description: L'altezza, il diametro e l'ortogonalità finiti vengono controllati rispetto ai disegni tecnici o alle specifiche approvati.
+    - icon: tabler:shield
+      title: Conformità dei materiali
+      description: Le opzioni dei materiali, incluso il doppio strato resistente ai raggi UV Drop-Stitch PVC, vengono esaminate rispetto ai requisiti del mercato di riferimento. La documentazione di conformità è confermata per progetto.
+    - icon: tabler:package-export
+      title: Controllo imballaggio e carico
+      description: Le inclusioni (pompa, kit di riparazione e coperture ove applicabile) vengono verificate rispetto alla lista di imballaggio approvata prima della sigillatura del cartone e del caricamento del contenitore.
+pressure:
+  title: Standard di prova della pressione
+  intro: Gli obiettivi di pressione sono confermati per modello nelle specifiche approvate. I valori seguenti descrivono la piattaforma standard e non sostituiscono le specifiche del progetto.
+  labels:
+    operating: Pressione operativa consigliata
+    maximum: Pressione massima di gonfiaggio
+    relief: Valvola limitatrice di pressione a rilascio automatico
+  maximumSuffix: la soglia di rilascio automatico della valvola di sicurezza; non forzare mai l’inflazione oltre tale soglia
+  abovePrefix: Sopra
+claims:
+  title: Dichiarazioni e prove delle prestazioni
+  intro: La tabella mostra come vengono verificate le dichiarazioni della piattaforma standard e dove si trovano i loro limiti. I valori e la documentazione specifici del modello sono confermati nelle specifiche approvate.
+  columns:
+    claim: Reclamo
+    applies: Si applica a
+    verification: Test/Verifica
+    result: Risultato
+    limitations: Limitazioni d'uso
+  rows:
+    - claim: Pareti rigide a pressione nominale
+      applies: Modelli di piscine Drop-Stitch
+      verification: Controllo della pressione e delle perdite rispetto alle specifiche del modello approvato
+      result: Le unità vengono rilasciate solo quando soddisfano le specifiche concordate
+      limitations: 'La rigidità dipende dal gonfiaggio alla pressione specificata per ciascun modello: vedere la documentazione del prodotto'
+    - claim: Pressione operativa specifica del modello
+      applies: Modelli di piscine Drop-Stitch
+      verification: Il target di pressione, l'impostazione della valvola di sicurezza e i criteri di prova sono confermati nelle specifiche del modello
+      result: La produzione e l'ispezione utilizzano il target di pressione approvato
+      limitations: Non superare la pressione nominale per ciascun modello; una pressione più elevata non aumenta la rigidità in modo sicuro
+    - claim: Tempo di gonfiaggio indicato per modello
+      applies: Modelli standard
+      verification: Misurato con la pompa specificata e confermato nella documentazione del prodotto
+      result: Il tempo di gonfiaggio dipende dalle dimensioni del modello, dalla pompa e dalle condizioni ambientali
+      limitations: "Esclude la preparazione del sito e il riempimento dell'acqua: il tempo di riempimento varia in base alla capacità della piscina e alla fornitura d'acqua"
+    - claim: Costruzione del muro Drop-Stitch
+      applies: Collezioni Drop-Stitch
+      verification: La costruzione è specificata nella distinta dei materiali approvata e mostrata nei video dei prodotti, ove disponibili
+      result: La costruzione della parete segue le specifiche del prodotto approvate
+      limitations: I muri non sono progettati per sedersi, stare in piedi o saltare, a meno che la documentazione del modello non lo consenta esplicitamente. Seguire sempre il manuale del prodotto e i requisiti di sicurezza specifici del sito.
+    - claim: Doppio strato PVC resistente ai raggi UV
+      applies: Modelli di piscine Drop-Stitch
+      verification: Specifiche dei materiali e documentazione del fornitore revisionate per progetto
+      result: Le opzioni relative ai materiali sono confermate rispetto ai requisiti del mercato di riferimento
+      limitations: Coprire la piscina quando non viene utilizzata per una maggiore durata materiale; conservare all'asciutto e al riparo dal sole in bassa stagione
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 e ANSI/PHTA/ICC-4
+      applies: Tutti i prodotti
+      verification: Le informazioni sulla sicurezza vengono fornite con la documentazione del prodotto
+      result: Tutti i prodotti Inflatable Pool Factory superano EN 16582-1, EN 16582-3, ASTM F2666-26 e ANSI/PHTA/ICC-4
+      limitations: È sempre richiesta la supervisione costante di un adulto
+videos:
+  before: I video dimostrativi sull'inflazione e sulla rigidità sono pubblicati su
+  linkLabel: Video dei prodotti
+  after: Con ogni prodotto viene fornita la documentazione sulla sicurezza e sull'utilizzo a livello di modello.
+destructive:
+  title: 'Test distruttivi: come viene dimostrato il progetto'
+  body: "Oltre ai controlli non distruttivi di cui sopra, una SOP di test distruttivi controllati (documento QMS WI-QC-DS-2026-001) qualifica il progetto stesso su unità campionate: test di distacco, foratura e piega del tessuto di base −18°C; un test di creep di 48 ore alla pressione nominale 55°C / 1.5× e un test di scoppio step-up (pressione nominale ≥1.5×); e test strutturali a piena acqua: sovraccarico idrostatico di 72 ore, carico del bordo 150 kg, 500 impatti del pendolo e test di trazione distruttivi della valvola. I guasti vengono inoltrati a un proprietario designato con un'azione correttiva emessa entro 48 ore."
+  cta1: Leggi la SOP sui test distruttivi
+  cta2: Risultati del test pubblicati (PDF)
+  cta3: 'Test di laboratorio in fabbrica: peel, scoppio, trazione (campagna Felizbay)'
+afterSales:
+  title: Impegno post-vendita
+  body: Gli ordini standard includono un kit di riparazione per le correzioni sul campo. Pezzi di ricambio e componenti sostitutivi sono disponibili tramite il nostro team di supporto all'indirizzo info@inflatablepoolfactory.com; disponibilità e termini sono confermati con il tuo ordine. I partner all'ingrosso e OEM possono discutere la pianificazione dei pezzi di ricambio con il loro ordine.
+related:
+  title: Pagine B2B correlate
+  items:
+    - label: Processo di produzione
+      href: /manufacturing
+    - label: Programma di vendita all'ingrosso
+      href: /wholesale
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Test di laboratorio in fabbrica (video e rapporti)
+      href: /quality-control/factory-lab-tests
+    - label: Specifiche complete
+      href: /products/specs#pressure
+guides:
+  title: Guide per gli acquirenti
+  items:
+    - label: Spiegazione del test di pressione
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Centro di certificazione
+      href: /certifications
+    - label: Scegliere un produttore
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

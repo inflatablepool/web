@@ -1,0 +1,118 @@
+meta:
+  title: Inflatable Pool Quality Control & Testing
+  description: 'Täispuhutava basseini kvaliteedikontroll: rõhu ja lekke testimine, õmbluste ja ventiilide kontrollimine, mõõtmete ja tihendi kontrollimine, meetodid, mis on kinnitatud projekti kohta.'
+breadcrumb: Kvaliteedikontroll
+hero:
+  eyebrow: Kvaliteedikontroll
+  title: Täispuhutavate basseinide kvaliteedikontroll ja testimine
+  lead: Iga projekt algab kokkulepitud kontrolliplaaniga. Sellel lehel kirjeldatakse QC raamistikku, mida rakendame Drop-Stitch kogumi tootmisele; katsemeetodid, ooteajad, vastuvõtukriteeriumid ja vastavusdokumendid kinnitatakse iga toote ja turu jaoks kinnitatud spetsifikatsioonis.
+  ctaPrimary: Küsi hinnapakkumist
+  ctaSecondary: Manufacturing Process
+checks:
+  title: Six QC Checkpoints
+  intro: Kvaliteedikontroll on kavandatud tootmist hõlmavate kontrollimiste jadana, mis lõpeb valmistoote kontrollimisega. Kohaldatavad kontrollpunktid kinnitatakse kinnitatud ülevaatusplaanis.
+  items:
+    - icon: tabler:gauge
+      title: Pressure & Leak Test
+      description: Rõhu ja lekke testimine viiakse läbi vastavalt kinnitatud tootmisspetsifikatsioonis kokkulepitud meetodile, hoidmisajale ja aktsepteerimiskriteeriumidele.
+    - icon: tabler:circle-dot
+      title: Valve & Seal Verification
+      description: Filtripumba pordid, sulgeventiilid, tühjendusventiilid ja ületäituvad kaitseventiilid kontrollitakse pärast kuumtihendamist õhu- ja veetiheduse osas vastavalt kokkulepitud kontrolliplaanile.
+    - icon: tabler:search
+      title: Seam & Rail Inspection
+      description: Keevisõmblusi, tugevdatud rööparibasid ja nurki kontrollitakse kokkulepitud kontrollplaani raames pidevuse, tasasuse ja spetsifikatsioonide järgimise osas.
+    - icon: tabler:ruler-measure
+      title: Dimensional Control
+      description: Valmistatud kõrgust, läbimõõtu ja ruudukujulisust kontrollitakse kinnitatud tehniliste jooniste või spetsifikatsioonide alusel.
+    - icon: tabler:shield
+      title: Materiaalne vastavus
+      description: Materjalide valikud, sealhulgas UV-kindel kahekihiline Drop-Stitch PVC, vaadatakse üle sihtturu nõuetega. Vastavusdokumentatsioon kinnitatakse iga projekti kohta.
+    - icon: tabler:package-export
+      title: Pakkimise ja laadimise kontroll
+      description: Kaasamised (pump, remondikomplekt ja vajaduse korral kaaned) kontrollitakse enne karbi sulgemist ja konteineri laadimist heakskiidetud pakendiloendiga.
+pressure:
+  title: Rõhutesti standardid
+  intro: Rõhu sihtmärgid on kinnitatud mudelite kohta kinnitatud spetsifikatsioonis. Allolevad väärtused kirjeldavad standardplatvormi ega asenda projekti spetsifikatsiooni.
+  labels:
+    operating: Soovitatav töörõhk
+    maximum: Maksimaalne inflatsioonisurve
+    relief: Rõhuvabastusklapi automaatne vabastus
+  maximumSuffix: vabastusklapi automaatvabastuslävi; ärge kunagi suruge inflatsiooni sellest mööda
+  abovePrefix: Ülal
+claims:
+  title: Tulemusnõuded ja tõendid
+  intro: Tabel näitab, kuidas standardplatvormi väiteid kontrollitakse ja kus on nende piirangud. Mudelipõhised väärtused ja dokumentatsioon on kinnitatud heakskiidetud spetsifikatsioonis.
+  columns:
+    claim: Nõue
+    applies: Kehtib
+    verification: Testimine/kinnitus
+    result: Tulemus
+    limitations: Kasutamise piirangud
+  rows:
+    - claim: Jõigad seinad nimirõhul
+      applies: Drop-Stitch basseinimudelid
+      verification: Rõhu ja lekke kontroll vastavalt kinnitatud mudeli spetsifikatsioonile
+      result: Üksikud vabastatakse ainult siis, kui need vastavad kokkulepitud spetsifikatsioonidele
+      limitations: Jäikus sõltub pumpamisest iga mudeli jaoks määratud rõhuni – vt toote dokumentatsiooni
+    - claim: Mudelipõhine töörõhk
+      applies: Drop-Stitch basseinimudelid
+      verification: Rõhu sihtmärk, kaitseklapi seadistus ja katsekriteeriumid on kinnitatud mudeli spetsifikatsioonis
+      result: Tootmisel ja kontrollimisel kasutatakse heakskiidetud rõhu sihtmärki
+      limitations: Ärge ületage iga mudeli nimirõhku; kõrgem rõhk ei suurenda jäikust ohutult
+    - claim: Mudeli kohta märgitud inflatsiooniaeg
+      applies: Standardmudelid
+      verification: Mõõdetud määratud pumbaga ja kinnitatud toote dokumentatsioonis
+      result: Täitmisaeg sõltub mudeli suurusest, pumbast ja keskkonnatingimustest
+      limitations: Ei hõlma koha ettevalmistamist ja veega täitmist – täitmisaeg sõltub basseini mahust ja veevarustusest
+    - claim: Drop-Stitch seinakonstruktsioon
+      applies: Drop-Stitch kollektsioonid
+      verification: Ehitus on täpsustatud kinnitatud materjalide loetelus ja näidatud tootevideotes, kui need on saadaval
+      result: Seina konstruktsioon järgib kinnitatud toote spetsifikatsiooni
+      limitations: Seinad ei ole mõeldud istumiseks, seismiseks ega hüppamiseks, välja arvatud juhul, kui mudeli dokumentatsioon seda selgesõnaliselt lubab. Järgige alati toote kasutusjuhendit ja kohaspetsiifilisi ohutusnõudeid.
+    - claim: UV-kindel kahekihiline PVC
+      applies: Drop-Stitch basseinimudelid
+      verification: Materjalide spetsifikatsioonid ja tarnija dokumendid on läbi vaadatud projekti kohta
+      result: Materiaalsed valikud on kinnitatud sihtturu nõuetega
+      limitations: Katke bassein, kui seda ei kasutata, et tagada materjali pikim eluiga; Hoida väljaspool hooaega kuivas ja päikese eest kaitstult
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 ja ANSI/PHTA/ICC-4
+      applies: Kõik tooted
+      verification: Ohutusteave tarnitakse koos toote dokumentatsiooniga
+      result: Kõik Inflatable Pool Factory tooted läbivad EN 16582-1, EN 16582-3, ASTM F2666-26 ja ANSI/PHTA/ICC-4
+      limitations: Alati on vajalik täiskasvanu pidev järelevalve
+videos:
+  before: Inflatsiooni ja jäikuse demovideod avaldatakse aadressil
+  linkLabel: Tootevideod
+  after: Iga tootega on kaasas mudelitaseme ohutus- ja kasutusdokumentatsioon.
+destructive:
+  title: 'Destruktiivne testimine: kuidas disain on tõestatud'
+  body: 'Lisaks ülaltoodud mittepurustavatele kontrollidele kvalifitseerib kontrollitud destruktiivse testimise SOP (QMS-i dokument WI-QC-DS-2026-001) konstruktsiooni enda proovitükkide puhul: aluskanga koorimise, läbitorkamise ja −18°C voltimise testid; 55°C / 1.5× nimirõhuga 48-tunnine roomekatse ja astmelise lõhkemise test (≥1.5× nimirõhk); ja täisvee konstruktsioonikatsed – 72-tunnine hüdrostaatiline ülekoormus, 150 kg veljekoormus, 500 pendlilööki ja destruktiivse klapi tõmbekatse. Rikked suunatakse nimetatud omanikule ja parandusmeetmed väljastatakse 48 tunni jooksul.'
+  cta1: Lugege hävitava testimise SOP-i
+  cta2: Avaldatud testitulemused (PDF)
+  cta3: 'Tehase laboritestid: koorimine, lõhkemine, tõmbetugevus (Felizbay kampaania)'
+afterSales:
+  title: Müügijärgne kohustus
+  body: Standardtellimused sisaldavad paranduskomplekti kohapealsete paranduste jaoks. Varuosad ja asenduskomponendid on saadaval meie tugimeeskonna kaudu aadressil info@inflatablepoolfactory.com; saadavus ja tingimused kinnitatakse teie tellimusega. Hulgi- ja OEM-partnerid saavad oma tellimusega arutada varuosade planeerimist.
+related:
+  title: Seotud B2B lehed
+  items:
+    - label: Manufacturing Process
+      href: /manufacturing
+    - label: Hulgimüügiprogramm
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Tehase laboritestid (videod ja aruanded)
+      href: /quality-control/factory-lab-tests
+    - label: Täielikud tehnilised andmed
+      href: /products/specs#pressure
+guides:
+  title: Juhised ostjatele
+  items:
+    - label: Rõhutestimise selgitus
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Sertifitseerimiskeskus
+      href: /certifications
+    - label: Tootja valimine
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

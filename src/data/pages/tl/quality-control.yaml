@@ -1,0 +1,118 @@
+meta:
+  title: Pagkontrol at Pagsubok sa Kalidad ng Inflatable Pool
+  description: 'Inflatable na kontrol sa kalidad ng pool: pagsubok sa presyon at pagtagas, mga pagsusuri sa seam at balbula, pag-verify ng dimensional at pag-iimpake, na may mga pamamaraang nakumpirma sa bawat proyekto.'
+breadcrumb: Pagkontrol ng Kalidad
+hero:
+  eyebrow: Pagkontrol ng Kalidad
+  title: Pagkontrol at Pagsubok sa Kalidad para sa Mga Inflatable Pool
+  lead: Nagsisimula ang bawat proyekto sa isang napagkasunduang plano ng inspeksyon. Inilalarawan ng page na ito ang QC framework na inilalapat namin sa Drop-Stitch pool production; Ang mga pamamaraan ng pagsubok, mga oras ng pag-hold, pamantayan sa pagtanggap at dokumentasyon ng pagsunod ay nakumpirma para sa bawat produkto at merkado sa naaprubahang detalye.
+  ctaPrimary: Humiling ng Quote
+  ctaSecondary: Proseso ng Paggawa
+checks:
+  title: Anim na QC Checkpoints
+  intro: Ang kontrol sa kalidad ay pinlano bilang isang pagkakasunud-sunod ng mga pagsusuri sa buong produksyon, na nagtatapos sa pag-verify ng tapos na produkto. Ang mga naaangkop na checkpoint ay nakumpirma sa inaprubahang plano ng inspeksyon.
+  items:
+    - icon: tabler:gauge
+      title: Pressure at Leak Test
+      description: Isinasagawa ang pagsubok sa presyon at pagtagas sa pamamaraan, oras ng paghawak at pamantayan sa pagtanggap na napagkasunduan sa naaprubahang detalye ng produksyon.
+    - icon: tabler:circle-dot
+      title: Valve at Seal Verification
+      description: Ang mga filter-pump port, shut-off valve, drain valve at over-inflation safety valve ay sinusuri para sa air at water tightness sa napagkasunduang plano ng inspeksyon pagkatapos ng heat-sealing.
+    - icon: tabler:search
+      title: Inspeksyon ng Pinagtahian at Riles
+      description: Ang mga welded seams, reinforced rail bands at corners ay sinisiyasat bilang bahagi ng napagkasunduang plano ng inspeksyon para sa continuity, flatness at specification adherence.
+    - icon: tabler:ruler-measure
+      title: Dimensional na Kontrol
+      description: Ang tapos na taas, diameter at squareness ay sinusuri laban sa mga naaprubahang drawing o detalye ng engineering.
+    - icon: tabler:shield
+      title: Pagsunod sa Materyal
+      description: Ang mga opsyon sa materyal, kabilang ang UV-resistant double-layer Drop-Stitch PVC, ay sinusuri ayon sa mga kinakailangan sa target-market. Ang dokumentasyon ng pagsunod ay nakumpirma sa bawat proyekto.
+    - icon: tabler:package-export
+      title: Pag-iimpake at Pag-load ng Check
+      description: Ang mga inklusyon (pump, repair kit at mga takip kung naaangkop) ay na-verify laban sa naaprubahang listahan ng packing bago ang pag-sealing ng karton at pag-load ng container.
+pressure:
+  title: Pressure Test Standards
+  intro: Ang mga target ng presyon ay nakumpirma sa bawat modelo sa naaprubahang detalye. Inilalarawan ng mga value sa ibaba ang karaniwang platform at hindi pinapalitan ang detalye ng proyekto.
+  labels:
+    operating: Inirerekomendang operating pressure
+    maximum: Maximum na presyon ng inflation
+    relief: Auto-release ng pressure-relief valve
+  maximumSuffix: ang relief-valve auto-release threshold; huwag kailanman pilitin ang inflation na lampasan ito
+  abovePrefix: Sa itaas
+claims:
+  title: Mga Claim at Ebidensya sa Pagganap
+  intro: Ipinapakita ng talahanayan kung paano na-verify ang mga karaniwang claim sa platform at kung nasaan ang mga limitasyon ng mga ito. Ang mga halaga at dokumentasyong partikular sa modelo ay nakumpirma sa naaprubahang detalye.
+  columns:
+    claim: I-claim
+    applies: Nalalapat Sa
+    verification: Pagsubok / Pag-verify
+    result: Resulta
+    limitations: Gamitin ang Mga Limitasyon
+  rows:
+    - claim: Matigas na pader sa rate na presyon
+      applies: Drop-Stitch pool models
+      verification: Pagsusuri ng presyon at pagtagas laban sa naaprubahang detalye ng modelo
+      result: Ilalabas lang ang mga unit kapag natugunan nila ang napagkasunduang detalye
+      limitations: Ang katigasan ay nakasalalay sa pagpapalaki sa presyon na tinukoy para sa bawat modelo — tingnan ang dokumentasyon ng produkto
+    - claim: Pressyur sa pagpapatakbo na partikular sa modelo
+      applies: Drop-Stitch pool models
+      verification: Target ng presyon, setting ng relief-valve at pamantayan sa pagsubok ay nakumpirma sa detalye ng modelo
+      result: Ginagamit ng produksyon at inspeksyon ang naaprubahang target na presyon
+      limitations: Huwag lumampas sa na-rate na presyon para sa bawat modelo; ang mas mataas na presyon ay hindi nagpapataas ng higpit nang ligtas
+    - claim: oras ng inflation na nakasaad sa bawat modelo
+      applies: Mga karaniwang modelo
+      verification: Sinukat gamit ang tinukoy na pump at nakumpirma sa dokumentasyon ng produkto
+      result: Ang oras ng inflation ay depende sa laki ng modelo, pump at mga kondisyon sa paligid
+      limitations: Hindi kasama ang paghahanda sa lugar at pagpuno ng tubig — nag-iiba ang oras ng pagpuno sa kapasidad ng pool at supply ng tubig
+    - claim: Drop-Stitch pagtatayo ng pader
+      applies: Mga koleksyon ng Drop-Stitch
+      verification: Ang konstruksyon ay tinukoy sa inaprubahang bill ng mga materyales at ipinapakita sa mga video ng produkto kung saan available
+      result: Ang pagtatayo ng pader ay sumusunod sa inaprubahang detalye ng produkto
+      limitations: Ang mga pader ay hindi idinisenyo para sa pag-upo, pagtayo o pagtalon maliban kung ang dokumentasyon ng modelo ay tahasang pinahihintulutan ito. Palaging sundin ang manwal ng produkto at mga kinakailangan sa kaligtasan na partikular sa site.
+    - claim: UV-resistant double-layer PVC
+      applies: Drop-Stitch pool models
+      verification: Spesipikasyon ng materyal at dokumentasyon ng supplier na sinuri sa bawat proyekto
+      result: Nakumpirma ang mga opsyon sa materyal laban sa mga kinakailangan sa target-market
+      limitations: Takpan ang pool kapag hindi ginagamit para sa pinakamahabang materyal na buhay; mag-imbak ng tuyo at sa labas ng araw sa labas ng panahon
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 at ANSI/PHTA/ICC-4
+      applies: Lahat ng produkto
+      verification: Ipinapadala ang impormasyon sa kaligtasan kasama ng dokumentasyon ng produkto
+      result: Lahat ng produkto ng Inflatable Pool Factory ay pumasa sa EN 16582-1, EN 16582-3, ASTM F2666-26 at ANSI/PHTA/ICC-4
+      limitations: Palagiang kinakailangan ang patuloy na pangangasiwa ng nasa hustong gulang
+videos:
+  before: Na-publish ang mga demo na video para sa inflation at rigidity sa
+  linkLabel: Mga Video ng Produkto
+  after: Ang dokumentasyon ng kaligtasan at paggamit sa antas ng modelo ay ibinibigay sa bawat produkto.
+destructive:
+  title: 'Mapanirang Pagsubok: Paano Napatunayan ang Disenyo'
+  body: 'Higit pa sa mga hindi mapanirang pagsusuri sa itaas, ang isang kinokontrol na mapanirang-pagsubok na SOP (QMS document WI-QC-DS-2026-001) ay nagpapangyari sa mismong disenyo sa mga naka-sample na unit: base-fabric peel, puncture at −18°C fold test; isang 55°C / 1.5× rated-pressure 48-hour creep test at step-up burst test (≥1.5× rated pressure); at full-water structural tests — 72-hour hydrostatic overload, isang 150 kg rim load, 500 pendulum impact at mapanirang valve pull test. Ang mga pagkabigo ay iruruta sa isang pinangalanang may-ari na may pagwawasto na inisyu sa loob ng 48 oras.'
+  cta1: Basahin ang Mapanirang Pagsubok na SOP
+  cta2: Nai-publish na Mga Resulta ng Pagsubok (PDF)
+  cta3: 'Mga Pagsusuri sa Pabrika sa Lab: Balatan, Pagsabog, Pagkunot (Felizbay Campaign)'
+afterSales:
+  title: After-Sales Commitment
+  body: Kasama sa mga karaniwang order ang repair kit para sa mga pag-aayos sa field. Available ang mga ekstrang bahagi at kapalit na bahagi sa pamamagitan ng aming team ng suporta sa info@inflatablepoolfactory.com; ang availability at mga tuntunin ay nakumpirma sa iyong order. Maaaring talakayin ng mga kasosyo sa Wholesale at OEM ang pagpaplano ng ekstrang bahagi sa kanilang order.
+related:
+  title: Mga Kaugnay na Pahina ng B2B
+  items:
+    - label: Proseso ng Paggawa
+      href: /manufacturing
+    - label: Pakyawan na Programa
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Mga Pagsusuri sa Factory Lab (Mga Video at Ulat)
+      href: /quality-control/factory-lab-tests
+    - label: Buong Detalye
+      href: /products/specs#pressure
+guides:
+  title: Mga Gabay para sa Mga Mamimili
+  items:
+    - label: Pressure Testing Ipinaliwanag
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Certification Center
+      href: /certifications
+    - label: Pagpili ng Manufacturer
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

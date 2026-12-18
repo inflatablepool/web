@@ -14,6 +14,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/request-quotation',
   '/oem-odm',
   '/wholesale',
+  '/quality-control',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {
@@ -28,6 +29,9 @@ export function localizeHref(href: string | URL | undefined | null, locale: stri
   // Root-only routes never have localized variants — keep them un-prefixed or
   // they 404 (e.g. nav "Pool Specs" on localized pages).
   if (isRootOnlyRoute(base)) return str;
+  // Quality-control subpages (destructive testing, lab tests, results) are still
+  // English-only: keep their links un-prefixed until their localized routes ship.
+  if (base.startsWith('/quality-control/')) return str;
   if ([...LOCALIZED_ROUTES].some((r) => base === r || base.startsWith(r + '/'))) {
     return '/' + locale + str;
   }

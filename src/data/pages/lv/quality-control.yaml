@@ -1,0 +1,118 @@
+meta:
+  title: Piepūšamā baseina kvalitātes kontrole un pārbaude
+  description: 'Piepūšamā baseina kvalitātes kontrole: spiediena un noplūdes pārbaude, šuvju un vārstu pārbaude, izmēru un iepakojuma pārbaude ar metodēm, kas apstiprinātas katram projektam.'
+breadcrumb: Kvalitātes kontrole
+hero:
+  eyebrow: Kvalitātes kontrole
+  title: Piepūšamo baseinu kvalitātes kontrole un pārbaude
+  lead: Katrs projekts sākas ar saskaņotu pārbaudes plānu. Šajā lapā ir aprakstīta kvalitātes kontroles sistēma, ko mēs izmantojam Drop-Stitch pūla ražošanai; Katram produktam un tirgum apstiprinātajā specifikācijā ir apstiprinātas pārbaudes metodes, aizturēšanas laiki, pieņemšanas kritēriji un atbilstības dokumentācija.
+  ctaPrimary: Pieprasīt cenas piedāvājumu
+  ctaSecondary: Ražošanas process
+checks:
+  title: Seši kvalitātes kontroles kontrolpunkti
+  intro: Kvalitātes kontrole ir plānota kā pārbaužu secība visā ražošanā, kas beidzas ar gatavā produkta pārbaudi. Piemērojamie kontrolpunkti ir apstiprināti apstiprinātajā pārbaudes plānā.
+  items:
+    - icon: tabler:gauge
+      title: Spiediena un noplūdes pārbaude
+      description: Spiediena un noplūdes pārbaude tiek veikta saskaņā ar apstiprinātajā ražošanas specifikācijā saskaņoto metodi, turēšanas laiku un pieņemšanas kritērijiem.
+    - icon: tabler:circle-dot
+      title: Vārstu un blīvējumu pārbaude
+      description: Pēc termiskās blīvēšanas tiek pārbaudīti filtru-sūkņu pieslēgvietas, slēgvārsti, drenāžas vārsti un pārpumpēšanas drošības vārsti, lai nodrošinātu gaisa un ūdens necaurlaidību saskaņā ar saskaņoto pārbaudes plānu.
+    - icon: tabler:search
+      title: Šuvju un sliežu pārbaude
+      description: Metinātās šuves, pastiprinātas sliedes lentes un stūri tiek pārbaudīti saskaņā ar saskaņoto pārbaudes plānu, lai nodrošinātu nepārtrauktību, līdzenumu un specifikāciju ievērošanu.
+    - icon: tabler:ruler-measure
+      title: Izmēru kontrole
+      description: Gatavs augstums, diametrs un kvadrāts tiek pārbaudīti saskaņā ar apstiprinātajiem inženiertehniskajiem rasējumiem vai specifikācijām.
+    - icon: tabler:shield
+      title: Materiāla atbilstība
+      description: Materiālu iespējas, tostarp UV izturīgs divslāņu Drop-Stitch PVC, tiek pārskatītas atbilstoši mērķa tirgus prasībām. Atbilstības dokumentācija tiek apstiprināta katram projektam.
+    - icon: tabler:package-export
+      title: Iesaiņošanas un iekraušanas pārbaude
+      description: Iekļautie ieslēgumi (sūknis, remonta komplekts un vāki, ja tādi ir) tiek pārbaudīti saskaņā ar apstiprināto iepakojumu sarakstu pirms kartona aizzīmogošanas un konteinera iekraušanas.
+pressure:
+  title: Spiediena pārbaudes standarti
+  intro: Spiediena mērķi ir apstiprināti katram modelim apstiprinātajā specifikācijā. Tālāk norādītās vērtības raksturo standarta platformu un neaizstāj projekta specifikāciju.
+  labels:
+    operating: Ieteicamais darba spiediens
+    maximum: Maksimālais inflācijas spiediens
+    relief: Spiediena samazināšanas vārsta automātiskā atbrīvošana
+  maximumSuffix: atslodzes vārsta automātiskās atbrīvošanas slieksnis; nekad nepārkāp inflāciju
+  abovePrefix: Iepriekš
+claims:
+  title: Izpildes prasības un pierādījumi
+  intro: Tabulā parādīts, kā tiek pārbaudītas standarta platformas pretenzijas un kur ir to ierobežojumi. Modeļa specifiskās vērtības un dokumentācija ir apstiprināta apstiprinātajā specifikācijā.
+  columns:
+    claim: Pretenzija
+    applies: Attiecas uz
+    verification: Pārbaude/pārbaude
+    result: Rezultāts
+    limitations: Lietošanas ierobežojumi
+  rows:
+    - claim: Stingras sienas pie nominālā spiediena
+      applies: Drop-Stitch baseina modeļi
+      verification: Spiediena un noplūdes pārbaude saskaņā ar apstiprinātā modeļa specifikāciju
+      result: Vienības tiek izlaistas tikai tad, ja tās atbilst saskaņotajai specifikācijai
+      limitations: Stingrība ir atkarīga no piepūšanas līdz katram modelim norādītajam spiedienam — skatiet izstrādājuma dokumentāciju
+    - claim: Modelim raksturīgais darba spiediens
+      applies: Drop-Stitch baseina modeļi
+      verification: Spiediena mērķis, drošības vārsta iestatījums un testa kritēriji ir apstiprināti modeļa specifikācijā
+      result: Ražošanā un pārbaudēs tiek izmantots apstiprinātais spiediena mērķis
+      limitations: Nepārsniedziet katra modeļa nominālo spiedienu; augstāks spiediens nepalielina stīvumu droši
+    - claim: Katram modelim norādītais inflācijas laiks
+      applies: Standarta modeļi
+      verification: Mērīts ar norādīto sūkni un apstiprināts produkta dokumentācijā
+      result: Piepūšanas laiks ir atkarīgs no modeļa izmēra, sūkņa un apkārtējās vides apstākļiem
+      limitations: Neietver vietas sagatavošanu un ūdens uzpildīšanu — uzpildīšanas laiks mainās atkarībā no baseina jaudas un ūdens padeves
+    - claim: Drop-Stitch sienu konstrukcija
+      applies: Drop-Stitch kolekcijas
+      verification: Būvniecība ir norādīta apstiprinātajā materiālu sarakstā un parādīta produkta videoklipos, ja tie ir pieejami
+      result: Sienu konstrukcija atbilst apstiprinātajai produkta specifikācijai
+      limitations: Sienas nav paredzētas sēdēšanai, stāvēšanai vai lēkšanai, ja vien modeļa dokumentācija to nepārprotami atļauj. Vienmēr ievērojiet izstrādājuma rokasgrāmatu un konkrētās vietas drošības prasības.
+    - claim: UV izturīgs divslāņu PVC
+      applies: Drop-Stitch baseina modeļi
+      verification: Materiālu specifikācija un piegādātāja dokumentācija izskatīta katram projektam
+      result: Materiālu iespējas tiek apstiprinātas atbilstoši mērķa tirgus prasībām
+      limitations: Nosedziet baseinu, kad tas netiek lietots, lai nodrošinātu ilgāko materiāla kalpošanas laiku; uzglabājiet sausā vietā un ārpus saules
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 un ANSI/PHTA/ICC-4
+      applies: Visi produkti
+      verification: Drošības informācija tiek piegādāta kopā ar produkta dokumentāciju
+      result: Visi Inflatable Pool Factory produkti atbilst EN 16582-1, EN 16582-3, ASTM F2666-26 un ANSI/PHTA/ICC-4
+      limitations: Vienmēr nepieciešama pastāvīga pieaugušo uzraudzība
+videos:
+  before: Demonstrācijas video par inflāciju un stingrību tiek publicēti plkst
+  linkLabel: Produkta video
+  after: Katram produktam ir pievienota modeļa līmeņa drošības un lietošanas dokumentācija.
+destructive:
+  title: 'Sagraujošā pārbaude: kā tiek pierādīts dizains'
+  body: 'Papildus iepriekš minētajām nesagraujošajām pārbaudēm, kontrolētas destruktīvas pārbaudes SOP (QMS dokuments WI-QC-DS-2026-001) kvalificē pašu dizainu atlasītajām vienībām: pamata auduma lobīšanās, caurduršanas un −18°C locīšanas testi; 55°C / 1.5× nominālā spiediena 48 stundu šļūdes tests un pastiprinātas pārraušanas tests (≥1.5× nominālais spiediens); un pilna ūdens konstrukcijas testi — 72 stundu hidrostatiskā pārslodze, 150 kg loka slodze, 500 svārsta triecieni un destruktīva vārsta vilkšanas testi. Kļūmes tiek nosūtītas nosauktam īpašniekam, un 48 stundu laikā tiek veikta korektīva darbība.'
+  cta1: Izlasiet destruktīvās testēšanas SOP
+  cta2: Publicēti testa rezultāti (PDF)
+  cta3: 'Rūpnīcas laboratorijas testi: lobīšanās, plīsums, stiepe (Felizbay kampaņa)'
+afterSales:
+  title: Pēcpārdošanas saistības
+  body: Standarta pasūtījumos ir iekļauts remonta komplekts lauka labojumiem. Rezerves daļas un rezerves sastāvdaļas ir pieejamas, izmantojot mūsu atbalsta komandu info@inflatablepoolfactory.com; pieejamība un nosacījumi ir apstiprināti ar jūsu pasūtījumu. Vairumtirdzniecības un OEM partneri ar pasūtījumu var apspriest rezerves daļu plānošanu.
+related:
+  title: Saistītās B2B lapas
+  items:
+    - label: Ražošanas process
+      href: /manufacturing
+    - label: Vairumtirdzniecības programma
+      href: /wholesale
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Rūpnīcas laboratorijas testi (videoklipi un pārskati)
+      href: /quality-control/factory-lab-tests
+    - label: Pilnas specifikācijas
+      href: /products/specs#pressure
+guides:
+  title: Ceļvedi pircējiem
+  items:
+    - label: Spiediena pārbaudes skaidrojums
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Sertifikācijas centrs
+      href: /certifications
+    - label: Ražotāja izvēle
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

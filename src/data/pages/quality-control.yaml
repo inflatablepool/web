@@ -1,0 +1,118 @@
+meta:
+  title: Inflatable Pool Quality Control & Testing
+  description: 'Inflatable pool quality control: pressure and leak testing, seam and valve checks, dimensional and packing verification, with methods confirmed per project.'
+breadcrumb: Quality Control
+hero:
+  eyebrow: Quality Control
+  title: Quality Control & Testing for Inflatable Pools
+  lead: 'Each project starts with an agreed inspection plan. This page describes the QC framework we apply to drop-stitch pool production; test methods, hold times, acceptance criteria and compliance documentation are confirmed for each product and market in the approved specification.'
+  ctaPrimary: Request a Quote
+  ctaSecondary: Manufacturing Process
+checks:
+  title: Six QC Checkpoints
+  intro: 'Quality control is planned as a sequence of checks across production, ending with finished-product verification. The applicable checkpoints are confirmed in the approved inspection plan.'
+  items:
+    - icon: 'tabler:gauge'
+      title: Pressure & Leak Test
+      description: 'Pressure and leak testing is performed to the method, hold time and acceptance criteria agreed in the approved production specification.'
+    - icon: 'tabler:circle-dot'
+      title: Valve & Seal Verification
+      description: 'Filter-pump ports, shut-off valves, drain valves and over-inflation safety valves are checked for air and water tightness to the agreed inspection plan after heat-sealing.'
+    - icon: 'tabler:search'
+      title: Seam & Rail Inspection
+      description: 'Welded seams, reinforced rail bands and corners are inspected as part of the agreed inspection plan for continuity, flatness and specification adherence.'
+    - icon: 'tabler:ruler-measure'
+      title: Dimensional Control
+      description: 'Finished height, diameter and squareness are checked against the approved engineering drawings or specification.'
+    - icon: 'tabler:shield'
+      title: Material Compliance
+      description: 'Material options, including UV-resistant double-layer drop-stitch PVC, are reviewed against the target-market requirements. Compliance documentation is confirmed per project.'
+    - icon: 'tabler:package-export'
+      title: Packing & Loading Check
+      description: 'Inclusions (pump, repair kit and covers where applicable) are verified against the approved packing list before carton sealing and container loading.'
+pressure:
+  title: Pressure Test Standards
+  intro: 'Pressure targets are confirmed per model in the approved specification. The values below describe the standard platform and do not replace the project specification.'
+  labels:
+    operating: Recommended operating pressure
+    maximum: Maximum inflation pressure
+    relief: Pressure-relief valve auto-release
+  maximumSuffix: 'the relief-valve auto-release threshold; never force inflation past it'
+  abovePrefix: Above
+claims:
+  title: Performance Claims & Evidence
+  intro: 'The table shows how standard platform claims are verified and where their limits are. Model-specific values and documentation are confirmed in the approved specification.'
+  columns:
+    claim: Claim
+    applies: Applies To
+    verification: Test / Verification
+    result: Result
+    limitations: Use Limitations
+  rows:
+    - claim: Rigid walls at rated pressure
+      applies: Drop-stitch pool models
+      verification: Pressure and leak check against the approved model specification
+      result: Units are released only when they meet the agreed specification
+      limitations: 'Rigidity depends on inflating to the pressure specified for each model — see product documentation'
+    - claim: Model-specific operating pressure
+      applies: Drop-stitch pool models
+      verification: Pressure target, relief-valve setting and test criteria are confirmed in the model specification
+      result: Production and inspection use the approved pressure target
+      limitations: 'Do not exceed the rated pressure for each model; higher pressure does not increase stiffness safely'
+    - claim: Inflation time stated per model
+      applies: Standard models
+      verification: Measured with the specified pump and confirmed in the product documentation
+      result: Inflation time depends on model size, pump and ambient conditions
+      limitations: 'Excludes site preparation and water filling — filling time varies with pool capacity and water supply'
+    - claim: Drop-stitch wall construction
+      applies: Drop-stitch collections
+      verification: Construction is specified in the approved bill of materials and shown in product videos where available
+      result: Wall construction follows the approved product specification
+      limitations: 'Walls are not designed for sitting, standing or jumping unless the model documentation explicitly permits it. Always follow the product manual and site-specific safety requirements.'
+    - claim: UV-resistant double-layer PVC
+      applies: Drop-stitch pool models
+      verification: Material specification and supplier documentation reviewed per project
+      result: Material options are confirmed against target-market requirements
+      limitations: 'Cover the pool when not in use for longest material life; store dry and out of sun in the off-season'
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA/ICC-4
+      applies: All products
+      verification: Safety information ships with the product documentation
+      result: All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4
+      limitations: Constant adult supervision is always required
+videos:
+  before: Demo videos for inflation and rigidity are published at
+  linkLabel: Product Videos
+  after: Model-level safety and use documentation is provided with each product.
+destructive:
+  title: 'Destructive Testing: How the Design Is Proven'
+  body: 'Beyond the non-destructive checks above, a controlled destructive-testing SOP (QMS document WI-QC-DS-2026-001) qualifies the design itself on sampled units: base-fabric peel, puncture and -18°C fold tests; a 55°C / 1.5× rated-pressure 48-hour creep test and step-up burst test (≥1.5× rated pressure); and full-water structural tests — 72-hour hydrostatic overload, a 150 kg rim load, 500 pendulum impacts and destructive valve pull tests. Failures are routed to a named owner with a corrective action issued within 48 hours.'
+  cta1: Read the Destructive Testing SOP
+  cta2: Published Test Results (PDF)
+  cta3: 'Factory Lab Tests: Peel, Burst, Tensile (Felizbay Campaign)'
+afterSales:
+  title: After-Sales Commitment
+  body: 'Standard orders include a repair kit for field fixes. Spare parts and replacement components are available through our support team at info@inflatablepoolfactory.com; availability and terms are confirmed with your order. Wholesale and OEM partners can discuss spare-part planning with their order.'
+related:
+  title: Related B2B Pages
+  items:
+    - label: Manufacturing Process
+      href: /manufacturing
+    - label: Wholesale Program
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Factory Lab Tests (Videos & Reports)
+      href: /quality-control/factory-lab-tests
+    - label: Full Specifications
+      href: /products/specs#pressure
+guides:
+  title: Guides for Buyers
+  items:
+    - label: Pressure Testing Explained
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Certification Center
+      href: /certifications
+    - label: Choosing a Manufacturer
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

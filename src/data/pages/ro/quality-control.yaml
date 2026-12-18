@@ -1,0 +1,118 @@
+meta:
+  title: Controlul și testarea calității piscinei gonflabile
+  description: 'Controlul calității piscinei gonflabile: testarea presiunii și a scurgerilor, verificări ale cusăturilor și supapelor, verificarea dimensională și a ambalajului, cu metode confirmate pe proiect.'
+breadcrumb: Controlul calității
+hero:
+  eyebrow: Controlul calității
+  title: Controlul și testarea calității pentru piscine gonflabile
+  lead: Fiecare proiect începe cu un plan de inspecție convenit. Această pagină descrie cadrul QC pe care îl aplicăm producției de piscine Drop-Stitch; metodele de testare, timpii de reținere, criteriile de acceptare și documentația de conformitate sunt confirmate pentru fiecare produs și piață în specificația aprobată.
+  ctaPrimary: Solicitați o cotație
+  ctaSecondary: Procesul de fabricație
+checks:
+  title: Șase puncte de control QC
+  intro: Controlul calității este planificat ca o succesiune de verificări în întreaga producție, care se încheie cu verificarea produsului finit. Punctele de control aplicabile sunt confirmate în planul de inspecție aprobat.
+  items:
+    - icon: tabler:gauge
+      title: Test de presiune și scurgere
+      description: Testările de presiune și de scurgere sunt efectuate conform metodei, timpului de păstrare și criteriilor de acceptare convenite în specificația de producție aprobată.
+    - icon: tabler:circle-dot
+      title: Verificarea supapelor și a etanșării
+      description: Porturile pompei de filtru, supapele de închidere, supapele de scurgere și supapele de siguranță pentru supraumflare sunt verificate pentru etanșeitatea la aer și la apă conform planului de inspecție convenit după etanșare termică.
+    - icon: tabler:search
+      title: Inspecție cusături și șine
+      description: Cusăturile sudate, benzile și colțurile de șină întărite sunt inspectate ca parte a planului de inspecție convenit pentru continuitate, planeitate și respectarea specificațiilor.
+    - icon: tabler:ruler-measure
+      title: Control dimensional
+      description: Înălțimea, diametrul și performanța finite sunt verificate în raport cu desenele sau specificațiile aprobate.
+    - icon: tabler:shield
+      title: Conformitatea materialului
+      description: Opțiunile de materiale, inclusiv Drop-Stitch PVC cu strat dublu rezistent la UV, sunt revizuite în raport cu cerințele pieței țintă. Documentația de conformitate este confirmată pe proiect.
+    - icon: tabler:package-export
+      title: Verificarea ambalării și încărcării
+      description: Includerile (pompa, trusa de reparații și capacele, acolo unde este cazul) sunt verificate în raport cu lista de ambalare aprobată înainte de sigilarea cutiei și încărcarea containerului.
+pressure:
+  title: Standarde de testare a presiunii
+  intro: Țintele de presiune sunt confirmate pe model în specificația aprobată. Valorile de mai jos descriu platforma standard și nu înlocuiesc specificația proiectului.
+  labels:
+    operating: Presiune de lucru recomandată
+    maximum: Presiune maximă de umflare
+    relief: Deblocare automată a supapei de reducere a presiunii
+  maximumSuffix: pragul de eliberare automată a supapei de siguranță; nu forțați niciodată inflația să treacă de el
+  abovePrefix: Mai sus
+claims:
+  title: Pretenții și dovezi de performanță
+  intro: Tabelul arată cum sunt verificate revendicările standard ale platformei și unde sunt limitele acestora. Valorile și documentația specifice modelului sunt confirmate în specificația aprobată.
+  columns:
+    claim: Revendicare
+    applies: Se aplică pentru
+    verification: Test / Verificare
+    result: Rezultat
+    limitations: Limitări de utilizare
+  rows:
+    - claim: Pereți rigizi la presiunea nominală
+      applies: Modele de piscină Drop-Stitch
+      verification: Verificarea presiunii și a scurgerilor în raport cu specificațiile de model aprobate
+      result: Unitățile sunt lansate numai atunci când îndeplinesc specificațiile convenite
+      limitations: Rigiditatea depinde de umflarea la presiunea specificată pentru fiecare model - vezi documentația produsului
+    - claim: Presiune de funcționare specifică modelului
+      applies: Modele de piscină Drop-Stitch
+      verification: Ținta de presiune, setarea supapei de siguranță și criteriile de testare sunt confirmate în specificațiile modelului
+      result: Producția și inspecția folosesc ținta de presiune aprobată
+      limitations: Nu depășiți presiunea nominală pentru fiecare model; presiunea mai mare nu crește rigiditatea în siguranță
+    - claim: Timpul de inflație indicat pe model
+      applies: Modele standard
+      verification: Măsurat cu pompa specificată și confirmat în documentația produsului
+      result: Timpul de umflare depinde de dimensiunea modelului, pompă și condițiile ambientale
+      limitations: Exclude pregătirea locului și umplerea cu apă — timpul de umplere variază în funcție de capacitatea piscinei și de alimentarea cu apă
+    - claim: Constructia peretelui Drop-Stitch
+      applies: Colecții Drop-Stitch
+      verification: Construcția este specificată în lista de materiale aprobată și afișată în videoclipurile produselor, acolo unde este disponibilă
+      result: Construcția peretelui urmează specificațiile aprobate ale produsului
+      limitations: Pereții nu sunt proiectați pentru a sta în picioare, în picioare sau pentru a sări, decât dacă documentația modelului o permite în mod explicit. Respectați întotdeauna manualul produsului și cerințele de siguranță specifice locației.
+    - claim: dublu strat PVC rezistent la UV
+      applies: Modele de piscină Drop-Stitch
+      verification: Specificațiile materialelor și documentația furnizorului au fost revizuite pe proiect
+      result: Opțiunile materiale sunt confirmate în raport cu cerințele pieței țintă
+      limitations: Acoperiți piscina atunci când nu este utilizată pentru cea mai lungă viață materială; depozitați uscat și ferit de soare în afara sezonului
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4
+      applies: Toate produsele
+      verification: Informațiile de siguranță sunt livrate împreună cu documentația produsului
+      result: Toate produsele Inflatable Pool Factory trec EN 16582-1, EN 16582-3, ASTM F2666-26 și ANSI/PHTA/ICC-4
+      limitations: Întotdeauna este necesară supravegherea constantă a unui adult
+videos:
+  before: Videoclipurile demonstrative pentru inflație și rigiditate sunt publicate la
+  linkLabel: Videoclipuri ale produselor
+  after: Documentația de utilizare și siguranță la nivel de model este furnizată împreună cu fiecare produs.
+destructive:
+  title: 'Testări distructive: Cum se dovedește designul'
+  body: 'Dincolo de verificările nedistructive de mai sus, un SOP de testare distructivă controlată (documentul QMS WI-QC-DS-2026-001) califică designul în sine pe unitățile eșantionate: teste de decojire a țesăturii de bază, de perforare și de îndoire −18°C; un test de fluaj 55°C / 1.5× la presiune nominală de 48 de ore și un test de explozie accelerată (presiunea nominală ≥1.5×); și teste structurale cu apă plină — suprasarcină hidrostatică de 72 de ore, o sarcină pe jantă 150 kg, 500 de impacturi cu pendul și teste distructive de tracțiune a supapelor. Eșecurile sunt direcționate către un proprietar numit, cu o acțiune corectivă emisă în termen de 48 de ore.'
+  cta1: Citiți POS-ul de testare distructivă
+  cta2: Rezultatele testelor publicate (PDF)
+  cta3: 'Teste de laborator din fabrică: decojire, spargere, întindere (campania Felizbay)'
+afterSales:
+  title: Angajamentul după vânzare
+  body: Comenzile standard includ un kit de reparații pentru remedieri pe teren. Piesele de schimb și componentele de schimb sunt disponibile prin intermediul echipei noastre de asistență la info@inflatablepoolfactory.com; disponibilitatea și termenii sunt confirmați odată cu comanda dumneavoastră. Partenerii angro și OEM pot discuta despre planificarea pieselor de schimb cu comanda lor.
+related:
+  title: Pagini B2B similare
+  items:
+    - label: Procesul de fabricație
+      href: /manufacturing
+    - label: Programul de vânzare cu ridicata
+      href: /wholesale
+    - label: OEM/ODM
+      href: /oem-odm
+    - label: Teste de laborator din fabrică (videoclipuri și rapoarte)
+      href: /quality-control/factory-lab-tests
+    - label: Specificații complete
+      href: /products/specs#pressure
+guides:
+  title: Ghiduri pentru cumpărători
+  items:
+    - label: Testarea de presiune explicată
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Centrul de certificare
+      href: /certifications
+    - label: Alegerea unui producător
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'

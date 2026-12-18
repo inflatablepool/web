@@ -1,0 +1,118 @@
+meta:
+  title: Felfújható medence minőségellenőrzése és tesztelése
+  description: 'Felfújható medence minőségellenőrzése: nyomás- és szivárgásvizsgálat, varrat- és szelepellenőrzés, méret- és csomagolásellenőrzés, projektenként megerősített módszerekkel.'
+breadcrumb: Minőségellenőrzés
+hero:
+  eyebrow: Minőségellenőrzés
+  title: Felfújható medencék minőségellenőrzése és tesztelése
+  lead: Minden projekt egy egyeztetett ellenőrzési tervvel kezdődik. Ez az oldal azt a minőségellenőrzési keretrendszert ismerteti, amelyet a Drop-Stitch készlettermelésre alkalmazunk; A jóváhagyott specifikációban minden termékre és piacra vonatkozóan megerősítik a vizsgálati módszereket, a tartási időket, az elfogadási kritériumokat és a megfelelőségi dokumentációt.
+  ctaPrimary: Kérjen árajánlatot
+  ctaSecondary: Gyártási folyamat
+checks:
+  title: Hat minőségellenőrzési pont
+  intro: A minőség-ellenőrzés a tervek szerint a gyártás során végzett ellenőrzések sorozata, amely a késztermék ellenőrzésével végződik. Az érvényes ellenőrzési pontokat a jóváhagyott ellenőrzési terv erősíti meg.
+  items:
+    - icon: tabler:gauge
+      title: Nyomás- és szivárgásteszt
+      description: A nyomás- és szivárgásvizsgálatot a jóváhagyott gyártási specifikációban megállapított módszerrel, tartási idővel és elfogadási kritériumokkal összhangban végzik.
+    - icon: tabler:circle-dot
+      title: Szelep és tömítés ellenőrzése
+      description: A szűrő-szivattyú nyílások, elzárószelepek, leeresztő szelepek és túlfújó biztonsági szelepek lég- és víztömörségét az egyeztetett ellenőrzési terv szerint a hőzárás után ellenőrzik.
+    - icon: tabler:search
+      title: Varrat- és sínvizsgálat
+      description: A hegesztett varratokat, a megerősített sínszalagokat és a sarkokat az egyeztetett ellenőrzési terv részeként ellenőrzik a folytonosság, a síkság és a specifikáció betartása szempontjából.
+    - icon: tabler:ruler-measure
+      title: Dimenzióvezérlés
+      description: A kész magasságot, átmérőt és négyszögletességet a jóváhagyott műszaki rajzok vagy specifikációk alapján ellenőrzik.
+    - icon: tabler:shield
+      title: Anyagok megfelelősége
+      description: Az anyagopciók, köztük az UV-álló kétrétegű Drop-Stitch PVC, felülvizsgálják a célpiac követelményeit. A megfelelőségi dokumentációt projektenként igazolják.
+    - icon: tabler:package-export
+      title: Csomagolási és berakodási ellenőrzés
+      description: A zárványokat (szivattyú, javítókészlet és adott esetben burkolatok) a jóváhagyott csomagolási lista alapján ellenőrzik a kartondoboz lezárása és a konténer betöltése előtt.
+pressure:
+  title: Nyomásvizsgálati szabványok
+  intro: A nyomáscélokat a jóváhagyott specifikáció modellenként megerősíti. Az alábbi értékek a szabványos platformot írják le, és nem helyettesítik a projektspecifikációt.
+  labels:
+    operating: Ajánlott üzemi nyomás
+    maximum: Maximális inflációs nyomás
+    relief: Nyomáscsökkentő szelep automatikus kioldása
+  maximumSuffix: a biztonsági szelep automatikus kioldási küszöbértéke; soha ne kényszerítse túl az inflációt
+  abovePrefix: Fent
+claims:
+  title: Teljesítményre vonatkozó követelések és bizonyítékok
+  intro: A táblázat bemutatja, hogy a szabványos platformkövetelések hogyan ellenőrizhetők, és hol vannak a határaik. A modellspecifikus értékeket és dokumentációt a jóváhagyott specifikáció erősíti meg.
+  columns:
+    claim: Követelés
+    applies: A következőre vonatkozik
+    verification: Teszt/ellenőrzés
+    result: Eredmény
+    limitations: Használati korlátozások
+  rows:
+    - claim: Merev falak névleges nyomáson
+      applies: Drop-Stitch medencemodellek
+      verification: Nyomás- és szivárgásellenőrzés a jóváhagyott modellspecifikáció szerint
+      result: Az egységeket csak akkor adják ki, ha megfelelnek a megállapodás szerinti specifikációnak
+      limitations: A merevség az egyes modelleknél megadott nyomásra való felfújástól függ – lásd a termékdokumentációt
+    - claim: Modellspecifikus üzemi nyomás
+      applies: Drop-Stitch medencemodellek
+      verification: A célnyomást, a nyomáscsökkentő szelep beállítását és a vizsgálati kritériumokat a modell specifikációja erősíti meg
+      result: A gyártás és az ellenőrzés a jóváhagyott nyomáscélt használja
+      limitations: Ne lépje túl az egyes modellek névleges nyomását; a nagyobb nyomás nem növeli biztonságosan a merevséget
+    - claim: Modellenként megadott inflációs idő
+      applies: Szabvány modellek
+      verification: A megadott szivattyúval mérve és a termék dokumentációjában megerősítve
+      result: A felfújási idő a modell méretétől, a szivattyútól és a környezeti feltételektől függ
+      limitations: Nem tartalmazza a helyszín előkészítését és a vízfeltöltést – a feltöltési idő a medence kapacitásától és a vízellátástól függően változik
+    - claim: Drop-Stitch falépítés
+      applies: Drop-Stitch gyűjtemények
+      verification: Az építést a jóváhagyott anyagjegyzék tartalmazza, és ahol elérhető, a termékvideókon is láthatók
+      result: A falépítés a jóváhagyott termékleírást követi
+      limitations: A falakat nem ülésre, állásra vagy ugrásra tervezték, kivéve, ha a modelldokumentáció ezt kifejezetten megengedi. Mindig kövesse a termék kézikönyvét és a helyspecifikus biztonsági követelményeket.
+    - claim: UV-álló kétrétegű PVC
+      applies: Drop-Stitch medencemodellek
+      verification: Az anyagspecifikáció és a szállítói dokumentáció áttekintése projektenként
+      result: Az anyagopciók a célpiac követelményeihez képest megerősítettek
+      limitations: Fedje le a medencét használaton kívül a leghosszabb anyagélettartam érdekében; szárazon és napfénytől védett helyen tárolja a szezonon kívül
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 és ANSI/PHTA/ICC-4
+      applies: Minden termék
+      verification: A biztonsági információkat a termék dokumentációjával együtt szállítjuk
+      result: Minden Inflatable Pool Factory termék megfelel a EN 16582-1, EN 16582-3, ASTM F2666-26 és ANSI/PHTA/ICC-4
+      limitations: Mindig szükséges a felnőtt állandó felügyelete
+videos:
+  before: Az inflációról és a merevségről szóló bemutató videók a következő címen jelennek meg
+  linkLabel: Termékvideók
+  after: Minden termékhez mellékeljük a modellszintű biztonsági és használati dokumentációt.
+destructive:
+  title: 'Romboló tesztelés: Hogyan bizonyított a terv'
+  body: 'A fenti roncsolásmentes ellenőrzéseken túlmenően egy ellenőrzött roncsolásos vizsgálati SOP (WI-QC-DS-2026-001 QMS-dokumentum) magát a tervet minősíti a mintavételi egységeken: alapszövet lehúzási, szúrási és −18°C hajtogatási tesztek; 55°C / 1.5× névleges nyomású, 48 órás kúszási teszt és fokozatos felszakítási teszt (≥1.5× névleges nyomás); és teljes vizes szerkezeti tesztek – 72 órás hidrosztatikus túlterhelés, 150 kg felniterhelés, 500 ingaütés és roncsoló szelephúzási teszt. A meghibásodásokat a megnevezett tulajdonoshoz irányítják, és 48 órán belül ki kell javítani a szükséges intézkedéseket.'
+  cta1: Olvassa el a roncsolásos tesztelési eljárási szabályzatot
+  cta2: Közzétett teszteredmények (PDF)
+  cta3: 'Gyári laboratóriumi tesztek: hámlás, repedés, szakítás (Felizbay kampány)'
+afterSales:
+  title: Értékesítés utáni kötelezettségvállalás
+  body: A normál megrendelések tartalmaznak egy javítókészletet a helyszíni javításokhoz. A pótalkatrészek és cserealkatrészek ügyfélszolgálatunkon keresztül az info@inflatablepoolfactory.com címen érhetők el; a rendelkezésre állást és a feltételeket a megrendelésével visszaigazoljuk. A nagykereskedelmi és az OEM partnerek a megrendelésükkel megbeszélhetik a pótalkatrészek tervezését.
+related:
+  title: Kapcsolódó B2B oldalak
+  items:
+    - label: Gyártási folyamat
+      href: /manufacturing
+    - label: Nagykereskedelmi program
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Gyári laboratóriumi tesztek (videók és jelentések)
+      href: /quality-control/factory-lab-tests
+    - label: Teljes műszaki adatok
+      href: /products/specs#pressure
+guides:
+  title: Útmutató vásárlóknak
+  items:
+    - label: Nyomásvizsgálat magyarázata
+      href: /guides/inflatable-pool-pressure-testing-explained
+    - label: Minősítési Központ
+      href: /certifications
+    - label: Gyártó kiválasztása
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+ai:
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'
