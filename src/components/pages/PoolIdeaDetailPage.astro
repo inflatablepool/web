@@ -1,0 +1,254 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { localizeHref } from '~/i18n/routing';
+import { toAssetUrl } from '~/utils/images';
+import { marked } from 'marked';
+import { poolSeries } from '~/data/pool-catalog';
+import { guides } from '~/data/guides';
+import { SITE } from 'site:config';
+
+export interface Props {
+  content: any;
+  locale: string;
+  slug: string;
+}
+
+const { content, locale, slug } = Astro.props;
+const idea = (content.ideas ?? []).find((item: any) => item.slug === slug);
+if (!idea) throw new Error(`pool idea not found: ${slug}`);
+const labels = content.detailLabels ?? {};
+const otherIdeas = (content.ideas ?? []).filter((item: any) => item.slug !== slug);
+
+const seriesById: Record<string, (typeof poolSeries)[number]> = {};
+for (const series of poolSeries) seriesById[series.id] = series;
+
+const matchCards = (idea.matches ?? []).map((match: any) => {
+  const series = seriesById[match.series];
+  return {
+    ...match,
+    name: series?.name ?? match.series,
+    sizeRange: series?.sizeRange ?? '',
+    items: series?.items ?? [],
+  };
+});
+
+const guideBySlug: Record<string, { slug: string; title: string; description: string }> = {};
+for (const guide of guides) guideBySlug[guide.slug] = guide;
+const relatedGuides = (idea.relatedGuides ?? [])
+  .map((guideSlug: string) => guideBySlug[guideSlug])
+  .filter((guide: any) => Boolean(guide));
+
+const bodyHtml = marked.parse((idea.detail?.body ?? []).join('\n'));
+
+const metadata = {
+  title: `${idea.title} | ${SITE.name}`,
+  description: idea.intro?.[0]?.slice(0, 155) ?? '',
+  openGraph: { type: 'website' },
+};
+
+const crumbs = [{ name: content.breadcrumb || 'Pool Ideas', href: `/${locale}/pool-ideas/` }, { name: idea.title }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <JsonLd
+    type="Article"
+    article={{
+      headline: idea.detail?.title ?? idea.title,
+      description: (idea.detail?.description ?? idea.intro?.[0] ?? '').slice(0, 200),
+      image: idea.image ? toAssetUrl(idea.image) : undefined,
+      datePublished: '2026-10-17',
+      dateModified: '2026-10-17',
+      authorName: 'Inflatable Pool Factory Team',
+    }}
+    data={{ url: `${SITE.site}/pool-ideas/${idea.slug}` }}
+  />
+
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{idea.eyebrow}</p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{idea.title}</h1>
+      {
+        (idea.intro ?? []).map((paragraph: string) => (
+          <p class="mt-4 text-lg text-gray-500 dark:text-slate-400 leading-relaxed">{paragraph}</p>
+        ))
+      }
+    </header>
+    {
+      idea.image && (
+        <img
+          src={toAssetUrl(idea.image)}
+          srcset={`${toAssetUrl(idea.image.replace(/\.webp$/, '-640.webp'))} 640w, ${toAssetUrl(idea.image)} 1200w`}
+          sizes="(min-width: 768px) 1152px, 100vw"
+          alt={idea.imageAlt ?? idea.title}
+          class="aspect-[16/10] w-full rounded-2xl border border-gray-100 dark:border-slate-800 object-cover shadow-sm"
+          width="1200"
+          height="750"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+      )
+    }
+  </section>
+
+  <section class="bg-gray-50/50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+        {labels.fitTitle}
+      </h2>
+      <div class="grid gap-3 md:grid-cols-2">
+        {
+          (idea.conditions ?? []).map((condition: string) => (
+            <div class="flex items-start gap-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-gray-100 dark:border-slate-700">
+              <Icon name="tabler:circle-check" class="w-5 h-5 mt-0.5 text-green-500 shrink-0" />
+              <p class="text-sm text-gray-600 dark:text-slate-300 leading-relaxed">{condition}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-4 md:px-6 py-10 md:py-14">
+    <div
+      class="prose prose-lg dark:prose-invert dark:prose-headings:text-slate-300 prose-headings:font-heading prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 prose-blockquote:border-sky-400 prose-blockquote:not-italic max-w-none prose-table:block prose-table:overflow-x-auto prose-th:whitespace-nowrap"
+      set:html={bodyHtml}
+    />
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+      {labels.productsTitle}
+    </h2>
+    <div class="grid gap-6 lg:grid-cols-2">
+      {
+        matchCards.map((match: any) => (
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 p-6 shadow-sm">
+            <h3 class="text-lg font-semibold font-heading dark:text-slate-100 mb-1">{match.name}</h3>
+            <p class="text-sm font-medium text-primary dark:text-blue-400 mb-3">{match.sizeRange}</p>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{match.reason}</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 dark:border-slate-700">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="bg-gray-50 dark:bg-slate-800/70 text-left">
+                    <th class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                      {labels.tableItem}
+                    </th>
+                    <th class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                      {labels.tableSize}
+                    </th>
+                    <th class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                      {labels.tableWall}
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {match.items.map((item: any, idx: number) => (
+                    <tr class={idx % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                      <td class="px-3 py-2 font-mono text-xs text-gray-500 dark:text-slate-400">{item.item}</td>
+                      <td class="px-3 py-2 text-gray-800 dark:text-slate-200">{item.size}</td>
+                      <td class="px-3 py-2 text-gray-500 dark:text-slate-400">{item.wall}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-3 text-xs text-gray-500 dark:text-slate-500">{labels.tableNote}</p>
+          </div>
+        ))
+      }
+    </div>
+    {idea.tableNote && <p class="mt-6 text-sm text-gray-500 dark:text-slate-400 max-w-3xl">{idea.tableNote}</p>}
+  </section>
+
+  <section class="bg-amber-50/60 dark:bg-amber-900/15 border-y border-amber-200/70 dark:border-amber-800/40">
+    <div class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+        {labels.safetyTitle}
+      </h2>
+      <ul class="space-y-2.5 max-w-3xl">
+        {
+          (idea.safety ?? []).map((item: string) => (
+            <li class="flex items-start gap-3 text-sm text-gray-700 dark:text-slate-300 leading-relaxed">
+              <span class="w-1.5 h-1.5 mt-2 rounded-full bg-amber-500 shrink-0" />
+              <span>{item}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="bg-gray-900 dark:bg-slate-800">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-white mb-4">{idea.cta}</h2>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a
+          href={localizeHref('/products', locale)}
+          class="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all"
+        >
+          <Icon name="tabler:shopping-cart" class="w-5 h-5" />
+          {labels.shopAll}
+        </a>
+        <a
+          href={localizeHref('/find-your-pool', locale)}
+          class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
+        >
+          {labels.findYourPool}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {
+    relatedGuides.length > 0 && (
+      <section class="bg-gray-50/50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+            {labels.guidesTitle}
+          </h2>
+          <div class="grid gap-4 md:grid-cols-2">
+            {relatedGuides.map((guide: any) => (
+              <a
+                href={localizeHref(`/guides/${guide.slug}`, locale)}
+                class="block p-5 bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
+              >
+                <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">{guide.title}</h3>
+                <p class="mt-1 text-xs text-gray-500 dark:text-slate-400 line-clamp-2">{guide.description}</p>
+                <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-700 dark:text-sky-400">
+                  {labels.readGuide}
+                  <Icon name="tabler:arrow-right" class="w-3.5 h-3.5" />
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+    <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+      {labels.moreTitle}
+    </h2>
+    <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {
+        otherIdeas.map((other: any) => (
+          <a
+            href={`/${locale}/pool-ideas/${other.slug}/`}
+            class="block p-5 bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
+          >
+            <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">{other.navTitle}</h3>
+            <p class="mt-1 text-xs text-gray-500 dark:text-slate-400 line-clamp-2">{other.intro?.[0]}</p>
+            <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-700 dark:text-sky-400">
+              {labels.readMore}
+              <Icon name="tabler:arrow-right" class="w-3.5 h-3.5" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,22 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/pool-ideas.ts';
+import { languages } from '~/i18n/config';
+import PoolIdeaDetailPage from '~/components/pages/PoolIdeaDetailPage.astro';
+
+export async function getStaticPaths() {
+  const en = (__pageData as any)['en/pool-ideas'];
+  const ideas = en?.ideas ?? [];
+  return Object.keys(languages).flatMap((lang) => ideas.map((idea: any) => ({ params: { lang, slug: idea.slug } })));
+}
+
+const { lang, slug } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'pool-ideas') || getPageContent('en', 'pool-ideas');
+---
+
+<PoolIdeaDetailPage content={page} locale={locale} slug={slug} />

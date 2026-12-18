@@ -65,9 +65,20 @@ const LANGS = [
   'fa',
 ];
 const CACHE_FILE = path.join(ROOT, '.cache', `${PAGE}-l10n-cache.json`);
-const SKIP_KEYS = new Set(['href', 'icon', 'variant', 'id', 'step', 'slug', 'publishDate', 'tags']);
-const BATCH = 16;
-const MAX_CHARS = 4000;
+const SKIP_KEYS = new Set([
+  'href',
+  'icon',
+  'variant',
+  'id',
+  'step',
+  'slug',
+  'publishDate',
+  'tags',
+  'series',
+  'relatedGuides',
+]);
+const BATCH = 24;
+const MAX_CHARS = 4500;
 
 let cache = {};
 try {
@@ -200,7 +211,15 @@ function gather(node, out, parentKey = '') {
 }
 
 async function translateBatch(texts, lang) {
-  const joined = texts.map((text, index) => `[[[${index}]]]${protect(text)}`).join('\n');
+  const urls = [];
+  const prepared = texts.map((text) =>
+    text.replace(/\]\(([^)\s]+)\)/g, (_match, url) => {
+      const token = `QURL${urls.length}Q`;
+      urls.push(url);
+      return `](${token})`;
+    })
+  );
+  const joined = prepared.map((text, index) => `[[[${index}]]]${protect(text)}`).join('\n');
   const endpoints = [
     `https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=${lang}&dt=t&q=`,
     `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${lang}&dt=t&q=`,
@@ -247,7 +266,12 @@ async function translateBatch(texts, lang) {
         const parts = {};
         const marker = /\[{2,3}(\d+)\]{2,3}([\s\S]*?)(?=\n?\[{2,3}\d+\]{2,3}|$)/g;
         let match;
-        while ((match = marker.exec(output))) parts[Number(match[1])] = restore(match[2].trim());
+        while ((match = marker.exec(output))) {
+          parts[Number(match[1])] = restore(match[2].trim()).replace(
+            /QURL(\d+)Q/gi,
+            (_token, index) => urls[Number(index)] ?? ''
+          );
+        }
 
         const valid =
           Object.keys(parts).length === texts.length &&

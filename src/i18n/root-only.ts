@@ -14,7 +14,6 @@ export const ROOT_ONLY_ROUTES = [
   // so localized hreflang and language-switcher links would 404.
   '/guides',
   '/news',
-  '/pool-ideas',
   '/drop-stitch-pool-technology',
   '/drop-stitch-pool-materials',
   '/inflatable-pool-water-capacity',

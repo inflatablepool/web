@@ -20,9 +20,6 @@
 /:lang/guides /guides/ 301
 /:lang/guides/ /guides/ 301
 /:lang/guides/* /guides/:splat 301
-/:lang/pool-ideas /pool-ideas/ 301
-/:lang/pool-ideas/ /pool-ideas/ 301
-/:lang/pool-ideas/* /pool-ideas/:splat 301
 
 # 2026-12 sweep: remaining root-only EN pages whose /:lang/ URLs previously 404'd.
 /:lang/certifications /certifications/ 301
