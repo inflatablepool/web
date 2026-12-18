@@ -1,0 +1,179 @@
+meta:
+  title: Leidke oma bassein
+  description: Vastake kolmele kiirele küsimusele – kasutus, ruum ja kes ujub – ning leidke oma tagahoovi jaoks õige Inflatable Pool Factory täispuhutava basseini suurus ja mudel.
+breadcrumb: Leidke oma bassein
+hero:
+  eyebrow: Basseiniotsija
+  title: Leidke oma bassein
+  lead: Kolm küsimust. Üks selge soovitus. Suurused tulevad otse Inflatable Pool Factory tootekataloogist.
+resetLabel: Alusta otsast
+labels:
+  typicalSize: Tüüpiline suurus
+  productFamily: Tooteperekond
+  shop: Ostke see seadistus
+  guide: Juhend
+hint: 'Nõuanne: vastake kõigile kolmele küsimusele, et leida kõige tihedam vaste – või sirvige poes kõike.'
+questions:
+  - label: Milleks te seda kasutate?
+    filters:
+      - id: use-play
+        text: Uju ja mängi
+      - id: use-soak
+        text: Lõõgastu ja leo
+      - id: use-entertain
+        text: Lõbustage külalisi
+  - label: Kui palju tasast ruumi teil on?
+    filters:
+      - id: space-compact
+        text: Kompaktne (alla 3 m)
+      - id: space-medium
+        text: Keskmine (3–5 m)
+      - id: space-large
+        text: Suur (üle 5 m)
+  - label: Kellele see peamiselt mõeldud on?
+    filters:
+      - id: who-family
+        text: Lapsed ja perekond
+      - id: who-adults
+        text: Täiskasvanud
+      - id: who-mixed
+        text: Külalised / Mixed
+setups:
+  - title: Perekonna bassein
+    description: Põlvest vööni ulatuv mänguruum jäikade seintega lastele, millele vanemad saavad toetuda. Täitub kiiresti, kuumeneb kergesti.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassikaline ringbassein
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompaktne suplusbassein
+    description: Väikseim tõeline bassein, mida me valmistame – sobib kõrvalõue või väikesesse siseõuenurka, siiski jäik ja piisavalt sügav, et seal end jahutada.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Tagahoovi bassein
+    description: Tõeline ujumissügavus kindlate sirgete Drop-Stitch seintega. Sügisel pakitav igapäevane perebassein.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Ümmargused ja ristkülikukujulised basseinid
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: terrassi vann
+    description: Sisseehitatud istmed, konstantse temperatuuriga disain ja jalajälg, mis sobib kõige väiksemasse sisehoovi.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA vannid (SS-/RS-seeria)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Aiammullivann
+    description: Täielik immutamisvann majapidamisse – isoleeritud, istuv ja tavalise aianurga jaoks mõeldud.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA vannid (SS-/RS-seeria)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Kogunemisbassein
+    description: Pidude ja kokkutulekute keskpunkt – tugevdatud õmbluste ja rõhualandusventiiliga ujumisala suurused.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Suur ümmargune ja ristkülikukujuline
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Külaliste bassein
+    description: Broneerimismagnet puhkuseks üürimiseks – paigaldatakse vähem kui tunniga, tühjeneb hooaja lõpus, ehitamata.
+    sizes: Ø 4 – 5 m round typical
+    products: Ümmargused ja ristkülikukujulised basseinid
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabiini leotusvann
+    description: 'Ilmne hetk: metsaäärne mullivann kajutite ja butiikhotellide jaoks.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Ümar SPA vann (RS-seeria)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Külm suplusvann
+    description: Jõik, isoleeritud taastusvann külma vette kastmiseks – sisseehitatud istmed, kate seansside vahel.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA vannid (RS-/SS-seeria)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Paari õue leotamine
+    description: Disaini juhitud kahe inimese puhkekoht siseõuele ja siseõuele – väike veekogus, minutid iganädalast hooldust.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA vannid (SS-/RS-seeria)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Water Fitness Bassein
+    description: Lai, stabiilne, vööni ulatuv vesi vesiaeroobikaks, venitamiseks ja aktiivseks peremänguks – pole basseini jalajälge.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Ümmargused ja ristkülikukujulised basseinid
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Lemmikloomade bassein
+    description: Jõigad Drop-Stitch seinad, mis taluvad käppasid palju paremini kui vinüül – järelevalvega suvine jahutus koertele.
+    sizes: Ø 2 – 3 m round
+    products: Klassikaline ringbassein
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Ürituste ja laenutuste bassein
+    description: Pargi jaoks valmis veefunktsioon festivalide, brändide aktiveerimise ja laenutamise jaoks – kiire juurutamine, kiire streik, pakid tühjad.
+    sizes: Ø 4 – 6 m round typical
+    products: Suur ümmargune ja ristkülikukujuline
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Külalislahkus Plunge
+    description: Sviidi terrass või sisehoov butiikhotellide ja mõisate jaoks – mitteinvasiivne paigaldus, vaikne filtreerimine.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA vannid (SS-seeria)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mõõtke oma ruumi
+      text: 'Märkige basseini jalajälg nööri või teibiga, jättes igale poole vähemalt 50 cm vaba ja libisemiskindlat kõnnitee. Pidage meeles, et pind peab kandma vett: ligikaudu 1 t/m³.'
+    - icon: tabler:flame
+      title: Vee ja elektri plaan
+      text: Kontrollige oma täiteaega aiakraanist, kavandage tühjendusklapi jaoks ohutu äravoolutee ja hoidke elektripumba ühendus veepiirist eemal.
+    - icon: tabler:shield-check
+      title: Planeerige ohutus
+      text: Aktiivne täiskasvanu järelevalve basseini kasutamise ajal, tühjendage või katke see seansside vahel ja kontrollige oma kohalikke tõkkereegleid – need kehtivad tavaliselt ka täispuhutavate basseinide kohta.
+cta: Sirvi kõiki Inflatable Pool Factory basseine

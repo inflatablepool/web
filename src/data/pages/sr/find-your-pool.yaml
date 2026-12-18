@@ -1,0 +1,179 @@
+meta:
+  title: Пронађи свој базен
+  description: Одговорите на три брза питања — употреба, простор и ко плива — и пронађите праву величину и модел К101К базена на надувавање за своје двориште.
+breadcrumb: Пронађи свој базен
+hero:
+  eyebrow: Поол Финдер
+  title: Пронађи свој базен
+  lead: Три питања. Једна јасна препорука. Величине долазе директно из каталога производа К101К.
+resetLabel: Почни испочетка
+labels:
+  typicalSize: Типична величина
+  productFamily: Породица производа
+  shop: Купите ово подешавање
+  guide: Водич
+hint: 'Савет: одговорите на сва три питања за најтеже подударање — или прегледајте све у продавници.'
+questions:
+  - label: За шта ћете га користити?
+    filters:
+      - id: use-play
+        text: Пливај и играј
+      - id: use-soak
+        text: Релак & Соак
+      - id: use-entertain
+        text: Забављајте госте
+  - label: Колико стамбеног простора имате?
+    filters:
+      - id: space-compact
+        text: Компактан (испод 3 м)
+      - id: space-medium
+        text: Средња (3 – 5 м)
+      - id: space-large
+        text: Велики (преко 5 м)
+  - label: Коме је углавном намењен?
+    filters:
+      - id: who-family
+        text: Деца и породица
+      - id: who-adults
+        text: Одрасли
+      - id: who-mixed
+        text: Гости / Мешовито
+setups:
+  - title: Фамили Спласх Поол
+    description: Простор за игру од колена до струка за децу са чврстим зидовима на које родитељи могу да се ослоне. Брзо се пуни, лако се загрева.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Класични округли базен
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Компактни базен
+    description: Најмањи прави базен који правимо — одговара бочном дворишту или малом углу терасе, још увек чврст и довољно дубок да се у њему охлади.
+    sizes: Ø 2 × 0.5 m round
+    products: Класични округли базен (С2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Базен у дворишту
+    description: Права дубина пливања са чврстим, равним К103К зидовима. Свакодневни породични базен који се пуни у јесен.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Округли и правоугаони базени
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Када за намакање у тераси
+    description: Уграђена седишта, дизајн са константном температуром и отисак који одговара најмањем дворишту.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: СПА каде (СС / РС серија)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Баштенска хидромасажна када
+    description: Пуно купалиште за домаћинство — изоловано, седеће и величине за нормалан баштенски угао.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: СПА каде (СС / РС серија)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Гатхеринг Поол
+    description: Средишњи део за забаве и окупљања — величине простора за купање са ојачаним шавовима и вентилом за смањење притиска.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Велики округли и правоугаони
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Базен за госте
+    description: Магнет за резервације за изнајмљивање за одмор — инсталира се за мање од сат времена, одводи на крају сезоне, нема изградње.
+    sizes: Ø 4 – 5 m round typical
+    products: Округли и правоугаони базени
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Кабина за намакање у кабини
+    description: 'Тренутак глампинга са потписом: хидромасажна када на дрвету за палубе кабина и бутик угоститељске објекте.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Округла СПА када (Серија РС)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Када за хладно понирање
+    description: Крута, изолована када за опоравак за рутине потапања у хладну воду — уграђена седишта, покривање између сесија.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: СПА каде (РС / СС серија)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Цоупле'с Цоуртиард Соак
+    description: Дизајнерско вођено склониште за две особе за терасе и дворишта — мала количина воде, минути недељне неге.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: СПА каде (СС / РС серија)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Базен за фитнес на води
+    description: Широка, стабилна вода дубока до струка за аеробик у води, истезање и активну породичну игру — без отиска у кругу базена.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Округли и правоугаони базени
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Пет Спласх Поол
+    description: Чврсти К103К зидови који подносе шапе далеко боље од винила — летње расхлађивање за псе под надзором.
+    sizes: Ø 2 – 3 m round
+    products: Класични округли базен
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Базен за догађаје и изнајмљивање
+    description: Флота-спремна водена функција за фестивале, активације бренда и изнајмљивање — брзо распоређивање, брзи удар, паковање равно.
+    sizes: Ø 4 – 6 m round typical
+    products: Велики округли и правоугаони
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Хоспиталити Плунге
+    description: Натапање на тераси или дворишту за бутик хотеле и имања — неинвазивна инсталација, тиха филтрација.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: СПА каде (СС серија)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Измерите свој простор
+      text: 'Означите отисак базена канапом или траком, остављајући најмање 50 цм чистог, неклизајућег пролаза са свих страна. Запамтите да површина мора да носи воду: отприлике 1 т по м³.'
+    - icon: tabler:flame
+      title: План за воду и струју
+      text: Проверите време пуњења са баштенске славине, испланирајте безбедну руту одвода за одводни вентил и држите прикључак електричне пумпе даље од ивице воде.
+    - icon: tabler:shield-check
+      title: План за безбедност
+      text: Активан надзор одраслих кад год се базен користи, испразните га или га прекривајте између сесија и проверите ваша локална правила о баријерама — она се обично примењују и на базене на надувавање.
+cta: Прегледајте све К101К базене

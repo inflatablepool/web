@@ -1,0 +1,179 @@
+meta:
+  title: Találja meg medencéjét
+  description: Válaszoljon három gyors kérdésre – használat, hely és ki úszik –, és találja meg a megfelelő Inflatable Pool Factory felfújható medenceméretet és modellt a kertjében.
+breadcrumb: Találja meg medencéjét
+hero:
+  eyebrow: Medencekereső
+  title: Találja meg medencéjét
+  lead: Három kérdés. Egy egyértelmű ajánlás. A méretek közvetlenül a Inflatable Pool Factory termékkatalógusból származnak.
+resetLabel: Kezdje újra
+labels:
+  typicalSize: Tipikus méret
+  productFamily: Termékcsalád
+  shop: Vásárolja meg ezt a beállítást
+  guide: Útmutató
+hint: 'Tipp: válaszoljon mindhárom kérdésre a legszorosabb meccsért – vagy böngésszen az üzletben.'
+questions:
+  - label: Mire fogja használni?
+    filters:
+      - id: use-play
+        text: Swim & Play
+      - id: use-soak
+        text: Pihenjen és ázzon
+      - id: use-entertain
+        text: Vendégek szórakoztatása
+  - label: Mekkora sík területe van?
+    filters:
+      - id: space-compact
+        text: Kompakt (3 m alatt)
+      - id: space-medium
+        text: Közepes (3–5 m)
+      - id: space-large
+        text: Nagy (5 méter felett)
+  - label: Kinek szól elsősorban?
+    filters:
+      - id: who-family
+        text: Gyerekek és család
+      - id: who-adults
+        text: Felnőttek
+      - id: who-mixed
+        text: Vendégek / Vegyes
+setups:
+  - title: Családi csobbanómedence
+    description: Térdig érő játéktér merev falakkal rendelkező gyerekeknek, akikre a szülők támaszkodhatnak. Gyorsan töltődik, könnyen felmelegszik.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasszikus kerek medence
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakt merülőmedence
+    description: Az általunk készített legkisebb valódi medence – egy oldalsó udvarhoz vagy egy kis teraszsarokhoz illeszkedik, még mindig merev és elég mély ahhoz, hogy lehűljön.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Hátsó uszoda
+    description: Valódi úszásmélység szilárd, egyenes Drop-Stitch falakkal. A mindennapi családi medence, amely ősszel megpakol.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Kerek és téglalap alakú medencék
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Teraszos áztatókád
+    description: Beépített ülések, állandó hőmérsékletű kialakítás és a legkisebb udvarba illeszkedő alapterület.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA kádak (SS/RS sorozat)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Garden Hot Tub
+    description: Teljes áztatófürdő a háztartás számára – szigetelve, ülve és normál kerti sarokhoz méretezett.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA kádak (SS/RS sorozat)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Gathering Pool
+    description: A bulik és összejövetelek központi eleme – úszóterület-méretek megerősített varratokkal és nyomáscsökkentő szeleppel.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Nagy kerek és téglalap alakú
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Vendégfürdő
+    description: Foglalási mágnes nyaralókhoz – kevesebb mint egy óra alatt felszerelhető, a szezon végén lefolyik, nincs építkezés.
+    sizes: Ø 4 – 5 m round typical
+    products: Kerek és téglalap alakú medencék
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Cabin kád
+    description: 'A jellegzetes csillogó pillanat: erdőparti pezsgőfürdő kabinok fedélzetére és butikvendéglátóhelyekre.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Kerek gyógyfürdőkád (RS-sorozat)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Cold Plunge Tub
+    description: Merev, szigetelt vízgyűjtő kád a hidegvizes merülési rutinokhoz – beépített ülések, letakarva az ülések között.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA kádak (RS/SS sorozat)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Pár udvari áztatása
+    description: Dizájnvezérelt kétszemélyes menedékhely teraszokra és udvarokra – alacsony vízmennyiség, percekig tartó heti gondozás.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA kádak (SS/RS sorozat)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Water Fitness Pool
+    description: Széles, stabil, derékig érő víz vízi aerobikhoz, nyújtózkodáshoz és aktív családi játékhoz – nincs ölelhető lábnyom.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Kerek és téglalap alakú medencék
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Merev Drop-Stitch falak, amelyek sokkal jobban kezelik a mancsokat, mint a vinil – felügyelt nyári lehűlés kutyák számára.
+    sizes: Ø 2 – 3 m round
+    products: Klasszikus kerek medence
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Rendezvény- és bérelhető medence
+    description: Flottakész vízi szolgáltatás fesztiválokhoz, márkaaktiválásokhoz és kölcsönzésekhez – gyors telepítés, gyors ütés, csomag nélkül.
+    sizes: Ø 4 – 6 m round typical
+    products: Nagy kerek és téglalap alakú
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Vendéglátás Plunge
+    description: Lakosztály-terasz vagy udvari áztatás butikhotelek és birtokok számára – nem invazív telepítés, csendes szűrés.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA kádak (SS-sorozat)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mérje meg a helyet
+      text: 'Jelölje meg a medence lábnyomát zsinórral vagy szalaggal, hagyjon legalább 50 cm tiszta, csúszásmentes sétányt minden oldalon. Ne feledje, hogy a felületnek szállítania kell a vizet: körülbelül 1 t/m³.'
+    - icon: tabler:flame
+      title: Víz és áram terv
+      text: Ellenőrizze a töltési időt egy kerti csapból, tervezzen biztonságos vízelvezető útvonalat a leeresztő szelephez, és tartsa távol az elektromos szivattyú csatlakozását a víz szélétől.
+    - icon: tabler:shield-check
+      title: Tervezze meg a biztonságot
+      text: Aktív felnőtt felügyelet, amikor a medence használatban van, ürítse ki vagy fedje le az ülések között, és ellenőrizze a helyi akadályszabályokat – ezek általában a felfújható medencékre is vonatkoznak.
+cta: Böngésszen az összes Inflatable Pool Factory készlet között

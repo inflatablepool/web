@@ -1,0 +1,183 @@
+meta:
+  title: Nájdite svoj bazén
+  description: Odpovedzte na tri rýchle otázky – využitie, priestor a kto pláva – a nájdite správnu veľkosť a model nafukovacieho bazéna Inflatable Pool Factory pre váš dvor.
+breadcrumb: Nájdite svoj bazén
+hero:
+  eyebrow: Pool Finder
+  title: Nájdite svoj bazén
+  lead: Tri otázky. Jedno jasné odporúčanie. Veľkosti pochádzajú priamo z katalógu produktov Inflatable Pool Factory.
+resetLabel: Začnite odznova
+labels:
+  typicalSize: Typická veľkosť
+  productFamily: Skupina produktov
+  shop: Nakupujte toto nastavenie
+  guide: Sprievodca
+hint: 'Tip: odpovedzte na všetky tri otázky pre najtesnejšiu zhodu — alebo si prezrite všetko v obchode.'
+questions:
+  - label: Na čo ho použijete?
+    filters:
+      - id: use-play
+        text: Swim & Play
+      - id: use-soak
+        text: Oddýchnite si a namočte sa
+      - id: use-entertain
+        text: Zabávajte hostí
+  - label: Koľko plochého priestoru máte?
+    filters:
+      - id: space-compact
+        text: Kompaktný (menej ako 3 m)
+      - id: space-medium
+        text: Stredné (3 – 5 m)
+      - id: space-large
+        text: Veľký (nad 5 m)
+  - label: Pre koho je to hlavne?
+    filters:
+      - id: who-family
+        text: Deti a rodina
+      - id: who-adults
+        text: Dospelí
+      - id: who-mixed
+        text: Hostia / Zmiešaní
+setups:
+  - title: Rodinný bazén
+    description: Hrací priestor siahajúci po kolená až po pás pre deti s pevnými stenami, o ktoré sa môžu rodičia oprieť. Rýchlo sa plní, ľahko sa zahrieva.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasický kruhový bazén
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompaktný ponorný bazén
+    description: Najmenší skutočný bazén, ktorý vyrábame – hodí sa na bočný dvor alebo malú terasu, stále pevný a dostatočne hlboký na to, aby sa v ňom mohol ochladiť.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Bazén na dvore
+    description: Skutočná hĺbka plávania s pevnými, rovnými stenami Drop-Stitch. Každodenný rodinný bazén, ktorý sa na jeseň nabaľuje.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Okrúhle a obdĺžnikové bazény
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Vaňa na terasu
+    description: Vstavané sedadlá, dizajn s konštantnou teplotou a pôdorys, ktorý sa hodí do najmenšieho dvora.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA vane (séria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Záhradná vírivka
+    description: Kúplná vírivka pre domácnosť – izolovaná, sediaca a dimenzovaná na bežný záhradný kútik.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA vane (séria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Zberný fond
+    description: Ústredný prvok na večierky a stretnutia – veľkosti na plávanie so zosilnenými švami a pretlakovým ventilom.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Veľké okrúhle a obdĺžnikové
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Bazén pre hostí
+    description: |-
+      Rezervačný magnet pre dovolenkové prenájmy – inštalácia za menej ako hodinu, odvodnenie na konci sezóny, žiadna výstavba.
+      Typický kruh
+    sizes: Ø 4 – 5 m round typical
+    products: Okrúhle a obdĺžnikové bazény
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabinová vaňa
+    description: 'Ten charakteristický glamping moment: drevená vírivka na paluby kabín a butikové pohostinstvá.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Okruhlová vírivá vaňa (séria RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Studená ponorná vaňa
+    description: Pevná, izolovaná regeneračná vaňa pre postupy ponorenia do studenej vody – vstavané sedadlá, prikrývka medzi reláciami.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA vane (séria RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Nasávanie na nádvorí párov
+    description: Dizajnové útočisko pre dvoch ľudí na terasy a nádvoria – nízky objem vody, minúty týždennej starostlivosti.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA vane (séria SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Vodný fitnes bazén
+    description: Široká, stabilná voda po pás na vodný aerobik, strečing a aktívnu rodinnú hru – bez stopy v bazéne.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Okrúhle a obdĺžnikové bazény
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Bazén pre domáce zvieratá
+    description: Pevné steny Drop-Stitch, ktoré ovládajú labky oveľa lepšie ako vinyl – letné schladenie pre psov pod dohľadom.
+    sizes: Ø 2 – 3 m round
+    products: Klasický kruhový bazén
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Pool podujatí a požičovní
+    description: |-
+      Vodná funkcia pripravená na flotilu pre festivaly, aktivácie značky a prenájmy – rýchle nasadenie, rýchly úder, balenie bez problémov.
+      Typický kruh
+    sizes: Ø 4 – 6 m round typical
+    products: Veľké okrúhle a obdĺžnikové
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Prepad pohostinstva
+    description: Apartmán-terasa alebo nádvorie pre butikové hotely a sídla – neinvazívna inštalácia, tichá filtrácia.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA vane (séria SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Zmerajte si priestor
+      text: 'Označte pôdorys bazéna šnúrkou alebo páskou, pričom na všetkých stranách ponechajte aspoň 50 cm čistého, protišmykového chodníka. Pamätajte, že povrch musí prenášať vodu: približne 1 t na m³.'
+    - icon: tabler:flame
+      title: Plán pre vodu a energiu
+      text: Skontrolujte si čas plnenia zo záhradného kohútika, naplánujte bezpečnú drenážnu trasu pre vypúšťací ventil a prípojku elektrického čerpadla udržujte mimo okraja vody.
+    - icon: tabler:shield-check
+      title: Plánujte bezpečnosť
+      text: Aktívny dohľad dospelej osoby vždy, keď sa bazén používa, vyprázdňujte alebo zakryte ho medzi jednotlivými reláciami a skontrolujte miestne pravidlá pre bariéry – zvyčajne platia aj pre nafukovacie bazény.
+cta: Prehliadať všetky fondy Inflatable Pool Factory

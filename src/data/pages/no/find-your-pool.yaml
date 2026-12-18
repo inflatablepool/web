@@ -1,0 +1,179 @@
+meta:
+  title: Finn bassenget ditt
+  description: Svar på tre raske spørsmål – bruk, plass og hvem som svømmer – og finn den riktige Inflatable Pool Factory oppblåsbare bassengstørrelsen og modellen for hagen din.
+breadcrumb: Finn bassenget ditt
+hero:
+  eyebrow: Pool Finder
+  title: Finn bassenget ditt
+  lead: Tre spørsmål. En klar anbefaling. Størrelser kommer rett fra Inflatable Pool Factory produktkatalog.
+resetLabel: Begynn på nytt
+labels:
+  typicalSize: Typisk størrelse
+  productFamily: Produktfamilie
+  shop: Kjøp dette oppsettet
+  guide: Veiledning
+hint: 'Tips: svar på alle tre spørsmålene for den trangeste kampen – eller bla gjennom alt i butikken.'
+questions:
+  - label: Hva skal du bruke den til?
+    filters:
+      - id: use-play
+        text: Svøm og lek
+      - id: use-soak
+        text: Slapp av og bløt
+      - id: use-entertain
+        text: Underhold gjester
+  - label: Hvor mye flat plass har du?
+    filters:
+      - id: space-compact
+        text: Kompakt (under 3 m)
+      - id: space-medium
+        text: Middels (3 – 5 m)
+      - id: space-large
+        text: Stor (over 5 m)
+  - label: Hvem er det hovedsakelig for?
+    filters:
+      - id: who-family
+        text: Barn og familie
+      - id: who-adults
+        text: Voksne
+      - id: who-mixed
+        text: Gjester / blandet
+setups:
+  - title: Familiens plaskebasseng
+    description: Lekerom for barn med stive vegger som foreldre kan støtte seg på. Fylles raskt, varmer lett.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassisk runde basseng
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakt stupebasseng
+    description: Det minste ekte bassenget vi lager – passer til en sidegård eller et lite terrassehjørne, fortsatt stivt og dypt nok til å kjøle seg ned i.
+    sizes: Ø 2 × 0.5 m round
+    products: Klassisk rund pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Svømmebasseng i bakgården
+    description: Ekte svømmedybde med faste, rette Drop-Stitch-vegger. Det hverdagslige familiebassenget som pakker sammen om høsten.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Runde og rektangulære bassenger
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Utredningsbadekar
+    description: Innebygde seter, konstant temperaturdesign og et fotavtrykk som passer til den minste gårdsplassen.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA-badekar (SS / RS-serien)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Hagebadestamp
+    description: Et fullt soaking-spa for husholdningen – isolert, sittende og dimensjonert for et vanlig hagehjørne.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA-badekar (SS / RS-serien)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Samlingsbasseng
+    description: Nypunktet for fester og gjenforeninger – størrelser på badeområder med forsterkede sømmer og en trykkavlastningsventil.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Stor rund og rektangulær
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Fasilitetsbasseng for gjester
+    description: En bestillingsmagnet for ferieutleie – installeres på under en time, tømmes ved sesongslutt, ingen konstruksjon.
+    sizes: Ø 4 – 5 m round typical
+    products: Runde og rektangulære bassenger
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Hyttebadekar
+    description: 'Det karakteristiske glamping-øyeblikket: et boblebad ved tre for hyttedekk og boutiquehoteller.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Rundt SPA-badekar (RS-serien)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Kaldt stupebadekar
+    description: Et stivt, isolert badekar for nedsenking i kaldt vann – seter innebygd, dekk på mellom øktene.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA-badekar (RS / SS-serien)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Parets gårdsplass bløt
+    description: Et designledet tilfluktssted for to personer for uteplasser og gårdsplasser – lavt vannvolum, minutter med ukentlig pleie.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA-badekar (SS / RS-serien)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Vanntreningsbasseng
+    description: Bredt, stabilt, midjedypt vann for vannaerobic, tøying og aktiv familielek – ingen fotavtrykk i bassenget.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Runde og rektangulære bassenger
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Passbasseng for kjæledyr
+    description: Stive Drop-Stitch-vegger som håndterer poter langt bedre enn vinyl – en overvåket sommeravkjøling for hunder.
+    sizes: Ø 2 – 3 m round
+    products: Klassisk runde basseng
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Event- og utleiepool
+    description: En flåteklar vannfunksjon for festivaler, merkeaktiveringer og utleie – rask distribusjon, rask streik, pakker flatt.
+    sizes: Ø 4 – 6 m round typical
+    products: Stor rund og rektangulær
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gjestfrihet
+    description: En suite-terrasse eller gårdsplass for boutiquehoteller og eiendommer – ikke-invasiv installasjon, stillegående filtrering.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA-badekar (SS-serien)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mål plassen din
+      text: 'Merk bassengets fotavtrykk med snor eller tape, og la det være minst 50 cm med klar, sklisikker gangvei på alle sider. Husk at overflaten må bære vannet: ca. 1 t per m³.'
+    - icon: tabler:flame
+      title: Plan for vann og kraft
+      text: Sjekk fylletiden fra en hagekran, planlegg en sikker dreneringsvei for avløpsventilen, og hold den elektriske pumpetilkoblingen unna vannkanten.
+    - icon: tabler:shield-check
+      title: Plan for sikkerhet
+      text: Aktivt tilsyn av voksne når bassenget er i bruk, tøm eller dekk det til mellom øktene, og sjekk dine lokale barriereregler – de gjelder vanligvis også for oppblåsbare bassenger.
+cta: Bla gjennom alle Inflatable Pool Factory-pooler

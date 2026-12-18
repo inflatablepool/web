@@ -1,0 +1,179 @@
+meta:
+  title: Găsește-ți piscina
+  description: Răspunde la trei întrebări rapide — utilizarea, spațiul și cine înoată — și găsește dimensiunea și modelul piscinei gonflabile Inflatable Pool Factory potrivite pentru curtea ta.
+breadcrumb: Găsește-ți piscina
+hero:
+  eyebrow: Găsitor de piscine
+  title: Găsește-ți piscina
+  lead: Trei întrebări. O recomandare clară. Dimensiunile provin direct din catalogul de produse Inflatable Pool Factory.
+resetLabel: Începe de la capăt
+labels:
+  typicalSize: Dimensiune tipică
+  productFamily: Familie de produse
+  shop: Cumpărați această configurație
+  guide: Ghid
+hint: 'Sfat: răspundeți la toate cele trei întrebări pentru a obține cea mai potrivită potrivire – sau răsfoiți totul în magazin.'
+questions:
+  - label: La ce îl vei folosi?
+    filters:
+      - id: use-play
+        text: Înot și joacă
+      - id: use-soak
+        text: Relaxează-te și înmoaie
+      - id: use-entertain
+        text: Distrați oaspeții
+  - label: Cât spațiu plat aveți?
+    filters:
+      - id: space-compact
+        text: Compact (sub 3 m)
+      - id: space-medium
+        text: Mediu (3 – 5 m)
+      - id: space-large
+        text: Mare (peste 5 m)
+  - label: Cui se adresează în principal?
+    filters:
+      - id: who-family
+        text: Copii și familie
+      - id: who-adults
+        text: Adulți
+      - id: who-mixed
+        text: Invitați / Mixt
+setups:
+  - title: Piscină pentru familie
+    description: Spațiu de joacă până la genunchi până la talie pentru copiii cu pereți rigizi pe care se pot sprijini părinții. Se umple rapid, se încălzește ușor.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Piscină rotundă clasică
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Piscină compactă
+    description: Cea mai mică piscină adevărată pe care o facem – se potrivește unei curți laterale sau unui colț de terasă mică, încă rigidă și suficient de adâncă pentru a se răcori.
+    sizes: Ø 2 × 0.5 m round
+    products: Piscină rotundă clasică (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Piscină din spate
+    description: Adâncime reală de înot cu pereți Drop-Stitch fermi și drepți. Piscina de zi cu zi pentru familie care se împachetează toamna.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Piscine rotunde și dreptunghiulare
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Cadă de înmuiere pe patio
+    description: Scaune încorporate, design cu temperatură constantă și o amprentă care se potrivește cu cea mai mică curte.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Căzi SPA (Seria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Cadă cu hidromasaj din grădină
+    description: Un spa complet pentru gospodărie - izolat, așezat și dimensionat pentru un colț obișnuit de grădină.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Căzi SPA (Seria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Banda de adunare
+    description: Piesa centrală pentru petreceri și reuniuni — dimensiunile zonei de înot cu cusături întărite și o supapă de eliberare a presiunii.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Mare rotundă și dreptunghiulară
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Piscină pentru oaspeți
+    description: Un magnet de rezervare pentru închirieri de vacanță — se instalează în mai puțin de o oră, se scurge la sfârșitul sezonului, fără construcție.
+    sizes: Ø 4 – 5 m round typical
+    products: Piscine rotunde și dreptunghiulare
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Cabină de înmuiere
+    description: 'Momentul de glamping caracteristic: o cadă cu hidromasaj pe marginea pădurii pentru puntea cabinelor și site-uri de ospitalitate de tip boutique.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Cadă SPA rotundă (Seria RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Cadă rece
+    description: O cadă de recuperare rigidă și izolată pentru rutine de imersare în apă rece — scaune încorporate, acoperite între sesiuni.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Căzi SPA (Seria RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Îmuiat în curtea cuplului
+    description: O retragere pentru două persoane, condusă de design, pentru terase și curți — volum redus de apă, minute de îngrijire săptămânală.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Căzi SPA (Seria SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Piscină de fitness cu apă
+    description: Apă lată, stabilă, până la talie, pentru aerobic în apă, întindere și joacă activă în familie — fără amprentă la piscină.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Piscine rotunde și dreptunghiulare
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Piscină cu splash pentru animale de companie
+    description: Pereții rigizi Drop-Stitch care se descurcă mult mai bine cu labele decât vinilul - o răcire de vară supravegheată pentru câini.
+    sizes: Ø 2 – 3 m round
+    products: Piscină rotundă clasică
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Grup de evenimente și închirieri
+    description: O funcție de apă pregătită pentru flotă pentru festivaluri, activări de mărci și închirieri — implementare rapidă, lovitură rapidă, ambalaj complet.
+    sizes: Ø 4 – 6 m round typical
+    products: Mare rotundă și dreptunghiulară
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Plangere în ospitalitate
+    description: O suită-terasă sau o curte înmuiată pentru hoteluri de tip boutique și proprietăți — instalare non-invazivă, filtrare silențioasă.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Căzi SPA (Seria SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Măsurați-vă spațiul
+      text: 'Marcați amprenta piscinei cu sfoară sau bandă, lăsând cel puțin 50 cm de pasarelă liberă, anti-alunecare pe toate părțile. Amintiți-vă că suprafața trebuie să transporte apa: aproximativ 1 t pe m³.'
+    - icon: tabler:flame
+      title: Planifică pentru apă și energie
+      text: Verificați timpul de umplere de la un robinet de grădină, planificați o rută sigură de drenaj pentru supapa de scurgere și țineți conexiunea pompei electrice departe de marginea apei.
+    - icon: tabler:shield-check
+      title: Planificați siguranța
+      text: Supravegherea activă a adulților ori de câte ori piscina este în uz, goliți-o sau acoperiți-o între sesiuni și verificați regulile locale privind barierele - de obicei se aplică și piscinelor gonflabile.
+cta: Răsfoiți toate piscinele Inflatable Pool Factory

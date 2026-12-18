@@ -1,0 +1,179 @@
+meta:
+  title: Poiščite svoj bazen
+  description: Odgovorite na tri kratka vprašanja – uporaba, prostor in kdo plava – in poiščite pravo velikost in model napihljivega bazena Inflatable Pool Factory za vaše dvorišče.
+breadcrumb: Poiščite svoj bazen
+hero:
+  eyebrow: Iskalnik bazenov
+  title: Poiščite svoj bazen
+  lead: Tri vprašanja. Eno jasno priporočilo. Velikosti prihajajo neposredno iz kataloga izdelkov Inflatable Pool Factory.
+resetLabel: Začni znova
+labels:
+  typicalSize: Tipična velikost
+  productFamily: Družina izdelkov
+  shop: Kupite to nastavitev
+  guide: Vodnik
+hint: 'Nasvet: odgovorite na vsa tri vprašanja za najtesnejše ujemanje — ali prebrskajte vse v trgovini.'
+questions:
+  - label: Za kaj ga boste uporabljali?
+    filters:
+      - id: use-play
+        text: Plavaj in igraj se
+      - id: use-soak
+        text: Sprostite se in namakajte
+      - id: use-entertain
+        text: Zabavajte goste
+  - label: Koliko ravnega prostora imate?
+    filters:
+      - id: space-compact
+        text: Kompaktna (pod 3 m)
+      - id: space-medium
+        text: Srednje (3 – 5 m)
+      - id: space-large
+        text: Velika (nad 5 m)
+  - label: Komu je namenjen predvsem?
+    filters:
+      - id: who-family
+        text: Otroci in družina
+      - id: who-adults
+        text: Odrasli
+      - id: who-mixed
+        text: Gostje / Mešano
+setups:
+  - title: Family Splash Pool
+    description: Igralni prostor za otroke od kolen do pasu s trdimi stenami, na katere se starši lahko naslonijo. Hitro se napolni, enostavno segreje.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasični okrogli bazen
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompaktni bazenček
+    description: Najmanjši pravi bazen, ki ga izdelamo — se prilega stranskemu dvorišču ali kotu majhne terase, še vedno trd in dovolj globok, da se lahko v njem ohladimo.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Dvoriščni bazen
+    description: Prava plavalna globina s čvrstimi, ravnimi stenami Drop-Stitch. Vsakodnevni družinski bazen, ki se jeseni spakira.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Okrogli in pravokotni bazeni
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Kad za namakanje na terasi
+    description: Vgrajeni sedeži, dizajn s konstantno temperaturo in odtis, ki ustreza najmanjšemu dvorišču.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA kadi (serije SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Vrtna masažna kad
+    description: Popoln masažni bazen za gospodinjstvo – izoliran, s sedeži in velikosti za običajen vrtni kotiček.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA kadi (serije SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Zbirališče
+    description: Osrednji del za zabave in srečanja — velikosti plavalnih površin z ojačanimi šivi in ventilom za razbremenitev tlaka.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Velika okrogla in pravokotna
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Bazen za goste
+    description: Magnet za rezervacije za počitniški najem — namesti se v manj kot eni uri, odtoki ob koncu sezone, brez gradbenih del.
+    sizes: Ø 4 – 5 m round typical
+    products: Okrogli in pravokotni bazeni
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabina za namakanje
+    description: 'Značilni trenutek glampinga: masažna kad ob gozdu za palube kabin in butična gostinska mesta.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Okrogla SPA kad (Serija RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Cold Potop Tub
+    description: Toga, izolirana regeneracijska kad za potapljanje v mrzli vodi – vgrajeni sedeži, prevleka med treningi.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA kadi (Serija RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Namakanje na dvorišču za pare
+    description: Zasnovan umik za dve osebi za terase in dvorišča – nizka količina vode, minute tedenske nege.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA kadi (serije SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Vodni fitnes bazen
+    description: Široka, stabilna, do pasu globoka voda za vodno aerobiko, raztezanje in aktivno družinsko igro – brez odtisa v bazenu.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Okrogli in pravokotni bazeni
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Toge stene Drop-Stitch, ki veliko bolje obvladajo tačke kot vinil – nadzorovano poletno ohlajanje za pse.
+    sizes: Ø 2 – 3 m round
+    products: Klasični okrogli bazen
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Zbirka dogodkov in najema
+    description: Vodna funkcija, pripravljena za uporabo v floti, za festivale, aktivacijo blagovnih znamk in najem — hitra uvedba, hiter udarec, pakiranja.
+    sizes: Ø 4 – 6 m round typical
+    products: Velika okrogla in pravokotna
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Potop v gostoljubje
+    description: Apartma, terasa ali dvorišče za namakanje v butičnih hotelih in posestvih – neinvazivna namestitev, tiho filtriranje.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA kadi (serija SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Izmerite svoj prostor
+      text: 'Označite odtis bazena z vrvico ali trakom, tako da na vseh straneh pustite vsaj 50 cm čiste, nedrseče poti. Ne pozabite, da mora površina prenašati vodo: približno 1 t na m³.'
+    - icon: tabler:flame
+      title: Načrt za vodo in elektriko
+      text: Preverite čas polnjenja iz vrtne pipe, načrtujte varno drenažno pot za odtočni ventil in držite priključek električne črpalke stran od roba vode.
+    - icon: tabler:shield-check
+      title: Načrt za varnost
+      text: Aktiven nadzor odrasle osebe, kadar koli je bazen v uporabi, ga izpraznite ali pokrijte med sejami in preverite svoja lokalna pravila o pregradah – običajno veljajo tudi za napihljive bazene.
+cta: Prebrskaj vse skupine Inflatable Pool Factory

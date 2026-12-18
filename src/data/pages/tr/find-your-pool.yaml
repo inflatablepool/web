@@ -1,0 +1,179 @@
+meta:
+  title: Havuzunuzu Bulun
+  description: Kullanım, alan ve kimin yüzdüğü gibi üç kısa soruyu yanıtlayın ve arka bahçeniz için doğru Inflatable Pool Factory şişme havuz boyutunu ve modelini bulun.
+breadcrumb: Havuzunuzu Bulun
+hero:
+  eyebrow: Havuz Bulucu
+  title: Havuzunuzu Bulun
+  lead: Üç soru. Açık bir öneri. Boyutlar doğrudan Inflatable Pool Factory ürün kataloğundan gelir.
+resetLabel: Yeniden başla
+labels:
+  typicalSize: Tipik boyut
+  productFamily: Ürün ailesi
+  shop: Bu kurulumu satın alın
+  guide: Kılavuz
+hint: 'İpucu: En sıkı eşleşme için üç soruyu da yanıtlayın veya mağazadaki her şeye göz atın.'
+questions:
+  - label: Bunu ne için kullanacaksınız?
+    filters:
+      - id: use-play
+        text: Yüz ve Oyna
+      - id: use-soak
+        text: Rahatla ve Islan
+      - id: use-entertain
+        text: Misafirleri Eğlendirin
+  - label: Ne kadar düz alanınız var?
+    filters:
+      - id: space-compact
+        text: Kompakt (3 m'nin altında)
+      - id: space-medium
+        text: Orta (3 – 5 m)
+      - id: space-large
+        text: Büyük (5 m'nin üzerinde)
+  - label: Bu esas olarak kimin için?
+    filters:
+      - id: who-family
+        text: Çocuklar ve Aile
+      - id: who-adults
+        text: Yetişkinler
+      - id: who-mixed
+        text: Misafirler / Karışık
+setups:
+  - title: Aile Splash Havuzu
+    description: Ebeveynlerin yaslanabileceği sert duvarlara sahip, çocuklar için dizden bele kadar uzanan oyun alanı. Hızlı doldurur, kolayca ısıtır.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasik Yuvarlak Bilardo
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakt Dalma Havuzu
+    description: Yaptığımız en küçük gerçek havuz — bir yan bahçeye veya küçük veranda köşesine sığar, yine de serinlemek için yeterince sağlam ve derindir.
+    sizes: Ø 2 × 0.5 m round
+    products: Klasik Yuvarlak Bilardo (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Arka Bahçe Yüzme Havuzu
+    description: Sağlam, düz Drop-Stitch duvarlarıyla gerçek yüzme derinliği. Sonbaharda toplanan günlük aile havuzu.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Yuvarlak ve Dikdörtgen Havuzlar
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Veranda Derin Küvet
+    description: Yerleşik koltuklar, sabit sıcaklıkta tasarım ve en küçük avluya bile sığacak kadar yer kaplaması.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA Küvetleri (SS / RS Serisi)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Bahçe Jakuzi
+    description: Ev halkı için tam donanımlı bir spa — yalıtımlı, oturmalı ve normal bir bahçe köşesine uygun boyutta.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA Küvetleri (SS / RS Serisi)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Toplama Havuzu
+    description: Partilerin ve toplantıların en önemli parçası — güçlendirilmiş dikişlere ve basınç tahliye valfine sahip yüzme alanı boyutları.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Büyük Yuvarlak ve Dikdörtgen
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Misafir Olanak Havuzu
+    description: Kiralık tatil evleri için rezervasyon mıknatısı — bir saatten kısa sürede kurulur, sezon sonunda boşalır, inşaat gerektirmez.
+    sizes: Ø 4 – 5 m round typical
+    products: Yuvarlak ve Dikdörtgen Havuzlar
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabin Daldırma Küveti
+    description: 'İmza niteliğindeki göz kamaştırıcı an: kabin güverteleri ve butik konaklama alanları için ahşap kenarlı bir spa küveti.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Yuvarlak SPA Küveti (RS Serisi)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Soğuk Dalma Küveti
+    description: Soğuk suya daldırma rutinleri için sert, yalıtımlı bir kurtarma küveti; yerleşik koltuklar, seanslar arasında örtülmüştür.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA Küvetleri (RS / SS Serisi)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Çift'in Avlusu Banyosu
+    description: Verandalar ve avlular için tasarım odaklı iki kişilik dinlenme yeri — düşük su hacmi, birkaç dakikalık haftalık bakım.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA Küvetleri (SS / RS Serisi)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Su Spor Havuzu
+    description: Su aerobiği, esneme ve aktif aile oyunları için geniş, sağlam, bel derinliğinde su — tur havuzunda yer kaplamaz.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Yuvarlak ve Dikdörtgen Havuzlar
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Evcil Hayvan Sıçrama Havuzu
+    description: Pençeleri vinilden çok daha iyi idare eden sert Drop-Stitch duvarlar — köpekler için denetimli bir yaz serinlemesi.
+    sizes: Ø 2 – 3 m round
+    products: Klasik Yuvarlak Bilardo
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Etkinlik ve Kiralama Havuzu
+    description: Festivaller, marka aktivasyonları ve kiralamalar için filoya hazır bir su özelliği - hızlı konuşlandırma, hızlı saldırı, düz paketler.
+    sizes: Ø 4 – 6 m round typical
+    products: Büyük Yuvarlak ve Dikdörtgen
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Konukseverlik Dalışı
+    description: Butik oteller ve siteler için süit-teras veya avlu havuzu — müdahalesiz kurulum, sessiz filtreleme.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA Küvetleri (SS Serisi)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Alanınızı ölçün
+      text: "Havuz ayak izini ip veya bantla işaretleyin ve her tarafta en az 50 cm'lik net, kaymaz yürüyüş yolu bırakın. Yüzeyin suyu taşıması gerektiğini unutmayın: kabaca m³ başına 1 ton."
+    - icon: tabler:flame
+      title: Su ve elektrik planı
+      text: Bahçe musluğundan doldurma sürenizi kontrol edin, tahliye vanası için güvenli bir drenaj rotası planlayın ve elektrikli pompa bağlantısını su kenarından uzak tutun.
+    - icon: tabler:shield-check
+      title: Güvenlik planı
+      text: Havuz kullanımdayken aktif yetişkin gözetimi yapın, seanslar arasında havuzu boşaltın veya kapatın ve yerel bariyer kurallarınızı kontrol edin; bunlar genellikle şişme havuzlar için de geçerlidir.
+cta: Tüm Inflatable Pool Factory Havuzlarına Göz Atın

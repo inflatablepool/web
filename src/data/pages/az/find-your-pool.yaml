@@ -1,0 +1,179 @@
+meta:
+  title: Hovuzunuzu Tapın
+  description: Üç qısa suala cavab verin - istifadə, yer və kimin üzgüçülük etməsi - və həyətiniz üçün uyğun Inflatable Pool Factory şişmə hovuz ölçüsünü və modelini tapın.
+breadcrumb: Hovuzunuzu Tapın
+hero:
+  eyebrow: Hovuz Axtarışı
+  title: Hovuzunuzu Tapın
+  lead: Üç sual. Bir aydın tövsiyə. Ölçülər birbaşa Inflatable Pool Factory məhsul kataloqundan gəlir.
+resetLabel: Yenidən başlayın
+labels:
+  typicalSize: Tipik ölçü
+  productFamily: Məhsul ailəsi
+  shop: Bu quraşdırmanı satın alın
+  guide: Bələdçi
+hint: 'İpucu: ən sıx uyğunluq üçün hər üç suala cavab verin - və ya mağazada hər şeyi gözdən keçirin.'
+questions:
+  - label: Bundan nə üçün istifadə edəcəksiniz?
+    filters:
+      - id: use-play
+        text: Üzmək və Oynamaq
+      - id: use-soak
+        text: Rahatlayın və isladın
+      - id: use-entertain
+        text: Qonaqları əyləndirin
+  - label: Nə qədər mənziliniz var?
+    filters:
+      - id: space-compact
+        text: Kompakt (3 m-dən az)
+      - id: space-medium
+        text: Orta (3 – 5 m)
+      - id: space-large
+        text: Böyük (5 m-dən çox)
+  - label: Əsasən kimin üçündür?
+    filters:
+      - id: who-family
+        text: Uşaqlar və Ailə
+      - id: who-adults
+        text: Böyüklər
+      - id: who-mixed
+        text: Qonaqlar / Qarışıq
+setups:
+  - title: Ailə Sıçrama Hovuzu
+    description: Valideynlərin arxalana biləcəyi sərt divarları olan uşaqlar üçün dizdən belə qədər oyun sahəsi. Tez doldurur, asanlıqla qızdırır.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassik Dairəvi Hovuz
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakt Daldırma Hovuzu
+    description: Bizim hazırladığımız ən kiçik həqiqi hovuz — yan həyətə və ya kiçik veranda küncünə uyğundur, hələ də möhkəm və sərinləmək üçün kifayət qədər dərindir.
+    sizes: Ø 2 × 0.5 m round
+    products: Klassik Dairəvi Hovuz (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Arxa həyətdə üzgüçülük hovuzu
+    description: Möhkəm, düz Drop-Stitch divarları ilə real üzmə dərinliyi. Payızda yığılan gündəlik ailə hovuzu.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Dairəvi və Düzbucaqlı Hovuzlar
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Veranda islatma vannası
+    description: Quraşdırılmış oturacaqlar, sabit temperatur dizaynı və ən kiçik həyətə uyğun ayaq izi.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA Küləkləri (SS / RS Seriyası)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Bağda isti vanna
+    description: Ev təsərrüfatları üçün tam isladılmış spa - izolyasiya edilmiş, oturmuş və adi bağ küncü üçün ölçülüdür.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA Küləkləri (SS / RS Seriyası)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Toplanış Hovuzu
+    description: Şənliklər və görüşlər üçün mərkəzi element - gücləndirilmiş tikişləri və təzyiq tənzimləyicisi olan üzgüçülük sahəsi ölçüləri.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Böyük Dairəvi və Düzbucaqlı
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Qonaq Hovuzu
+    description: Tətil kirayələri üçün sifariş maqniti — bir saatdan az vaxt ərzində quraşdırılır, mövsümün sonunda drenaj edilir, tikinti yoxdur.
+    sizes: Ø 4 – 5 m round typical
+    products: Dairəvi və Düzbucaqlı Hovuzlar
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabin islatma vannası
+    description: 'İmza qlamping anı: kabin göyərtələri və butik qonaqpərvərlik saytları üçün meşə kənarında isti vanna.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Dəyirmi SPA Küvet (RS Seriyası)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Soyuq çəllək
+    description: Soyuq suya daldırma prosedurları üçün sərt, izolyasiya edilmiş bərpa vannası — oturacaqlar oturacaqlar, seanslar arasında örtülür.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA Küləkləri (RS / SS Seriyası)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Cütlüyün həyətində islatmaq
+    description: Veranda və həyətlər üçün dizayn əsasında iki nəfərlik istirahət yeri – aşağı su həcmi, həftəlik qulluq dəqiqələri.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA Küləkləri (SS / RS Seriyası)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Su Fitnes Hovuzu
+    description: Su aerobikası, uzanma və aktiv ailə oyunları üçün geniş, sabit, belinə qədər olan su - dövrə hovuzunda ayaq izi yoxdur.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Dairəvi və Düzbucaqlı Hovuzlar
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Hovuzu
+    description: Pəncələri vinildən daha yaxşı idarə edən sərt Drop-Stitch divarları – itlər üçün nəzarət olunan yay sərinləməsi.
+    sizes: Ø 2 – 3 m round
+    products: Klassik Dairəvi Hovuz
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Tədbir və İcarə Hovuzu
+    description: Festivallar, brend aktivləşdirmələr və icarələr üçün donanmaya hazır su funksiyası — sürətli yerləşdirmə, sürətli zərbə, düz paketlər.
+    sizes: Ø 4 – 6 m round typical
+    products: Böyük Dairəvi və Düzbucaqlı
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Qonaqpərvərlik
+    description: Butik otellər və mülklər üçün dəst-terras və ya həyət - qeyri-invaziv quraşdırma, sakit filtrasiya.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA Küləkləri (SS Seriyası)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Məkanınızı ölçün
+      text: 'Hovuzun ayaq izini ip və ya lentlə qeyd edin, hər tərəfdən ən azı 50 sm şəffaf, sürüşməyən gediş yolu buraxın. Unutmayın ki, səth su daşımalıdır: hər m³ üçün təxminən 1 t.'
+    - icon: tabler:flame
+      title: Su və elektrik üçün plan
+      text: Dolma vaxtınızı bağ kranından yoxlayın, drenaj klapan üçün təhlükəsiz drenaj marşrutu planlaşdırın və elektrik nasosunun bağlantısını suyun kənarından uzaq tutun.
+    - icon: tabler:shield-check
+      title: Təhlükəsizlik üçün plan
+      text: Hovuz istifadə edildikdə, böyüklər üçün aktiv nəzarət, seanslar arasında onu boşaltın və ya örtün və yerli maneə qaydalarınızı yoxlayın — onlar adətən şişmə hovuzlara da aiddir.
+cta: Bütün Inflatable Pool Factory Hovuzlarını Gözdən keçirin

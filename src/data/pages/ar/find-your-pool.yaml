@@ -1,0 +1,179 @@
+meta:
+  title: ابحث عن حمام السباحة الخاص بك
+  description: أجب عن ثلاثة أسئلة سريعة - الاستخدام والمساحة ومن يسبح - واعثر على حجم وطراز حمام السباحة القابل للنفخ Inflatable Pool Factory المناسب للفناء الخلفي لديك.
+breadcrumb: ابحث عن حمام السباحة الخاص بك
+hero:
+  eyebrow: مكتشف التجمع
+  title: ابحث عن حمام السباحة الخاص بك
+  lead: ثلاثة أسئلة. توصية واحدة واضحة. الأحجام تأتي مباشرة من كتالوج المنتجات Inflatable Pool Factory.
+resetLabel: ابدأ من جديد
+labels:
+  typicalSize: الحجم النموذجي
+  productFamily: عائلة المنتج
+  shop: تسوق هذا الإعداد
+  guide: الدليل
+hint: 'نصيحة: أجب عن الأسئلة الثلاثة للحصول على أقرب تطابق — أو تصفح كل شيء في المتجر.'
+questions:
+  - label: فيم ستستخدمه؟
+    filters:
+      - id: use-play
+        text: السباحة واللعب
+      - id: use-soak
+        text: الاسترخاء والنقع
+      - id: use-entertain
+        text: ترفيه الضيوف
+  - label: كم مساحة الشقة لديك؟
+    filters:
+      - id: space-compact
+        text: مدمج (أقل من 3 أمتار)
+      - id: space-medium
+        text: متوسطة (3 - 5 م)
+      - id: space-large
+        text: كبيرة (أكثر من 5 م)
+  - label: لمن هو بالأساس؟
+    filters:
+      - id: who-family
+        text: الأطفال والعائلة
+      - id: who-adults
+        text: الكبار
+      - id: who-mixed
+        text: الضيوف / مختلط
+setups:
+  - title: بركة سباحة عائلية
+    description: مساحة لعب تمتد من الركبة إلى الخصر للأطفال ذات جدران صلبة يمكن للآباء الاعتماد عليها. يملأ بسرعة، مع ارتفاع درجات الحرارة بسهولة.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: حمام سباحة دائري كلاسيكي
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: حوض سباحة صغير الحجم
+    description: أصغر حوض سباحة حقيقي نصنعه - يناسب ساحة جانبية أو زاوية فناء صغيرة، ولا يزال صلبًا وعميقًا بما يكفي ليبرد.
+    sizes: Ø 2 × 0.5 m round
+    products: حمام سباحة دائري كلاسيكي (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: حمام السباحة في الفناء الخلفي
+    description: عمق السباحة الحقيقي مع جدران Drop-Stitch ثابتة ومستقيمة. حمام السباحة العائلي اليومي الذي يمتلئ بالخريف.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: حمامات سباحة مستديرة ومستطيلة
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: حوض استحمام في الفناء
+    description: مقاعد مدمجة، وتصميم بدرجة حرارة ثابتة، ومساحة تناسب أصغر فناء.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: أحواض سبا (سلسلة SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: حوض استحمام ساخن بالحديقة
+    description: منتجع صحي كامل للأسرة - معزول، ومقاعد، وحجم لزاوية حديقة عادية.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: أحواض سبا (سلسلة SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: بركة التجمع
+    description: القطعة المركزية للحفلات ولم الشمل - أحجام منطقة السباحة مع طبقات معززة وصمام لتخفيف الضغط.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: كبيرة مستديرة ومستطيلة
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: حوض سباحة للضيوف
+    description: نقطة جذب للحجز للإيجارات أثناء العطلات - يتم تركيبها في أقل من ساعة، وتصريف المياه في نهاية الموسم، بدون إنشاءات.
+    sizes: Ø 4 – 5 m round typical
+    products: حمامات سباحة مستديرة ومستطيلة
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: حوض استحمام بالمقصورة
+    description: 'لحظة التخييم المميزة: حوض استحمام ساخن بجانب الخشب لأسطح الكبائن ومواقع الضيافة البوتيكية.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: حوض سبا دائري (سلسلة RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: حوض الغطس البارد
+    description: حوض استشفاء صلب ومعزول لإجراءات الغمر في الماء البارد - مقاعد مدمجة، وتغطي بين الجلسات.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: أحواض سبا (سلسلة RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: نقع في فناء الزوجين
+    description: ملاذ يتسع لشخصين للباحات والباحات - حجم مياه منخفض، دقائق من الرعاية الأسبوعية.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: أحواض سبا (سلسلة SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: حوض سباحة للياقة المائية
+    description: مياه واسعة وثابتة تصل إلى الخصر لممارسة التمارين الرياضية المائية والتمدد واللعب العائلي النشط - لا توجد مساحة لحمام السباحة.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: حمامات سباحة مستديرة ومستطيلة
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: بركة سبلاش للحيوانات الأليفة
+    description: جدران Drop-Stitch الصلبة التي تتعامل مع الكفوف أفضل بكثير من الفينيل - وهي وسيلة تهدئة صيفية خاضعة للإشراف للكلاب.
+    sizes: Ø 2 – 3 m round
+    products: حمام سباحة دائري كلاسيكي
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: تجمع الأحداث والتأجير
+    description: ميزة مياه جاهزة للأسطول للمهرجانات، وتنشيط العلامات التجارية، والإيجارات - نشر سريع، وضربة سريعة، وحزم ثابتة.
+    sizes: Ø 4 – 6 m round typical
+    products: كبيرة مستديرة ومستطيلة
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: الغطس في الضيافة
+    description: شرفة جناح أو فناء للفنادق والعقارات - تركيب غير جراحي، وترشيح هادئ.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: أحواض السبا (سلسلة SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: قياس المساحة الخاصة بك
+      text: 'ضع علامة على مساحة حمام السباحة بخيط أو شريط، مع ترك ما لا يقل عن 50 سم من الممشى الشفاف وغير القابل للانزلاق من جميع الجوانب. تذكر أن السطح يجب أن يحمل الماء: حوالي 1 طن لكل متر مكعب.'
+    - icon: tabler:flame
+      title: خطة للمياه والطاقة
+      text: تحقق من وقت التعبئة من صنبور الحديقة، وخطط لطريق تصريف آمن لصمام الصرف، وأبق توصيل المضخة الكهربائية بعيدًا عن حافة الماء.
+    - icon: tabler:shield-check
+      title: التخطيط للسلامة
+      text: إشراف بالغ نشط عندما يكون حمام السباحة قيد الاستخدام، قم بإفراغه أو تغطيته بين الجلسات، وتحقق من قواعد الحاجز المحلية الخاصة بك - والتي تنطبق عادةً على حمامات السباحة القابلة للنفخ أيضًا.
+cta: تصفح جميع مجمعات Inflatable Pool Factory

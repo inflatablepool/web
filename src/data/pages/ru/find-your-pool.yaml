@@ -1,0 +1,179 @@
+meta:
+  title: Найдите свой пул
+  description: Ответьте на три простых вопроса — использование, пространство и кто плавает — и найдите подходящий размер и модель надувного бассейна Inflatable Pool Factory для вашего заднего двора.
+breadcrumb: Найдите свой пул
+hero:
+  eyebrow: Поиск пула
+  title: Найдите свой пул
+  lead: Три вопроса. Одна четкая рекомендация. Размеры взяты прямо из каталога продукции Inflatable Pool Factory.
+resetLabel: Начать заново
+labels:
+  typicalSize: Типичный размер
+  productFamily: Семейство продуктов
+  shop: Купите эту установку
+  guide: Руководство
+hint: 'Совет: ответьте на все три вопроса, чтобы получить максимально точное совпадение, или просмотрите все в магазине.'
+questions:
+  - label: Для чего вы будете его использовать?
+    filters:
+      - id: use-play
+        text: Плавайте и играйте
+      - id: use-soak
+        text: Расслабьтесь и понежьтесь
+      - id: use-entertain
+        text: Развлекайте гостей
+  - label: Сколько у вас свободного пространства?
+    filters:
+      - id: space-compact
+        text: Компактный (до 3 м)
+      - id: space-medium
+        text: Средний (3 – 5 м)
+      - id: space-large
+        text: Большой (более 5 м)
+  - label: Для кого это в первую очередь?
+    filters:
+      - id: who-family
+        text: Дети и семья
+      - id: who-adults
+        text: Взрослые
+      - id: who-mixed
+        text: Гости / Смешанный
+setups:
+  - title: Семейный детский бассейн
+    description: Игровое пространство высотой до колен для детей с жесткими стенами, на которые могут опереться родители. Быстро наполняется, легко нагревается.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Классический круглый пул
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Компактный небольшой бассейн
+    description: Самый маленький настоящий бассейн, который мы делаем — подходит для бокового двора или небольшого уголка патио, при этом остается жестким и достаточно глубоким, чтобы в нем можно было освежиться.
+    sizes: Ø 2 × 0.5 m round
+    products: Классический круглый пул (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Бассейн на заднем дворе
+    description: Настоящая глубина плавания с прочными прямыми стенками Drop-Stitch. Ежедневный семейный бассейн, который осенью заполняется.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Круглые и прямоугольные бассейны
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Ванна для купания во внутреннем дворике
+    description: Встроенные сиденья, конструкция с постоянной температурой и занимаемая площадь, подходящая для самого маленького двора.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: СПА-ванны (серия SS/RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Садовая гидромассажная ванна
+    description: Полноценный спа-салон для домашнего использования — изолированный, сидячий и размером с обычный уголок в саду.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: СПА-ванны (серия SS/RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Пул сбора
+    description: Главный элемент вечеринок и встреч — размеры зоны для купания с усиленными швами и клапаном сброса давления.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Большие круглые и прямоугольные
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Бассейн для гостей
+    description: Магнит для бронирования аренды на время отпуска — устанавливается менее чем за час, опорожняется в конце сезона, никаких строительных работ.
+    sizes: Ø 4 – 5 m round typical
+    products: Круглые и прямоугольные бассейны
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Ванна для купания в каюте
+    description: 'Фирменный момент для глэмпинга: деревянная гидромассажная ванна для кают и бутиков.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Круглая СПА-ванна (серия RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Холодная ванна
+    description: Жесткая изолированная ванна для восстановления сил для процедур погружения в холодную воду — встроенные сиденья, накрытие между сеансами.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: СПА-ванны (серия RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Купание во дворе для пары
+    description: Дизайн-уединение для двоих для патио и двора — небольшой объем воды, минуты еженедельного ухода.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: СПА-ванны (серия SS/RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Водный фитнес-бассейн
+    description: Широкая, стабильная вода по пояс для занятий водной аэробикой, растяжкой и активными семейными играми — никаких следов в бассейне.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Круглые и прямоугольные бассейны
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Бассейн для питомцев
+    description: Жесткие стенки Drop-Stitch, которые гораздо лучше справляются с лапами, чем виниловые, — контролируемая летняя разминка для собак.
+    sizes: Ø 2 – 3 m round
+    products: Классический круглый пул
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Пул мероприятий и аренды
+    description: Аквапарк, готовый к использованию на фестивалях, активации бренда и сдаче в аренду — быстрое развертывание, быстрый удар, складная упаковка.
+    sizes: Ø 4 – 6 m round typical
+    products: Большие круглые и прямоугольные
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Падение уровня гостеприимства
+    description: Купание на террасе или во внутреннем дворе для бутик-отелей и поместий — неинвазивная установка, тихая фильтрация.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: СПА-ванны (серия SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Измерьте свое пространство
+      text: 'Отметьте зону бассейна веревкой или лентой, оставив не менее 50 см свободной, нескользкой дорожки со всех сторон. Помните, что поверхность должна удерживать воду: примерно 1 т на м³.'
+    - icon: tabler:flame
+      title: План по водоснабжению и электроснабжению
+      text: Проверяйте время наполнения воды из садового крана, спланируйте безопасный маршрут слива для сливного клапана и держите подключение электрического насоса подальше от кромки воды.
+    - icon: tabler:shield-check
+      title: Планируйте безопасность
+      text: Активный надзор со стороны взрослых всякий раз, когда бассейн используется, опорожняйте или накрывайте его между сеансами, а также проверяйте местные правила использования барьеров — они обычно применяются и к надувным бассейнам.
+cta: Просмотреть все пулы Inflatable Pool Factory

@@ -1,0 +1,179 @@
+meta:
+  title: Cari Kolam Anda
+  description: Jawab tiga soalan pantas — guna, ruang dan siapa yang berenang — dan cari saiz dan model kolam kembung Inflatable Pool Factory yang sesuai untuk halaman belakang rumah anda.
+breadcrumb: Cari Kolam Anda
+hero:
+  eyebrow: Pencari Kolam
+  title: Cari Kolam Anda
+  lead: Tiga soalan. Satu cadangan yang jelas. Saiz datang terus dari katalog produk Inflatable Pool Factory.
+resetLabel: Mulakan semula
+labels:
+  typicalSize: Saiz biasa
+  productFamily: Keluarga produk
+  shop: Belilah persediaan ini
+  guide: Panduan
+hint: 'Petua: jawab ketiga-tiga soalan untuk padanan paling ketat — atau semak imbas segala-galanya di kedai.'
+questions:
+  - label: Untuk apa anda akan menggunakannya?
+    filters:
+      - id: use-play
+        text: Berenang & Bermain
+      - id: use-soak
+        text: Berehat & Rendam
+      - id: use-entertain
+        text: Hiburkan Tetamu
+  - label: Berapa banyak ruang rata yang anda ada?
+    filters:
+      - id: space-compact
+        text: Kompak (di bawah 3 m)
+      - id: space-medium
+        text: Sederhana (3 – 5 m)
+      - id: space-large
+        text: Besar (lebih 5 m)
+  - label: Khususnya untuk siapa?
+    filters:
+      - id: who-family
+        text: Kanak-kanak & Keluarga
+      - id: who-adults
+        text: Dewasa
+      - id: who-mixed
+        text: Tetamu / Campuran
+setups:
+  - title: Kolam Percikan Keluarga
+    description: Ruang permainan setinggi lutut ke pinggang untuk kanak-kanak berdinding tegar yang ibu bapa boleh bersandar. Cepat penuh, mudah panas.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Kolam Bulat Klasik
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kolam Terjun Padat
+    description: Kolam sebenar terkecil yang kami buat — sesuai dengan halaman tepi atau sudut patio kecil, masih tegar dan cukup dalam untuk menyejukkan diri.
+    sizes: Ø 2 × 0.5 m round
+    products: Kolam Bulat Klasik (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Kolam Renang Halaman Belakang
+    description: Kedalaman renang sebenar dengan dinding Drop-Stitch yang kukuh dan lurus. Kolam keluarga setiap hari yang penuh pada musim luruh.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Kolam Bulat & Segi Empat
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Tab Rendaman Patio
+    description: Tempat duduk terbina dalam, reka bentuk suhu malar dan tapak kaki yang sesuai dengan halaman terkecil.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Tab SPA (Siri SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Tab Panas Taman
+    description: Spa berendam penuh untuk isi rumah — bertebat, duduk dan bersaiz untuk sudut taman biasa.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Tab SPA (Siri SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Kolam Perhimpunan
+    description: Bagian tengah untuk parti dan perjumpaan — saiz kawasan renang dengan jahitan bertetulang dan injap pelepas tekanan.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Bulat Besar & Segi Empat
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Kolam Kemudahan Tetamu
+    description: Magnet tempahan untuk sewaan percutian — dipasang dalam masa kurang sejam, longkang pada akhir musim, tiada pembinaan.
+    sizes: Ø 4 – 5 m round typical
+    products: Kolam Bulat & Segi Empat
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Tab Rendaman Kabin
+    description: 'Detik glamping yang terkenal: tab mandi panas di tepi hutan untuk dek kabin dan tapak perhotelan butik.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Tab SPA Bulat (Siri RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Tab Terjun Sejuk
+    description: Tab pemulihan tegar berpenebat untuk rutin rendaman air sejuk — tempat duduk terbina dalam, bertutup di antara sesi.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Tab SPA (Siri RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Rendaman Halaman Pasangan
+    description: Retret dua orang yang diterajui reka bentuk untuk laman dalam dan halaman — isipadu air rendah, minit penjagaan mingguan.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Tab SPA (Siri SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Kolam Kecergasan Air
+    description: Air lebar, stabil, separas pinggang untuk aerobik air, regangan dan permainan keluarga yang aktif — tiada jejak kolam pusingan.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Kolam Bulat & Segi Empat
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Kolam Percikan Haiwan Kesayangan
+    description: Dinding Drop-Stitch tegar yang mengendalikan cakar jauh lebih baik daripada vinil — penyejuk musim panas yang diawasi untuk anjing.
+    sizes: Ø 2 – 3 m round
+    products: Kolam Bulat Klasik
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Acara & Kumpulan Sewaan
+    description: Ciri air sedia armada untuk perayaan, pengaktifan jenama dan penyewaan — penggunaan pantas, serangan pantas, dibungkus rata.
+    sizes: Ø 4 – 6 m round typical
+    products: Bulat Besar & Segi Empat
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Keramahan Terjun
+    description: Suit teres atau berendam halaman untuk hotel butik dan estet — pemasangan tidak invasif, penapisan senyap.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Tab SPA (Siri SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Ukur ruang anda
+      text: 'Tandai jejak kolam dengan tali atau pita, tinggalkan sekurang-kurangnya 50 cm laluan pejalan kaki yang jelas dan tidak licin pada semua sisi. Ingat bahawa permukaan mesti membawa air: kira-kira 1 t per m³.'
+    - icon: tabler:flame
+      title: Rancang untuk air & kuasa
+      text: Periksa masa pengisian anda dari paip taman, rancang laluan saliran selamat untuk injap longkang dan jauhkan sambungan pam elektrik dari tepi air.
+    - icon: tabler:shield-check
+      title: Rancang untuk keselamatan
+      text: Pengawasan dewasa yang aktif pada bila-bila masa kolam sedang digunakan, kosongkan atau tutupnya antara sesi dan semak peraturan penghalang tempatan anda — ia biasanya digunakan untuk kolam kembung juga.
+cta: Semak imbas Semua Kumpulan Inflatable Pool Factory

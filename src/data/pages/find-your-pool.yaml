@@ -1,0 +1,179 @@
+meta:
+  title: Find Your Pool
+  description: Answer three quick questions — use, space, and who's swimming — and find the right Inflatable Pool Factory inflatable pool size and model for your backyard.
+breadcrumb: Find Your Pool
+hero:
+  eyebrow: Pool Finder
+  title: Find Your Pool
+  lead: Three questions. One clear recommendation. Sizes come straight from the Inflatable Pool Factory product catalog.
+resetLabel: Start over
+labels:
+  typicalSize: Typical size
+  productFamily: Product family
+  shop: Shop this setup
+  guide: Guide
+hint: 'Tip: answer all three questions for the tightest match — or browse everything in the shop.'
+questions:
+  - label: What will you use it for?
+    filters:
+      - id: use-play
+        text: Swim & Play
+      - id: use-soak
+        text: Relax & Soak
+      - id: use-entertain
+        text: Entertain Guests
+  - label: How much flat space do you have?
+    filters:
+      - id: space-compact
+        text: Compact (under 3 m)
+      - id: space-medium
+        text: Medium (3 – 5 m)
+      - id: space-large
+        text: Large (over 5 m)
+  - label: Who is it mainly for?
+    filters:
+      - id: who-family
+        text: Kids & Family
+      - id: who-adults
+        text: Adults
+      - id: who-mixed
+        text: Guests / Mixed
+setups:
+  - title: Family Splash Pool
+    description: Knee-to-waist-deep play space for kids with rigid walls parents can lean on. Fills fast, heats easily.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Classic Round Pool
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Compact Plunge Pool
+    description: The smallest true pool we make — fits a side yard or small patio corner, still rigid and deep enough to cool off in.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Backyard Swim Pool
+    description: Real swimming depth with firm, straight drop-stitch walls. The everyday family pool that packs away in autumn.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Round & Rectangular Pools
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Patio Soaking Tub
+    description: Built-in seats, constant-temperature design, and a footprint that fits the smallest courtyard.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA Tubs (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Garden Hot Tub
+    description: A full soaking spa for the household — insulated, seated, and sized for a normal garden corner.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA Tubs (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Gathering Pool
+    description: The centerpiece for parties and reunions — swim-area sizes with reinforced seams and a pressure-relief valve.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Large Round & Rectangular
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Guest Amenity Pool
+    description: A booking magnet for vacation rentals — installs in under an hour, drains at season end, no construction.
+    sizes: Ø 4 – 5 m round typical
+    products: Round & Rectangular Pools
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Cabin Soaking Tub
+    description: 'The signature glamping moment: a woodside hot tub for cabin decks and boutique hospitality sites.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Round SPA Tub (RS Series)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Cold Plunge Tub
+    description: A rigid, insulated recovery tub for cold-water immersion routines — seats built in, cover on between sessions.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA Tubs (RS / SS Series)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Couple's Courtyard Soak
+    description: A design-led two-person retreat for patios and courtyards — low water volume, minutes of weekly care.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA Tubs (SS / RS Series)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Water Fitness Pool
+    description: Wide, stable, waist-deep water for water aerobics, stretching, and active family play — no lap-pool footprint.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Round & Rectangular Pools
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Rigid drop-stitch walls that handle paws far better than vinyl — a supervised summer cool-down for dogs.
+    sizes: Ø 2 – 3 m round
+    products: Classic Round Pool
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Event & Rental Pool
+    description: A fleet-ready water feature for festivals, brand activations, and rentals — fast deploy, fast strike, packs flat.
+    sizes: Ø 4 – 6 m round typical
+    products: Large Round & Rectangular
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Hospitality Plunge
+    description: A suite-terrace or courtyard soak for boutique hotels and estates — non-invasive install, quiet filtration.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA Tubs (SS Series)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Measure your space
+      text: 'Mark the pool footprint with string or tape, leaving at least 50 cm of clear, non-slip walkway on all sides. Remember the surface must carry the water: roughly 1 t per m³.'
+    - icon: tabler:flame
+      title: Plan for water & power
+      text: Check your fill time from a garden tap, plan a safe drainage route for the drain valve, and keep the electric pump connection away from the water edge.
+    - icon: tabler:shield-check
+      title: Plan for safety
+      text: Active adult supervision whenever the pool is in use, empty or cover it between sessions, and check your local barrier rules — they usually apply to inflatable pools too.
+cta: Browse All Inflatable Pool Factory Pools

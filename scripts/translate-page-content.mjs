@@ -65,7 +65,7 @@ const LANGS = [
   'fa',
 ];
 const CACHE_FILE = path.join(ROOT, '.cache', `${PAGE}-l10n-cache.json`);
-const SKIP_KEYS = new Set(['href', 'icon', 'variant', 'id', 'step', 'slug', 'publishDate']);
+const SKIP_KEYS = new Set(['href', 'icon', 'variant', 'id', 'step', 'slug', 'publishDate', 'tags']);
 const BATCH = 16;
 const MAX_CHARS = 4000;
 

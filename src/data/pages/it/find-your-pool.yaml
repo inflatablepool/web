@@ -1,0 +1,181 @@
+meta:
+  title: Trova la tua piscina
+  description: Rispondi a tre brevi domande (uso, spazio e chi nuota) e trova la dimensione e il modello di piscina gonfiabile Inflatable Pool Factory giusti per il tuo giardino.
+breadcrumb: Trova la tua piscina
+hero:
+  eyebrow: Ricerca pool
+  title: Trova la tua piscina
+  lead: Tre domande. Una raccomandazione chiara. Le taglie provengono direttamente dal catalogo prodotti Inflatable Pool Factory.
+resetLabel: Ricomincia da capo
+labels:
+  typicalSize: Dimensione tipica
+  productFamily: Famiglia di prodotti
+  shop: Acquista questa configurazione
+  guide: Guida
+hint: 'Suggerimento: rispondi a tutte e tre le domande per ottenere la corrispondenza più ravvicinata oppure sfoglia tutto nel negozio.'
+questions:
+  - label: Per cosa lo utilizzerai?
+    filters:
+      - id: use-play
+        text: Nuota e gioca
+      - id: use-soak
+        text: Rilassati e immergiti
+      - id: use-entertain
+        text: Intrattieni gli ospiti
+  - label: Quanto spazio piano hai?
+    filters:
+      - id: space-compact
+        text: Compatto (sotto i 3 m)
+      - id: space-medium
+        text: Medio (3 – 5 m)
+      - id: space-large
+        text: Grande (oltre 5 m)
+  - label: A chi è rivolto principalmente?
+    filters:
+      - id: who-family
+        text: Bambini e famiglia
+      - id: who-adults
+        text: Adulti
+      - id: who-mixed
+        text: Ospiti / Misti
+setups:
+  - title: Piscina per famiglie
+    description: Spazio di gioco per i bambini che arriva fino alle ginocchia, con pareti rigide su cui i genitori possono appoggiarsi. Si riempie velocemente, si riscalda facilmente.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Piscina rotonda classica
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Piscina ad immersione compatta
+    description: 'La vera piscina più piccola che produciamo: si adatta a un cortile laterale o a un piccolo angolo del patio, pur essendo rigida e sufficientemente profonda per rinfrescarsi.'
+    sizes: Ø 2 × 0.5 m round
+    products: Piscina rotonda classica (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Piscina nel cortile
+    description: Profondità di nuoto reale con pareti Drop-Stitch solide e diritte. La piscina per famiglie di tutti i giorni che si riempie in autunno.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Piscine rotonde e rettangolari
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Vasca da bagno nel patio
+    description: Sedili integrati, design a temperatura costante e un ingombro che si adatta al cortile più piccolo.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Vasche SPA (Serie SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Vasca idromassaggio da giardino
+    description: 'Una spa completa per la casa: isolata, con seduta e dimensionata per un normale angolo del giardino.'
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Vasche SPA (Serie SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Piscina di raccolta
+    description: 'Il pezzo forte per feste e riunioni: dimensioni della zona bagno con cuciture rinforzate e valvola limitatrice di pressione.'
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Grande rotondo e rettangolare
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Piscina di servizi per gli ospiti
+    description: "Un magnete per le prenotazioni di case vacanze: si installa in meno di un'ora, si scarica a fine stagione, senza lavori di costruzione."
+    sizes: Ø 4 – 5 m round typical
+    products: Piscine rotonde e rettangolari
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Vasca da bagno in cabina
+    description: 'Il momento glamping caratteristico: una vasca idromassaggio in legno per cabine e luoghi di ospitalità boutique.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Vasca SPA rotonda (serie RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Vasca ad immersione fredda
+    description: "Una vasca di recupero rigida e isolata per le routine di immersione in acqua fredda: sedili integrati e copertura tra una sessione e l'altra."
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Vasche SPA (Serie RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Immersione nel cortile della coppia
+    description: "Un rifugio di design per due persone per cortili e cortili: volume d'acqua ridotto, pochi minuti di cura settimanale."
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Vasche SPA (Serie SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Piscina acquafitness
+    description: Acqua ampia, stabile, profonda fino alla vita per l'aerobica in acqua, lo stretching e il gioco attivo in famiglia, senza l'ingombro della piscina.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Piscine rotonde e rettangolari
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Piscina per animali domestici
+    description: 'Pareti rigide Drop-Stitch che sopportano le zampe molto meglio del vinile: un raffreddamento estivo supervisionato per i cani.'
+    sizes: Ø 2 – 3 m round
+    products: Piscina rotonda classica
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Pool di eventi e noleggio
+    description: "Un gioco d'acqua pronto per la flotta per festival, attivazioni di marchi e noleggi: distribuzione rapida, attacco rapido, ripiegamento."
+    sizes: Ø 4 – 6 m round typical
+    products: Grande rotondo e rettangolare
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Tuffo nel settore dell'ospitalità
+    description: |-
+      Una suite-terrazza o cortile per boutique hotel e tenute: installazione non invasiva, filtrazione silenziosa.
+      Da
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Vasche SPA (Serie SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Misura il tuo spazio
+      text: "Segnare la superficie della piscina con spago o nastro adesivo, lasciando almeno 50 cm di passerella libera e antiscivolo su tutti i lati. Ricordarsi che la superficie deve trasportare l'acqua: circa 1 t per m³."
+    - icon: tabler:flame
+      title: Piano per acqua ed elettricità
+      text: Controlla il tempo di riempimento da un rubinetto da giardino, pianifica un percorso di drenaggio sicuro per la valvola di scarico e mantieni il collegamento della pompa elettrica lontano dal bordo dell'acqua.
+    - icon: tabler:shield-check
+      title: Piano per la sicurezza
+      text: "Supervisione attiva di un adulto ogni volta che la piscina è in uso, svuotala o coprila tra una sessione e l'altra e controlla le regole locali sulle barriere: di solito si applicano anche alle piscine gonfiabili."
+cta: Sfoglia tutti i pool Inflatable Pool Factory

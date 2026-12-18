@@ -1,0 +1,179 @@
+meta:
+  title: Vind uw zwembad
+  description: Beantwoord drie korte vragen — gebruik, ruimte en wie er zwemt — en vind de juiste maat en het juiste model Inflatable Pool Factory opblaasbaar zwembad voor uw achtertuin.
+breadcrumb: Vind uw zwembad
+hero:
+  eyebrow: Zwembadzoeker
+  title: Vind uw zwembad
+  lead: Drie vragen. Eén duidelijke aanbeveling. Maten komen rechtstreeks uit de Inflatable Pool Factory productcatalogus.
+resetLabel: Begin opnieuw
+labels:
+  typicalSize: Typische maat
+  productFamily: Productfamilie
+  shop: Shop deze opstelling
+  guide: Gids
+hint: 'Tip: beantwoord alle drie de vragen voor de beste match — of blader door alles in de winkel.'
+questions:
+  - label: Waar ga je het voor gebruiken?
+    filters:
+      - id: use-play
+        text: Zwemmen en spelen
+      - id: use-soak
+        text: Ontspan en geniet
+      - id: use-entertain
+        text: Vermaak gasten
+  - label: Hoeveel vlakke ruimte heeft u?
+    filters:
+      - id: space-compact
+        text: Compact (minder dan 3 m)
+      - id: space-medium
+        text: Gemiddeld (3 – 5 m)
+      - id: space-large
+        text: Groot (ruim 5 m)
+  - label: Voor wie is het vooral bedoeld?
+    filters:
+      - id: who-family
+        text: Kinderen en gezin
+      - id: who-adults
+        text: Volwassenen
+      - id: who-mixed
+        text: Gasten / Gemengd
+setups:
+  - title: Familiezwembad
+    description: Knie-tot-middel-diepe speelruimte voor kinderen met stevige muren waar ouders op kunnen leunen. Vult snel, warmt gemakkelijk op.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassiek rond zwembad
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Compact dompelbad
+    description: Het kleinste echte zwembad dat we maken — past in een zijtuin of een kleine patiohoek, nog steeds stevig en diep genoeg om in af te koelen.
+    sizes: Ø 2 × 0.5 m round
+    products: Klassiek rond zwembad (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Zwembad in de achtertuin
+    description: Echte zwemdiepte met stevige, rechte Drop-Stitch-wanden. Het alledaagse familiezwembad dat zich in de herfst kan vullen.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Ronde en rechthoekige zwembaden
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Patiobad
+    description: Ingebouwde stoelen, ontwerp met constante temperatuur en een vloeroppervlak dat op de kleinste binnenplaats past.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA-baden (SS/RS-serie)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Bubbelbad in de tuin
+    description: Een volledig doorweekte spa voor het huishouden — geïsoleerd, zittend en geschikt voor een normale tuinhoek.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA-baden (SS/RS-serie)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Verzamelzwembad
+    description: 'Het middelpunt voor feesten en reünies: zwemgedeeltematen met versterkte naden en een overdrukventiel.'
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Groot rond en rechthoekig
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gastenvoorziening Zwembad
+    description: Een boekingsmagneet voor vakantiewoningen — geïnstalleerd in minder dan een uur, leeglopen aan het einde van het seizoen, geen constructiewerkzaamheden.
+    sizes: Ø 4 – 5 m round typical
+    products: Ronde en rechthoekige zwembaden
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Cabinebad
+    description: 'Het kenmerkende glamping-moment: een hot tub aan de houten kant voor hutten en boetiekhotels.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Ronde SPA-kuip (RS-serie)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Koud dompelbad
+    description: Een stevige, geïsoleerde herstelkuip voor onderdompelingsroutines in koud water – ingebouwde stoelen, dekking tussen de sessies door.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA-baden (RS-/SS-serie)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Koppel op de binnenplaats
+    description: Een door design geleid toevluchtsoord voor twee personen voor patio's en binnenplaatsen – laag watervolume, minuten wekelijkse verzorging.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA-baden (SS/RS-serie)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Waterfitnesszwembad
+    description: Breed, stabiel, middeldiep water voor wateraerobics, stretching en actief gezinsspel - geen voetafdruk in het zwembad.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Ronde en rechthoekige zwembaden
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Sponsbad voor huisdieren
+    description: Stijve Drop-Stitch-wanden die veel beter met hun poten omgaan dan vinyl – een zomerse verkoeling onder toezicht voor honden.
+    sizes: Ø 2 – 3 m round
+    products: Klassiek rond zwembad
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Evenementen- en verhuurpool
+    description: Een gebruiksklaar waterornament voor festivals, merkactivaties en verhuur – snel inzetbaar, snel aan te slaan, plat in te pakken.
+    sizes: Ø 4 – 6 m round typical
+    products: Groot rond en rechthoekig
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gastvrijheidsduik
+    description: Een suiteterras of binnenplaats voor boetiekhotels en landgoederen – niet-invasieve installatie, stille filtratie.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA-baden (SS-serie)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Meet uw ruimte
+      text: 'Markeer de voetafdruk van het zwembad met een touwtje of tape, en laat aan alle kanten minimaal 50 cm vrije, antislip looppad vrij. Houd er rekening mee dat het oppervlak het water moet dragen: ongeveer 1 ton per m³.'
+    - icon: tabler:flame
+      title: Plan voor water en stroom
+      text: Controleer de vultijd via een tuinkraan, plan een veilige afvoerroute voor de aftapkraan en houd de elektrische pompaansluiting uit de buurt van de waterkant.
+    - icon: tabler:shield-check
+      title: Plan voor veiligheid
+      text: Actief toezicht van volwassenen wanneer het zwembad in gebruik is, maak het leeg of dek het af tussen sessies, en controleer de lokale barrièreregels - deze zijn meestal ook van toepassing op opblaasbare zwembaden.
+cta: Blader door alle Inflatable Pool Factory-pools

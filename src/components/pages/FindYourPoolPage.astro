@@ -1,0 +1,170 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+
+const hero = content.hero ?? {};
+const labels = content.labels ?? {};
+const questions = content.questions ?? [];
+const setups = content.setups ?? [];
+const measureItems = content.measure?.items ?? [];
+---
+
+<section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 text-center max-w-3xl mx-auto">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{hero.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{hero.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{hero.lead}</p>
+  </header>
+
+  <div class="mb-10 space-y-5" data-finder>
+    {
+      questions.map((q: any) => (
+        <div class="text-center" data-question={q.label}>
+          <p class="text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">{q.label}</p>
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            {q.filters.map((f: any) => (
+              <button
+                type="button"
+                data-answer={f.id}
+                class="finder-chip inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium border transition-colors bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-700"
+              >
+                {f.text}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+    <div class="text-center">
+      <button
+        type="button"
+        data-finder-reset
+        class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-gray-500 dark:text-slate-400 hover:text-gray-800 dark:hover:text-slate-200 transition-colors"
+      >
+        <Icon name="tabler:refresh" class="w-4 h-4" />
+        {content.resetLabel}
+      </button>
+    </div>
+  </div>
+
+  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-setup-grid>
+    {
+      setups.map((s: any) => (
+        <article
+          class="card-premium flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-xl transition-shadow p-6"
+          data-tags={s.tags.join(' ')}
+        >
+          <h2 class="text-lg font-semibold font-heading dark:text-slate-100 mb-2">{s.title}</h2>
+          <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed flex-1">{s.description}</p>
+          <dl class="mt-4 space-y-2 text-sm">
+            <div>
+              <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                {labels.typicalSize}
+              </dt>
+              <dd class="font-medium text-primary dark:text-blue-400">{s.sizes}</dd>
+            </div>
+            <div>
+              <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                {labels.productFamily}
+              </dt>
+              <dd class="text-gray-700 dark:text-slate-300">{s.products}</dd>
+            </div>
+          </dl>
+          <div class="mt-5 flex items-center gap-3">
+            <a
+              href={localizeHref('/products', locale)}
+              class="inline-flex items-center justify-center gap-2 flex-1 px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+            >
+              {labels.shop}
+            </a>
+            {s.ideaHref && (
+              <a
+                href={localizeHref(s.ideaHref, locale)}
+                class="inline-flex items-center justify-center px-4 py-2.5 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 text-sm font-medium rounded-lg hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+              >
+                {labels.guide}
+              </a>
+            )}
+          </div>
+        </article>
+      ))
+    }
+  </div>
+
+  <p class="mt-6 text-center text-sm text-gray-500 dark:text-slate-500" data-finder-hint>{content.hint}</p>
+
+  <div class="mt-14 grid gap-6 lg:grid-cols-3">
+    {
+      measureItems.map((step: any) => (
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 p-6">
+          <Icon name={step.icon} class="w-8 h-8 text-primary dark:text-blue-400 mb-3" />
+          <h3 class="font-semibold font-heading dark:text-slate-100 mb-2">{step.title}</h3>
+          <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{step.text}</p>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="mt-14 text-center">
+    <a
+      href={localizeHref('/products', locale)}
+      class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-full hover:bg-primary/90 transition-all"
+    >
+      {content.cta}
+      <Icon name="tabler:arrow-right" class="w-5 h-5" />
+    </a>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const grid = document.querySelector<HTMLElement>('[data-setup-grid]');
+    const chips = document.querySelectorAll<HTMLElement>('[data-answer]');
+    const reset = document.querySelector<HTMLElement>('[data-finder-reset]');
+    if (!grid) return;
+    const container: HTMLElement = grid;
+    const active: Record<string, string> = {};
+    function apply(): void {
+      const groups = Object.keys(active).filter((g) => active[g]);
+      const cards = Array.from(container.children) as HTMLElement[];
+      for (const card of cards) {
+        const tags = (card.getAttribute('data-tags') || '').split(' ');
+        const show = groups.every((g) => tags.includes(active[g]));
+        card.style.display = show ? '' : 'none';
+      }
+    }
+    function setChip(chip: HTMLElement, on: boolean): void {
+      chip.classList.toggle('chip-on', on);
+    }
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const groupEl = chip.closest('[data-question]');
+        const group = groupEl?.getAttribute('data-question') || '';
+        const wasOn = active[group] === chip.getAttribute('data-answer');
+        if (wasOn) {
+          delete active[group];
+        } else {
+          const prev = groupEl?.querySelector<HTMLElement>('[data-answer].chip-on');
+          if (prev) setChip(prev, false);
+          active[group] = chip.getAttribute('data-answer') || '';
+        }
+        setChip(chip, !wasOn);
+        apply();
+      });
+    });
+    if (reset) {
+      reset.addEventListener('click', () => {
+        for (const key of Object.keys(active)) delete active[key];
+        chips.forEach((chip) => setChip(chip, false));
+        apply();
+      });
+    }
+  })();
+</script>

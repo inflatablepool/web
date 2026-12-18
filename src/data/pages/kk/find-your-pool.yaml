@@ -1,0 +1,179 @@
+meta:
+  title: Өз бассейніңізді табыңыз
+  description: Үш жылдам сұраққа жауап беріңіз — пайдалану, кеңістік және кім жүзеді — және аулаңызға сәйкес Inflatable Pool Factory үрлемелі бассейн өлшемі мен үлгісін табыңыз.
+breadcrumb: Өз бассейніңізді табыңыз
+hero:
+  eyebrow: Пул іздеуші
+  title: Өз бассейніңізді табыңыз
+  lead: Үш сұрақ. Бір нақты ұсыныс. Өлшемдер тікелей Inflatable Pool Factory өнім каталогынан келеді.
+resetLabel: Басынан бастаңыз
+labels:
+  typicalSize: Типтік өлшем
+  productFamily: Өнім тобы
+  shop: Осы орнатуды сатып алыңыз
+  guide: Нұсқаулық
+hint: 'Кеңес: ең тығыз сәйкестік үшін барлық үш сұраққа жауап беріңіз немесе дүкендегі барлығын шолыңыз.'
+questions:
+  - label: Оны не үшін қолданасыз?
+    filters:
+      - id: use-play
+        text: Жүзу және ойнау
+      - id: use-soak
+        text: Демалыңыз және сулаңыз
+      - id: use-entertain
+        text: Қонақтардың көңілін көтеру
+  - label: Сізде қанша жазық орын бар?
+    filters:
+      - id: space-compact
+        text: Ықшам (3 м-ден аз)
+      - id: space-medium
+        text: Орташа (3 – 5 м)
+      - id: space-large
+        text: Үлкен (5 м-ден астам)
+  - label: Ол негізінен кімге арналған?
+    filters:
+      - id: who-family
+        text: Балалар және отбасы
+      - id: who-adults
+        text: Ересектер
+      - id: who-mixed
+        text: Қонақтар / Аралас
+setups:
+  - title: Отбасылық шашырау бассейні
+    description: Ата-аналар сүйенетін қабырғалары қатты балаларға арналған тізеден белге дейінгі ойын алаңы. Жылдам толтырады, оңай қызады.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Классикалық дөңгелек бассейн
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Шағын суға түсу бассейні
+    description: Біз жасайтын ең кішкентай шынайы бассейн — бүйірлік аулаға немесе кішігірім қоршау бұрышына сәйкес келеді, әлі де қатты және салқындауға жеткілікті терең.
+    sizes: Ø 2 × 0.5 m round
+    products: Классикалық дөңгелек бассейн (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Ауладағы жүзу бассейні
+    description: Қатты, түзу Drop-Stitch қабырғалары бар шынайы жүзу тереңдігі. Күзде жиналатын күнделікті отбасылық бассейн.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Дөңгелек және төртбұрышты бассейндер
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Патиоға арналған ванна
+    description: Кіріктірілген орындықтар, тұрақты температуралық дизайн және ең кішкентай аулаға сәйкес келетін із.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: СПА ванналары (SS / RS сериялары)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Бау-бақшаға арналған ванна
+    description: Үй шаруашылығына арналған толық суланатын СПА — оқшауланған, отырғызылған және кәдімгі бақ бұрышы үшін өлшемді.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: СПА ванналары (SS / RS сериялары)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Жинау бассейні
+    description: Топтар мен кездесулердің орталық бөлігі — күшейтілген тігістері мен қысымды түсіретін клапаны бар жүзу аймағының өлшемдері.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Үлкен дөңгелек және төртбұрыш
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Қонақтарға арналған бассейн
+    description: Демалыстарды жалға алуға арналған брондау магниті — бір сағаттан аз уақыт ішінде орнатылады, маусымның соңында суды ағызады, құрылыссыз.
+    sizes: Ø 4 – 5 m round typical
+    products: Дөңгелек және төртбұрышты бассейндер
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Кабинаға арналған ванна
+    description: 'Глампингтің маңызды сәті: кабина палубаларына және бутик қонақжайлылық алаңдарына арналған ағаш жағасындағы ыстық ванна.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Дөңгелек СПА ваннасы (RS сериясы)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Суық суға арналған ванна
+    description: Суық суға батыру процедураларына арналған қатты, оқшауланған қалпына келтіру ваннасы — сеанстар арасында жабынатын, кірістірілген орындықтар.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: СПА ванналары (RS / SS сериялары)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Ерлі-зайыптылардың ауласы
+    description: Патолар мен аулаларға арналған дизайн бойынша екі адамға арналған демалыс орны — судың аз көлемі, апта сайынғы күтім минуттары.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: СПА ванналары (SS / RS сериялары)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Су фитнес бассейні
+    description: Су аэробикасына, созылу жаттығуларына және белсенді отбасылық ойындарға арналған кең, тұрақты, белге дейін терең су — бассейнде аяқ ізі жоқ.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Дөңгелек және төртбұрышты бассейндер
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Үй жануарларына арналған шашырау бассейні
+    description: Табандарды винилге қарағанда әлдеқайда жақсы ұстайтын қатты Drop-Stitch қабырғалары — иттер үшін бақыланатын жазғы салқындату.
+    sizes: Ø 2 – 3 m round
+    products: Классикалық дөңгелек бассейн
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Оқиға және жалға алу бассейні
+    description: Фестивальдарға, брендті белсендіруге және жалға алуға арналған флотқа дайын су мүмкіндігі — жылдам орналастыру, жылдам соққы, пакеттер тегіс.
+    sizes: Ø 4 – 6 m round typical
+    products: Үлкен дөңгелек және төртбұрыш
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Қонақжайлылық
+    description: Бутик-қонақ үйлер мен жылжымайтын мүліктерге арналған террассалар немесе аулалар - инвазивті емес орнату, тыныш сүзу.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: СПА ванналары (SS сериясы)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Кеңістігіңізді өлшеңіз
+      text: 'Бауыздың ізін жіппен немесе таспамен белгілеп, барлық жағынан кемінде 50 см таза, тайғақ емес жол қалдырыңыз. Есіңізде болсын, беті суды өткізуі керек: шамамен 1 м³ үшін.'
+    - icon: tabler:flame
+      title: Су мен қуат жоспары
+      text: Толу уақытын бақша шүмекінен тексеріңіз, су төгетін клапан үшін қауіпсіз дренаж жолын жоспарлаңыз және электр сорғы қосылымын су шетінен алыс ұстаңыз.
+    - icon: tabler:shield-check
+      title: Қауіпсіздік жоспары
+      text: Бассейн пайдаланылған кезде ересектерді белсенді қадағалау, оны сеанстар арасында босатыңыз немесе жабыңыз және жергілікті кедергі ережелерін тексеріңіз — олар әдетте үрлемелі бассейндерге де қолданылады.
+cta: Барлық Inflatable Pool Factory пулдарын шолу

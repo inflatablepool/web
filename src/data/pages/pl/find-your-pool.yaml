@@ -1,0 +1,179 @@
+meta:
+  title: Znajdź swoją pulę
+  description: Odpowiedz na trzy krótkie pytania — użytkowanie, przestrzeń i kto pływa — i znajdź odpowiedni rozmiar i model nadmuchiwanego basenu Inflatable Pool Factory do swojego podwórka.
+breadcrumb: Znajdź swoją pulę
+hero:
+  eyebrow: Wyszukiwarka puli
+  title: Znajdź swoją pulę
+  lead: Trzy pytania. Jedno jasne zalecenie. Rozmiary pochodzą prosto z katalogu produktów Inflatable Pool Factory.
+resetLabel: Zacznij od nowa
+labels:
+  typicalSize: Typowy rozmiar
+  productFamily: Rodzina produktów
+  shop: Kup tę konfigurację
+  guide: Przewodnik
+hint: 'Wskazówka: odpowiedz na wszystkie trzy pytania, aby uzyskać jak najlepszy wynik — lub przejrzyj wszystko w sklepie.'
+questions:
+  - label: Do czego będziesz go używać?
+    filters:
+      - id: use-play
+        text: Pływaj i baw się
+      - id: use-soak
+        text: Zrelaksuj się i zanurz w wodzie
+      - id: use-entertain
+        text: Zapraszaj gości
+  - label: Ile masz płaskiej powierzchni?
+    filters:
+      - id: space-compact
+        text: Kompaktowy (poniżej 3 m)
+      - id: space-medium
+        text: Średni (3 – 5 m)
+      - id: space-large
+        text: Duży (ponad 5 m)
+  - label: Dla kogo jest to głównie przeznaczone?
+    filters:
+      - id: who-family
+        text: Dzieci i rodzina
+      - id: who-adults
+        text: Dorośli
+      - id: who-mixed
+        text: Goście / Mieszani
+setups:
+  - title: Rodzinny basen powitalny
+    description: Głęboka do pasa przestrzeń do zabawy dla dzieci ze sztywnymi ścianami, na których rodzice mogą się oprzeć. Szybko się napełnia, łatwo się nagrzewa.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasyczny okrągły basen
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompaktowy mały basen
+    description: Najmniejszy prawdziwy basen, jaki produkujemy — pasuje do bocznego podwórka lub małego narożnika patio, a jednocześnie jest sztywny i wystarczająco głęboki, aby się w nim ochłodzić.
+    sizes: Ø 2 × 0.5 m round
+    products: Klasyczny okrągły basen (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Przydomowy basen kąpielowy
+    description: Prawdziwa głębokość pływania dzięki mocnym, prostym ścianom Drop-Stitch. Codzienny basen rodzinny, który zapełnia się jesienią.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Baseny okrągłe i prostokątne
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Wanna tarasowa
+    description: Wbudowane siedzenia, konstrukcja utrzymująca stałą temperaturę i wymiary pasujące do najmniejszego dziedzińca.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Wanny SPA (seria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Ogrodowa wanna z hydromasażem
+    description: W pełni zanurzone spa dla gospodarstwa domowego — izolowane, z siedziskiem i wielkością dostosowaną do normalnego narożnika ogrodu.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Wanny SPA (seria SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Basen zbierający
+    description: Główny element przyjęć i zjazdów — rozmiary przeznaczone do pływania ze wzmocnionymi szwami i zaworem nadmiarowym ciśnienia.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Duży okrągły i prostokątny
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Basen dla gości
+    description: Magnes rezerwacyjny dla wynajmu wakacyjnego — montaż w niecałą godzinę, odprowadzenie wody pod koniec sezonu, brak prac budowlanych.
+    sizes: Ø 4 – 5 m round typical
+    products: Baseny okrągłe i prostokątne
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Wanna do kąpieli w kabinie
+    description: 'Popisowy moment glampingu: drewniana wanna z hydromasażem na pokłady kabin i butikowe obiekty hotelarskie.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Okrągła wanna SPA (seria RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Wanna z zimną wodą
+    description: Sztywna, izolowana wanna regeneracyjna do rutynowych zanurzeń w zimnej wodzie — wbudowane siedzenia, przykrycie między sesjami.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Wanny SPA (seria RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Moczenie na dziedzińcu dla par
+    description: Zaprojektowany projekt dla dwóch osób na patio i dziedzińce — mała ilość wody, minuty cotygodniowej opieki.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Wanny SPA (seria SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Basen do fitnessu wodnego
+    description: Szeroka, stabilna, głęboka do pasa woda do aerobiku w wodzie, rozciągania i aktywnej zabawy rodzinnej — bez zajmowania miejsca w basenie.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Baseny okrągłe i prostokątne
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Basen dla zwierzaków
+    description: Sztywne ścianki Drop-Stitch, które radzą sobie z łapami znacznie lepiej niż winyl — to nadzorowany letni relaks dla psów.
+    sizes: Ø 2 – 3 m round
+    products: Klasyczny okrągły basen
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Basen na wydarzenia i wynajem
+    description: Funkcja wodna gotowa do użytku we flocie na festiwale, aktywacje marek i wypożyczenia — szybkie wdrożenie, szybkie uderzenie, płaskie opakowanie.
+    sizes: Ø 4 – 6 m round typical
+    products: Duży okrągły i prostokątny
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gościnność Zanurz się
+    description: Apartament z tarasem lub dziedzińcem dla butikowych hoteli i osiedli — bezinwazyjna instalacja, cicha filtracja.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Wanny SPA (seria SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Zmierz swoją przestrzeń
+      text: 'Zaznacz ślad basenu sznurkiem lub taśmą, pozostawiając co najmniej 50 cm wolnego, antypoślizgowego chodnika ze wszystkich stron. Pamiętaj, że powierzchnia musi przenosić wodę: około 1 t na m3.'
+    - icon: tabler:flame
+      title: Zaplanuj wodę i energię
+      text: Sprawdź czas napełniania z kranu ogrodowego, zaplanuj bezpieczną drogę drenażu dla zaworu spustowego i trzymaj przyłącze pompy elektrycznej z dala od krawędzi wody.
+    - icon: tabler:shield-check
+      title: Zaplanuj bezpieczeństwo
+      text: Za każdym razem, gdy basen jest używany, sprawuj aktywny nadzór osoby dorosłej, opróżnij go lub przykryj pomiędzy sesjami i sprawdź lokalne przepisy dotyczące barierek — zwykle dotyczą one również basenów nadmuchiwanych.
+cta: Przeglądaj wszystkie pule Inflatable Pool Factory

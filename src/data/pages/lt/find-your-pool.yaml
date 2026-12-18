@@ -1,0 +1,179 @@
+meta:
+  title: Suraskite savo baseiną
+  description: Atsakykite į tris trumpus klausimus – naudojimas, erdvė ir kas plaukia – ir raskite tinkamą Inflatable Pool Factory pripučiamo baseino dydį ir modelį savo kieme.
+breadcrumb: Suraskite savo baseiną
+hero:
+  eyebrow: Baseino ieškiklis
+  title: Suraskite savo baseiną
+  lead: Trys klausimai. Viena aiški rekomendacija. Dydžiai pateikiami tiesiai iš Inflatable Pool Factory produktų katalogo.
+resetLabel: Pradėkite iš naujo
+labels:
+  typicalSize: Tipinis dydis
+  productFamily: Produktų šeima
+  shop: Įsigykite šią sąranką
+  guide: Vadovas
+hint: 'Patarimas: atsakykite į visus tris klausimus, kad atitiktų kuo tiksliau – arba naršykite viską parduotuvėje.'
+questions:
+  - label: Kam jį naudosite?
+    filters:
+      - id: use-play
+        text: Plauk ir žaisk
+      - id: use-soak
+        text: Atsipalaiduokite ir pasinerkite
+      - id: use-entertain
+        text: Pramoginkite svečius
+  - label: Kiek plokščios erdvės turite?
+    filters:
+      - id: space-compact
+        text: Kompaktiškas (iki 3 m)
+      - id: space-medium
+        text: Vidutinis (3–5 m)
+      - id: space-large
+        text: Didelis (daugiau nei 5 m)
+  - label: Kam jis daugiausia skirtas?
+    filters:
+      - id: who-family
+        text: Vaikai ir šeima
+      - id: who-adults
+        text: Suaugusieji
+      - id: who-mixed
+        text: Svečiai / Mišrus
+setups:
+  - title: Šeimos vandens baseinas
+    description: Žaidimų erdvė iki kelių iki juosmens vaikams su standžiomis sienomis, į kurias gali atsiremti tėvai. Greitai prisipildo, lengvai įkaista.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasikinis apvalus baseinas
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompaktiškas giluminis baseinas
+    description: Mažiausias tikras baseinas, kurį gaminame – tinka šoniniam kiemui arba nedideliam kiemo kampeliui, vis dar standus ir pakankamai gilus, kad jame atsivėsintų.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Kiemo baseinas
+    description: Tikras plaukimo gylis su tvirtomis, tiesiomis Drop-Stitch sienomis. Kasdienis šeimos baseinas, kuris rudenį pilnas.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Apvalūs ir stačiakampiai baseinai
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Kiemo kubilas
+    description: Įmontuotos sėdynės, pastovios temperatūros dizainas ir mažiausiam kiemui tinkantis plotas.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA vonios (SS / RS serija)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Sodo sūkurinė vonia
+    description: Visiškai mirkantis SPA buičiai – izoliuotas, sėdimas ir pritaikytas įprastam sodo kampeliui.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA vonios (SS / RS serija)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Susirinkimo baseinas
+    description: Pagrindinė vakarėlių ir susitikimų dalis – plaukimo zonos su sustiprintomis siūlėmis ir slėgio mažinimo vožtuvu.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Didelis apvalus ir stačiakampis
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Svečių patogumų baseinas
+    description: Atostogų nuomos užsakymo magnetas – sumontuojama per mažiau nei valandą, išleidžiama pasibaigus sezonui, be statybos.
+    sizes: Ø 4 – 5 m round typical
+    products: Apvalūs ir stačiakampiai baseinai
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabinos vonia
+    description: 'Išskirtinis žavesio momentas: miško kubilas, skirtas kajučių deniams ir prabangioms svetingumo vietoms.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Apvali SPA vonia (RS serija)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Šaltas giluminis kubilas
+    description: Tvirta, izoliuota rekuperacinė vonia, skirta panardinti į šaltą vandenį – įmontuotos sėdynės, uždengiamos tarp seansų.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA vonios (RS / SS serija)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Poros kiemas
+    description: Suprojektuota dviejų asmenų poilsio vieta terasoms ir kiemams – mažas vandens kiekis, minutės savaitės priežiūros.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA vonios (SS / RS serija)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Vandens kūno rengybos baseinas
+    description: Platus, stabilus, iki juosmens pasiekiantis vanduo, skirtas vandens aerobikai, tempimuisi ir aktyviems šeimos žaidimams – jokio pėdsako prie baseino.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Apvalūs ir stačiakampiai baseinai
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Gyvūnų purslų baseinas
+    description: Standžios Drop-Stitch sienelės, kurios daug geriau valdo letenas nei vinilas – prižiūrima vasaros atvėsimo priemonė šunims.
+    sizes: Ø 2 – 3 m round
+    products: Klasikinis apvalus baseinas
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Renginių ir nuomos baseinas
+    description: Paruošta vandens funkcija festivaliams, prekių ženklų aktyvinimui ir nuomai – greitas įdiegimas, greitas smūgis, supakuota.
+    sizes: Ø 4 – 6 m round typical
+    products: Didelis apvalus ir stačiakampis
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Svetingumas Plunge
+    description: Apartamentų terasa arba vidinis kiemas, skirtas prabangiems viešbučiams ir sodyboms – neinvazinis įrengimas, tylus filtravimas.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA vonios (SS serija)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Išmatuokite savo erdvę
+      text: 'Pažymėkite baseino pėdsaką virvele arba juostele, palikdami bent 50 cm skaidraus, neslidaus tako iš visų pusių. Atminkite, kad ant paviršiaus turi būti vandens: maždaug 1 t/m³.'
+    - icon: tabler:flame
+      title: Vandens ir elektros energijos planas
+      text: Patikrinkite užpildymo laiką iš sodo čiaupo, suplanuokite saugų išleidimo vožtuvo drenažo kelią ir laikykite elektrinio siurblio jungtį toliau nuo vandens krašto.
+    - icon: tabler:shield-check
+      title: Saugos planas
+      text: Aktyvi suaugusiųjų priežiūra, kai baseinas yra naudojamas, ištuštinkite arba uždenkite jį tarp užsiėmimų ir patikrinkite vietines barjerų taisykles – jos dažniausiai taikomos ir pripučiamiems baseinams.
+cta: Naršykite visus Inflatable Pool Factory baseinus

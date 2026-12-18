@@ -1,0 +1,179 @@
+meta:
+  title: Etsi allas
+  description: Vastaa kolmeen nopeaan kysymykseen – käyttö, tila ja kuka ui – ja löydä oikea Inflatable Pool Factory puhallettava uima-allas koko ja malli takapihallesi.
+breadcrumb: Etsi allas
+hero:
+  eyebrow: Uima-allas Finder
+  title: Etsi allas
+  lead: Kolme kysymystä. Yksi selkeä suositus. Koot tulevat suoraan Inflatable Pool Factory-tuoteluettelosta.
+resetLabel: Aloita alusta
+labels:
+  typicalSize: Tyypillinen koko
+  productFamily: Tuoteperhe
+  shop: Osta tämä asennus
+  guide: Opas
+hint: 'Vinkki: vastaa kaikkiin kolmeen kysymykseen saadaksesi tiukimman ottelun – tai selaa kaikkea kaupassa.'
+questions:
+  - label: Mihin aiot käyttää sitä?
+    filters:
+      - id: use-play
+        text: Ui ja pelaa
+      - id: use-soak
+        text: Rentoudu ja nauti
+      - id: use-entertain
+        text: Viihdyttää vieraita
+  - label: Kuinka paljon tasaista tilaa sinulla on?
+    filters:
+      - id: space-compact
+        text: Kompakti (alle 3 m)
+      - id: space-medium
+        text: Keskipitkä (3–5 m)
+      - id: space-large
+        text: Suuri (yli 5 m)
+  - label: Kenelle se on pääasiassa tarkoitettu?
+    filters:
+      - id: who-family
+        text: Lapset ja perhe
+      - id: who-adults
+        text: Aikuiset
+      - id: who-mixed
+        text: Vieraat / Sekalaiset
+setups:
+  - title: Perhevesiallas
+    description: Polvista vyötäröön ulottuva leikkitila lapsille, joiden seinät ovat jäykät, joihin vanhemmat voivat nojata. Täyttyy nopeasti, lämpenee helposti.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassinen pyöreä allas
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakti pulahdusallas
+    description: Pienin tekemämme todellinen uima-allas – sopii sivupihalle tai pieneen pationurkkaan, silti jäykkä ja riittävän syvä jäähtyäkseen.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Takapihan uima-allas
+    description: Todellinen uimasyvyys lujilla, suorilla Drop-Stitch-seinillä. Syksyllä pakattu arjen perheen allas.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Pyöreät ja suorakaiteen muotoiset uima-altaat
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Patiokylpyamme
+    description: Sisäänrakennetut istuimet, vakiolämpöinen muotoilu ja pienimmälle pihalle sopiva jalanjälki.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Poreammeet (SS/RS-sarja)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Puutarhakylpytynnyri
+    description: Täysi kylpylä kotitalouksille – eristetty, istuva ja normaaliin puutarhanurkkaan mitoitettu.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Poreammeet (SS/RS-sarja)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Kokoontumisallas
+    description: Juhlien ja tapaamisten keskipiste – uima-alueiden koot vahvistetuilla saumoilla ja paineenalennusventtiilillä.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Suuri pyöreä ja suorakaiteen muotoinen
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Vieraskylpylä
+    description: Varausmagneetti loma-asunnoille – asennus alle tunnissa, tyhjennys kauden lopussa, ei rakentamista.
+    sizes: Ø 4 – 5 m round typical
+    products: Pyöreät ja suorakaiteen muotoiset uima-altaat
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Mökin kylpyamme
+    description: 'Tunnushetki: metsänvarsikylpytynnyri hyttien kansille ja putiikeille.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Pyöreä SPA-amme (RS-sarja)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Kylmä uppokylpyamme
+    description: Jäykkä, eristetty talteenottoallas kylmävesiupotusrutiineihin – sisäänrakennetut istuimet, peitetty istuntojen välillä.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA-altaat (RS/SS-sarja)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Pariskunnan pihavesi
+    description: Suunniteltu kahden hengen pakopaikka patioille ja sisäpihoille – alhainen vesimäärä, minuutteja viikoittaista hoitoa.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Poreammeet (SS/RS-sarja)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Water Fitness Pool
+    description: Leveä, vakaa, vyötärölle ulottuva vesi vesiaerobiciin, venyttelyyn ja aktiiviseen perheleikkiin – ei rata-altaan jalanjälkeä.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Pyöreät ja suorakaiteen muotoiset uima-altaat
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Jäykät Drop-Stitch-seinät, jotka käsittelevät tassuja paljon paremmin kuin vinyyli – valvottu kesäviilennys koirille.
+    sizes: Ø 2 – 3 m round
+    products: Klassinen pyöreä allas
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Tapahtuma- ja vuokrausallas
+    description: A fleet-ready water feature for festivals, brand activations, and rentals — fast deploy, fast strike, packs flat.
+    sizes: Ø 4 – 6 m round typical
+    products: Suuri pyöreä ja suorakaiteen muotoinen
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Vieraanvaraisuus syöksyi
+    description: A suite-terrace or courtyard soak for boutique hotels and estates — non-invasive install, quiet filtration.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA-altaat (SS-sarja)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mittaa tilasi
+      text: 'Mark the pool footprint with string or tape, leaving at least 50 cm of clear, non-slip walkway on all sides. Remember the surface must carry the water: roughly 1 t per m³.'
+    - icon: tabler:flame
+      title: Suunnittele vettä ja sähköä
+      text: Tarkista täyttöaika puutarhahanasta, suunnittele tyhjennysventtiilille turvallinen tyhjennysreitti ja pidä sähköpumpun liitäntä poissa veden reunasta.
+    - icon: tabler:shield-check
+      title: Suunnittele turvallisuus
+      text: Aktiivinen aikuisten valvonta aina, kun allas on käytössä, tyhjennä tai peitä se istuntojen välillä ja tarkista paikalliset estesäännöt – ne koskevat yleensä myös puhallettavia uima-altaita.
+cta: Selaa kaikkia Inflatable Pool Factory-poolia

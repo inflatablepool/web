@@ -1,0 +1,179 @@
+meta:
+  title: ค้นหาสระน้ำของคุณ
+  description: ตอบคำถามสั้นๆ สามข้อ — การใช้งาน พื้นที่ และใครว่ายน้ำ — แล้วค้นหาขนาดและรุ่นสระน้ำเป่าลม Inflatable Pool Factory ที่เหมาะสมสำหรับสวนหลังบ้านของคุณ
+breadcrumb: ค้นหาสระน้ำของคุณ
+hero:
+  eyebrow: ตัวค้นหาสระน้ำ
+  title: ค้นหาสระน้ำของคุณ
+  lead: สามคำถาม คำแนะนำที่ชัดเจนประการหนึ่ง ขนาดมาจากแค็ตตาล็อกผลิตภัณฑ์ Inflatable Pool Factory โดยตรง
+resetLabel: เริ่มต้นใหม่
+labels:
+  typicalSize: ขนาดปกติ
+  productFamily: กลุ่มผลิตภัณฑ์
+  shop: เลือกซื้อการตั้งค่านี้
+  guide: คำแนะนำ
+hint: 'เคล็ดลับ: ตอบคำถามทั้งสามข้อเพื่อให้ได้ผลลัพธ์ที่ใกล้เคียงที่สุด — หรือเรียกดูทุกอย่างในร้าน'
+questions:
+  - label: คุณจะใช้มันเพื่ออะไร?
+    filters:
+      - id: use-play
+        text: ว่ายน้ำและเล่น
+      - id: use-soak
+        text: ผ่อนคลายและแช่ตัว
+      - id: use-entertain
+        text: ให้ความบันเทิงแก่แขก
+  - label: คุณมีพื้นที่ราบเท่าไร?
+    filters:
+      - id: space-compact
+        text: กะทัดรัด (ต่ำกว่า 3 ม.)
+      - id: space-medium
+        text: ปานกลาง (3 – 5 ม.)
+      - id: space-large
+        text: ขนาดใหญ่ (มากกว่า 5 ม.)
+  - label: ทำเพื่อใครเป็นหลัก?
+    filters:
+      - id: who-family
+        text: เด็กและครอบครัว
+      - id: who-adults
+        text: ผู้ใหญ่
+      - id: who-mixed
+        text: แขกรับเชิญ / คละ
+setups:
+  - title: สระสแปลชสำหรับครอบครัว
+    description: พื้นที่เล่นลึกถึงเอวสำหรับเด็กที่มีผนังแข็งที่พ่อแม่สามารถพิงได้ เติมเร็ว ร้อนง่าย
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: สระน้ำทรงกลมคลาสสิค
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: สระแช่ตัวขนาดกะทัดรัด
+    description: สระน้ำจริงที่เล็กที่สุดที่เราสร้าง — พอดีกับสนามหญ้าด้านข้างหรือมุมลานเล็กๆ แต่ยังคงแข็งและลึกพอที่จะระบายความร้อนได้
+    sizes: Ø 2 × 0.5 m round
+    products: สระน้ำกลมคลาสสิค (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: สระว่ายน้ำหลังบ้าน
+    description: ว่ายน้ำได้ลึกจริงด้วยกำแพง Drop-Stitch ตรงที่มั่นคง สระว่ายน้ำสำหรับครอบครัวทุกวันที่จะเต็มไปหมดในฤดูใบไม้ร่วง
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: สระน้ำทรงกลมและสี่เหลี่ยม
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: อ่างแช่ตัวในลานบ้าน
+    description: ที่นั่งแบบบิวท์อิน การออกแบบอุณหภูมิคงที่ และฐานวางที่เหมาะกับลานภายในที่เล็กที่สุด
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: อ่างสปา (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: อ่างน้ำร้อนในสวน
+    description: สปาแช่ตัวเต็มรูปแบบสำหรับใช้ในครัวเรือน หุ้มฉนวน นั่งเล่น และขนาดสำหรับมุมสวนทั่วไป
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: อ่างสปา (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: สระน้ำรวม
+    description: สิ่งสำคัญสำหรับงานปาร์ตี้และการพบปะสังสรรค์ - ขนาดพื้นที่ว่ายน้ำพร้อมตะเข็บเสริมแรงและวาล์วระบายแรงดัน
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: กลมใหญ่และสี่เหลี่ยม
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: สระว่ายน้ำสิ่งอำนวยความสะดวกสำหรับผู้เข้าพัก
+    description: แม่เหล็กดึงดูดการจองที่พักให้เช่า ติดตั้งภายในไม่ถึงชั่วโมง ท่อระบายน้ำเมื่อสิ้นสุดฤดูกาล ไม่มีการก่อสร้าง
+    sizes: Ø 4 – 5 m round typical
+    products: สระน้ำทรงกลมและสี่เหลี่ยม
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: อ่างแช่ตัวในห้องโดยสาร
+    description: 'ช่วงเวลาแห่งการตั้งแคมป์อันเป็นเอกลักษณ์: อ่างน้ำร้อนข้างไม้สำหรับดาดฟ้าเคบินและสถานที่ต้อนรับสไตล์บูติก'
+    sizes: Ø 1.8 – 2.3 m round
+    products: อ่างสปาทรงกลม (RS Series)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: อ่างน้ำเย็น
+    description: อ่างพักฟื้นที่แข็งแกร่งและหุ้มฉนวนสำหรับการแช่น้ำเย็นเป็นประจำ — มีที่นั่งในตัว คลุมระหว่างเซสชั่นต่างๆ
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: อ่างสปา (รุ่น RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: ลานแช่น้ำของคู่รัก
+    description: สถานที่พักผ่อนสำหรับสองคนที่เน้นการออกแบบสำหรับลานบ้านและสนามหญ้า — ปริมาณน้ำต่ำ ใช้เวลาดูแลเป็นนาทีต่อสัปดาห์
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: อ่างสปา (SS / RS Series)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: สระว่ายน้ำฟิตเนสน้ำ
+    description: น้ำกว้าง มั่นคง และลึกถึงเอวสำหรับแอโรบิกในน้ำ ยืดเส้นยืดสาย และเล่นกันในครอบครัวอย่างกระฉับกระเฉง — ไม่มีพื้นที่วางบนสระ
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: สระน้ำทรงกลมและสี่เหลี่ยม
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: สระน้ำสำหรับสัตว์เลี้ยง
+    description: ผนัง Drop-Stitch แบบแข็งซึ่งจับอุ้งเท้าได้ดีกว่าไวนิลมาก — คูลดาวน์ในฤดูร้อนสำหรับสุนัขภายใต้การดูแล
+    sizes: Ø 2 – 3 m round
+    products: สระน้ำทรงกลมคลาสสิค
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: กิจกรรม & สระว่ายน้ำให้เช่า
+    description: คุณลักษณะทางน้ำที่พร้อมใช้งานอย่างรวดเร็วสำหรับเทศกาล การเปิดใช้งานแบรนด์ และการเช่า — ปรับใช้อย่างรวดเร็ว โจมตีอย่างรวดเร็ว แพ็คแบน
+    sizes: Ø 4 – 6 m round typical
+    products: กลมใหญ่และสี่เหลี่ยม
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: การต้อนรับอย่างล้นหลาม
+    description: ห้องสวีทบนระเบียงหรือลานภายในสำหรับโรงแรมบูติกและที่ดิน — การติดตั้งแบบไม่รุกรานและการกรองที่เงียบสงบ
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: อ่างสปา (รุ่น SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: วัดพื้นที่ของคุณ
+      text: 'ทำเครื่องหมายรอยเท้าสระว่ายน้ำด้วยเชือกหรือเทป โดยเว้นระยะทางเดินที่ชัดเจนและกันลื่นไว้อย่างน้อย 50 ซม. ทุกด้าน โปรดจำไว้ว่าพื้นผิวต้องอุ้มน้ำ: ประมาณ 1 ตันต่อลูกบาศก์เมตร'
+    - icon: tabler:flame
+      title: วางแผนเรื่องน้ำและไฟฟ้า
+      text: ตรวจสอบเวลาเติมจากก๊อกน้ำในสวน วางแผนเส้นทางระบายน้ำที่ปลอดภัยสำหรับวาล์วระบายน้ำ และรักษาการเชื่อมต่อปั๊มไฟฟ้าให้ห่างจากขอบน้ำ
+    - icon: tabler:shield-check
+      title: แผนเพื่อความปลอดภัย
+      text: มีการดูแลโดยผู้ใหญ่อยู่เสมอทุกครั้งที่มีการใช้งาน สระว่ายน้ำ ให้เททิ้งหรือปิดไว้ระหว่างเซสชัน และตรวจสอบกฎสิ่งกีดขวางในพื้นที่ของคุณ ซึ่งปกติแล้วจะใช้กับสระน้ำเป่าลมด้วย
+cta: เรียกดูพูล Inflatable Pool Factory ทั้งหมด

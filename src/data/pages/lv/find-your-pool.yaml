@@ -1,0 +1,179 @@
+meta:
+  title: Atrodiet savu baseinu
+  description: Atbildiet uz trim ātriem jautājumiem — lietojums, vieta un kurš peld – un atrodiet savam pagalmam piemērotāko Inflatable Pool Factory piepūšamā baseina izmēru un modeli.
+breadcrumb: Atrodiet savu baseinu
+hero:
+  eyebrow: Pool Finder
+  title: Atrodiet savu baseinu
+  lead: Trīs jautājumi. Viens skaidrs ieteikums. Izmēri nāk tieši no Inflatable Pool Factory preču kataloga.
+resetLabel: Sāciet no jauna
+labels:
+  typicalSize: Tipisks izmērs
+  productFamily: Produktu saime
+  shop: Iegādājieties šo iestatījumu
+  guide: Ceļvedis
+hint: 'Padoms: atbildiet uz visiem trim jautājumiem, lai iegūtu visprecīzāko atbilstību, vai pārlūkojiet visu veikalā.'
+questions:
+  - label: Kam jūs to izmantosit?
+    filters:
+      - id: use-play
+        text: Peldiet un spēlējiet
+      - id: use-soak
+        text: Atpūtieties un mērcējieties
+      - id: use-entertain
+        text: Izklaidējiet viesus
+  - label: Cik daudz plakanas telpas jums ir?
+    filters:
+      - id: space-compact
+        text: Kompakts (mazāk nekā 3 m)
+      - id: space-medium
+        text: Vidējs (3–5 m)
+      - id: space-large
+        text: Liels (vairāk nekā 5 m)
+  - label: Kam tas galvenokārt paredzēts?
+    filters:
+      - id: who-family
+        text: Bērni un ģimene
+      - id: who-adults
+        text: Pieaugušie
+      - id: who-mixed
+        text: Viesi / Jaukti
+setups:
+  - title: Ģimenes šļakatu baseins
+    description: Rotaļu vieta līdz ceļiem līdz viduklim bērniem ar stingrām sienām, uz kurām vecāki var balstīties. Ātri piepildās, viegli uzsilst.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klasisks apaļais baseins
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakts dziļais baseins
+    description: Mazākais īstais baseins, ko mēs izgatavojam — der sānu pagalmam vai nelielam terases stūrim, joprojām ir stingrs un pietiekami dziļš, lai tajā atvēsinātos.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Sētas peldbaseins
+    description: Reāls peldēšanas dziļums ar stingrām, taisnām Drop-Stitch sienām. Ikdienas ģimenes baseins, kas rudenī piepildās.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Apaļi un taisnstūrveida baseini
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Pamatojuma vanna
+    description: Iebūvēti sēdekļi, nemainīgas temperatūras dizains un nospiedums, kas atbilst mazākajam pagalmam.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA vannas (SS/RS sērija)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Dārza burbuļvanna
+    description: Pilna ūdens spa mājsaimniecībai — izolēta, sēdvieta un piemērota parastam dārza stūrim.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA vannas (SS/RS sērija)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Pulcēšanās baseins
+    description: Vienību un salidojumu centrālais elements — peldvietu izmēri ar pastiprinātām šuvēm un spiediena samazināšanas vārstu.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Liels apaļš un taisnstūrveida
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Viesu ērtību baseins
+    description: Rezervēšanas magnēts īrei brīvdienām — instalēšana notiek mazāk nekā stundas laikā, iztukšošana sezonas beigās, bez būvniecības.
+    sizes: Ø 4 – 5 m round typical
+    products: Apaļi un taisnstūrveida baseini
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabīnes vanna
+    description: 'Īpašs spilgts moments: karstā vanna meža malā kajīšu klājiem un modes preču veikaliem.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Apaļa SPA vanna (RS sērija)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Aukstā iegremdēšanas vanna
+    description: Stingra, izolēta reģenerācijas vanna iegremdēšanai aukstā ūdenī — iebūvēti sēdekļi, pārklājums starp sesijām.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA vannas (RS/SS sērija)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Pāra pagalma mērcēšana
+    description: Dizaina vadīta divu cilvēku atpūtas vieta iekšpagalmiem un pagalmiem — mazs ūdens daudzums, minūtes iknedēļas kopšanas.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA vannas (SS/RS sērija)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Ūdens fitnesa baseins
+    description: Plašs, stabils, līdz viduklim dziļš ūdens ūdens aerobikai, stiepšanai un aktīvai ģimenes spēlei — bez pēdas no klēpja baseina.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Apaļi un taisnstūrveida baseini
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Mājdzīvnieku šļakatu baseins
+    description: Stingras Drop-Stitch sienas, kas izturas ar ķepām daudz labāk nekā vinils — uzraudzīta vasaras atvēsināšana suņiem.
+    sizes: Ø 2 – 3 m round
+    products: Klasisks apaļais baseins
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Pasākumu un nomas baseins
+    description: Parkai gatava ūdens funkcija festivāliem, zīmolu aktivizēšanai un nomai — ātra izvietošana, ātrs trieciens, pilnībā iepakota.
+    sizes: Ø 4 – 6 m round typical
+    products: Liels apaļš un taisnstūrveida
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Viesmīlība Plunge
+    description: Apartamentu tipa terase vai pagalma zona butika viesnīcām un īpašumiem — neinvazīva instalācija, klusa filtrēšana.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA vannas (SS sērija)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Izmēriet savu vietu
+      text: 'Atzīmējiet baseina nospiedumu ar auklu vai lenti, atstājot vismaz 50 cm skaidru, neslīdošu celiņu no visām pusēm. Atcerieties, ka virsmai ir jānes ūdens: aptuveni 1 t uz m³.'
+    - icon: tabler:flame
+      title: Ūdens un elektroenerģijas plāns
+      text: Pārbaudiet piepildīšanas laiku no dārza krāna, izplānojiet drošu drenāžas ceļu drenāžas vārstam un turiet elektriskā sūkņa savienojumu tālāk no ūdens malas.
+    - icon: tabler:shield-check
+      title: Drošības plāns
+      text: Aktīva pieaugušo uzraudzība ikreiz, kad baseins tiek izmantots, iztukšojiet vai pārklājiet to starp seansiem un pārbaudiet savus vietējos barjeras noteikumus — tie parasti attiecas arī uz piepūšamajiem baseiniem.
+cta: Pārlūkojiet visus Inflatable Pool Factory baseinus

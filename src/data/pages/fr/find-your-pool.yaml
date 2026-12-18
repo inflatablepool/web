@@ -1,0 +1,179 @@
+meta:
+  title: Trouvez votre piscine
+  description: 'Répondez à trois questions rapides : utilisation, espace et qui nage - et trouvez la taille et le modèle de piscine gonflable Inflatable Pool Factory adaptés à votre jardin.'
+breadcrumb: Trouvez votre piscine
+hero:
+  eyebrow: Recherche de piscine
+  title: Trouvez votre piscine
+  lead: Trois questions. Une recommandation claire. Les tailles proviennent directement du catalogue de produits Inflatable Pool Factory.
+resetLabel: Recommencer
+labels:
+  typicalSize: Taille typique
+  productFamily: Famille de produits
+  shop: Achetez cette configuration
+  guide: Guide
+hint: 'Conseil : répondez aux trois questions pour obtenir la correspondance la plus serrée ou parcourez tout ce qui se trouve dans la boutique.'
+questions:
+  - label: Pourquoi l'utiliserez-vous ?
+    filters:
+      - id: use-play
+        text: Nager et jouer
+      - id: use-soak
+        text: Détendez-vous et trempez-vous
+      - id: use-entertain
+        text: Divertir les invités
+  - label: De combien d'espace plat disposez-vous ?
+    filters:
+      - id: space-compact
+        text: Compact (moins de 3 m)
+      - id: space-medium
+        text: Moyen (3 – 5 m)
+      - id: space-large
+        text: Grand (plus de 5 m)
+  - label: À qui s'adresse-t-il principalement ?
+    filters:
+      - id: who-family
+        text: Enfants et famille
+      - id: who-adults
+        text: Adultes
+      - id: who-mixed
+        text: Invités / Mixte
+setups:
+  - title: Piscine familiale
+    description: Espace de jeu jusqu'aux genoux pour les enfants avec des murs rigides sur lesquels les parents peuvent s'appuyer. Se remplit rapidement, chauffe facilement.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Piscine ronde classique
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Piscine plongeante compacte
+    description: La plus petite vraie piscine que nous fabriquons — s'adapte à une cour latérale ou à un petit coin de terrasse, toujours rigide et suffisamment profonde pour s'y rafraîchir.
+    sizes: Ø 2 × 0.5 m round
+    products: Piscine ronde classique (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Piscine dans la cour
+    description: Profondeur de nage réelle avec des parois Drop-Stitch fermes et droites. La piscine familiale de tous les jours qui se remplit en automne.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Piscines rondes et rectangulaires
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Baignoire de patio
+    description: Sièges intégrés, conception à température constante et empreinte au sol adaptée à la plus petite cour.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Baignoires SPA (Série SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Jardin Spa
+    description: Un spa complet pour la maison — isolé, assis et dimensionné pour un coin de jardin normal.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Baignoires SPA (Série SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Bassin de rassemblement
+    description: 'La pièce maîtresse des fêtes et des réunions : dimensions de la zone de baignade avec coutures renforcées et soupape de surpression.'
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Grand Rond & Rectangulaire
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Piscine d'agrément pour les clients
+    description: Un aimant de réservation pour les locations de vacances — s'installe en moins d'une heure, se vide en fin de saison, pas de construction.
+    sizes: Ø 4 – 5 m round typical
+    products: Piscines rondes et rectangulaires
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Baignoire de cabine
+    description: "Le moment signature du glamping : un bain à remous en bord de bois pour les terrasses des cabines et les sites d'accueil de charme."
+    sizes: Ø 1.8 – 2.3 m round
+    products: Baignoire SPA ronde (série RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Baignoire plongeante froide
+    description: Une baignoire de récupération rigide et isolée pour les routines d'immersion en eau froide — sièges intégrés, couverture entre les séances.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Baignoires SPA (Série RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Trempage dans la cour du couple
+    description: Une retraite design pour deux personnes pour les patios et les cours — faible volume d'eau, minutes de soins hebdomadaires.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Baignoires SPA (Série SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Piscine aquatique de remise en forme
+    description: Eau large, stable, jusqu'à la taille, pour l'aquagym, les étirements et les jeux actifs en famille - pas d'empreinte dans la piscine.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Piscines rondes et rectangulaires
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Piscine pour animaux de compagnie
+    description: Parois Drop-Stitch rigides qui gèrent bien mieux les pattes que le vinyle — un refroidissement estival supervisé pour les chiens.
+    sizes: Ø 2 – 3 m round
+    products: Piscine ronde classique
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Piscine d'événements et de locations
+    description: "Un jeu d'eau prêt pour la flotte pour les festivals, les activations de marque et les locations : déploiement rapide, frappe rapide, se range à plat."
+    sizes: Ø 4 – 6 m round typical
+    products: Grand Rond & Rectangulaire
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Plongée dans l'hospitalité
+    description: Une suite-terrasse ou une cour pour les hôtels-boutiques et les domaines — installation non invasive, filtration silencieuse.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Baignoires SPA (série SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mesurez votre espace
+      text: "Marquez l'empreinte de la piscine avec de la ficelle ou du ruban adhésif, en laissant au moins 50 cm de passage clair et antidérapant de tous les côtés. N'oubliez pas que la surface doit supporter l'eau : environ 1 t par m³."
+    - icon: tabler:flame
+      title: Plan pour l'eau et l'électricité
+      text: Vérifiez votre temps de remplissage à partir d'un robinet de jardin, prévoyez un itinéraire de drainage sûr pour le robinet de vidange et gardez le raccordement de la pompe électrique éloigné du bord de l'eau.
+    - icon: tabler:shield-check
+      title: Plan de sécurité
+      text: Surveillance active d'un adulte chaque fois que la piscine est utilisée, videz-la ou couvrez-la entre les séances et vérifiez vos règles de barrière locales - elles s'appliquent généralement également aux piscines gonflables.
+cta: Parcourir tous les pools Inflatable Pool Factory

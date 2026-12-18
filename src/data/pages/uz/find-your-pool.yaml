@@ -1,0 +1,179 @@
+meta:
+  title: Hovuzingizni toping
+  description: 'Uchta tezkor savolga javob bering: foydalanish, bo‘sh joy va kim suzadi — va hovlingiz uchun to‘g‘ri Inflatable Pool Factory shishiriladigan basseyn hajmi va modelini toping.'
+breadcrumb: Hovuzingizni toping
+hero:
+  eyebrow: Hovuz qidiruvi
+  title: Hovuzingizni toping
+  lead: Uchta savol. Bitta aniq tavsiya. O'lchamlar to'g'ridan-to'g'ri Inflatable Pool Factory mahsulot katalogidan keladi.
+resetLabel: Qaytadan boshlang
+labels:
+  typicalSize: Odatdagi oʻlcham
+  productFamily: Mahsulotlar oilasi
+  shop: Ushbu sozlamalarni xarid qiling
+  guide: Qoʻllanma
+hint: 'Maslahat: eng mos keladigan uchta savolga javob bering yoki doʻkondagi hamma narsani koʻrib chiqing.'
+questions:
+  - label: Uni nima uchun ishlatasiz?
+    filters:
+      - id: use-play
+        text: Suzing va oʻynang
+      - id: use-soak
+        text: Tinchlaning va hoʻllang
+      - id: use-entertain
+        text: Mehmonlarni xursand qiling
+  - label: Sizda qancha tekis joy bor?
+    filters:
+      - id: space-compact
+        text: Kichik (3 m dan kam)
+      - id: space-medium
+        text: Oʻrta (3 – 5 m)
+      - id: space-large
+        text: Katta (5 m dan ortiq)
+  - label: Asosan kimlar uchun?
+    filters:
+      - id: who-family
+        text: Bolalar va oila
+      - id: who-adults
+        text: Kattalar
+      - id: who-mixed
+        text: Mehmonlar / Aralash
+setups:
+  - title: Oilaviy Splash hovuzi
+    description: Ota-onalar suyanishi mumkin boʻlgan qattiq devorlarga ega bolalar uchun tizzadan beligacha boʻlgan oʻyin maydoni. Tez to'ldiradi, oson isitiladi.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassik dumaloq basseyn
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Ixcham cho‘milish hovuzi
+    description: Biz yaratadigan eng kichik haqiqiy basseyn — yon hovliga yoki kichik veranda burchagiga mos keladi, u hali qattiq va salqinlash uchun etarlicha chuqurdir.
+    sizes: Ø 2 × 0.5 m round
+    products: Klassik dumaloq basseyn (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Hovlidagi suzish havzasi
+    description: Qattiq, tekis Drop-Stitch devorlari bilan haqiqiy suzish chuqurligi. Kuzda to'planadigan kundalik oilaviy hovuz.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Dumaloq va toʻrtburchakli hovuzlar
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Veranda suvga cho‘miladigan vanna
+    description: Oʻrnatilgan oʻrindiqlar, doimiy haroratli dizayn va eng kichik hovliga mos keladigan joy.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA vannalari (SS / RS seriyali)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Bog'dagi issiq vanna
+    description: Uy xo'jaliklari uchun to'liq namlangan kurort - izolyatsiyalangan, o'tirgan va oddiy bog' burchagi uchun o'lchamli.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA vannalari (SS / RS seriyali)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Hovuz yigʻish
+    description: Bayramlar va uchrashuvlar uchun markaziy qism - mustahkamlangan tikuvlar va bosim o'tkazuvchi valfli suzish maydoni o'lchamlari.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Katta dumaloq va toʻrtburchak
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Mehmonlar uchun qulaylik hovuzi
+    description: Ta'til ijarasi uchun bron qilish magniti — bir soatdan kamroq vaqt ichida o'rnatiladi, mavsum oxirida drenajlanadi, hech qanday qurilish yo'q.
+    sizes: Ø 4 – 5 m round typical
+    products: Dumaloq va toʻrtburchakli hovuzlar
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Kabinada cho‘milish vannasi
+    description: "Glampingning ajoyib lahzasi: kabinalar va butik mehmonxonalar uchun o'rmon bo'yidagi issiq vanna."
+    sizes: Ø 1.8 – 2.3 m round
+    products: Dumaloq SPA vannasi (RS seriyali)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Sovuq suvli vanna
+    description: Sovuq suvga cho'mish uchun qattiq, izolyatsiyalangan tiklash vannasi - o'rnatilgan o'rindiqlar, seanslar orasidagi qopqoq.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA vannalari (RS / SS seriyali)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Juftlik hovlisida namlash
+    description: Veranda va hovlilar uchun dizayn asosidagi ikki kishilik dam olish maskani — kam suv hajmi, haftalik parvarishlash daqiqalari.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA vannalari (SS / RS seriyali)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Suv fitnes basseyni
+    description: Suv aerobikasi, cho'zilish va faol oilaviy o'yinlar uchun keng, barqaror, beligacha chuqur suv - hovlida oyoq izi yo'q.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Dumaloq va toʻrtburchakli hovuzlar
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Uy hayvonlari chayqalish hovuzi
+    description: Panjalar bilan vinilga qaraganda ancha yaxshi ishlov beradigan qattiq Drop-Stitch devorlari — itlar uchun yozgi nazorat ostida sovitish.
+    sizes: Ø 2 – 3 m round
+    products: Klassik dumaloq basseyn
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Tadbir va ijara hovuzi
+    description: Festivallar, brendni faollashtirish va ijaraga olish uchun flotga tayyor suv funksiyasi — tez oʻrnatish, tezkor zarba berish, tekis paketlar.
+    sizes: Ø 4 – 6 m round typical
+    products: Katta dumaloq va toʻrtburchak
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Mehmondo'stlik
+    description: Butik-mehmonxonalar va mulklar uchun terrasa yoki hovli - invaziv boʻlmagan oʻrnatish, jim filtrlash.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA vannalari (SS seriyasi)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Bo‘sh joyingizni o‘lchang
+      text: "Hovuz izini ip yoki lenta bilan belgilang, har tomondan kamida 50 sm toza, sirpanmaydigan yo‘lak qoldiring. Yodingizda bo'lsin, sirt suvni o'tkazishi kerak: m³ uchun taxminan 1 t."
+    - icon: tabler:flame
+      title: Suv va quvvat uchun reja
+      text: To‘ldirish vaqtini bog‘ jo‘mrakidan tekshiring, drenaj klapanining xavfsiz drenaj yo‘lini rejalashtiring va elektr nasos ulanishini suv chetidan uzoqroq tuting.
+    - icon: tabler:shield-check
+      title: Xavfsizlik rejasi
+      text: Hovuz ishlatilayotganda faol kattalar nazorati, seanslar oraligʻida uni boʻshatib qoʻying yoki yoping va mahalliy toʻsiq qoidalarini tekshiring — ular odatda shamollatiladigan basseynlarga ham tegishli.
+cta: Barcha Inflatable Pool Factory hovuzlarini koʻrib chiqish

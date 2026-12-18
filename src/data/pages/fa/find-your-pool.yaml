@@ -1,0 +1,179 @@
+meta:
+  title: استخر خود را پیدا کنید
+  description: به سه سؤال سریع پاسخ دهید - استفاده، فضا، و اینکه چه کسی شنا می‌کند - و اندازه و مدل استخر بادی Inflatable Pool Factory مناسب را برای حیاط خلوت خود بیابید.
+breadcrumb: استخر خود را پیدا کنید
+hero:
+  eyebrow: استخر یاب
+  title: استخر خود را پیدا کنید
+  lead: سه سوال. یک توصیه واضح اندازه ها مستقیماً از کاتالوگ محصولات Inflatable Pool Factory آمده اند.
+resetLabel: از نو شروع کنید
+labels:
+  typicalSize: اندازه معمولی
+  productFamily: خانواده محصول
+  shop: این تنظیمات را خریداری کنید
+  guide: راهنما
+hint: 'نکته: به هر سه سؤال برای سخت‌ترین تطابق پاسخ دهید - یا همه چیز را در فروشگاه مرور کنید.'
+questions:
+  - label: برای چه چیزی از آن استفاده خواهید کرد؟
+    filters:
+      - id: use-play
+        text: شنا و بازی
+      - id: use-soak
+        text: آرام شوید و خیس شوید
+      - id: use-entertain
+        text: میهمانان را سرگرم کنید
+  - label: چقدر فضای مسطح دارید؟
+    filters:
+      - id: space-compact
+        text: فشرده (زیر 3 متر)
+      - id: space-medium
+        text: متوسط (3 تا 5 متر)
+      - id: space-large
+        text: بزرگ (بیش از 5 متر)
+  - label: این عمدتا برای چه کسانی است؟
+    filters:
+      - id: who-family
+        text: کودکان و خانواده
+      - id: who-adults
+        text: بزرگسالان
+      - id: who-mixed
+        text: مهمانان / مختلط
+setups:
+  - title: استخر اسپلش خانوادگی
+    description: فضای بازی از زانو تا کمر برای کودکان با دیوارهای سفت و سخت که والدین می‌توانند به آن تکیه کنند. سریع پر می شود، به راحتی گرم می شود.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: استخر گرد کلاسیک
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: استخر غوطه ور فشرده
+    description: کوچک‌ترین استخر واقعی که می‌سازیم - متناسب با یک حیاط کناری یا گوشه پاسیو کوچک، هنوز سفت و سخت و به اندازه‌ای عمیق که بتواند در آن خنک شود.
+    sizes: Ø 2 × 0.5 m round
+    products: استخر گرد کلاسیک (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: استخر حیاط خلوت
+    description: عمق واقعی شنا با دیوارهای محکم و مستقیم Drop-Stitch. استخر خانوادگی روزمره که در پاییز جمع و جور می شود.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: استخرهای گرد و مستطیلی
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: وان خیساندن پاسیو
+    description: صندلی‌های توکار، طراحی با دمای ثابت، و ردپایی متناسب با کوچک‌ترین حیاط.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: وان آبگرم (سری SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: جکوزی باغ
+    description: یک آبگرم کامل برای خانواده - عایق بندی شده، نشسته، و اندازه برای یک گوشه باغ معمولی.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: وان آبگرم (سری SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: استخر تجمع
+    description: محور اصلی برای مهمانی ها و گردهمایی ها - اندازه های محل شنا با درزهای تقویت شده و یک شیر کاهش فشار.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: گرد و مستطیل بزرگ
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: استخر رفاهی مهمان
+    description: آهنربای رزرو برای اجاره تعطیلات - در کمتر از یک ساعت نصب می‌شود، در پایان فصل تخلیه می‌شود، بدون ساخت و ساز.
+    sizes: Ø 4 – 5 m round typical
+    products: استخرهای گرد و مستطیلی
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: وان خیساندن کابین
+    description: 'لحظه پرطرفدار: جکوزی کنار چوب برای عرشه‌های کابین و مکان‌های مهمان‌نوازی بوتیک.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: وان آبگرم گرد (سری RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: وان غوطه وری سرد
+    description: یک وان بازیابی سفت و سخت و عایق برای کارهای معمول غوطه‌وری در آب سرد - صندلی‌های تعبیه‌شده، پوشانده شده بین جلسات.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: وان آبگرم (سری RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: خیساندن حیاط زوجین
+    description: خلوتگاه دو نفره طراحی شده برای پاسیو و حیاط - حجم کم آب، چند دقیقه مراقبت هفتگی.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: وان آبگرم (سری SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: استخر تناسب اندام در آب
+    description: آب عریض، پایدار و تا کمر برای ایروبیک در آب، حرکات کششی و بازی‌های خانوادگی فعال - بدون ردپایی از استخر.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: استخرهای گرد و مستطیلی
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: پت اسپلش استخر
+    description: دیوارهای سفت و سخت Drop-Stitch که پنجه‌ها را به مراتب بهتر از وینیل کنترل می‌کنند - یک خنک‌کننده تابستانی تحت نظارت برای سگ‌ها.
+    sizes: Ø 2 – 3 m round
+    products: استخر گرد کلاسیک
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: استخر رویداد و اجاره
+    description: یک ویژگی آبی آماده ناوگان برای جشنواره‌ها، فعال‌سازی نام تجاری، و اجاره‌ها — استقرار سریع، ضربه سریع، بسته‌بندی کامل.
+    sizes: Ø 4 – 6 m round typical
+    products: گرد و مستطیل بزرگ
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: فرو رفتن مهمان نوازی
+    description: تراس سوئیت یا حیاط برای هتل‌ها و املاک بوتیک - نصب غیرتهاجمی، فیلتراسیون آرام.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: وان آبگرم (سری SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: فضای خود را اندازه گیری کنید
+      text: 'جای پای استخر را با ریسمان یا نوار علامت گذاری کنید، حداقل 50 سانتی متر مسیر پیاده روی شفاف و بدون لغزش در همه طرف باقی بماند. به یاد داشته باشید که سطح باید آب را حمل کند: تقریباً 1 تن در متر مربع.'
+    - icon: tabler:flame
+      title: برنامه آب و برق
+      text: زمان پر شدن خود را از شیر آب باغ بررسی کنید، یک مسیر زهکشی ایمن برای شیر تخلیه برنامه‌ریزی کنید، و اتصال پمپ الکتریکی را از لبه آب دور نگه دارید.
+    - icon: tabler:shield-check
+      title: برای ایمنی برنامه ریزی کنید
+      text: نظارت فعال بزرگسالان هر زمان که استخر در حال استفاده است، آن را خالی کنید یا بین جلسات آن را بپوشانید، و قوانین مانع محلی خود را بررسی کنید - این قوانین معمولاً برای استخرهای بادی نیز اعمال می‌شود.
+cta: همه استخرهای Inflatable Pool Factory را مرور کنید

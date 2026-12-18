@@ -1,0 +1,179 @@
+meta:
+  title: מצא את הבריכה שלך
+  description: ענה על שלוש שאלות מהירות - שימוש, מקום ומי שוחה - ומצא את גודל הבריכה המתנפחת Inflatable Pool Factory והדגם הנכון עבור החצר האחורית שלך.
+breadcrumb: מצא את הבריכה שלך
+hero:
+  eyebrow: מאתר בריכה
+  title: מצא את הבריכה שלך
+  lead: שלוש שאלות. המלצה אחת ברורה. המידות מגיעות היישר מקטלוג המוצרים Inflatable Pool Factory.
+resetLabel: התחל מחדש
+labels:
+  typicalSize: גודל אופייני
+  productFamily: משפחת מוצרים
+  shop: קנה את ההגדרה הזו
+  guide: מדריך
+hint: 'טיפ: ענו על כל שלוש השאלות להתאמה הדוקה ביותר - או עיין בכל מה שיש בחנות.'
+questions:
+  - label: בשביל מה תשתמש בו?
+    filters:
+      - id: use-play
+        text: שחייה ושחק
+      - id: use-soak
+        text: להירגע ולהשרות
+      - id: use-entertain
+        text: בדר אורחים
+  - label: כמה שטח שטוח יש לך?
+    filters:
+      - id: space-compact
+        text: קומפקטי (מתחת ל-3 מ')
+      - id: space-medium
+        text: בינוני (3 - 5 מ')
+      - id: space-large
+        text: גדול (מעל 5 מ')
+  - label: למי זה מיועד בעיקר?
+    filters:
+      - id: who-family
+        text: ילדים ומשפחה
+      - id: who-adults
+        text: מבוגרים
+      - id: who-mixed
+        text: אורחים / מעורבים
+setups:
+  - title: בריכת שכשוך משפחתית
+    description: חלל משחק עד הברכיים עד המותניים לילדים עם קירות קשיחים שהורים יכולים להישען עליו. מתמלא מהר, מתחמם בקלות.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: בריכה עגולה קלאסית
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: בריכת צלילה קומפקטית
+    description: הבריכה האמיתית הקטנה ביותר שאנו מייצרים - מתאימה לחצר צדדית או לפינת פטיו קטנה, עדיין קשיחה ועמוקה מספיק כדי להתקרר בה.
+    sizes: Ø 2 × 0.5 m round
+    products: בריכה עגולה קלאסית (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: בריכת שחייה בחצר האחורית
+    description: עומק שחייה אמיתי עם קירות Drop-Stitch יציבים וישרים. הבריכה המשפחתית היומיומית שמתארסת בסתיו.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: בריכות עגולות ומלבניות
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: אמבט טבילה בפטיו
+    description: מושבים מובנים, עיצוב בטמפרטורה קבועה וטביעת רגל שמתאימה לחצר הקטנה ביותר.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: אמבטיות ספא (סדרת SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: ג'קוזי לגינה
+    description: ספא טבילה מלא למשק הבית - מבודד, בישיבה ובגודל לפינת גן רגילה.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: אמבטיות ספא (סדרת SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: בריכת איסוף
+    description: המרכז למסיבות ומפגשים - גדלים של אזורי שחייה עם תפרים מחוזקים ושסתום להורדת לחץ.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: גדול עגול ומלבני
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: בריכת נוחות לאורחים
+    description: מגנט להזמנות לשכירות נופש - מותקן תוך פחות משעה, מתנקז בסוף העונה, ללא בנייה.
+    sizes: Ø 4 – 5 m round typical
+    products: בריכות עגולות ומלבניות
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: אמבט טבילה בתא
+    description: "רגע הגלמפינג הייחודי: ג'קוזי לצד העץ לסיפונים בקתות ואתרי אירוח בוטיק."
+    sizes: Ø 1.8 – 2.3 m round
+    products: אמבט ספא עגול (סדרת RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: אמבט צלילה קר
+    description: אמבט התאוששות קשיח ומבודד לשגרות טבילה במים קרים - מושבים מובנים, כיסוי בין הפגישות.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: אמבטיות ספא (סדרת RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: הספוג בחצר הזוגית
+    description: מקום מפלט לשני אנשים לפטיו ולחצרות - נפח מים נמוך, דקות של טיפול שבועי.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: אמבטיות ספא (סדרת SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: בריכת כושר במים
+    description: מים רחבים, יציבים, עד המותניים לאירובי מים, מתיחות ומשחק משפחתי פעיל - ללא טביעת רגל בבריכה.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: בריכות עגולות ומלבניות
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: קירות Drop-Stitch קשיחים שמטפלים בכפות הרבה יותר טוב מויניל - צינון קיץ מפוקח לכלבים.
+    sizes: Ø 2 – 3 m round
+    products: בריכה עגולה קלאסית
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: בריכת אירועים והשכרה
+    description: תכונת מים מוכנה לצי לפסטיבלים, הפעלת מותגים והשכרות - פריסה מהירה, תקיפה מהירה, חבילות שטוחות.
+    sizes: Ø 4 – 6 m round typical
+    products: גדול עגול ומלבני
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: הכנסת אורחים
+    description: סוויטה-טרסה או חצר למלונות בוטיק ואחוזות - התקנה לא פולשנית, סינון שקט.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: אמבטיות ספא (סדרת SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: מדוד את השטח שלך
+      text: 'סמן את טביעת הרגל של הבריכה בעזרת חוט או סרט, ומשאיר לפחות 50 ס"מ של שביל ברור ומונע החלקה מכל הצדדים. זכור שהמשטח חייב לשאת את המים: בערך 1 ט למ"ר.'
+    - icon: tabler:flame
+      title: תוכנית למים וכוח
+      text: בדוק את זמן המילוי שלך מברז גינה, תכנן נתיב ניקוז בטוח עבור שסתום הניקוז, והרחיק את חיבור המשאבה החשמלית מקצה המים.
+    - icon: tabler:shield-check
+      title: תכנן לבטיחות
+      text: פיקוח מבוגר פעיל בכל פעם שהבריכה בשימוש, רוקן או כסה אותה בין הפעלות, ובדוק את כללי המחסום המקומיים שלך - הם בדרך כלל חלים גם על בריכות מתנפחות.
+cta: עיין בכל המאגרים של Inflatable Pool Factory

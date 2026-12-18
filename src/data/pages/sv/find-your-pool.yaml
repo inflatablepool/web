@@ -1,0 +1,179 @@
+meta:
+  title: Hitta din pool
+  description: Svara på tre snabba frågor – användning, utrymme och vem som simmar – och hitta rätt Inflatable Pool Factory uppblåsbar poolstorlek och modell för din bakgård.
+breadcrumb: Hitta din pool
+hero:
+  eyebrow: Pool Finder
+  title: Hitta din pool
+  lead: Tre frågor. En tydlig rekommendation. Storlekar kommer direkt från Inflatable Pool Factory produktkatalog.
+resetLabel: Börja om
+labels:
+  typicalSize: Typisk storlek
+  productFamily: Produktfamilj
+  shop: Handla den här installationen
+  guide: Guide
+hint: 'Tips: svara på alla tre frågorna för den tightaste matchen – eller bläddra igenom allt i butiken.'
+questions:
+  - label: Vad ska du använda den till?
+    filters:
+      - id: use-play
+        text: Simma och leka
+      - id: use-soak
+        text: Slappna av och blöt
+      - id: use-entertain
+        text: Underhåll gäster
+  - label: Hur mycket platt utrymme har du?
+    filters:
+      - id: space-compact
+        text: Kompakt (under 3 m)
+      - id: space-medium
+        text: Medium (3–5 m)
+      - id: space-large
+        text: Stor (över 5 m)
+  - label: Vem är det främst till för?
+    filters:
+      - id: who-family
+        text: Barn och familj
+      - id: who-adults
+        text: Vuxna
+      - id: who-mixed
+        text: Gäster / Blandat
+setups:
+  - title: Familjens plaskbassäng
+    description: Knä-till-midja-djup lekplats för barn med styva väggar som föräldrar kan luta sig mot. Fylls snabbt, värmer lätt.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Klassisk rund pool
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Kompakt avsvalkningspool
+    description: Den minsta riktiga poolen vi gör – passar en sidogård eller ett litet uteplatshörn, fortfarande styv och djup nog att svalka sig i.
+    sizes: Ø 2 × 0.5 m round
+    products: Klassisk rund pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Pool på bakgården
+    description: Riktigt simdjup med fasta, raka Drop-Stitch-väggar. Den vardagliga familjepoolen som packar ihop på hösten.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Runda och rektangulära pooler
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Utplats badkar
+    description: Inbyggda säten, konstant temperaturdesign och ett fotavtryck som passar den minsta innergården.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: SPA-badkar (SS/RS-serien)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Trädgårdsbadtunna
+    description: Ett fullt blötläggningsspa för hushållet – isolerat, sittande och anpassat för en vanlig trädgårdshörna.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: SPA-badkar (SS/RS-serien)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Gathering Pool
+    description: Hjälppunkten för fester och återföreningar — storlekar på badplatser med förstärkta sömmar och en tryckavlastningsventil.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Stor rund och rektangulär
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gästbad
+    description: En bokningsmagnet för semesterbostäder – installeras på mindre än en timme, töms i slutet av säsongen, ingen konstruktion.
+    sizes: Ø 4 – 5 m round typical
+    products: Runda och rektangulära pooler
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Stuga badkar
+    description: 'Det kännetecknande glamping-ögonblicket: en bubbelpool vid trä för kabindäck och boutiquehotell.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Rund spabadkar (RS-serien)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Kallbadkar
+    description: Ett styvt, isolerat återvinningsbadkar för rutiner för nedsänkning i kallt vatten – säten inbyggda, täck på mellan sessionerna.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: SPA-badkar (RS/SS-serien)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Couple's Courtyard Soak
+    description: En designledd tillflyktsort för två personer för uteplatser och innergårdar – låg vattenvolym, minuter av veckovård.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: SPA-badkar (SS/RS-serien)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Träningspool med vatten
+    description: Brett, stabilt, midjedjupt vatten för vattengympa, stretching och aktiv familjelek – inget fotavtryck i poolen.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Runda och rektangulära pooler
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Passpool för husdjur
+    description: Styva Drop-Stitch-väggar som hanterar tassar mycket bättre än vinyl – en övervakad sommarnedkylning för hundar.
+    sizes: Ø 2 – 3 m round
+    products: Klassisk rund pool
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Event & uthyrningspool
+    description: En flotta-färdig vattenfunktion för festivaler, varumärkesaktiveringar och uthyrningar – snabb implementering, snabb strejk, packar platt.
+    sizes: Ø 4 – 6 m round typical
+    products: Stor rund och rektangulär
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Gästfrihet
+    description: En svit-terrass eller innergårdsbad för boutiquehotell och fastigheter – icke-invasiv installation, tyst filtrering.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: SPA-badkar (SS-serien)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Mät ditt utrymme
+      text: 'Markera poolens fotavtryck med snöre eller tejp, lämna minst 50 cm fri, halkfri gångväg på alla sidor. Kom ihåg att ytan måste bära vattnet: ungefär 1 t per m³.'
+    - icon: tabler:flame
+      title: Planera för vatten och kraft
+      text: Kontrollera fyllningstiden från en trädgårdskran, planera en säker dräneringsväg för dräneringsventilen och håll den elektriska pumpanslutningen borta från vattenkanten.
+    - icon: tabler:shield-check
+      title: Planera för säkerhet
+      text: Aktiv vuxenövervakning när poolen används, töm eller täck över den mellan sessionerna och kontrollera dina lokala barriärregler – de gäller vanligtvis även för uppblåsbara pooler.
+cta: Bläddra bland alla Inflatable Pool Factory-pooler

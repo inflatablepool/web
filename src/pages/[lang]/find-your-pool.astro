@@ -1,0 +1,34 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'site:config';
+import type { MetaData } from '~/types';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/find-your-pool.ts';
+import { languages } from '~/i18n/config';
+import FindYourPoolPage from '~/components/pages/FindYourPoolPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'find-your-pool') || getPageContent('en', 'find-your-pool');
+const meta = page.meta ?? {};
+
+const metadata = {
+  title: meta.title ? `${meta.title} | ${SITE.name}` : `${SITE.name}`,
+  description: meta.description || '',
+  openGraph: { type: 'website' },
+} as MetaData;
+
+const crumbs = [{ name: page.breadcrumb || 'Find Your Pool' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <FindYourPoolPage content={page} locale={locale} />
+</Layout>

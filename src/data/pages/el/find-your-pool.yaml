@@ -1,0 +1,179 @@
+meta:
+  title: Βρείτε την πισίνα σας
+  description: Απαντήστε σε τρεις γρήγορες ερωτήσεις — χρήση, χώρος και ποιος κολυμπά — και βρείτε το κατάλληλο μέγεθος και μοντέλο φουσκωτής πισίνας Inflatable Pool Factory για την αυλή σας.
+breadcrumb: Βρείτε την πισίνα σας
+hero:
+  eyebrow: Εύρεση πισίνας
+  title: Βρείτε την πισίνα σας
+  lead: Τρεις ερωτήσεις. Μια ξεκάθαρη σύσταση. Τα μεγέθη προέρχονται απευθείας από τον κατάλογο προϊόντων Inflatable Pool Factory.
+resetLabel: Ξεκινήστε από την αρχή
+labels:
+  typicalSize: Τυπικό μέγεθος
+  productFamily: Οικογένεια προϊόντων
+  shop: Αγοράστε αυτήν τη ρύθμιση
+  guide: Οδηγός
+hint: 'Συμβουλή: απαντήστε και στις τρεις ερωτήσεις για το πιο δυνατό ταίριασμα — ή περιηγηθείτε σε οτιδήποτε υπάρχει στο κατάστημα.'
+questions:
+  - label: Τι θα το χρησιμοποιήσετε;
+    filters:
+      - id: use-play
+        text: Κολύμπι και παιχνίδι
+      - id: use-soak
+        text: Χαλαρώστε και μουλιάστε
+      - id: use-entertain
+        text: Διασκεδάστε τους επισκέπτες
+  - label: Πόσο επίπεδο χώρο έχετε;
+    filters:
+      - id: space-compact
+        text: Συμπαγές (κάτω από 3 μέτρα)
+      - id: space-medium
+        text: Μεσαίο (3 – 5 m)
+      - id: space-large
+        text: Μεγάλο (πάνω από 5 μέτρα)
+  - label: Για ποιους απευθύνεται κυρίως;
+    filters:
+      - id: who-family
+        text: Παιδιά και οικογένεια
+      - id: who-adults
+        text: Ενήλικες
+      - id: who-mixed
+        text: Καλεσμένοι / Μικτή
+setups:
+  - title: Family Splash Pool
+    description: Χώρος παιχνιδιού από το γόνατο μέχρι τη μέση για παιδιά με άκαμπτους τοίχους στους οποίους μπορούν να στηριχθούν οι γονείς. Γεμίζει γρήγορα, θερμαίνεται εύκολα.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Κλασική στρογγυλή πισίνα
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Μικρή πισίνα
+    description: Η μικρότερη αληθινή πισίνα που φτιάχνουμε — χωράει σε μια πλαϊνή αυλή ή μια μικρή γωνιά βεράντας, ακόμα άκαμπτη και αρκετά βαθιά για να δροσιστείτε.
+    sizes: Ø 2 × 0.5 m round
+    products: Κλασική στρογγυλή πισίνα (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Πισίνα στην πίσω αυλή
+    description: Πραγματικό βάθος κολύμβησης με σταθερούς, ευθύς τοίχους Drop-Stitch. Η καθημερινή οικογενειακή πισίνα που συσπειρώνεται το φθινόπωρο.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Στρογγυλές & Ορθογώνιες Πισίνες
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Αίθριο μπανιέρα
+    description: Εντοιχισμένα καθίσματα, σχεδιασμός σταθερής θερμοκρασίας και αποτύπωμα που ταιριάζει στη μικρότερη αυλή.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Μπανιέρες SPA (Σειρά SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Υδρομασάζ Garden
+    description: Ένα πλήρες σπα για το νοικοκυριό — με μόνωση, καθιστή θέση και μέγεθος για μια κανονική γωνιά κήπου.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Μπανιέρες SPA (Σειρά SS / RS)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Πισίνα συγκέντρωσης
+    description: Το κεντρικό στοιχείο για πάρτι και επανασύνδεση — μεγέθη χώρων κολύμβησης με ενισχυμένες ραφές και βαλβίδα εκτόνωσης πίεσης.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Μεγάλο Στρογγυλό & Ορθογώνιο
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Πισίνα παροχών επισκεπτών
+    description: Ένας μαγνήτης κρατήσεων για ενοικιάσεις διακοπών — εγκαθίσταται σε λιγότερο από μία ώρα, αποχετεύσεις στο τέλος της σεζόν, χωρίς κατασκευή.
+    sizes: Ø 4 – 5 m round typical
+    products: Στρογγυλές & Ορθογώνιες Πισίνες
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Καμπίνα μπανιέρας
+    description: 'Η χαρακτηριστική στιγμή του glamping: ένα υδρομασάζ δίπλα στο δάσος για καταστρώματα καμπινών και χώρους φιλοξενίας μπουτίκ.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Στρογγυλή μπανιέρα SPA (Σειρά RS)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Cold Plunge Tub
+    description: Μια άκαμπτη, μονωμένη μπανιέρα ανάκτησης για ρουτίνες βύθισης σε κρύο νερό — ενσωματωμένα καθίσματα, καλυμμένα μεταξύ των συνεδριών.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Μπανιέρα SPA (Σειρά RS / SS)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Couple's Courtyard Soak
+    description: Ένα καταφύγιο δύο ατόμων βάσει σχεδιασμού για αίθρια και αυλές — χαμηλός όγκος νερού, λεπτά εβδομαδιαίας φροντίδας.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Μπανιέρες SPA (Σειρά SS / RS)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Πισίνα γυμναστικής στο νερό
+    description: Ευρύ, σταθερό νερό μέχρι τη μέση για αερόμπικ στο νερό, διατάσεις και ενεργό οικογενειακό παιχνίδι — χωρίς ίχνος πισίνας.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Στρογγυλές & Ορθογώνιες Πισίνες
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Άκαμπτοι τοίχοι Drop-Stitch που χειρίζονται τα πόδια πολύ καλύτερα από το βινύλιο — μια εποπτευόμενη καλοκαιρινή χαλάρωση για σκύλους.
+    sizes: Ø 2 – 3 m round
+    products: Κλασική στρογγυλή πισίνα
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Πισίνα εκδηλώσεων και ενοικίασης
+    description: Ένα υδάτινο στοιχείο έτοιμο για στόλους για φεστιβάλ, ενεργοποιήσεις επωνυμίας και ενοικιάσεις — γρήγορη ανάπτυξη, γρήγορη απεργία, πληρότητα.
+    sizes: Ø 4 – 6 m round typical
+    products: Μεγάλο Στρογγυλό & Ορθογώνιο
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Βουτιά φιλοξενίας
+    description: Μια σουίτα-βεράντα ή αυλή για μπουτίκ ξενοδοχεία και κτήματα — μη επεμβατική εγκατάσταση, ήσυχο φιλτράρισμα.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Μπανιέρα SPA (Σειρά SS)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Μετρήστε τον χώρο σας
+      text: 'Σημειώστε το αποτύπωμα της πισίνας με κορδόνι ή ταινία, αφήνοντας τουλάχιστον 50 cm καθαρού, αντιολισθητικού διαδρόμου σε όλες τις πλευρές. Θυμηθείτε ότι η επιφάνεια πρέπει να μεταφέρει το νερό: περίπου 1 τόνος ανά m³.'
+    - icon: tabler:flame
+      title: Σχέδιο για νερό και ρεύμα
+      text: Ελέγξτε τον χρόνο πλήρωσης από μια βρύση κήπου, σχεδιάστε μια ασφαλή διαδρομή αποστράγγισης για τη βαλβίδα αποστράγγισης και κρατήστε τη σύνδεση της ηλεκτρικής αντλίας μακριά από την άκρη του νερού.
+    - icon: tabler:shield-check
+      title: Σχέδιο για ασφάλεια
+      text: Ενεργή επίβλεψη ενηλίκων όποτε χρησιμοποιείται η πισίνα, αδειάστε ή καλύψτε την μεταξύ των συνεδριών και ελέγξτε τους τοπικούς κανόνες φραγμού σας — συνήθως ισχύουν και για φουσκωτές πισίνες.
+cta: Περιήγηση σε όλες τις ομάδες Inflatable Pool Factory

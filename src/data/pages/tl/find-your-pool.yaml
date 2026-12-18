@@ -1,0 +1,179 @@
+meta:
+  title: Hanapin ang Iyong Pool
+  description: Sagutin ang tatlong mabilis na tanong — paggamit, espasyo, at kung sino ang lumalangoy — at hanapin ang tamang Inflatable Pool Factory inflatable pool na laki at modelo para sa iyong likod-bahay.
+breadcrumb: Hanapin ang Iyong Pool
+hero:
+  eyebrow: Pool Finder
+  title: Hanapin ang Iyong Pool
+  lead: Tatlong tanong. Isang malinaw na rekomendasyon. Ang mga sukat ay diretso mula sa Inflatable Pool Factory na katalogo ng produkto.
+resetLabel: Magsimula muli
+labels:
+  typicalSize: Karaniwang laki
+  productFamily: Pamilya ng produkto
+  shop: Mamili ng setup na ito
+  guide: Gabay
+hint: 'Tip: sagutin ang lahat ng tatlong tanong para sa pinakamahigpit na laban — o i-browse ang lahat sa shop.'
+questions:
+  - label: Para saan mo ito gagamitin?
+    filters:
+      - id: use-play
+        text: Lungoy at Maglaro
+      - id: use-soak
+        text: Mag-relax at Magbabad
+      - id: use-entertain
+        text: Aliwin ang mga Panauhin
+  - label: Gaano karaming flat space ang mayroon ka?
+    filters:
+      - id: space-compact
+        text: Compact (wala pang 3 m)
+      - id: space-medium
+        text: Katamtaman (3 – 5 m)
+      - id: space-large
+        text: Malaki (mahigit sa 5 m)
+  - label: Kanino ito pangunahing para sa?
+    filters:
+      - id: who-family
+        text: Mga Bata at Pamilya
+      - id: who-adults
+        text: Matanda
+      - id: who-mixed
+        text: Mga Bisita / Mixed
+setups:
+  - title: Pamilya Splash Pool
+    description: Malalim na lugar ng paglalaro ang hanggang tuhod hanggang baywang para sa mga batang may matibay na pader na masasandalan ng mga magulang. Mabilis mapuno, madaling uminit.
+    sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+    products: Classic Round Pool
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Compact Plunge Pool
+    description: Ang pinakamaliit na totoong pool na ginagawa namin — umaangkop sa isang gilid na bakuran o maliit na sulok ng patio, matigas pa rin at sapat na malalim para lumamig.
+    sizes: Ø 2 × 0.5 m round
+    products: Classic Round Pool (S2005)
+    ideaHref: /pool-ideas/pools-for-small-backyards
+    tags:
+      - use-play
+      - space-compact
+      - who-family
+  - title: Backyard Swim Pool
+    description: Tunay na lalim ng paglangoy na may matatag at tuwid na Drop-Stitch na pader. Ang pang-araw-araw na pool ng pamilya na nag-iimpake sa taglagas.
+    sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+    products: Mga Round at Parihabang Pool
+    ideaHref: /pool-ideas/backyard-pools-for-families
+    tags:
+      - use-play
+      - space-large
+      - who-family
+  - title: Patio Soaking Tub
+    description: Mga naka-built-in na upuan, pare-pareho ang temperaturang disenyo, at isang bakas ng paa na akma sa pinakamaliit na courtyard.
+    sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+    products: Mga SPA Tub (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Hot Tub sa Hardin
+    description: Isang full soaking spa para sa sambahayan — insulated, nakaupo, at laki para sa isang normal na sulok ng hardin.
+    sizes: Ø 2.0 – 2.3 m round or 3 × 2 m square
+    products: Mga SPA Tub (SS / RS Series)
+    ideaHref: /pool-ideas/outdoor-soaking-pools
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Gathering Pool
+    description: Ang centerpiece para sa mga party at reunion — mga sukat ng swim-area na may reinforced seams at pressure-relief valve.
+    sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+    products: Malaking Bilog at Parihaba
+    ideaHref: /pool-ideas/large-pools-for-family-gatherings
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Guest Amenity Pool
+    description: Isang magnet sa pag-book para sa mga pagpaparenta sa bakasyon — mag-i-install nang wala pang isang oras, umaagos sa pagtatapos ng season, walang konstruksyon.
+    sizes: Ø 4 – 5 m round typical
+    products: Mga Round at Parihabang Pool
+    ideaHref: /pool-ideas/pools-for-vacation-rentals
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+  - title: Cabin Soaking Tub
+    description: 'Ang signature glamping moment: isang woodside hot tub para sa mga cabin deck at boutique hospitality site.'
+    sizes: Ø 1.8 – 2.3 m round
+    products: Round SPA Tub (RS Series)
+    ideaHref: /pool-ideas/pools-for-glamping-and-hospitality
+    tags:
+      - use-soak
+      - space-medium
+      - who-mixed
+  - title: Malamig na Plunge Tub
+    description: Isang matibay, insulated recovery tub para sa cold-water immersion routine — mga upuan na nakapaloob, na nakatakip sa pagitan ng mga session.
+    sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+    products: Mga SPA Tub (RS / SS Series)
+    ideaHref: /pool-ideas/cold-plunge-and-recovery-pools
+    tags:
+      - use-soak
+      - space-compact
+      - who-adults
+  - title: Babad sa Courtyard ng Mag-asawa
+    description: Isang design-led two-person retreat para sa patio at courtyard — mababang dami ng tubig, minuto ng lingguhang pangangalaga.
+    sizes: 2.1 × 1.6 m or Ø 1.8 – 2 m
+    products: Mga SPA Tub (SS / RS Series)
+    ideaHref: /pool-ideas/pools-for-dink-households
+    tags:
+      - use-soak
+      - space-medium
+      - who-adults
+  - title: Water Fitness Pool
+    description: Malawak, matatag, hanggang baywang na tubig para sa water aerobics, stretching, at aktibong paglalaro ng pamilya — walang lap-pool footprint.
+    sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+    products: Mga Round at Parihabang Pool
+    ideaHref: /pool-ideas/pools-for-water-fitness-and-recreation
+    tags:
+      - use-play
+      - space-medium
+      - who-adults
+  - title: Pet Splash Pool
+    description: Mga matibay na Drop-Stitch na pader na humahawak ng mga paws na mas mahusay kaysa sa vinyl — isang pinangangasiwaang summer cool-down para sa mga aso.
+    sizes: Ø 2 – 3 m round
+    products: Classic Round Pool
+    ideaHref: /pool-ideas/pools-for-pet-families
+    tags:
+      - use-play
+      - space-medium
+      - who-family
+  - title: Event at Rental Pool
+    description: Isang fleet-ready na feature ng tubig para sa mga festival, activation ng brand, at rental — mabilis na pag-deploy, mabilis na strike, pack nang patag.
+    sizes: Ø 4 – 6 m round typical
+    products: Malaking Bilog at Parihaba
+    ideaHref: /pool-ideas/pools-for-rental-and-event-operators
+    tags:
+      - use-entertain
+      - space-large
+      - who-mixed
+  - title: Bumaba ang Hospitality
+    description: Isang suite-terrace o courtyard na magbabad para sa mga boutique na hotel at estate — non-invasive na pag-install, tahimik na pagsasala.
+    sizes: 1.8 × 1.8 m to 3 × 2 m
+    products: Mga SPA Tub (SS Series)
+    ideaHref: /pool-ideas/pools-for-boutique-hotels-and-luxury-estates
+    tags:
+      - use-entertain
+      - space-medium
+      - who-mixed
+measure:
+  items:
+    - icon: tabler:ruler
+      title: Sukatin ang iyong espasyo
+      text: 'Markahan ang pool footprint gamit ang string o tape, na mag-iwan ng hindi bababa sa 50 cm ng malinaw at hindi madulas na walkway sa lahat ng panig. Tandaan na ang ibabaw ay dapat magdala ng tubig: humigit-kumulang 1 t bawat m³.'
+    - icon: tabler:flame
+      title: Plano para sa tubig at kuryente
+      text: Suriin ang iyong oras ng pagpuno mula sa gripo sa hardin, magplano ng ligtas na ruta ng drainage para sa drain valve, at ilayo ang koneksyon ng electric pump mula sa gilid ng tubig.
+    - icon: tabler:shield-check
+      title: Magplano para sa kaligtasan
+      text: Aktibong pangangasiwa ng nasa hustong gulang sa tuwing ginagamit ang pool, walang laman o takpan ito sa pagitan ng mga session, at tingnan ang iyong mga lokal na panuntunan sa hadlang — kadalasang nalalapat din ang mga ito sa mga inflatable na pool.
+cta: I-browse ang Lahat ng Inflatable Pool Factory Pool
