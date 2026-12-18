@@ -1,0 +1,199 @@
+meta:
+  title: Monsteraanvraag voor opblaasbaar zwembad
+  description: Vraag een Drop-Stitch-pool- of SPA-monster aan voor marktevaluatie. Kies een platform, deel uw doelmarkt en vereisten en bevestig voorbeeldvoorwaarden in uw offerte.
+breadcrumb: Voorbeeldaanvraag
+hero:
+  eyebrow: Voorbeeldaanvraag
+  title: Vraag een monster van een opblaaszwembad aan voordat u zich aan volume verbindt
+  lead: Evalueer een Drop-Stitch-zwembad of SPA-bad aan de hand van uw markt, uw klanten en uw kwaliteitscriteria. Kies hieronder een standaardplatform, vertel ons wat u moet verifiëren en wij bevestigen de omvang en voorwaarden van het voorbeeld in uw offerte.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Start een monsteraanvraag
+  ctaSecondary: Bekijk specificaties en FOB-prijzen
+  note: Monsterhoeveelheid, kosten, koeriersafspraak en timing worden per project in de offerte bevestigd.
+evaluation:
+  title: Wat een voorbeeld je laat evalueren
+  intro: Een voorbeeld is een werkende productrecensie, geen catalogusfoto. Afhankelijk van het model en de overeengekomen omvang kunt u deze punten vóór een volumebestelling inspecteren.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch wandconstructie
+      body: Inspecteer de dubbellaagse PVC-wand, naadafwerking en opgeblazen stijfheid bij de aanbevolen druk voor het geselecteerde model.
+    - icon: tabler:ruler-2
+      title: Grootte en voetafdruk
+      body: Controleer de opgeblazen voetafdruk, muurhoogte en bruikbaar wateroppervlak ten opzichte van uw markt, displayruimte en klantverwachtingen.
+    - icon: tabler:circle-dot
+      title: Kleppen en poorten
+      body: Controleer de plaatsing van de kleppen, de 38 mm-filterpoorten, de afvoer- en veiligheidskleppen aan de hand van uw pomp- en accessoireplan.
+    - icon: tabler:package
+      title: Hoes en accessoires
+      body: Controleer de pasvorm van de hoes, de pomp, de reparatieset en de opbergtas aan de hand van de paklijst die voor het geselecteerde model is bevestigd.
+    - icon: tabler:color-swatch
+      title: Kleur en afwerking
+      body: Evalueer de blauwe of grijze afwerking, of een aangepaste kleurrichting, onder uw eigen licht- en winkeldisplayomstandigheden.
+    - icon: tabler:box
+      title: Verpakking en etikettering
+      body: Bekijk de vereisten voor dozen, handleidingen en merknamen voordat u een winkelassortiment of private-labelproductie gaat maken.
+platforms:
+  title: Kies een platform om te testen
+  intro: Vijf standaardplatforms dekken het huidige assortiment. Monsteraanvragen worden beoordeeld aan de hand van het geselecteerde model, de gevraagde configuratie en uw doelgroep.
+  sizeLabel: Maatbereik
+  wallLabel: Muur
+  cta: Vraag dit monster aan
+  details: Productdetails bekijken
+  helpTitle: Weet je niet zeker welk platform past?
+  helpBody: Deel uw doelgroep, gewenste vorm en maatbereik. We helpen u een standaardplatform op de shortlist te zetten of bevestigen of een OEM/ODM-beoordeling nodig is.
+  helpCta: Stuur uw vereiste
+  items:
+    - slug: rechthoekig-Drop-Stitch-zwembad
+      name: Rechthoekig opblaasbaar Drop-Stitch zwembad
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Detailhandelsassortimenten en projecten die een gedefinieerde zwembaan nodig hebben.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Rechthoekig Drop-Stitch opblaasbaar zwembad
+      imageFit: omslag
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: rond-blauw-Drop-Stitch-zwembad
+      name: Rond blauw opblaasbaar Drop-Stitch zwembad
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Familiezwembaden en een klassiek blauw retailassortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Rond blauw Drop-Stitch opblaasbaar zwembad
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: rond-blauw-Drop-Stitch-pool#grijs
+      name: Rond grijs opblaasbaar Drop-Stitch zwembad
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium winkelassortimenten en moderne buitenomgevingen.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Rond grijs Drop-Stitch opblaasbaar zwembad
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: bubbelbad rond
+      name: Rond opblaasbaar bubbelbad SPA-zwembad
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Compacte SPA-, wellness- en hospitality-assortimenten.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Rond opblaasbaar bubbelbad SPA-zwembad met ingebouwde zitplaatsen
+      imageFit: bevatten
+      productHref: /products/hot-tub-round
+    - slug: bubbelbad-vierkant-rechts
+      name: Vierkant en rechthoekig opblaasbaar bubbelbad SPA-zwembad
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Grotere SPA-indelingen en commerciële horecaprojecten.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Vierkant opblaasbaar bubbelbad SPA-zwembad met ingebouwde zitplaatsen
+      imageFit: bevatten
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Hoe het monsterproces werkt
+  intro: De monsteraanvraag gebruikt hetzelfde offerteaanvraagformulier als onze volumeoffertes, zodat uw product- en marktgegevens op één plek blijven.
+  items:
+    - step: '1'
+      title: Selecteer een platform
+      body: Kies hieronder een standaard zwembad of SPA-platform. Als u hulp nodig heeft bij het shortlisten, stuur dan uw doelgroep en use case.
+    - step: '2'
+      title: Dien de monsteraanvraag in
+      body: Gebruik het bestaande offerteaanvraagformulier met uw voorkeursgrootte, beoogd gebruik, doelgroep en eventuele merkvereisten.
+    - step: '3'
+      title: Bevestig voorbeeldvoorwaarden
+      body: We beoordelen het verzoek en bevestigen de beschikbaarheid van het monster, de hoeveelheid, de kosten, de koeriersregeling en de timing in de offerte.
+    - step: '4'
+      title: Evalueer en plan de productie
+      body: Beoordeel het monster aan de hand van uw criteria en bevestig vervolgens de productiespecificatie, MOQ, prijs en leveringsschema afzonderlijk.
+preparation:
+  title: Wat u moet opnemen in uw monsteraanvraag
+  intro: Hoe nauwkeuriger u de evaluatie beschrijft, hoe sneller we het juiste monster kunnen bevestigen en de voorwaarden ervan kunnen citeren.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Voorbeeld van commerciële voorwaarden
+  intro: Voorbeeldtermen zijn afhankelijk van het model, de configuratie en de bestemming. De geldende termijnen staan ​​vermeld in uw projectofferte.
+  items:
+    - icon: tabler:box
+      title: Monsterhoeveelheid
+      body: Het aantal monstereenheden wordt per project bevestigd op basis van het model, de configuratie en de evaluatiescope.
+    - icon: tabler:receipt
+      title: Monsterladingen
+      body: Monsterkosten worden vermeld in de projectofferte. Op deze pagina wordt geen vast monstertarief of een algemeen beleid voor gratis monsters gepubliceerd.
+    - icon: tabler:truck-delivery
+      title: Koerier en bestemming
+      body: Koeriersafspraak, bestemming en eventuele vrachtkosten worden bevestigd in de offerte voor uw project.
+    - icon: tabler:clock
+      title: Voorbeeldtiming
+      body: 'Voorraadplatforms: ongeveer 7 dagen. Aangepaste monsters: ongeveer 15 dagen. De monsterprijs wordt terugbetaald zodra de cumulatieve bestellingen voor het bemonsterde model 30 stuks bereiken.'
+    - icon: tabler:palette
+      title: Aangepaste voorbeelden
+      body: Logo-, kleur-, maat- of verpakkingsmonsters worden beoordeeld als een OEM/ODM-projectscope voordat ze worden geoffreerd.
+    - icon: tabler:file-invoice
+      title: Volumebestellingen
+      body: Een volumebestelling wordt afzonderlijk geofferd na monsterevaluatie, waarbij MOQ, productiedoorlooptijd en leveringsvoorwaarden worden bevestigd in de besteldocumenten.
+faq:
+  title: Veelgestelde vragen over voorbeeldaanvragen
+  intro: Directe antwoorden op de vragen die kopers stellen voordat ze een zwembad- of SPA-monster aanvragen.
+  items:
+    - question: Kunnen we een monster aanvragen voordat we een volumebestelling plaatsen?
+      answer: Ja. Voorbeeldevaluatie is onderdeel van het B2B-aankoopproces. Kies een platform, dien de monsteraanvraag in via het offerteaanvraagformulier en wij bevestigen de omvang en voorwaarden van het monster in de offerte.
+    - question: Zijn monsters gratis?
+      answer: Er is een voorbeeldtarief van toepassing en dit staat vermeld in de projectofferte. De vergoeding wordt terugbetaald zodra uw cumulatieve bestellingen voor het bemonsterde model 30 stuks bereiken; koeriersafspraken worden per project bevestigd.
+    - question: Hoe lang duurt een monster?
+      answer: Monsters van het voorraadplatform worden binnen ongeveer 7 dagen verzonden; aangepaste monsters (logo, kleur, maat of verpakkingswijzigingen) duren ongeveer 15 dagen. Het geldende schema wordt bevestigd in de offerte.
+    - question: Kan het monster ons logo of een aangepaste verpakking dragen?
+      answer: Wijzigingen in logo, kleur, maat en verpakking worden beoordeeld als een OEM/ODM-scope. Deel uw kunstwerk of specificatie zodat de monstervereisten vóór de offerte kunnen worden bevestigd.
+    - question: Welke documenten kunnen bij het monster worden gevoegd?
+      answer: Toepasselijk materiaal en nalevingsdocumentatie worden beoordeeld aan de hand van uw doelmarkt en bevestigd per project. Vraag in de monsteraanvraag naar de documenten die uw markt nodig heeft.
+    - question: Kan een derde partij de productie inspecteren?
+      answer: Inspectie door derden kan worden geregeld. Per project worden de inspectieomvang, timing en kosten bevestigd.
+    - question: Welk monster moeten we kiezen?
+      answer: Begin met de productvorm, het maatbereik en de wanddikte die bij uw markt passen. Op de specificatiepagina staan ​​alle standaardformaten en FOB-referentieprijzen, en ons team kan u helpen een platform op de shortlist te zetten als u uw wensen deelt.
+entity:
+  title: Bedrijfs- en monstercoördinatie
+  intro: Merk, operationeel team, juridische entiteit en productiebasis worden consistent vermeld op onze B2B-pagina's.
+  items:
+    - term: Merk
+      detail: Inflatable Pool Factory
+    - term: Operationeel team
+      detail: Inflatable Pool Team
+    - term: Rechtspersoon
+      detail: Aquafarer Sports Factory
+    - term: Productiebasis
+      detail: Qingdao, Shandong, China
+    - term: Monstercoördinatie
+      detail: Behandeld door het team van het opblaaszwembad; voorwaarden bevestigd in de offerte
+    - term: Voorbeeld doorlooptijd
+      detail: 7 dagen voor voorraadplatforms / 15 dagen voor op maat gemaakte monsters; monstervergoeding terugbetaald bij cumulatieve bestellingen van 30 stuks
+  emailPrefix: E-mail
+  phonePrefix: of bel
+  aboutPrefix: Lees meer over de
+  aboutLink: Over pagina
+related:
+  title: Gerelateerde B2B-pagina's
+  items:
+    - label: Specificaties en FOB-prijzen
+      href: /products/specs
+    - label: OEM/ODM-productie
+      href: /oem-odm
+    - label: Private Label-pools
+      href: /private-label
+    - label: Groothandelprogramma
+      href: /wholesale
+    - label: Kwaliteitscontrole
+      href: /quality-control
+    - label: Voor bedrijven
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

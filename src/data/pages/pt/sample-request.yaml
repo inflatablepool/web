@@ -1,0 +1,199 @@
+meta:
+  title: Solicitação de amostra de piscina inflável
+  description: Solicite um pool Drop-Stitch ou amostra de SPA para avaliação de mercado. Escolha uma plataforma, compartilhe seu mercado-alvo e requisitos e confirme exemplos de termos em sua cotação.
+breadcrumb: Solicitação de amostra
+hero:
+  eyebrow: Solicitação de amostra
+  title: Solicite uma amostra de piscina inflável antes de se comprometer com o volume
+  lead: Avalie uma piscina ou banheira de SPA Drop-Stitch em relação ao seu mercado, aos seus clientes e aos seus critérios de qualidade. Escolha uma plataforma padrão abaixo, diga-nos o que você precisa verificar e confirmaremos o escopo e os termos da amostra em sua cotação.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Iniciar uma solicitação de amostra
+  ctaSecondary: Ver especificações e preços FOB
+  note: A quantidade da amostra, os encargos, a organização do correio e o prazo são confirmados por projeto na cotação.
+evaluation:
+  title: O que uma amostra permite avaliar
+  intro: Uma amostra é uma análise funcional do produto, não uma foto de catálogo. Dependendo do modelo e do escopo acordado, você pode inspecionar esses pontos antes de um pedido de volume.
+  items:
+    - icon: tabler:layers-subtract
+      title: Construção da parede Drop-Stitch
+      body: Inspecione a parede PVC de dupla camada, acabamento da costura e rigidez inflada na pressão recomendada para o modelo selecionado.
+    - icon: tabler:ruler-2
+      title: Tamanho e pegada
+      body: Verifique a área ocupada inflada, a altura da parede e a área útil de água em relação ao seu mercado, espaço de exibição e expectativas do cliente.
+    - icon: tabler:circle-dot
+      title: Válvulas e portas
+      body: Revise o posicionamento da válvula, as portas do filtro 38 mm, as válvulas de drenagem e de segurança em relação à sua bomba e plano de acessórios.
+    - icon: tabler:package
+      title: Capa e acessórios
+      body: Verifique o ajuste da tampa, a bomba, o kit de reparo e as inclusões da bolsa de armazenamento em relação à lista de embalagem confirmada para o modelo selecionado.
+    - icon: tabler:color-swatch
+      title: Cor e acabamento
+      body: Avalie o acabamento azul ou cinza, ou uma direção de cor personalizada, sob suas próprias condições de iluminação e exibição no varejo.
+    - icon: tabler:box
+      title: Embalagem e rotulagem
+      body: Revise os requisitos da embalagem, do manual e da marca antes de uma linha de varejo ou produção de marca própria.
+platforms:
+  title: Escolha uma plataforma para testar
+  intro: Cinco plataformas padrão cobrem a faixa atual. As solicitações de amostra são analisadas em relação ao modelo selecionado, à configuração solicitada e ao seu mercado-alvo.
+  sizeLabel: Faixa de tamanho
+  wallLabel: Parede
+  cta: Solicite esta amostra
+  details: Ver detalhes do produto
+  helpTitle: Não tem certeza de qual plataforma se adapta?
+  helpBody: Compartilhe seu mercado-alvo, formato preferido e faixa de tamanho. Ajudaremos a selecionar uma plataforma padrão ou a confirmar se uma revisão do OEM/ODM é necessária.
+  helpCta: Envie sua solicitação
+  items:
+    - slug: piscina-Drop-Stitch retangular
+      name: Piscina inflável retangular Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Varejos e projetos que precisam de uma raia definida.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Piscina inflável retangular Drop-Stitch
+      imageFit: capa
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: piscina Drop-Stitch azul redonda
+      name: Piscina inflável redonda azul Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Piscinas familiares e uma variedade clássica de varejo azul.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Piscina inflável redonda azul Drop-Stitch
+      imageFit: capa
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: piscina-Drop-Stitch-azul-redonda#cinza
+      name: Piscina inflável redonda cinza Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Gamas de varejo premium e ambientes externos modernos.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Piscina inflável redonda cinza Drop-Stitch
+      imageFit: capa
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: banheira de hidromassagem redonda
+      name: Piscina redonda inflável com banheira de hidromassagem
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: SPA compacto, sortimento de bem-estar e hotelaria.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Piscina SPA com banheira de hidromassagem inflável redonda com assentos embutidos
+      imageFit: conter
+      productHref: /products/hot-tub-round
+    - slug: banheira de hidromassagem quadrada
+      name: Piscina SPA com banheira de hidromassagem inflável quadrada e retangular
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Layouts maiores de SPA e projetos de hospitalidade comercial.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Piscina SPA com banheira de hidromassagem inflável quadrada com assentos embutidos
+      imageFit: conter
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Como funciona o processo de amostra
+  intro: A solicitação de amostra usa o mesmo formulário de RFQ que nossas cotações por volume, para que os detalhes do produto e do mercado permaneçam em um só lugar.
+  items:
+    - step: '1'
+      title: Selecione uma plataforma
+      body: Escolha um pool padrão ou plataforma de SPA abaixo. Se precisar de ajuda para fazer a seleção, envie seu mercado-alvo e caso de uso.
+    - step: '2'
+      title: Envie a solicitação de amostra
+      body: Use o formulário de solicitação de cotação existente com seu tamanho preferido, uso pretendido, mercado-alvo e quaisquer requisitos de marca.
+    - step: '3'
+      title: Confirme os termos de amostra
+      body: Analisamos a solicitação e confirmamos a disponibilidade da amostra, quantidade, encargos, organização do correio e prazo na cotação.
+    - step: '4'
+      title: Avaliar e planejar a produção
+      body: Revise a amostra de acordo com seus critérios e, em seguida, confirme a especificação de produção, MOQ, preço e cronograma de entrega separadamente.
+preparation:
+  title: O que incluir em sua solicitação de amostra
+  intro: Quanto mais precisamente você descrever a avaliação, mais rápido poderemos confirmar a amostra correta e citar seus termos.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Exemplos de termos comerciais
+  intro: Os exemplos de termos dependem do modelo, configuração e destino. Os termos aplicáveis ​​estão indicados na cotação do seu projeto.
+  items:
+    - icon: tabler:box
+      title: Quantidade da amostra
+      body: O número de unidades amostrais é confirmado por projeto com base no modelo, configuração e escopo de avaliação.
+    - icon: tabler:receipt
+      title: Exemplos de cobranças
+      body: As taxas de amostra são indicadas na cotação do projeto. Nenhuma taxa fixa de amostra ou política geral de amostras grátis é publicada nesta página.
+    - icon: tabler:truck-delivery
+      title: Correio e destino
+      body: A organização do correio, o destino e quaisquer custos de frete estão confirmados na cotação do seu projeto.
+    - icon: tabler:clock
+      title: Tempo de amostragem
+      body: 'Plataformas de estoque: cerca de 7 dias. Amostras personalizadas: cerca de 15 dias. A taxa de amostra será reembolsada quando os pedidos cumulativos do modelo amostrado atingirem 30 unidades.'
+    - icon: tabler:palette
+      title: Amostras personalizadas
+      body: Amostras de logotipo, cor, tamanho ou embalagem são revisadas como escopo do projeto OEM/ODM antes de serem cotadas.
+    - icon: tabler:file-invoice
+      title: Pedidos em volume
+      body: Um pedido de volume é cotado separadamente após avaliação da amostra, com MOQ, prazo de produção e condições de entrega confirmados nos documentos do pedido.
+faq:
+  title: Perguntas frequentes sobre solicitação de amostra
+  intro: Respostas diretas às perguntas que os compradores fazem antes de solicitar uma amostra de piscina ou SPA.
+  items:
+    - question: Podemos solicitar uma amostra antes de fazer um pedido de volume?
+      answer: Sim. A avaliação da amostra faz parte do processo de compra B2B. Escolha uma plataforma, envie a solicitação de amostra através do formulário RFQ e confirmaremos o escopo da amostra e os termos da cotação.
+    - question: As amostras são gratuitas?
+      answer: Uma taxa de amostra é aplicada e está indicada na cotação do projeto. A taxa será reembolsada assim que seus pedidos cumulativos do modelo de amostra atingirem 30 unidades; arranjos de correio são confirmados por projeto.
+    - question: Quanto tempo leva uma amostra?
+      answer: As amostras da plataforma de estoque são enviadas em cerca de 7 dias; amostras personalizadas (alterações de logotipo, cor, tamanho ou embalagem) levam cerca de 15 dias. O cronograma aplicável é confirmado na cotação.
+    - question: A amostra pode conter nosso logotipo ou embalagem personalizada?
+      answer: Alterações de logotipo, cor, tamanho e embalagem são revisadas como um escopo OEM/ODM. Compartilhe sua arte ou especificação para que os requisitos da amostra possam ser confirmados antes da cotação.
+    - question: Quais documentos podem acompanhar a amostra?
+      answer: O material aplicável e a documentação de conformidade são analisados ​​em relação ao seu mercado-alvo e confirmados por projeto. Solicite os documentos que seu mercado exige na solicitação de amostra.
+    - question: Um terceiro pode inspecionar a produção?
+      answer: Inspeção de terceiros pode ser organizada. O escopo, prazo e custo da inspeção são confirmados por projeto.
+    - question: Qual amostra devemos escolher?
+      answer: Comece com o formato do produto, a faixa de tamanho e a espessura da parede que correspondem ao seu mercado. A página de especificações lista todos os tamanhos padrão e preços de referência FOB, e nossa equipe pode ajudar a selecionar uma plataforma se você compartilhar seus requisitos.
+entity:
+  title: Coordenação de Empresa e Amostra
+  intro: Marca, equipe operacional, entidade legal e base de produção são declaradas de forma consistente em nossas páginas B2B.
+  items:
+    - term: Marca
+      detail: Inflatable Pool Factory
+    - term: Equipe operacional
+      detail: Inflatable Pool Team
+    - term: Pessoa jurídica
+      detail: Aquafarer Sports Factory
+    - term: Base de produção
+      detail: Qingdao, Shandong, China
+    - term: Coordenação de amostra
+      detail: Tratado pela Equipe da Piscina Inflável; termos confirmados na cotação
+    - term: Tempo de entrega da amostra
+      detail: 7 dias para plataformas de estoque / 15 dias para amostras personalizadas; taxa de amostra reembolsada em pedidos cumulativos de 30 unidades
+  emailPrefix: E-mail
+  phonePrefix: ou ligue
+  aboutPrefix: Leia mais no
+  aboutLink: Página Sobre
+related:
+  title: Páginas B2B relacionadas
+  items:
+    - label: Especificações e preços FOB
+      href: /products/specs
+    - label: Fabricação OEM/ODM
+      href: /oem-odm
+    - label: Pools de marca própria
+      href: /private-label
+    - label: Programa de atacado
+      href: /wholesale
+    - label: Controle de qualidade
+      href: /quality-control
+    - label: Para empresas
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

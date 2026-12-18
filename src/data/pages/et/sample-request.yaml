@@ -1,0 +1,199 @@
+meta:
+  title: Täispuhutava basseini näidise taotlus
+  description: Taotlege turu hindamiseks Drop-Stitch basseini või SPA näidist. Valige platvorm, jagage oma sihtturgu ja nõudeid ning kinnitage pakkumise näidistingimused.
+breadcrumb: Taotluse näidis
+hero:
+  eyebrow: Taotluse näidis
+  title: Enne mahu suurendamist taotlege täispuhutava basseini näidist
+  lead: Hinda Drop-Stitch basseini või SPA vanni oma turu, klientide ja kvaliteedikriteeriumide alusel. Valige allpool standardplatvorm, öelge meile, mida peate kinnitama, ja me kinnitame teie pakkumise näidise ulatuse ja tingimused.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Alusta näidistaotlust
+  ctaSecondary: Vaadake tehnilisi andmeid ja FOB-hindu
+  note: Näidiskogus, tasud, kulleri korraldus ja ajastus on hinnapakkumises projekti kohta kinnitatud.
+evaluation:
+  title: Mida proov võimaldab teil hinnata
+  intro: Näidis on töötav tooteülevaade, mitte kataloogifoto. Olenevalt mudelist ja kokkulepitud ulatusest saate neid punkte enne mahutellimust kontrollida.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch seinakonstruktsioon
+      body: Kontrollige kahekihilist PVC seina, õmbluse viimistlust ja täispuhutud jäikust valitud mudeli jaoks soovitatud rõhu juures.
+    - icon: tabler:ruler-2
+      title: Suurus ja jalajälg
+      body: Kontrollige täitunud jalajälge, seina kõrgust ja kasutatavat veeala oma turu, väljapanekupinna ja klientide ootustega võrreldes.
+    - icon: tabler:circle-dot
+      title: Klapid ja pordid
+      body: Vaadake oma pumba ja tarvikute plaani järgi klapi paigutus, 38 mm filtripordid, tühjendus- ja kaitseklapid üle.
+    - icon: tabler:package
+      title: Kaas ja tarvikud
+      body: Kontrollige kaane sobivust, pumpa, remondikomplekti ja hoiukoti lisasid valitud mudeli jaoks kinnitatud pakendiloendiga.
+    - icon: tabler:color-swatch
+      title: Värv ja viimistlus
+      body: Hinda sinist või halli viimistlust või kohandatud värvisuunda oma valgustuse ja jaemüügi tingimustes.
+    - icon: tabler:box
+      title: Pakendamine ja märgistamine
+      body: Vaadake enne jaemüügiseeria või eramärgise tootmist üle papp-, juhend- ja kaubamärginõuded.
+platforms:
+  title: Valige proovimiseks platvorm
+  intro: Praeguse valiku katavad viis standardplatvormi. Näidistaotlused vaadatakse läbi valitud mudeli, taotletud konfiguratsiooni ja teie sihtturu suhtes.
+  sizeLabel: Suuruste vahemik
+  wallLabel: Müür
+  cta: Taotle seda näidist
+  details: Vaadake toote üksikasju
+  helpTitle: Kas pole kindel, milline platvorm sobib?
+  helpBody: Jagage oma sihtturgu, eelistatud kuju ja suurust. Aitame valida standardplatvormi või kinnitada, kas OEM/ODM ülevaatus on vajalik.
+  helpCta: Saada oma nõue
+  items:
+    - slug: ristkülikukujuline-Drop-Stitch-bassein
+      name: Ristkülikukujuline täispuhutav Drop-Stitch bassein
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Jaemüügipiirkonnad ja projektid, mis vajavad määratletud ujumisrada.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Ristkülikukujuline Drop-Stitch täispuhutav bassein
+      imageFit: kaanel
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: ring-sinine-Drop-Stitch-pool
+      name: Ümmargune sinine täispuhutav Drop-Stitch bassein
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Perebasseinid ja klassikaline sinine jaemüügisortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Ümmargune sinine Drop-Stitch täispuhutav bassein
+      imageFit: kaanel
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: ümarsinine-Drop-Stitch-bassein#hall
+      name: Ümmargune hall täispuhutav Drop-Stitch bassein
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium jaemüügiseeriad ja kaasaegsed välitingimused.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Ümmargune hall Drop-Stitch täispuhutav bassein
+      imageFit: kaanel
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: kümblustünn
+      name: Ümmargune täispuhutav mullivann SPA bassein
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompaktne spaa-, tervise- ja külalislahkuse valik.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Ümmargune täispuhutav mullivann SPA bassein sisseehitatud istmetega
+      imageFit: sisaldavad
+      productHref: /products/hot-tub-round
+    - slug: kümblustünn-square-rekt
+      name: Sparaadi ruudu- ja ristkülikukujuline täispuhutav mullivann
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Suuremad SPA-planeeringud ja kommertshotelliprojektid.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Ruudukujuline täispuhutav mullivann SPA bassein sisseehitatud istmetega
+      imageFit: sisaldavad
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Kuidas näidisprotsess töötab
+  intro: Näidises taotlus kasutab sama pakkumise vormi nagu meie mahupakkumiste puhul, nii et teie toote- ja turuandmed jäävad ühes kohas.
+  items:
+    - step: '1'
+      title: Valige platvorm
+      body: Valige altpoolt tavaline bassein või SPA-platvorm. Kui vajate nimekirja koostamisel abi, saatke selle asemel sihtturg ja kasutusjuht.
+    - step: '2'
+      title: Esita näidistaotlus
+      body: Kasutage olemasolevat pakkumise vormi oma eelistatud suuruse, kavandatud kasutuse, sihtturu ja mis tahes kaubamärginõuetega.
+    - step: '3'
+      title: Kinnitage näidistingimused
+      body: Vaatame taotluse läbi ja kinnitame pakkumises näidiste saadavuse, koguse, tasud, kulleri korralduse ja ajastuse.
+    - step: '4'
+      title: Hinda ja planeeri tootmist
+      body: Vaadake proov üle oma kriteeriumide alusel, seejärel kinnitage eraldi tootmisspetsifikatsioon, MOQ, hind ja tarnegraafik.
+preparation:
+  title: Mida oma näidistaotlusse lisada
+  intro: Mida täpsemalt hindamist kirjeldate, seda kiiremini saame õige valimi kinnitada ja selle tingimusi tsiteerida.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Kaubandustingimuste näidised
+  intro: Näidised sõltuvad mudelist, konfiguratsioonist ja sihtkohast. Kohaldatavad tingimused on toodud teie projekti pakkumises.
+  items:
+    - icon: tabler:box
+      title: Näidiste kogus
+      body: Näidiste arv kinnitatakse projekti kohta mudeli, konfiguratsiooni ja hindamise ulatuse alusel.
+    - icon: tabler:receipt
+      title: Näidismaksed
+      body: Näidistasud on märgitud projekti hinnapakkumises. Sellel lehel ei avaldata fikseeritud proovitasu ega üldist tasuta proovi poliitikat.
+    - icon: tabler:truck-delivery
+      title: Kuller ja sihtkoht
+      body: Kulleri korraldus, sihtkoht ja kõik veotasud on kinnitatud teie projekti hinnapakkumises.
+    - icon: tabler:clock
+      title: Ajastuse näidis
+      body: 'Aktsiaplatvormid: umbes 7 päeva. Kohandatud proovid: umbes 15 päeva. Näidistasu tagastatakse, kui näidismudeli kumulatiivsed tellimused jõuavad 30 tk-ni.'
+    - icon: tabler:palette
+      title: Kohandatud näidised
+      body: Logo, värvi, suuruse või pakendi näidised vaadatakse enne OEM/ODM projekti ulatust üle.
+    - icon: tabler:file-invoice
+      title: Mahulised tellimused
+      body: Mahutellimust hinnatakse eraldi pärast näidise hindamist, MOQ, tootmise tarneaeg ja tarnetingimused on kinnitatud tellimisdokumentides.
+faq:
+  title: Näidistaotluse KKK
+  intro: Otsesed vastused küsimustele, mida ostjad küsivad enne basseini või SPA näidise taotlemist.
+  items:
+    - question: Kas saame enne mahutellimuse esitamist nõuda näidist?
+      answer: Jah. Proovi hindamine on osa B2B ostuprotsessist. Valige platvorm, esitage näidistaotlus pakkumistaotluse vormi kaudu ja kinnitame pakkumises näidise ulatuse ja tingimused.
+    - question: Kas näidised on tasuta?
+      answer: Kehtib näidistasu, mis on märgitud projekti hinnapakkumises. Tasu tagastatakse, kui teie valitud mudeli kumulatiivne tellimus jõuab 30 tk-ni; kulleri kokkulepped kinnitatakse iga projekti kohta.
+    - question: Kui kaua proovi võtmine aega võtab?
+      answer: Aktsiaplatvormi näidised tarnitakse umbes 7 päevaga; kohandatud proovid (logo, värvi, suuruse või pakendi muutused) võtavad umbes 15 päeva. Kohaldatav ajakava on hinnapakkumises kinnitatud.
+    - question: Kas näidis võib kanda meie logo või kohandatud pakendit?
+      answer: Logo, värvi, suuruse ja pakendi muudatused vaadatakse üle OEM/ODM skoobina. Jagage oma kunstiteoseid või spetsifikatsioone, et näidisnõuded saaks enne pakkumist kinnitada.
+    - question: Millised dokumendid võivad näidisega kaasas olla?
+      answer: Kohaldatavad materjalid ja vastavusdokumendid vaadatakse teie sihtturu põhjal üle ja kinnitatakse iga projekti kohta. Küsige dokumente, mida teie turg nõuab näidistaotluses.
+    - question: Kas kolmas osapool saab tootmist kontrollida?
+      answer: Saab korraldada kolmanda osapoole kontrolli. Kontrolli ulatus, ajastus ja maksumus kinnitatakse projekti kohta.
+    - question: Millise näidise peaksime valima?
+      answer: Alustage toote kuju, suurusvahemiku ja seinapaksusega, mis vastavad teie turule. Tehniliste andmete lehel on loetletud kõik standardsuurused ja FOB-viitehinnad ning meie meeskond võib aidata platvormi nimekirjas valida, kui jagate oma nõudeid.
+entity:
+  title: Ettevõte ja näidiskoordineerimine
+  intro: Bränd, operatiivmeeskond, juriidiline isik ja tootmisbaas on esitatud järjepidevalt meie B2B lehtedel.
+  items:
+    - term: Bränd
+      detail: Inflatable Pool Factory
+    - term: Operatsioonimeeskond
+      detail: Inflatable Pool Team
+    - term: Juriidiline isik
+      detail: Aquafarer Sports Factory
+    - term: Tootmisbaas
+      detail: Qingdao, Shandong, China
+    - term: Koordineerimise näidis
+      detail: Käitleb täispuhutava basseini meeskond; hinnapakkumises kinnitatud tingimused
+    - term: Näidisaeg
+      detail: 7 päeva aktsiaplatvormide jaoks / 15 päeva kohandatud näidiste jaoks; proovitasu tagastatakse 30 tk kumulatiivse tellimuse korral
+  emailPrefix: E-post
+  phonePrefix: või helista
+  aboutPrefix: Lugege lähemalt
+  aboutLink: Teave lehe kohta
+related:
+  title: Seotud B2B lehed
+  items:
+    - label: Tehnilised andmed ja FOB-hinnad
+      href: /products/specs
+    - label: OEM-i / ODM-i tootmine
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Hulgimüügiprogramm
+      href: /wholesale
+    - label: Kvaliteedikontroll
+      href: /quality-control
+    - label: Ettevõtetele
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

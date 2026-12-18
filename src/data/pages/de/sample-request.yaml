@@ -1,0 +1,199 @@
+meta:
+  title: Probe eines aufblasbaren Pools anfordern
+  description: Fordern Sie ein Drop-Stitch-Pool- oder SPA-Muster zur Marktbewertung an. Wählen Sie eine Plattform, teilen Sie Ihren Zielmarkt und Ihre Anforderungen mit und bestätigen Sie Beispielbedingungen in Ihrem Angebot.
+breadcrumb: Musteranfrage
+hero:
+  eyebrow: Musteranfrage
+  title: Fordern Sie ein Muster eines aufblasbaren Pools an, bevor Sie sich auf Volumen festlegen
+  lead: Bewerten Sie einen Drop-Stitch-Pool oder eine SPA-Wanne anhand Ihres Marktes, Ihrer Kunden und Ihrer Qualitätskriterien. Wählen Sie unten eine Standardplattform aus, teilen Sie uns mit, was Sie überprüfen müssen, und wir bestätigen den Beispielumfang und die Bedingungen in Ihrem Angebot.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Starten Sie eine Musteranfrage
+  ctaSecondary: Spezifikationen und FOB-Preise anzeigen
+  note: Probenmenge, Kosten, Kuriervereinbarung und Zeitplan werden pro Projekt im Angebot bestätigt.
+evaluation:
+  title: Was für eine Probe Sie auswerten können
+  intro: Ein Muster ist eine funktionierende Produktbewertung, kein Katalogfoto. Je nach Modell und vereinbartem Umfang können Sie diese Punkte vor einer Großbestellung prüfen.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch Wandkonstruktion
+      body: Überprüfen Sie die doppelschichtige PVC-Wand, die Nahtausführung und die aufgeblasene Steifigkeit bei dem empfohlenen Druck für das ausgewählte Modell.
+    - icon: tabler:ruler-2
+      title: Größe und Stellfläche
+      body: Vergleichen Sie die aufgeblasene Grundfläche, die Wandhöhe und die nutzbare Wasserfläche mit Ihrem Markt, der Ausstellungsfläche und den Kundenerwartungen.
+    - icon: tabler:circle-dot
+      title: Ventile und Anschlüsse
+      body: Überprüfen Sie die Ventilplatzierung, 38 mm-Filteranschlüsse, Ablass- und Sicherheitsventile anhand Ihres Pumpen- und Zubehörplans.
+    - icon: tabler:package
+      title: Abdeckung und Zubehör
+      body: Überprüfen Sie den Sitz der Abdeckung, den Inhalt der Pumpe, des Reparatursatzes und des Aufbewahrungsbeutels anhand der für das ausgewählte Modell bestätigten Packliste.
+    - icon: tabler:color-swatch
+      title: Farbe und Finish
+      body: Bewerten Sie die blaue oder graue Oberfläche oder eine benutzerdefinierte Farbrichtung unter Ihren eigenen Beleuchtungs- und Verkaufspräsentationsbedingungen.
+    - icon: tabler:box
+      title: Verpackung und Etikettierung
+      body: Überprüfen Sie die Karton-, Handbuch- und Markenanforderungen vor einem Einzelhandelssortiment oder einer Eigenmarkenproduktion.
+platforms:
+  title: Wählen Sie eine Plattform zum Testen
+  intro: Fünf Standardplattformen decken das aktuelle Sortiment ab. Musteranfragen werden anhand des ausgewählten Modells, der gewünschten Konfiguration und Ihres Zielmarkts überprüft.
+  sizeLabel: Größenbereich
+  wallLabel: Wand
+  cta: Fordern Sie dieses Muster an
+  details: Produktdetails anzeigen
+  helpTitle: Sie sind sich nicht sicher, welche Plattform passt?
+  helpBody: Teilen Sie Ihren Zielmarkt, Ihre bevorzugte Form und Ihren Größenbereich mit. Wir helfen Ihnen dabei, eine Standardplattform in die engere Auswahl zu nehmen oder zu bestätigen, ob eine OEM/ODM-Überprüfung erforderlich ist.
+  helpCta: Senden Sie Ihre Anforderung
+  items:
+    - slug: rechteckiger-Drop-Stitch-Pool
+      name: Rechteckiges aufblasbares Drop-Stitch-Schwimmbecken
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Einzelhandelsbereiche und Projekte, die eine definierte Schwimmspur benötigen.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Rechteckiges aufblasbares Schwimmbecken Drop-Stitch
+      imageFit: Abdeckung
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: runder-blauer-Drop-Stitch-Pool
+      name: Runder blauer aufblasbarer Drop-Stitch-Schwimmbecken
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Familienpools und ein klassisches blaues Einzelhandelssortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Rundes blaues aufblasbares Schwimmbecken Drop-Stitch
+      imageFit: Abdeckung
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool#grau
+      name: Rundes graues aufblasbares Drop-Stitch-Schwimmbecken
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium-Einzelhandelssortimente und moderne Outdoor-Umgebungen.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Rundes graues aufblasbares Schwimmbecken Drop-Stitch
+      imageFit: Abdeckung
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: Whirlpool-Runde
+      name: Runder aufblasbarer Whirlpool-SPA-Pool
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakte SPA-, Wellness- und Hospitality-Sortimente.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Runder aufblasbarer Whirlpool-SPA-Pool mit eingebauten Sitzen
+      imageFit: enthalten
+      productHref: /products/hot-tub-round
+    - slug: Whirlpool-Quadrat-Rechteck
+      name: Quadratischer und rechteckiger aufblasbarer Whirlpool-SPA-Pool
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Größere SPA-Layouts und kommerzielle Hospitality-Projekte.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Quadratischer aufblasbarer Whirlpool-SPA-Pool mit eingebauten Sitzen
+      imageFit: enthalten
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Wie der Beispielprozess funktioniert
+  intro: Die Musteranfrage verwendet dasselbe RFQ-Formular wie unsere Mengenangebote, sodass Ihre Produkt- und Marktdetails an einem Ort bleiben.
+  items:
+    - step: '1'
+      title: Wählen Sie eine Plattform aus
+      body: Wählen Sie unten einen Standard-Pool oder eine SPA-Plattform. Wenn Sie Hilfe bei der Auswahl Ihrer Auswahl benötigen, senden Sie stattdessen Ihren Zielmarkt und Ihren Anwendungsfall.
+    - step: '2'
+      title: Senden Sie die Beispielanfrage
+      body: Verwenden Sie das vorhandene RFQ-Formular mit Ihrer bevorzugten Größe, Ihrem Verwendungszweck, Ihrem Zielmarkt und etwaigen Branding-Anforderungen.
+    - step: '3'
+      title: Bestätigen Sie die Beispielbedingungen
+      body: Wir prüfen die Anfrage und bestätigen die Verfügbarkeit, Menge, Kosten, Kuriervereinbarung und den Zeitplan der Muster im Angebot.
+    - step: '4'
+      title: Bewerten und planen Sie die Produktion
+      body: Überprüfen Sie das Muster anhand Ihrer Kriterien und bestätigen Sie dann separat die Produktionsspezifikation, Mindestbestellmenge, Preis und Lieferplan.
+preparation:
+  title: Was Sie in Ihre Musteranfrage aufnehmen sollten
+  intro: Je genauer Sie die Bewertung beschreiben, desto schneller können wir die richtige Probe bestätigen und deren Bedingungen nennen.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Beispiel-Werbebedingungen
+  intro: Beispielbedingungen hängen vom Modell, der Konfiguration und dem Ziel ab. Die geltenden Konditionen finden Sie in Ihrem Projektangebot.
+  items:
+    - icon: tabler:box
+      title: Probenmenge
+      body: Die Anzahl der Mustereinheiten wird pro Projekt basierend auf Modell, Konfiguration und Bewertungsumfang bestätigt.
+    - icon: tabler:receipt
+      title: Beispielgebühren
+      body: Mustergebühren sind im Projektangebot angegeben. Auf dieser Seite werden keine festen Mustergebühren oder pauschalen Gratismusterrichtlinien veröffentlicht.
+    - icon: tabler:truck-delivery
+      title: Kurier und Bestimmungsort
+      body: Die Kuriervereinbarung, der Bestimmungsort und etwaige Frachtkosten werden im Angebot für Ihr Projekt bestätigt.
+    - icon: tabler:clock
+      title: Probenzeitpunkt
+      body: 'Aktienplattformen: ca. 7 Tage. Kundenspezifische Muster: ca. 15 Tage. Die Mustergebühr wird zurückerstattet, sobald die Gesamtbestellung für das Mustermodell 30 Stück erreicht.'
+    - icon: tabler:palette
+      title: Benutzerdefinierte Beispiele
+      body: Logo-, Farb-, Größen- oder Verpackungsmuster werden als OEM/ODM-Projektumfang überprüft, bevor sie angeboten werden.
+    - icon: tabler:file-invoice
+      title: Volumenbestellungen
+      body: Eine Großbestellung wird nach der Musterbewertung separat angeboten, wobei MOQ, Produktionsvorlaufzeit und Lieferbedingungen in den Bestellunterlagen bestätigt werden.
+faq:
+  title: FAQ zur Musteranforderung
+  intro: Direkte Antworten auf die Fragen, die Käufer stellen, bevor sie ein Pool- oder SPA-Muster anfordern.
+  items:
+    - question: Können wir ein Muster anfordern, bevor wir eine Großbestellung aufgeben?
+      answer: Ja. Die Musterbewertung ist Teil des B2B-Kaufprozesses. Wählen Sie eine Plattform, senden Sie die Musteranfrage über das RFQ-Formular und wir bestätigen den Musterumfang und die Bedingungen im Angebot.
+    - question: Sind Proben kostenlos?
+      answer: Es fällt eine Mustergebühr an, die im Projektangebot angegeben ist. Die Gebühr wird zurückerstattet, sobald Ihre Gesamtbestellung für das Mustermodell 30 Stück erreicht; Kuriervereinbarungen werden pro Projekt bestätigt.
+    - question: Wie lange dauert eine Probe?
+      answer: Standardplattform-Muster werden in etwa 7 Tagen versandt; Individuelle Muster (Logo-, Farb-, Größen- oder Verpackungsänderungen) dauern etwa 15 Tage. Der jeweils gültige Zeitplan wird im Angebot bestätigt.
+    - question: Kann das Muster unser Logo oder eine individuelle Verpackung tragen?
+      answer: Logo-, Farb-, Größen- und Verpackungsänderungen werden als OEM/ODM-Umfang überprüft. Teilen Sie Ihr Kunstwerk oder Ihre Spezifikation mit, damit die Musteranforderungen vor der Angebotserstellung bestätigt werden können.
+    - question: Welche Dokumente können der Probe beiliegen?
+      answer: Anwendbare Material- und Compliance-Dokumentation wird anhand Ihres Zielmarktes überprüft und pro Projekt bestätigt. Fordern Sie in der Musteranfrage die Dokumente an, die Ihr Markt benötigt.
+    - question: Kann ein Dritter die Produktion überprüfen?
+      answer: Eine Inspektion durch Dritte kann arrangiert werden. Der Inspektionsumfang, der Zeitpunkt und die Kosten werden pro Projekt bestätigt.
+    - question: Welche Probe sollten wir wählen?
+      answer: Beginnen Sie mit der Produktform, dem Größenbereich und der Wandstärke, die zu Ihrem Markt passen. Auf der Seite mit den technischen Daten sind alle Standardgrößen und FOB-Referenzpreise aufgeführt. Unser Team kann Ihnen dabei helfen, eine Plattform in die engere Auswahl zu nehmen, wenn Sie Ihre Anforderungen teilen.
+entity:
+  title: Unternehmens- und Probenkoordination
+  intro: Marke, Betriebsteam, juristische Person und Produktionsbasis werden auf unseren B2B-Seiten einheitlich angegeben.
+  items:
+    - term: Marke
+      detail: Inflatable Pool Factory
+    - term: Operatorteam
+      detail: Inflatable Pool Team
+    - term: Juristische Person
+      detail: Aquafarer Sports Factory
+    - term: Produktionsbasis
+      detail: Qingdao, Shandong, China
+    - term: Probenkoordination
+      detail: Durchgeführt vom aufblasbaren Pool-Team; Bedingungen, die im Angebot bestätigt sind
+    - term: Probenvorlaufzeit
+      detail: 7 Tage für Lagerplattformen / 15 Tage für kundenspezifische Muster; Die Mustergebühr wird bei kumulierten Bestellungen von 30 Stück erstattet
+  emailPrefix: E-Mail
+  phonePrefix: oder anrufen
+  aboutPrefix: Lesen Sie mehr darüber
+  aboutLink: Über-Seite
+related:
+  title: Ähnliche B2B-Seiten
+  items:
+    - label: Spezifikationen und FOB-Preise
+      href: /products/specs
+    - label: OEM-/ODM-Fertigung
+      href: /oem-odm
+    - label: Private-Label-Pools
+      href: /private-label
+    - label: Großhandelsprogramm
+      href: /wholesale
+    - label: Qualitätskontrolle
+      href: /quality-control
+    - label: Für Unternehmen
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

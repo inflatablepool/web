@@ -16,7 +16,6 @@ export const ROOT_ONLY_ROUTES = [
   '/guides',
   '/news',
   '/pool-ideas',
-  '/sample-request',
   '/drop-stitch-pool-technology',
   '/drop-stitch-pool-materials',
   '/inflatable-pool-water-capacity',

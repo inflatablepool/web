@@ -1,0 +1,199 @@
+meta:
+  title: Pripučiamo baseino pavyzdžio užklausa
+  description: Prašykite Drop-Stitch baseino arba SPA mėginio rinkos įvertinimui. Pasirinkite platformą, pasidalykite savo tiksline rinka ir reikalavimais ir patvirtinkite pavyzdines sąlygas savo citatoje.
+breadcrumb: Prašymo pavyzdys
+hero:
+  eyebrow: Prašymo pavyzdys
+  title: Prieš įsipareigodami padidinti tūrį, paprašykite pripučiamo baseino pavyzdžio
+  lead: Įvertinkite Drop-Stitch baseiną arba SPA vonią pagal savo rinką, klientus ir kokybės kriterijus. Toliau pasirinkite standartinę platformą, nurodykite, ką turite patvirtinti, ir mes patvirtinsime jūsų pasiūlymo pavyzdinę apimtį ir sąlygas.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Pradėkite užklausos pavyzdį
+  ctaSecondary: Peržiūrėkite specifikacijas ir FOB kainas
+  note: Pavyzdžių kiekis, mokesčiai, kurjerio susitarimas ir laikas patvirtinami pasiūlyme kiekvienam projektui.
+evaluation:
+  title: Koks pavyzdys leidžia įvertinti
+  intro: Pavyzdys yra veikianti produkto apžvalga, o ne katalogo nuotrauka. Priklausomai nuo modelio ir sutartos apimties, šiuos taškus galite patikrinti prieš užsakydami apimtis.
+  items:
+    - icon: tabler:layers-subtract
+      title: Sienos konstrukcija Drop-Stitch
+      body: Patikrinkite dviejų sluoksnių PVC sieną, siūlės apdailą ir pripūstą standumą esant rekomenduojamam pasirinktam modeliui slėgiu.
+    - icon: tabler:ruler-2
+      title: Dydis ir plotas
+      body: Patikrinkite išpūstą plotą, sienos aukštį ir naudingą vandens plotą pagal savo rinką, ekrano erdvę ir klientų lūkesčius.
+    - icon: tabler:circle-dot
+      title: Vožtuvai ir angos
+      body: Peržiūrėkite vožtuvų vietą, 38 mm filtrų prievadus, išleidimo ir apsauginius vožtuvus pagal savo siurblio ir priedų planą.
+    - icon: tabler:package
+      title: Dangtis ir priedai
+      body: Patikrinkite dangtelio tinkamumą, siurblį, remonto komplektą ir laikymo maišelį pagal pasirinkto modelio įpakavimo sąrašą.
+    - icon: tabler:color-swatch
+      title: Spalva ir apdaila
+      body: Įvertinkite mėlyną arba pilką apdailą arba pasirinktinę spalvų kryptį savo apšvietimo ir mažmeninės prekybos sąlygomis.
+    - icon: tabler:box
+      title: Pakavimas ir ženklinimas
+      body: Peržiūrėkite kartono, vadovo ir prekės ženklo reikalavimus prieš pradėdami mažmeninės prekybos asortimentą arba privačių prekių ženklų gamybą.
+platforms:
+  title: Pasirinkite pavyzdinę platformą
+  intro: Penkios standartinės platformos apima dabartinį diapazoną. Pavyzdinės užklausos peržiūrimos pagal pasirinktą modelį, prašomą konfigūraciją ir jūsų tikslinę rinką.
+  sizeLabel: Dydžių diapazonas
+  wallLabel: Siena
+  cta: Prašyti šio pavyzdžio
+  details: Peržiūrėkite išsamią produkto informaciją
+  helpTitle: Nežinote, kuri platforma tinka?
+  helpBody: Pasidalinkite savo tiksline rinka, pageidaujamos formos ir dydžio diapazonu. Padėsime standartinės platformos sąraše arba patvirtinsime, ar reikalinga OEM/ODM peržiūra.
+  helpCta: Atsiųskite savo reikalavimą
+  items:
+    - slug: stačiakampis-Drop-Stitch-baseinas
+      name: Stačiakampis pripučiamas Drop-Stitch baseinas
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Mažmeninės prekybos diapazonai ir projektai, kuriems reikia apibrėžto plaukimo takelio.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Stačiakampis Drop-Stitch pripučiamas baseinas
+      imageFit: viršelis
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: apvalus-mėlynas-Drop-Stitch-pool
+      name: Apvalus mėlynas pripučiamas Drop-Stitch baseinas
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Šeimos baseinai ir klasikinis mėlynos spalvos mažmeninės prekybos asortimentas.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Apvalus mėlynas Drop-Stitch pripučiamas baseinas
+      imageFit: viršelis
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: apvalus-mėlynas-Drop-Stitch-pool#grey
+      name: Apvalus pilkas pripučiamas Drop-Stitch baseinas
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Aukščiausios klasės mažmeninės prekybos asortimentas ir šiuolaikiški lauko įrenginiai.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Apvalus pilkas Drop-Stitch pripučiamas baseinas
+      imageFit: viršelis
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: sūkurinė vonia
+      name: Apvalus pripučiamas SPA baseinas su sūkurine vonia
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompaktiškas SPA, sveikatingumo ir svetingumo paslaugų asortimentas.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Apvalus pripučiamas kubilas SPA baseinas su įmontuotomis sėdynėmis
+      imageFit: yra
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rec
+      name: Kvadratinis ir stačiakampis pripučiamas kubilas SPA baseinas
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Didesnis SPA išplanavimas ir komercinio svetingumo projektai.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadratinis pripučiamas kubilas SPA baseinas su įmontuotomis sėdynėmis
+      imageFit: yra
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Kaip veikia pavyzdžio procesas
+  intro: Pavyzdinėje užklausoje naudojama ta pati užklausų forma kaip ir mūsų kainos pasiūlymams, todėl jūsų produkto ir rinkos informacija yra vienoje vietoje.
+  items:
+    - step: '1'
+      title: Pasirinkite platformą
+      body: Toliau pasirinkite standartinį baseiną arba SPA platformą. Jei jums reikia pagalbos įtraukiant į galutinį sąrašą, nusiųskite savo tikslinę rinką ir naudokite atvejį.
+    - step: '2'
+      title: Pateikite užklausos pavyzdį
+      body: Naudokite esamą RFQ formą, nurodydami pageidaujamą dydį, numatytą paskirtį, tikslinę rinką ir visus prekės ženklo reikalavimus.
+    - step: '3'
+      title: Patvirtinkite pavyzdines sąlygas
+      body: Peržiūrime užklausą ir pasiūlyme patvirtiname mėginio prieinamumą, kiekį, mokesčius, kurjerio susitarimą ir laiką.
+    - step: '4'
+      title: Įvertinkite ir suplanuokite gamybą
+      body: Peržiūrėkite pavyzdį pagal savo kriterijus, tada atskirai patvirtinkite gamybos specifikaciją, MOQ, kainą ir pristatymo grafiką.
+preparation:
+  title: Ką įtraukti į pavyzdinį užklausą
+  intro: Kuo tiksliau apibūdinsite vertinimą, tuo greičiau galėsime patvirtinti tinkamą pavyzdį ir pacituoti jo sąlygas.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Komercinių sąlygų pavyzdžiai
+  intro: Sąlygų pavyzdžiai priklauso nuo modelio, konfigūracijos ir paskirties vietos. Taikomos sąlygos nurodytos jūsų projekto pasiūlyme.
+  items:
+    - icon: tabler:box
+      title: Mėginio kiekis
+      body: Pavyzdžių vienetų skaičius vienam projektui patvirtinamas pagal modelį, konfigūraciją ir vertinimo apimtį.
+    - icon: tabler:receipt
+      title: Mokesčių pavyzdžiai
+      body: Pavyzdiniai mokesčiai nurodyti projekto citatoje. Šiame puslapyje neskelbiama fiksuoto pavyzdžio mokesčio ar bendros nemokamų pavyzdžių politikos.
+    - icon: tabler:truck-delivery
+      title: Kurjeris ir paskirties vieta
+      body: Kurjerio susitarimas, paskirties vieta ir bet kokie gabenimo mokesčiai patvirtinami jūsų projekto pasiūlyme.
+    - icon: tabler:clock
+      title: Laiko pavyzdys
+      body: 'Akcijų platformos: apie 7 dienas. Individualūs pavyzdžiai: apie 15 dienų. Pavyzdžio mokestis grąžinamas, kai bendras atrinkto modelio užsakymas pasiekia 30 vnt.'
+    - icon: tabler:palette
+      title: Tinkinti pavyzdžiai
+      body: Logotipo, spalvos, dydžio arba pakuotės pavyzdžiai peržiūrimi kaip OEM/ODM projekto apimtis prieš juos cituojant.
+    - icon: tabler:file-invoice
+      title: Tūriniai užsakymai
+      body: Apimties užsakymas pateikiamas atskirai, įvertinus pavyzdį, su MOQ, gamybos terminu ir pristatymo terminais, patvirtintais užsakymo dokumentuose.
+faq:
+  title: DUK užklausos pavyzdys
+  intro: Tiesioginiai atsakymai į klausimus, kuriuos pirkėjai užduoda prieš prašydami baseino ar SPA pavyzdžio.
+  items:
+    - question: Ar galime paprašyti pavyzdžio prieš pateikdami apimties užsakymą?
+      answer: Taip. Mėginio įvertinimas yra B2B pirkimo proceso dalis. Pasirinkite platformą, pateikite pavyzdinį užklausą naudodami RFQ formą, o mes patvirtinsime pavyzdžio apimtį ir sąlygas citatoje.
+    - question: Ar pavyzdžiai nemokami?
+      answer: Taikomas pavyzdinis mokestis, nurodytas projekto pasiūlyme. Mokestis grąžinamas, kai bendras atrinkto modelio užsakymas pasiekia 30 vnt. kurjerio susitarimai patvirtinami pagal projektą.
+    - question: Kiek laiko užtrunka mėginio ėmimas?
+      answer: Atsargų platformos pavyzdžiai pristatomi maždaug per 7 dienas; pritaikyti pavyzdžiai (logotipas, spalva, dydis ar pakuotės pakeitimai) užtrunka apie 15 dienų. Taikomas grafikas patvirtintas citatoje.
+    - question: Ar pavyzdyje gali būti mūsų logotipas arba pritaikyta pakuotė?
+      answer: Logotipo, spalvos, dydžio ir pakuotės pakeitimai peržiūrimi kaip OEM/ODM taikymo sritis. Pasidalykite savo meno kūriniu ar specifikacija, kad pavyzdiniai reikalavimai būtų patvirtinti prieš pateikiant citatą.
+    - question: Kokie dokumentai gali būti pridedami prie pavyzdžio?
+      answer: Taikoma medžiaga ir atitikties dokumentai peržiūrimi pagal jūsų tikslinę rinką ir patvirtinami kiekvienam projektui. Paprašykite dokumentų, kurių jūsų rinkai reikia pavyzdyje.
+    - question: Ar trečioji šalis gali patikrinti produkciją?
+      answer: Galima susitarti dėl trečiosios šalies patikrinimo. Patikrinimo apimtis, laikas ir kaina patvirtinami kiekvienam projektui.
+    - question: Kurį pavyzdį turėtume pasirinkti?
+      answer: Pradėkite nuo gaminio formos, dydžio diapazono ir sienelių storio, atitinkančio jūsų rinką. Specifikacijų puslapyje pateikiami visi standartiniai dydžiai ir FOB referencinės kainos, o mūsų komanda gali padėti pasirinkti platformą, jei pasidalinsite savo reikalavimais.
+entity:
+  title: Įmonės ir pavyzdžio koordinavimas
+  intro: Prekės ženklas, operacinė komanda, juridinis asmuo ir gamybos bazė nuosekliai nurodomi mūsų B2B puslapiuose.
+  items:
+    - term: Prekės ženklas
+      detail: Inflatable Pool Factory
+    - term: Veiklos komanda
+      detail: Inflatable Pool Team
+    - term: Juridinis asmuo
+      detail: Aquafarer Sports Factory
+    - term: Gamybos bazė
+      detail: Qingdao, Shandong, China
+    - term: Koordinavimo pavyzdys
+      detail: Tvarko pripučiamo baseino komanda; sąlygos, patvirtintos citatoje
+    - term: Pavyzdinis pristatymo laikas
+      detail: 7 dienos akcijų platformoms / 15 dienų pritaikytiems pavyzdžiams; pavyzdžio mokestis grąžinamas už 30 vnt kaupiamųjų užsakymų
+  emailPrefix: El. paštas
+  phonePrefix: arba skambinkite
+  aboutPrefix: Skaitykite daugiau apie
+  aboutLink: Apie puslapį
+related:
+  title: Susiję B2B puslapiai
+  items:
+    - label: Specifikacijos ir FOB kainos
+      href: /products/specs
+    - label: OĮG / ODM gamyba
+      href: /oem-odm
+    - label: Privatūs prekių ženklų fondai
+      href: /private-label
+    - label: Didmeninės prekybos programa
+      href: /wholesale
+    - label: Kokybės kontrolė
+      href: /quality-control
+    - label: Įmonėms
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

@@ -1,0 +1,199 @@
+meta:
+  title: Pumputtava uima-allas näytepyyntö
+  description: Pyydä Drop-Stitch-pooli- tai SPA-näyte markkina-arviointia varten. Valitse alusta, jaa kohdemarkkinasi ja vaatimukset ja vahvista esimerkkiehdot tarjouksessasi.
+breadcrumb: Esimerkkipyyntö
+hero:
+  eyebrow: Esimerkkipyyntö
+  title: Pyydä ilmatäytteinen uima-allasnäyte ennen kuin sitoudut volyymiin
+  lead: Arvioi Drop-Stitch-allas tai poreallas markkinasi, asiakkaidesi ja laatukriteeriesi perusteella. Valitse alta vakioalusta, kerro meille, mitä sinun on vahvistettava, niin vahvistamme tarjouksesi laajuuden ja ehdot.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Aloita esimerkkipyyntö
+  ctaSecondary: Näytä tekniset tiedot ja FOB-hinnat
+  note: Näytemäärä, maksut, kuriirijärjestely ja ajoitus vahvistetaan tarjouksessa projektikohtaisesti.
+evaluation:
+  title: Mitä näyte antaa sinun arvioida
+  intro: Näyte on toimiva tuotearvostelu, ei kuvastokuva. Mallista ja sovitusta laajuudesta riippuen voit tarkastaa nämä kohdat ennen volyymitilausta.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch seinärakenne
+      body: Tarkista kaksikerroksinen PVC-seinä, sauman viimeistely ja paineistettu jäykkyys valitulle mallille suositellulla paineella.
+    - icon: tabler:ruler-2
+      title: Koko ja jalanjälki
+      body: Tarkista suuri jalanjälki, seinän korkeus ja käyttökelpoinen vesialue markkinasi, näyttötilan ja asiakkaiden odotusten perusteella.
+    - icon: tabler:circle-dot
+      title: Venttiilit ja portit
+      body: Tarkista venttiilien sijoitus, 38 mm-suodatinportit, tyhjennys- ja varoventtiilit pumpun ja lisävarustesuunnitelman mukaan.
+    - icon: tabler:package
+      title: Kansi ja tarvikkeet
+      body: Tarkista kannen sovitus, pumppu, korjaussarja ja säilytyspussipakkaus valitulle mallille vahvistetusta pakkausluettelosta.
+    - icon: tabler:color-swatch
+      title: Väri ja viimeistely
+      body: Arvioi sininen tai harmaa viimeistely tai mukautettu värisuunta omissa valaistus- ja myyntiolosuhteissasi.
+    - icon: tabler:box
+      title: Pakkaus ja etiketöinti
+      body: Tarkista pahvipakkaus-, käyttöohjeet ja tuotemerkin vaatimukset ennen vähittäismyyntisarjan tai omien merkkien tuotantoa.
+platforms:
+  title: Valitse alusta näytteenottoon
+  intro: Viisi vakioalustaa kattaa nykyisen valikoiman. Esimerkkipyynnöt tarkistetaan valitun mallin, pyydetyn kokoonpanon ja kohdemarkkinoiden perusteella.
+  sizeLabel: Kokoalue
+  wallLabel: Muuri
+  cta: Pyydä tämä näyte
+  details: Näytä tuotetiedot
+  helpTitle: Etkö ole varma, mikä alusta sopii?
+  helpBody: Jaa kohdemarkkinasi, haluamasi muoto ja koko. Autamme listaamaan vakioalustan tai vahvistamaan, tarvitaanko OEM/ODM-arviointi.
+  helpCta: Lähetä vaatimuksesi
+  items:
+    - slug: suorakulmainen-Drop-Stitch-allas
+      name: Suorakulmainen puhallettava Drop-Stitch-uima-allas
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Vähittäismyyntialueet ja projektit, jotka tarvitsevat määritellyn uimaradan.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Suorakulmainen puhallettava Drop-Stitch-uima-allas
+      imageFit: kansi
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool
+      name: Pyöreä sininen puhallettava Drop-Stitch-uima-allas
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Perhealtaat ja klassinen sininen valikoima.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Pyöreä sininen Drop-Stitch puhallettava uima-allas
+      imageFit: kansi
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: pyöreä-sininen-Drop-Stitch-allas#harmaa
+      name: Pyöreä harmaa puhallettava Drop-Stitch-uima-allas
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Paljousvalikoimat ja modernit ulkoilumahdollisuudet.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Pyöreä harmaa Drop-Stitch puhallettava uima-allas
+      imageFit: kansi
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: kylpytynnyri
+      name: Pyöreä puhallettava poreallas SPA-allas
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakti kylpylä-, hyvinvointi- ja vieraanvaraisuusvalikoima.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Pyöreä puhallettava kylpytynnyri SPA-allas, jossa on sisäänrakennetut istuimet
+      imageFit: sisältää
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rect
+      name: Neliön ja suorakaiteen muotoinen puhallettava kylpytynnyri SPA-allas
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Suuremmat kylpyläsuunnittelut ja kaupalliset vieraanvaraisuushankkeet.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Neliön muotoinen puhallettava kylpytynnyri SPA-allas sisäänrakennetuilla istuimilla
+      imageFit: sisältää
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Miten näyteprosessi toimii
+  intro: Näytepyynnössä käytetään samaa tarjouspyyntölomaketta kuin volyymitarjouksissamme, joten tuote- ja markkinatietosi pysyvät yhdessä paikassa.
+  items:
+    - step: '1'
+      title: Valitse alusta
+      body: Valitse alta tavallinen uima-allas tai SPA-alusta. Jos tarvitset apua listaamisessa, lähetä sen sijaan kohdemarkkinasi ja käyttötapasi.
+    - step: '2'
+      title: Lähetä näytepyyntö
+      body: Käytä olemassa olevaa tarjouspyyntölomaketta, jossa on haluamasi koko, käyttötarkoitus, kohdemarkkinat ja mahdolliset brändäysvaatimukset.
+    - step: '3'
+      title: Vahvista esimerkkiehdot
+      body: Tarkastamme pyynnön ja vahvistamme tarjouksessa näytteiden saatavuuden, määrän, maksut, kuriirijärjestelyn ja ajoituksen.
+    - step: '4'
+      title: Arvioi ja suunnittele tuotanto
+      body: Tarkista näyte kriteerisi perusteella ja vahvista sitten tuotantospesifikaatio, MOQ, hinta ja toimitusaikataulu erikseen.
+preparation:
+  title: Mitä sisällytä näytepyyntöösi
+  intro: Mitä tarkemmin kuvailet arviointia, sitä nopeammin voimme vahvistaa oikean näytteen ja lainata sen ehdot.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Esimerkkejä kaupallisista ehdoista
+  intro: Esimerkit riippuvat mallista, kokoonpanosta ja kohteesta. Sovellettavat ehdot on ilmoitettu projektitarjouksessasi.
+  items:
+    - icon: tabler:box
+      title: Näytemäärä
+      body: Näyteyksiköiden määrä vahvistetaan projektikohtaisesti mallin, kokoonpanon ja arvioinnin laajuuden perusteella.
+    - icon: tabler:receipt
+      title: Esimerkkimaksut
+      body: Näytemaksut on ilmoitettu projektitarjouksessa. Tällä sivulla ei julkaista kiinteää näytemaksua tai yleistä ilmaista näytekäytäntöä.
+    - icon: tabler:truck-delivery
+      title: Kuriiri ja määränpää
+      body: Kuriirijärjestely, kohde ja mahdolliset rahtimaksut vahvistetaan projektisi tarjouksessa.
+    - icon: tabler:clock
+      title: Näyteajoitus
+      body: 'Osakealustat: noin 7 päivää. Räätälöidyt näytteet: noin 15 päivää. Näytemaksu palautetaan, kun näytteenottomallin kumulatiiviset tilaukset saavuttavat 30 kpl.'
+    - icon: tabler:palette
+      title: Muokatut näytteet
+      body: Logo-, väri-, koko- tai pakkausnäytteet tarkistetaan OEM/ODM-projektin laajuudeksi ennen kuin ne julkaistaan.
+    - icon: tabler:file-invoice
+      title: Määritilaukset
+      body: Myyntitilaus ilmoitetaan erikseen näytteen arvioinnin jälkeen, ja tilausasiakirjoissa vahvistetaan MOQ, tuotannon läpimenoaika ja toimitusehdot.
+faq:
+  title: Esimerkkipyynnön UKK
+  intro: Suorat vastaukset kysymyksiin, joita ostajat kysyvät ennen uima-allas- tai SPA-näytteen pyytämistä.
+  items:
+    - question: Voimmeko pyytää näytteen ennen tilauksen tekemistä?
+      answer: Kyllä. Näytteen arviointi on osa B2B-ostoprosessia. Valitse alusta, lähetä näytepyyntö tarjouspyyntölomakkeen kautta, niin vahvistamme tarjouksen mallin laajuuden ja ehdot.
+    - question: Ovatko näytteet ilmaisia?
+      answer: Osamaksua sovelletaan, ja se mainitaan hanketarjouksessa. Maksu palautetaan, kun näytteenottomallin kumulatiiviset tilaukset saavuttavat 30 kpl; kuriirijärjestelyt vahvistetaan projektikohtaisesti.
+    - question: Kuinka kauan näyte kestää?
+      answer: Stock-alustan näytteet toimitetaan noin 7 päivässä; räätälöidyt näytteet (logo, väri, koko tai pakkausmuutokset) kestävät noin 15 päivää. Sovellettava aikataulu on vahvistettu tarjouksessa.
+    - question: Voiko näytteessä olla logomme tai mukautettu pakkaus?
+      answer: Logo-, väri-, koko- ja pakkausmuutokset tarkistetaan OEM/ODM-tähtäimena. Jaa taideteos tai määrittely, jotta näytevaatimukset voidaan vahvistaa ennen tarjousta.
+    - question: Mitä asiakirjoja näytteen mukana voi olla?
+      answer: Soveltuva materiaali ja vaatimustenmukaisuusasiakirjat tarkistetaan kohdemarkkinoitasi vasten ja vahvistetaan projektikohtaisesti. Pyydä näytepyynnössä markkinasi vaatimat asiakirjat.
+    - question: Voiko kolmas osapuoli tarkastaa tuotannon?
+      answer: Kolmannen osapuolen tarkastus voidaan järjestää. Tarkastuksen laajuus, ajankohta ja hinta vahvistetaan projektikohtaisesti.
+    - question: Mikä näyte meidän pitäisi valita?
+      answer: Aloita markkinoitasi vastaavasta tuotteen muodosta, kokovalikoimasta ja seinämän paksuudesta. Tekniset tiedot -sivulla luetellaan kaikki vakiokoot ja FOB-viitehinnat, ja tiimimme voi auttaa listaamaan alustan, jos jaat vaatimukset.
+entity:
+  title: Yritys ja esimerkkikoordinointi
+  intro: Brändi, toimintatiimi, oikeushenkilö ja tuotantopohja mainitaan johdonmukaisesti B2B-sivuillamme.
+  items:
+    - term: Tuotemerkki
+      detail: Inflatable Pool Factory
+    - term: Operaatiotiimi
+      detail: Inflatable Pool Team
+    - term: Oikeushenkilö
+      detail: Aquafarer Sports Factory
+    - term: Tuotantokanta
+      detail: Qingdao, Shandong, China
+    - term: Koordinointiesimerkki
+      detail: Inflatable Pool Teamin hoitaa; tarjouksessa vahvistetut ehdot
+    - term: Esimerkki läpimenoajasta
+      detail: 7 päivää varastoalustoille / 15 päivää räätälöityille näytteille; näytemaksu palautetaan 30 kpl kumulatiivisista tilauksista
+  emailPrefix: Sähköposti
+  phonePrefix: tai soita
+  aboutPrefix: Lue lisää aiheesta
+  aboutLink: Tietoja sivusta
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  items:
+    - label: Tekniset tiedot ja FOB-hinnat
+      href: /products/specs
+    - label: OEM/ODM-valmistus
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Tukkumyyntiohjelma
+      href: /wholesale
+    - label: Laadunvalvonta
+      href: /quality-control
+    - label: Yrityksille
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

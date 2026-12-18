@@ -1,0 +1,199 @@
+meta:
+  title: Permintaan Sampel Kolam Tiup
+  description: Minta kumpulan Drop-Stitch atau sampel SPA untuk evaluasi pasar. Pilih platform, bagikan target pasar dan persyaratan Anda, dan konfirmasikan persyaratan sampel dalam penawaran Anda.
+breadcrumb: Contoh Permintaan
+hero:
+  eyebrow: Contoh Permintaan
+  title: Minta Sampel Kolam Tiup Sebelum Anda Berkomitmen pada Volume
+  lead: Evaluasi kolam Drop-Stitch atau bak SPA terhadap pasar Anda, pelanggan Anda, dan kriteria kualitas Anda. Pilih platform standar di bawah ini, beri tahu kami apa yang perlu Anda verifikasi, dan kami akan mengonfirmasi cakupan sampel dan ketentuan dalam penawaran Anda.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Mulai permintaan sampel
+  ctaSecondary: Lihat spesifikasi & harga FOB
+  note: Jumlah sampel, biaya, pengaturan kurir, dan waktu dikonfirmasi per proyek dalam kutipan.
+evaluation:
+  title: Contoh yang Luar Biasa yang Memungkinkan Anda Mengevaluasi
+  intro: Sampel adalah review produk yang berfungsi, bukan foto katalog. Tergantung pada model dan cakupan yang disepakati, Anda dapat memeriksa poin-poin ini sebelum melakukan pemesanan volume.
+  items:
+    - icon: tabler:layers-subtract
+      title: Konstruksi dinding Drop-Stitch
+      body: Periksa dinding PVC dua lapis, lapisan akhir dan kekakuan yang meningkat pada tekanan yang disarankan untuk model yang dipilih.
+    - icon: tabler:ruler-2
+      title: Ukuran dan tapak
+      body: Periksa ukuran tapak, tinggi dinding, dan luas perairan yang dapat digunakan sesuai dengan pasar, ruang pamer, dan ekspektasi pelanggan Anda.
+    - icon: tabler:circle-dot
+      title: Katup dan port
+      body: Tinjau penempatan katup, port filter 38 mm, katup pembuangan dan pengaman terhadap pompa dan paket aksesori Anda.
+    - icon: tabler:package
+      title: Penutup dan aksesori
+      body: Periksa kesesuaian penutup, pompa, kit perbaikan, dan tas penyimpanan dengan daftar kemasan yang dikonfirmasi untuk model yang dipilih.
+    - icon: tabler:color-swatch
+      title: Warna dan selesaikan
+      body: Evaluasi hasil akhir biru atau abu-abu, atau arah warna khusus, berdasarkan kondisi pencahayaan dan tampilan ritel Anda sendiri.
+    - icon: tabler:box
+      title: Pengemasan dan pelabelan
+      body: Tinjau persyaratan karton, manual, dan merek sebelum produksi ritel atau label pribadi dijalankan.
+platforms:
+  title: Pilih Platform untuk Dicicipi
+  intro: Lima platform standar mencakup rentang saat ini. Permintaan sampel ditinjau berdasarkan model yang dipilih, konfigurasi yang diminta, dan target pasar Anda.
+  sizeLabel: Rentang ukuran
+  wallLabel: Dinding
+  cta: Minta sampel ini
+  details: Lihat detail produk
+  helpTitle: Tidak yakin platform mana yang cocok?
+  helpBody: Bagikan target pasar Anda, bentuk yang disukai, dan rentang ukuran. Kami akan membantu memilih platform standar atau mengonfirmasi apakah tinjauan OEM/ODM diperlukan.
+  helpCta: Kirimkan kebutuhan Anda
+  items:
+    - slug: kumpulan Drop-Stitch persegi panjang
+      name: Kolam Renang Drop-Stitch Tiup Persegi Panjang
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Area ritel dan proyek yang memerlukan jalur berenang tertentu.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Kolam renang tiup Drop-Stitch persegi panjang
+      imageFit: sampul
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: kolam-Drop-Stitch-biru-bulat
+      name: Kolam Renang Tiup Drop-Stitch Biru Bulat
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Kolam renang keluarga dan koleksi retail klasik berwarna biru.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Kolam renang tiup Drop-Stitch biru bulat
+      imageFit: sampul
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: kolam-biru-bulat-Drop-Stitch#abu-abu
+      name: Kolam Renang Drop-Stitch Tiup Bulat Abu-abu
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Retail ritel premium dan suasana luar ruangan modern.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Kolam renang tiup Drop-Stitch abu-abu bulat
+      imageFit: sampul
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: bak mandi air panas bulat
+      name: Kolam SPA Bak Mandi Air Panas Tiup Bulat
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Berbagai macam SPA, kesehatan, dan perhotelan yang ringkas.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Kolam SPA bak mandi air panas tiup bundar dengan kursi bawaan
+      imageFit: berisi
+      productHref: /products/hot-tub-round
+    - slug: bak mandi air panas-persegi-persegi
+      name: Kolam SPA Bak Mandi Air Panas Tiup Persegi dan Persegi Panjang
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Tata letak SPA yang lebih besar dan proyek perhotelan komersial.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kolam SPA bak mandi air panas tiup persegi dengan kursi bawaan
+      imageFit: berisi
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Cara Kerja Proses Sampel
+  intro: Permintaan sampel menggunakan formulir RFQ yang sama dengan kutipan volume kami, sehingga detail produk dan pasar Anda tetap ada di satu tempat.
+  items:
+    - step: '1'
+      title: Pilih platform
+      body: Pilih kolam standar atau platform SPA di bawah. Jika Anda memerlukan bantuan untuk membuat daftar, kirimkan target pasar dan kasus penggunaan Anda.
+    - step: '2'
+      title: Kirimkan permintaan sampel
+      body: Gunakan formulir RFQ yang ada dengan ukuran pilihan Anda, tujuan penggunaan, target pasar, dan persyaratan merek apa pun.
+    - step: '3'
+      title: Konfirmasi persyaratan sampel
+      body: Kami meninjau permintaan dan mengonfirmasi ketersediaan sampel, kuantitas, biaya, pengaturan kurir, dan waktu dalam penawaran.
+    - step: '4'
+      title: Mengevaluasi dan merencanakan produksi
+      body: Tinjau sampel berdasarkan kriteria Anda, lalu konfirmasikan spesifikasi produksi, MOQ, harga, dan jadwal pengiriman secara terpisah.
+preparation:
+  title: Apa yang Harus Disertakan dalam Permintaan Sampel Anda
+  intro: Semakin tepat Anda mendeskripsikan evaluasi, semakin cepat kami dapat mengonfirmasi sampel yang tepat dan mengutip persyaratannya.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Contoh Ketentuan Komersial
+  intro: Contoh istilah bergantung pada model, konfigurasi, dan tujuan. Persyaratan yang berlaku dinyatakan dalam kutipan proyek Anda.
+  items:
+    - icon: tabler:box
+      title: Jumlah sampel
+      body: Jumlah unit sampel dikonfirmasi per proyek berdasarkan model, konfigurasi, dan cakupan evaluasi.
+    - icon: tabler:receipt
+      title: Contoh biaya
+      body: Biaya sampel dinyatakan dalam kutipan proyek. Tidak ada biaya sampel tetap atau kebijakan sampel gratis yang dipublikasikan di halaman ini.
+    - icon: tabler:truck-delivery
+      title: Kurir dan tujuan
+      body: Pengaturan kurir, tujuan, dan biaya pengiriman apa pun dikonfirmasi dalam penawaran untuk proyek Anda.
+    - icon: tabler:clock
+      title: Contoh waktu
+      body: 'Platform stok: sekitar 7 hari. Sampel yang disesuaikan: sekitar 15 hari. Biaya sampel dikembalikan setelah pesanan kumulatif untuk model sampel mencapai 30 buah.'
+    - icon: tabler:palette
+      title: Sampel khusus
+      body: Contoh logo, warna, ukuran atau kemasan ditinjau sebagai lingkup proyek OEM/ODM sebelum dikutip.
+    - icon: tabler:file-invoice
+      title: Pesanan volume
+      body: Pesanan volume dikutip secara terpisah setelah evaluasi sampel, dengan MOQ, waktu tunggu produksi, dan persyaratan pengiriman dikonfirmasi dalam dokumen pesanan.
+faq:
+  title: Contoh Permintaan Pertanyaan yang Sering Diajukan
+  intro: Jawaban langsung atas pertanyaan yang diajukan pembeli sebelum meminta sampel kolam renang atau SPA.
+  items:
+    - question: Bisakah kami meminta sampel sebelum melakukan pemesanan volume?
+      answer: Ya. Evaluasi sampel adalah bagian dari proses pembelian B2B. Pilih platform, kirimkan permintaan sampel melalui formulir RFQ, dan kami akan mengonfirmasi cakupan sampel dan ketentuan dalam penawaran.
+    - question: Apakah sampel gratis?
+      answer: Biaya sampel berlaku dan dinyatakan dalam penawaran proyek. Biaya dikembalikan setelah pesanan kumulatif Anda untuk model sampel mencapai 30 buah; pengaturan kurir dikonfirmasi per proyek.
+    - question: Berapa lama waktu yang dibutuhkan untuk mengambil sampel?
+      answer: Sampel platform saham dikirimkan dalam waktu sekitar 7 hari; sampel yang disesuaikan (perubahan logo, warna, ukuran atau kemasan) memakan waktu sekitar 15 hari. Jadwal yang berlaku dikonfirmasi dalam kutipan.
+    - question: Dapatkah sampel membawa logo atau kemasan khusus kami?
+      answer: Perubahan logo, warna, ukuran dan kemasan ditinjau sebagai cakupan OEM/ODM. Bagikan karya seni atau spesifikasi Anda sehingga persyaratan sampel dapat dikonfirmasi sebelum penawaran.
+    - question: Dokumen apa saja yang dapat disertakan dengan sampel?
+      answer: Dokumentasi materi dan kepatuhan yang berlaku ditinjau berdasarkan target pasar Anda dan dikonfirmasi per proyek. Mintalah dokumen yang dibutuhkan pasar Anda dalam contoh permintaan.
+    - question: Dapatkah pihak ketiga memeriksa produksi?
+      answer: Inspeksi pihak ketiga dapat diatur. Ruang lingkup inspeksi, waktu dan biaya dikonfirmasi per proyek.
+    - question: Sampel mana yang harus kita pilih?
+      answer: Mulailah dengan bentuk produk, kisaran ukuran, dan ketebalan dinding yang sesuai dengan pasar Anda. Halaman spesifikasi mencantumkan semua ukuran standar dan harga referensi FOB, dan tim kami dapat membantu memilih platform jika Anda menyampaikan kebutuhan Anda.
+entity:
+  title: Koordinasi Perusahaan dan Sampel
+  intro: Merek, tim operasi, badan hukum, dan basis produksi dinyatakan secara konsisten di seluruh halaman B2B kami.
+  items:
+    - term: Merek
+      detail: Inflatable Pool Factory
+    - term: Tim operasi
+      detail: Inflatable Pool Team
+    - term: Badan hukum
+      detail: Aquafarer Sports Factory
+    - term: Basis produksi
+      detail: Qingdao, Shandong, China
+    - term: Contoh koordinasi
+      detail: Ditangani oleh Tim Kolam Tiup; ketentuan dikonfirmasi dalam kutipan
+    - term: Contoh waktu tunggu
+      detail: 7 hari untuk platform stok / 15 hari untuk sampel yang disesuaikan; biaya sampel dikembalikan pada pesanan kumulatif 30 pcs
+  emailPrefix: Email
+  phonePrefix: atau telepon
+  aboutPrefix: Baca selengkapnya di
+  aboutLink: Tentang halaman
+related:
+  title: Halaman B2B Terkait
+  items:
+    - label: Spesifikasi & Harga FOB
+      href: /products/specs
+    - label: Manufaktur OEM / ODM
+      href: /oem-odm
+    - label: Kolam Label Pribadi
+      href: /private-label
+    - label: Program Grosir
+      href: /wholesale
+    - label: Kontrol Kualitas
+      href: /quality-control
+    - label: Untuk Bisnis
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

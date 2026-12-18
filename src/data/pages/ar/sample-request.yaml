@@ -1,0 +1,199 @@
+meta:
+  title: طلب عينة من حوض سباحة قابل للنفخ
+  description: اطلب مجموعة Drop-Stitch أو عينة SPA لتقييم السوق. اختر منصة، وشارك السوق المستهدف ومتطلباتك، وقم بتأكيد الشروط النموذجية في عرض الأسعار الخاص بك.
+breadcrumb: نموذج طلب
+hero:
+  eyebrow: نموذج طلب
+  title: اطلب عينة من حوض السباحة القابل للنفخ قبل الالتزام بالحجم
+  lead: قم بتقييم حوض السباحة Drop-Stitch أو حوض SPA وفقًا لسوقك وعملائك ومعايير الجودة الخاصة بك. اختر منصة قياسية أدناه، وأخبرنا بما تحتاج إلى التحقق منه، وسنقوم بتأكيد نطاق العينة والشروط الواردة في عرض الأسعار الخاص بك.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: بدء طلب عينة
+  ctaSecondary: عرض المواصفات وأسعار FOB
+  note: يتم تأكيد كمية العينة والرسوم وترتيبات البريد السريع والتوقيت لكل مشروع في عرض الأسعار.
+evaluation:
+  title: ما هي العينة التي تتيح لك تقييمها
+  intro: العينة هي مراجعة منتج عملي، وليست صورة كتالوج. اعتمادًا على النموذج والنطاق المتفق عليه، يمكنك فحص هذه النقاط قبل طلب الحجم.
+  items:
+    - icon: tabler:layers-subtract
+      title: بناء الجدار Drop-Stitch
+      body: افحص جدار PVC مزدوج الطبقة، وتشطيب التماس والصلابة المتضخمة عند الضغط الموصى به للطراز المحدد.
+    - icon: tabler:ruler-2
+      title: الحجم والبصمة
+      body: تحقق من المساحة المتضخمة وارتفاع الجدار ومنطقة المياه الصالحة للاستخدام مقابل السوق ومساحة العرض وتوقعات العملاء.
+    - icon: tabler:circle-dot
+      title: الصمامات والمنافذ
+      body: قم بمراجعة موضع الصمام ومنافذ مرشح 38 mm وصمامات التصريف والأمان وفقًا لخطة المضخة والملحقات.
+    - icon: tabler:package
+      title: الغلاف والإكسسوارات
+      body: تحقق من ملاءمة الغطاء والمضخة ومجموعة الإصلاح وحقيبة التخزين ومقارنتها بقائمة التعبئة المؤكدة للطراز المحدد.
+    - icon: tabler:color-swatch
+      title: اللون والانتهاء
+      body: قم بتقييم اللون الأزرق أو الرمادي، أو اتجاه اللون المخصص، وفقًا لظروف الإضاءة وعرض البيع بالتجزئة الخاصة بك.
+    - icon: tabler:box
+      title: التعبئة والتغليف ووضع العلامات
+      body: راجع متطلبات الكرتون والدليل والعلامة التجارية قبل بدء تشغيل نطاق البيع بالتجزئة أو إنتاج العلامة الخاصة.
+platforms:
+  title: اختر منصة لأخذ العينات
+  intro: خمس منصات قياسية تغطي النطاق الحالي. تتم مراجعة طلبات العينات وفقًا للنموذج المحدد والتكوين المطلوب والسوق المستهدف.
+  sizeLabel: نطاق الحجم
+  wallLabel: الجدار
+  cta: اطلب هذه العينة
+  details: عرض تفاصيل المنتج
+  helpTitle: هل أنت غير متأكد من النظام الأساسي الذي يناسبك؟
+  helpBody: شارك السوق المستهدف والشكل المفضل ونطاق الحجم. سنساعد في وضع قائمة مختصرة لمنصة قياسية أو تأكيد ما إذا كانت هناك حاجة إلى مراجعة OEM/ODM.
+  helpCta: أرسل طلبك
+  items:
+    - slug: مسبح مستطيل Drop-Stitch
+      name: حمام سباحة مستطيل الشكل قابل للنفخ Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: نطاقات البيع بالتجزئة والمشاريع التي تحتاج إلى مسار سباحة محدد.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: حمام سباحة قابل للنفخ مستطيل الشكل Drop-Stitch
+      imageFit: الغلاف
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: حوض سباحة دائري-أزرق-Drop-Stitch
+      name: حمام سباحة دائري أزرق قابل للنفخ Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: مسابح عائلية وتشكيلة التجزئة الزرقاء الكلاسيكية.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: حمام سباحة قابل للنفخ باللون الأزرق المستدير Drop-Stitch
+      imageFit: الغلاف
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: دائري-أزرق-Drop-Stitch-pool#رمادي
+      name: حمام سباحة دائري رمادي قابل للنفخ Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: نطاقات البيع بالتجزئة المتميزة والأماكن الخارجية الحديثة.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: حمام سباحة قابل للنفخ باللون الرمادي المستدير Drop-Stitch
+      imageFit: الغلاف
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: حوض استحمام ساخن دائري
+      name: حوض سباحة دائري قابل للنفخ بحوض استحمام ساخن
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: تشكيلات المنتجعات الصحية والعافية والضيافة المدمجة.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: حوض استحمام ساخن دائري قابل للنفخ مع مقاعد مدمجة
+      imageFit: يحتوي
+      productHref: /products/hot-tub-round
+    - slug: حوض استحمام ساخن-مربع-مستقيم
+      name: مسبح سبا مربع ومستطيل قابل للنفخ بحوض استحمام ساخن
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: مخططات SPA أكبر ومشاريع الضيافة التجارية.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: حوض استحمام ساخن مربع قابل للنفخ مع مقاعد مدمجة
+      imageFit: يحتوي
+      productHref: /products/hot-tub-square-rect
+process:
+  title: كيفية عمل عملية العينة
+  intro: يستخدم طلب العينة نفس نموذج طلب عرض أسعار (RFQ) المستخدم في عروض الأسعار المجمعة لدينا، بحيث تبقى تفاصيل منتجك وسوقك في مكان واحد.
+  items:
+    - step: '1'
+      title: اختر منصة
+      body: اختر منصة تجمع أو SPA قياسية أدناه. إذا كنت بحاجة إلى مساعدة في القائمة المختصرة، فأرسل السوق المستهدف وحالة الاستخدام بدلاً من ذلك.
+    - step: '2'
+      title: أرسل نموذج الطلب
+      body: استخدم نموذج طلب عرض الأسعار الحالي بالحجم المفضل لديك والاستخدام المقصود والسوق المستهدف وأي متطلبات للعلامة التجارية.
+    - step: '3'
+      title: تأكيد الشروط النموذجية
+      body: نقوم بمراجعة الطلب والتأكد من توفر العينة والكمية والرسوم وترتيبات البريد السريع والتوقيت في عرض الأسعار.
+    - step: '4'
+      title: تقييم وتخطيط الإنتاج
+      body: راجع العينة وفقًا لمعاييرك، ثم قم بتأكيد مواصفات الإنتاج وموك والسعر وجدول التسليم بشكل منفصل.
+preparation:
+  title: ما يجب تضمينه في نموذج الطلب الخاص بك
+  intro: كلما قمت بوصف التقييم بدقة أكبر، تمكنا بشكل أسرع من تأكيد العينة الصحيحة واقتباس شروطها.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: نموذج للمصطلحات التجارية
+  intro: تعتمد نماذج المصطلحات على الطراز والتكوين والوجهة. الشروط المطبقة مذكورة في عرض أسعار المشروع الخاص بك.
+  items:
+    - icon: tabler:box
+      title: كمية العينة
+      body: يتم تأكيد عدد وحدات العينة لكل مشروع بناءً على النموذج والتكوين ونطاق التقييم.
+    - icon: tabler:receipt
+      title: رسوم العينة
+      body: رسوم العينة مذكورة في عرض أسعار المشروع. لا يتم نشر أي رسوم عينة ثابتة أو سياسة عينة مجانية شاملة على هذه الصفحة.
+    - icon: tabler:truck-delivery
+      title: البريد السريع والوجهة
+      body: يتم تأكيد ترتيبات البريد السريع والوجهة وأي رسوم شحن في عرض الأسعار الخاص بمشروعك.
+    - icon: tabler:clock
+      title: توقيت العينة
+      body: 'منصات المخزون: حوالي 7 أيام. عينات مخصصة: حوالي 15 يوما. يتم استرداد رسوم العينة بمجرد وصول الطلبات التراكمية للنموذج الذي تم أخذ عينات منه إلى 30 قطعة.'
+    - icon: tabler:palette
+      title: عينات مخصصة
+      body: تتم مراجعة عينات الشعار أو اللون أو الحجم أو التغليف باعتبارها نطاق مشروع OEM/ODM قبل عرض أسعارها.
+    - icon: tabler:file-invoice
+      title: أوامر الحجم
+      body: يتم عرض طلب الحجم بشكل منفصل بعد تقييم العينة، مع تأكيد موك ومهلة الإنتاج وشروط التسليم في مستندات الطلب.
+faq:
+  title: نموذج الأسئلة الشائعة للطلب
+  intro: إجابات مباشرة على الأسئلة التي يطرحها المشترون قبل طلب عينة مجمعة أو منتجع صحي.
+  items:
+    - question: هل يمكننا طلب عينة قبل تقديم الطلب بالجملة؟
+      answer: نعم. يعد تقييم العينة جزءًا من عملية الشراء B2B. اختر منصة، وأرسل طلب العينة من خلال نموذج RFQ، وسنقوم بتأكيد نطاق العينة وشروطها في عرض الأسعار.
+    - question: هل العينات مجانية؟
+      answer: يتم تطبيق رسوم العينة ويتم ذكرها في عرض أسعار المشروع. يتم استرداد الرسوم بمجرد وصول طلباتك التراكمية للنموذج الذي تم أخذ عينات منه إلى 30 قطعة؛ يتم تأكيد ترتيبات البريد السريع لكل مشروع.
+    - question: كم من الوقت تستغرق العينة؟
+      answer: يتم شحن عينات منصة المخزون خلال 7 أيام تقريبًا؛ تستغرق العينات المخصصة (تغييرات الشعار أو اللون أو الحجم أو التغليف) حوالي 15 يومًا. تم تأكيد الجدول الزمني المطبق في عرض الأسعار.
+    - question: هل يمكن للعينة أن تحمل شعارنا أو التغليف المخصص؟
+      answer: تتم مراجعة تغييرات الشعار واللون والحجم والتغليف باعتبارها نطاق OEM/ODM. شارك عملك الفني أو مواصفاتك حتى يمكن تأكيد متطلبات العينة قبل عرض الأسعار.
+    - question: ما هي المستندات التي يمكن أن تصاحب العينة؟
+      answer: تتم مراجعة المواد القابلة للتطبيق ووثائق الامتثال وفقًا للسوق المستهدف وتأكيدها لكل مشروع. اطلب المستندات التي يطلبها السوق الخاص بك في طلب العينة.
+    - question: هل يمكن لطرف ثالث فحص الإنتاج؟
+      answer: يمكن ترتيب التفتيش من طرف ثالث. يتم تأكيد نطاق التفتيش والتوقيت والتكلفة لكل مشروع.
+    - question: أي عينة يجب أن نختار؟
+      answer: ابدأ بشكل المنتج ونطاق الحجم وسمك الجدار الذي يتناسب مع السوق الخاص بك. تسرد صفحة المواصفات جميع الأحجام القياسية والأسعار المرجعية FOB، ويمكن لفريقنا المساعدة في وضع قائمة مختصرة للمنصة إذا كنت تشارك متطلباتك.
+entity:
+  title: تنسيق الشركات والعينات
+  intro: يتم ذكر العلامة التجارية وفريق التشغيل والكيان القانوني وقاعدة الإنتاج بشكل متسق عبر صفحات B2B الخاصة بنا.
+  items:
+    - term: العلامة التجارية
+      detail: Inflatable Pool Factory
+    - term: فريق التشغيل
+      detail: Inflatable Pool Team
+    - term: الكيان القانوني
+      detail: Aquafarer Sports Factory
+    - term: قاعدة الإنتاج
+      detail: Qingdao, Shandong, China
+    - term: عينة من التنسيق
+      detail: يتم التعامل معها بواسطة فريق حمام السباحة القابل للنفخ؛ الشروط المؤكدة في الاقتباس
+    - term: مهلة العينة
+      detail: 7 أيام لمنصات المخزون / 15 يومًا للعينات المخصصة؛ رسوم العينة المستردة في 30 قطعة من الطلبات التراكمية
+  emailPrefix: البريد الإلكتروني
+  phonePrefix: أو اتصل
+  aboutPrefix: اقرأ المزيد عن
+  aboutLink: صفحة حول
+related:
+  title: صفحات B2B ذات الصلة
+  items:
+    - label: المواصفات وأسعار فوب
+      href: /products/specs
+    - label: تصنيع OEM / ODM
+      href: /oem-odm
+    - label: مجموعات العلامات الخاصة
+      href: /private-label
+    - label: برنامج الجملة
+      href: /wholesale
+    - label: مراقبة الجودة
+      href: /quality-control
+    - label: للشركات
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

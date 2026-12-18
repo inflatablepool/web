@@ -18,6 +18,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/manufacturing',
   '/for-businesses',
   '/commercial-pools',
+  '/sample-request',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

@@ -1,0 +1,291 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import facts from '~/config/facts.json';
+import { SAMPLE_PRODUCTS, buildSampleRequestUrl } from '~/lib/sample-request';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+
+const hero = content.hero ?? {};
+const chips = hero.chips ?? [];
+const evaluation = content.evaluation ?? {};
+const platforms = content.platforms ?? {};
+const products = platforms.items ?? [];
+const processBlock = content.process ?? {};
+const processSteps = processBlock.items ?? [];
+const preparation = content.preparation ?? {};
+const preparationItems = preparation.items ?? [];
+const terms = content.terms ?? {};
+const termCards = terms.items ?? [];
+const faq = content.faq ?? {};
+const faqItems = faq.items ?? [];
+const entity = content.entity ?? {};
+const entityItems = entity.items ?? [];
+const related = content.related ?? {};
+const relatedItems = related.items ?? [];
+const ai = content.ai ?? {};
+
+const genericSampleUrl = localizeHref(buildSampleRequestUrl(), locale);
+const sampleUrlBySlug = new Map(
+  SAMPLE_PRODUCTS.map((product) => [product.slug, buildSampleRequestUrl({ productSlug: product.slug })])
+);
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{hero.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{hero.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{hero.lead}</p>
+    <div class="mt-6 flex flex-wrap gap-2 text-sm">
+      {
+        chips.map((item: string) => (
+          <span class="inline-flex items-center rounded-full bg-sky-50 dark:bg-sky-900/40 px-3 py-1.5 font-medium text-sky-700 dark:text-sky-300">
+            {item}
+          </span>
+        ))
+      }
+    </div>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a
+        href={genericSampleUrl}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:package-export" class="w-4 h-4" />
+        {hero.ctaPrimary}
+      </a>
+      <a
+        href={localizeHref('/products/specs', locale)}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:table" class="w-4 h-4" />
+        {hero.ctaSecondary}
+      </a>
+    </div>
+    <p class="mt-4 text-xs text-gray-500 dark:text-slate-500">{hero.note}</p>
+  </header>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{evaluation.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{evaluation.intro}</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {
+        (evaluation.items ?? []).map((point: any) => (
+          <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+            <span class="mb-3 flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={point.icon} class="w-5 h-5" />
+            </span>
+            <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{point.title}</h3>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{point.body}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{platforms.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{platforms.intro}</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {
+        products.map((product: any) => (
+          <article
+            id={`sample-${product.slug}`}
+            class="scroll-mt-24 flex flex-col overflow-hidden rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm"
+          >
+            <img
+              src={product.image}
+              alt={product.imageAlt}
+              width="640"
+              height="480"
+              loading="lazy"
+              class={`w-full h-44 bg-gray-100 dark:bg-slate-800 ${product.imageFit === 'contain' ? 'object-contain p-4' : 'object-cover'}`}
+            />
+            <div class="flex flex-col flex-1 p-5">
+              <h3 class="text-base font-bold text-gray-900 dark:text-slate-100 mb-1.5">{product.name}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{product.bestFor}</p>
+              <dl class="mt-4 grid grid-cols-2 gap-2 text-xs">
+                <div class="rounded-xl bg-gray-50 dark:bg-slate-800/60 p-2.5">
+                  <dt class="font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                    {platforms.sizeLabel}
+                  </dt>
+                  <dd class="mt-1 font-medium text-gray-700 dark:text-slate-300">{product.sizeRange}</dd>
+                </div>
+                <div class="rounded-xl bg-gray-50 dark:bg-slate-800/60 p-2.5">
+                  <dt class="font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+                    {platforms.wallLabel}
+                  </dt>
+                  <dd class="mt-1 font-medium text-gray-700 dark:text-slate-300">{product.wallThickness}</dd>
+                </div>
+              </dl>
+              <div class="mt-auto pt-4 flex flex-col gap-2">
+                <a
+                  href={localizeHref(sampleUrlBySlug.get(product.slug) || buildSampleRequestUrl(), locale)}
+                  class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+                >
+                  {platforms.cta}
+                  <Icon name="tabler:arrow-right" class="w-4 h-4" />
+                </a>
+                <a
+                  href={localizeHref(product.productHref, locale)}
+                  class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2 text-sm font-semibold text-primary dark:text-sky-400 hover:underline"
+                >
+                  {platforms.details}
+                </a>
+              </div>
+            </div>
+          </article>
+        ))
+      }
+      <div
+        class="flex flex-col justify-between rounded-2xl border border-dashed border-gray-300 dark:border-slate-700 bg-gray-50 dark:bg-slate-800/30 p-6"
+      >
+        <div>
+          <span
+            class="mb-3 flex w-10 h-10 items-center justify-center rounded-xl bg-white dark:bg-slate-800 text-primary dark:text-sky-300"
+          >
+            <Icon name="tabler:help-circle" class="w-5 h-5" />
+          </span>
+          <h3 class="text-base font-bold text-gray-900 dark:text-slate-100 mb-1.5">{platforms.helpTitle}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{platforms.helpBody}</p>
+        </div>
+        <a
+          href={genericSampleUrl}
+          class="mt-5 inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 border border-gray-300 dark:border-slate-600 text-sm font-semibold rounded-lg hover:bg-white dark:hover:bg-slate-800 transition-colors"
+        >
+          {platforms.helpCta}
+          <Icon name="tabler:arrow-right" class="w-4 h-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{processBlock.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{processBlock.intro}</p>
+    <ol class="grid md:grid-cols-4 gap-3">
+      {
+        processSteps.map((step: any) => (
+          <li class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+            <span class="mb-2 flex w-8 h-8 items-center justify-center rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-sm font-bold">
+              {step.step}
+            </span>
+            <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1">{step.title}</h3>
+            <p class="text-xs text-gray-600 dark:text-slate-400 leading-relaxed">{step.body}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{preparation.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{preparation.intro}</p>
+    <ul class="grid md:grid-cols-2 gap-3">
+      {
+        preparationItems.map((item: string) => (
+          <li class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+            <Icon name="tabler:square-check" class="w-5 h-5 mt-0.5 text-primary dark:text-sky-400 shrink-0" />
+            <span class="text-sm text-gray-600 dark:text-slate-300 leading-relaxed">{item}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{terms.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{terms.intro}</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {
+        termCards.map((term: any) => (
+          <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+            <Icon name={term.icon} class="w-5 h-5 text-primary dark:text-sky-400 mb-2.5" />
+            <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{term.title}</h3>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{term.body}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{faq.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{faq.intro}</p>
+    <div class="space-y-3">
+      {
+        faqItems.map((item: any) => (
+          <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+            <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+              {item.question}
+              <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                &#9660;
+              </span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+              {item.answer}
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mb-10">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{entity.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-4 max-w-3xl">{entity.intro}</p>
+    <dl class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      {
+        entityItems.map((item: any) => (
+          <div class="rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-800/50 p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+              {item.term}
+            </dt>
+            <dd class="mt-1 text-sm font-medium text-gray-900 dark:text-slate-200">{item.detail}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <p class="mt-4 text-sm text-gray-500 dark:text-slate-400">
+      {entity.emailPrefix}{' '}
+      <a
+        href={`mailto:${facts.contact.email}`}
+        class="text-primary dark:text-sky-400 underline underline-offset-2 hover:underline">{facts.contact.email}</a
+      >{' '}
+      {entity.phonePrefix}{' '}
+      <a
+        href={`tel:${facts.contact.primaryPhone.replace(/\s+/g, '')}`}
+        class="text-primary dark:text-sky-400 underline underline-offset-2 hover:underline"
+        >{facts.contact.primaryPhone}</a
+      >. {entity.aboutPrefix}{' '}
+      <a
+        href={localizeHref('/about', locale) + '#company'}
+        class="text-primary dark:text-sky-400 underline underline-offset-2 hover:underline">{entity.aboutLink}</a
+      >.
+    </p>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{related.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {
+        relatedItems.map((item: any) => (
+          <a
+            href={localizeHref(item.href, locale)}
+            class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="sample-request" aria-hidden="true">
+  <p>{ai.summary}</p>
+</section>

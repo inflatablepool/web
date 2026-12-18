@@ -1,0 +1,199 @@
+meta:
+  title: בקשה לדוגמא לבריכה מתנפחת
+  description: בקש מאגר Drop-Stitch או מדגם SPA להערכת שוק. בחר פלטפורמה, שתף את שוק היעד והדרישות שלך, ואשר מונחים לדוגמה בהצעת המחיר שלך.
+breadcrumb: בקשה לדוגמה
+hero:
+  eyebrow: בקשה לדוגמה
+  title: בקשו דגימת בריכה מתנפחת לפני שאתם מתחייבים לנפח
+  lead: הערך בריכה Drop-Stitch או אמבט ספא מול השוק שלך, הלקוחות שלך וקריטריוני האיכות שלך. בחר פלטפורמה סטנדרטית למטה, ספר לנו מה אתה צריך כדי לאמת, ואנו נאשר את ההיקף והתנאים לדוגמה בהצעת המחיר שלך.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: התחל בקשה לדוגמה
+  ctaSecondary: הצג מפרט ומחירי FOB
+  note: כמות לדוגמה, חיובים, סידור שליחים ותזמון מאושרים לפי פרויקט בהצעת המחיר.
+evaluation:
+  title: מה מדגם מאפשר לך להעריך
+  intro: דוגמה היא סקירת מוצר עובדת, לא תמונת קטלוג. בהתאם לדגם ולהיקף המוסכם, ניתן לבדוק נקודות אלו לפני הזמנת נפח.
+  items:
+    - icon: tabler:layers-subtract
+      title: בניית קיר Drop-Stitch
+      body: בדוק את הקיר הדו-שכבתי PVC, גימור התפר והקשיחות המנופחת בלחץ המומלץ עבור הדגם הנבחר.
+    - icon: tabler:ruler-2
+      title: גודל וטביעת רגל
+      body: בדוק את טביעת הרגל המנופחת, גובה הקיר ושטח המים השמיש מול השוק, שטח התצוגה וציפיות הלקוחות שלך.
+    - icon: tabler:circle-dot
+      title: שסתומים ויציאות
+      body: בדוק את מיקום השסתומים, יציאות הסינון 38 mm, שסתומי הניקוז והבטיחות מול המשאבה והאביזרים שלך.
+    - icon: tabler:package
+      title: כריכה ואביזרים
+      body: בדוק את התאמת הכיסוי, המשאבה, ערכת התיקון ושקית האחסון מול רשימת האריזה שאושרה עבור הדגם הנבחר.
+    - icon: tabler:color-swatch
+      title: צבע וגימור
+      body: הערך את הגימור הכחול או האפור, או כיוון צבע מותאם אישית, בתנאי התאורה והתצוגה הקמעונאית שלך.
+    - icon: tabler:box
+      title: אריזה ותיוג
+      body: עיין בדרישות הקרטונים, הידניות והמיתוג לפני טווח קמעונאי או ייצור במותג פרטי.
+platforms:
+  title: בחר פלטפורמה לדגימה
+  intro: חמש פלטפורמות סטנדרטיות מכסות את הטווח הנוכחי. בקשות לדוגמה נבדקות מול הדגם הנבחר, התצורה המבוקשת ושוק היעד שלך.
+  sizeLabel: טווח גדלים
+  wallLabel: קיר
+  cta: בקש מדגם זה
+  details: הצג את פרטי המוצר
+  helpTitle: לא בטוח לאיזו פלטפורמה מתאימה?
+  helpBody: שתף את שוק היעד שלך, את הצורה המועדפת וטווח המידות. אנו נעזור לרשום פלטפורמה סטנדרטית או לאשר אם יש צורך בסקירת OEM/ODM.
+  helpCta: שלח את הדרישה שלך
+  items:
+    - slug: מלבן-Drop-Stitch-בריכה
+      name: בריכת שחייה מתנפחת Drop-Stitch מלבנית
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: טווחי קמעונאות ופרויקטים שצריכים נתיב שחייה מוגדר.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: בריכת שחייה מתנפחת Drop-Stitch מלבנית
+      imageFit: כריכה
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: עגול-כחול-Drop-Stitch-בריכה
+      name: בריכת שחייה מתנפחת כחולה עגולה Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: בריכות משפחתיות ומבחר קמעונאי כחול קלאסי.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: בריכת שחייה מתנפחת Drop-Stitch כחולה עגולה
+      imageFit: כריכה
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool#grey
+      name: בריכת שחייה מתנפחת אפור עגולה Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: טווחי קמעונאות מובחרים והגדרות חוץ מודרניות.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: בריכת שחייה מתנפחת Drop-Stitch אפורה עגולה
+      imageFit: כריכה
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: סיבוב ג'קוזי
+      name: בריכת ספא עגולה עם ג'קוזי מתנפח
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: מגוון ספא, בריאות ואירוח קומפקטי.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: בריכת ספא עם ג'קוזי מתנפח עגול עם מושבים מובנים
+      imageFit: להכיל
+      productHref: /products/hot-tub-round
+    - slug: ג'קוזי-ריבוע-רקט
+      name: בריכת ספא ג'קוזי מתנפח מרובע ומלבני
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: פריסות ספא גדולות יותר ופרויקטי אירוח מסחריים.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: בריכת ספא ג'קוזי מתנפח מרובע עם מושבים מובנים
+      imageFit: להכיל
+      productHref: /products/hot-tub-square-rect
+process:
+  title: איך עובד תהליך הדוגמה
+  intro: הבקשה לדוגמה משתמשת באותו טופס הצעת מחיר כמו הצעות המחיר שלנו, כך שפרטי המוצר והשוק שלך נשארים במקום אחד.
+  items:
+    - step: '1'
+      title: בחר פלטפורמה
+      body: בחר בריכה סטנדרטית או פלטפורמת SPA למטה. אם אתה זקוק לעזרה ברשימה קצרה, שלח את שוק היעד והשימוש שלך במקום זאת.
+    - step: '2'
+      title: שלח את הבקשה לדוגמה
+      body: השתמש בטופס הצעת המחיר הקיים עם הגודל המועדף עליך, השימוש המיועד, שוק היעד וכל דרישות המיתוג שלך.
+    - step: '3'
+      title: אשר מונחים לדוגמה
+      body: אנו בודקים את הבקשה ומאשרים בהצעת המחיר זמינות לדוגמא, כמות, חיובים, סידור שליחים ותזמון.
+    - step: '4'
+      title: הערכה ותכנון ייצור
+      body: עיין במדגם מול הקריטריונים שלך, ולאחר מכן אשר את מפרט הייצור, MOQ, מחיר ולוח הזמנים של משלוח בנפרד.
+preparation:
+  title: מה לכלול בבקשה לדוגמה שלך
+  intro: ככל שתתאר את ההערכה בצורה מדויקת יותר, כך נוכל לאשר את המדגם הנכון ולצטט מהר יותר את תנאיו.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: תנאים מסחריים לדוגמה
+  intro: מונחים לדוגמה תלויים בדגם, בתצורה וביעד. התנאים הרלוונטיים מצוינים בהצעת המחיר לפרויקט שלך.
+  items:
+    - icon: tabler:box
+      title: כמות לדוגמא
+      body: מספר יחידות המדגם מאושר לכל פרויקט בהתבסס על המודל, התצורה והיקף ההערכה.
+    - icon: tabler:receipt
+      title: חיובים לדוגמה
+      body: חיובים לדוגמה מצוינים בהצעת המחיר לפרויקט. לא מתפרסמת בדף זה עמלת דגימה קבועה או מדיניות גורפת של דגימות חינם.
+    - icon: tabler:truck-delivery
+      title: שליח ויעד
+      body: סידור שליחים, יעד וכל דמי הובלה מאושרים בהצעת המחיר עבור הפרויקט שלך.
+    - icon: tabler:clock
+      title: תזמון לדוגמא
+      body: 'פלטפורמות מניות: כ-7 ימים. דוגמאות מותאמות אישית: כ 15 ימים. עמלת המדגם מוחזרת ברגע שההזמנות המצטברות עבור הדגם הנדגם מגיעות ל-30 יחידות.'
+    - icon: tabler:palette
+      title: דוגמאות מותאמות אישית
+      body: דוגמיות לוגו, צבע, גודל או אריזה נבדקות כהיקף פרויקט OEM/ODM לפני שהן מצוטטות.
+    - icon: tabler:file-invoice
+      title: הזמנות כרך
+      body: הזמנה בכמות מצוטטת בנפרד לאחר הערכה לדוגמה, עם MOQ, זמן אספקת ייצור ותנאי אספקה מאושרים במסמכי ההזמנה.
+faq:
+  title: שאלות נפוצות לדוגמא
+  intro: תשובות ישירות לשאלות שקונים שואלים לפני שהם מבקשים מדגם של בריכה או ספא.
+  items:
+    - question: האם נוכל לבקש דגימה לפני ביצוע הזמנה בכמות גדולה?
+      answer: כן. הערכה לדוגמה היא חלק מתהליך הקנייה B2B. בחר פלטפורמה, שלח את הבקשה לדוגמה באמצעות טופס ההצעה, ואנו נאשר את ההיקף והתנאים לדוגמה בהצעת המחיר.
+    - question: האם דוגמאות בחינם?
+      answer: עמלה לדוגמה חלה והיא מצוינת בהצעת המחיר לפרויקט. העמלה מוחזרת ברגע שההזמנות המצטברות שלך עבור הדגם הנדגם מגיעות ל-30 יחידות; הסדרי שליחים מאושרים לכל פרויקט.
+    - question: כמה זמן נמשכת דגימה?
+      answer: דגימות פלטפורמות מלאי נשלחות תוך כ-7 ימים; דוגמאות מותאמות אישית (לוגו, צבע, גודל או שינויים באריזה) לוקחות כ-15 ימים. לוח הזמנים הרלוונטי מאושר בהצעת המחיר.
+    - question: האם המדגם יכול לשאת את הלוגו שלנו או אריזה מותאמת אישית?
+      answer: שינויים בלוגו, צבע, גודל ואריזה נבדקים כהיקף OEM/ODM. שתף את הגרפיקה או המפרט שלך כדי שניתן יהיה לאשר את דרישות המדגם לפני הצעת המחיר.
+    - question: אילו מסמכים יכולים ללוות את המדגם?
+      answer: חומר רלוונטי ותיעוד תאימות נבדק מול שוק היעד שלך ומאושר לפי פרויקט. בקש את המסמכים שהשוק שלך דורש בבקשה לדוגמה.
+    - question: האם צד שלישי יכול לבדוק את הייצור?
+      answer: ניתן לארגן בדיקה של צד שלישי. היקף הבדיקה, העיתוי והעלות מאושרים לכל פרויקט.
+    - question: איזו דוגמה עלינו לבחור?
+      answer: התחל עם צורת המוצר, טווח הגדלים ועובי הדופן שמתאימים לשוק שלך. דף המפרטים מפרט את כל הגדלים הסטנדרטיים ומחירי הפניות FOB, והצוות שלנו יכול לעזור ברשימה קצרה של פלטפורמה אם אתה חולק את הדרישות שלך.
+entity:
+  title: תיאום חברה ודוגמאות
+  intro: מותג, צוות תפעול, ישות משפטית ובסיס הייצור מופיעים באופן עקבי בדפי ה-B2B שלנו.
+  items:
+    - term: מותג
+      detail: Inflatable Pool Factory
+    - term: צוות הפעלה
+      detail: Inflatable Pool Team
+    - term: ישות משפטית
+      detail: Aquafarer Sports Factory
+    - term: בסיס ייצור
+      detail: Qingdao, Shandong, China
+    - term: תיאום לדוגמה
+      detail: מטופל על ידי צוות הבריכה המתנפחת; תנאים שאושרו בהצעת המחיר
+    - term: זמן אספקה לדוגמה
+      detail: 7 ימים עבור פלטפורמות מלאי / 15 ימים עבור דוגמאות מותאמות אישית; עמלת מדגם הוחזרה ב-30 יחידות הזמנות מצטברות
+  emailPrefix: אימייל
+  phonePrefix: או התקשר
+  aboutPrefix: קרא עוד על
+  aboutLink: דף מידע
+related:
+  title: דפי B2B קשורים
+  items:
+    - label: מפרט ומחירי FOB
+      href: /products/specs
+    - label: ייצור OEM / ODM
+      href: /oem-odm
+    - label: בריכות מותג פרטי
+      href: /private-label
+    - label: תוכנית סיטונאות
+      href: /wholesale
+    - label: בקרת איכות
+      href: /quality-control
+    - label: לעסקים
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

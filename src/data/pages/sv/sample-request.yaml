@@ -1,0 +1,199 @@
+meta:
+  title: förfrågan om prov på uppblåsbar pool
+  description: Begär ett Drop-Stitch-pool- eller SPA-prov för marknadsutvärdering. Välj en plattform, dela din målmarknad och dina krav och bekräfta exempel på villkor i din offert.
+breadcrumb: Exempel på begäran
+hero:
+  eyebrow: Exempel på begäran
+  title: Begär ett prov på en uppblåsbar pool innan du bestämmer dig för volym
+  lead: Utvärdera en Drop-Stitch pool eller SPA-badkar mot din marknad, dina kunder och dina kvalitetskriterier. Välj en standardplattform nedan, berätta vad du behöver verifiera, så bekräftar vi provomfattningen och villkoren i din offert.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Starta en exempelförfrågan
+  ctaSecondary: Se specifikationer och FOB-priser
+  note: Provkvantitet, avgifter, kurirarrangemang och tidpunkt bekräftas per projekt i offerten.
+evaluation:
+  title: Vad ett prov låter dig utvärdera
+  intro: Ett prov är en fungerande produktrecension, inte ett katalogfoto. Beroende på modell och överenskommen omfattning kan du inspektera dessa punkter innan en volymbeställning.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch väggkonstruktion
+      body: Inspektera dubbelskikts PVC-väggen, sömmens finish och uppblåsta styvhet vid det rekommenderade trycket för den valda modellen.
+    - icon: tabler:ruler-2
+      title: Storlek och fotavtryck
+      body: Kontrollera det uppblåsta fotavtrycket, vägghöjden och användbar vattenyta mot din marknad, visningsutrymme och kundernas förväntningar.
+    - icon: tabler:circle-dot
+      title: Ventiler och portar
+      body: Se över ventilplacering, 38 mm-filterportar, dränerings- och säkerhetsventiler mot din pump- och tillbehörsplan.
+    - icon: tabler:package
+      title: Omslag och tillbehör
+      body: Kontrollera kåpans passform, pump, reparationssats och förvaringsväska mot den bekräftade packlistan för den valda modellen.
+    - icon: tabler:color-swatch
+      title: Färg och finish
+      body: Utvärdera den blå eller grå finishen, eller en anpassad färgriktning, under dina egna belysnings- och visningsförhållanden.
+    - icon: tabler:box
+      title: Förpackning och märkning
+      body: Granska kartong-, manual- och varumärkeskraven innan ett återförsäljarsortiment eller en egen tillverkningsserie.
+platforms:
+  title: Välj en plattform att sampla
+  intro: Fem standardplattformar täcker det aktuella utbudet. Exempelförfrågningar granskas mot den valda modellen, den begärda konfigurationen och din målmarknad.
+  sizeLabel: Storleksintervall
+  wallLabel: Vägg
+  cta: Begär detta prov
+  details: Visa produktinformation
+  helpTitle: Osäker på vilken plattform som passar?
+  helpBody: Dela din målmarknad, önskad form och storleksintervall. Vi hjälper dig att lista en standardplattform eller bekräfta om en OEM/ODM-granskning behövs.
+  helpCta: Skicka ditt krav
+  items:
+    - slug: rektangulär-Drop-Stitch-pool
+      name: Rektangulär uppblåsbar Drop-Stitch swimmingpool
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Detaljhandelsområden och projekt som behöver en definierad simbana.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Rektangulär Drop-Stitch uppblåsbar pool
+      imageFit: omslag
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: rund-blå-Drop-Stitch-pool
+      name: Rund blå uppblåsbar Drop-Stitch swimmingpool
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Familjepooler och ett klassiskt blått detaljhandelssortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Rund blå Drop-Stitch uppblåsbar pool
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: rund-blå-Drop-Stitch-pool#grå
+      name: Rund grå uppblåsbar Drop-Stitch swimmingpool
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premiumhandelssortiment och moderna utomhusmiljöer.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Rund grå Drop-Stitch uppblåsbar pool
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: badbadsrunda
+      name: Rund uppblåsbar bubbelpool SPA-pool
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakta SPA-, wellness- och gästfrihetssortiment.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Rund uppblåsbar badtunna SPA-pool med inbyggda säten
+      imageFit: innehåller
+      productHref: /products/hot-tub-round
+    - slug: badkar-torget-rect
+      name: Kvadratisk och rektangulär uppblåsbar bubbelpool SPA-pool
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Större SPA-layouter och kommersiella hotellprojekt.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadratisk uppblåsbar bubbelpool SPA-pool med inbyggda säten
+      imageFit: innehåller
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Hur provprocessen fungerar
+  intro: Exempelbegäran använder samma formulär för anbudsförfrågan som våra volymofferter, så dina produkt- och marknadsdetaljer förblir på ett ställe.
+  items:
+    - step: '1'
+      title: Välj en plattform
+      body: Välj en standardpool eller SPA-plattform nedan. Om du behöver hjälp med att lista ut, skicka din målmarknad och användningsfall istället.
+    - step: '2'
+      title: Skicka in provbegäran
+      body: Använd det befintliga formuläret för offertförfrågan med din önskade storlek, avsedda användning, målmarknad och eventuella varumärkeskrav.
+    - step: '3'
+      title: Bekräfta exempeltermer
+      body: Vi granskar begäran och bekräftar provtillgänglighet, kvantitet, avgifter, kurirarrangemang och tidpunkt i offerten.
+    - step: '4'
+      title: Utvärdera och planera produktionen
+      body: Granska provet mot dina kriterier, bekräfta sedan produktionsspecifikationen, MOQ, pris och leveransschema separat.
+preparation:
+  title: Vad du ska inkludera i din provförfrågan
+  intro: Ju mer exakt du beskriver utvärderingen, desto snabbare kan vi bekräfta rätt prov och citera dess villkor.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Exempel på kommersiella villkor
+  intro: Exempel på termer beror på modell, konfiguration och destination. Tillämpliga villkor framgår av din projektoffert.
+  items:
+    - icon: tabler:box
+      title: Provkvantitet
+      body: Antalet provenheter bekräftas per projekt baserat på modell, konfiguration och utvärderingsomfång.
+    - icon: tabler:receipt
+      title: Exempelavgifter
+      body: Exempelavgifter anges i projektofferten. Ingen fast provavgift eller generell policy för gratisprov publiceras på denna sida.
+    - icon: tabler:truck-delivery
+      title: Kurir och destination
+      body: Kurirarrangemang, destination och eventuella fraktkostnader bekräftas i offerten för ditt projekt.
+    - icon: tabler:clock
+      title: Exempel på timing
+      body: 'Lagerplattformar: cirka 7 dagar. Anpassade prover: cirka 15 dagar. Provavgiften återbetalas när kumulativa beställningar för den provade modellen når 30 st.'
+    - icon: tabler:palette
+      title: Anpassade exempel
+      body: Logotyp, färg, storlek eller förpackningsprover granskas som ett OEM/ODM-projekt innan de citeras.
+    - icon: tabler:file-invoice
+      title: Volymbeställningar
+      body: En volymorder citeras separat efter provutvärdering, med MOQ, produktionsledtid och leveransvillkor bekräftade i orderdokumenten.
+faq:
+  title: Vanliga frågor om exempel på begäran
+  intro: Direkta svar på de frågor köpare ställer innan de begär ett pool- eller SPA-prov.
+  items:
+    - question: Kan vi begära ett prov innan vi gör en volymbeställning?
+      answer: Ja. Provutvärdering är en del av B2B-köpprocessen. Välj en plattform, skicka in provbegäran via formuläret för anbudsförfrågan, så bekräftar vi provets omfattning och villkor i offerten.
+    - question: Är prover gratis?
+      answer: En provavgift tillkommer och framgår av projektofferten. Avgiften återbetalas när dina kumulativa beställningar för den provade modellen når 30 st; kurirarrangemang bekräftas per projekt.
+    - question: Hur lång tid tar ett prov?
+      answer: Lagerplattformsprover skickas inom cirka 7 dagar; anpassade prover (logotyp, färg, storlek eller förpackningsändringar) tar cirka 15 dagar. Tillämpligt schema bekräftas i offerten.
+    - question: Kan provet bära vår logotyp eller anpassade förpackning?
+      answer: Logotyp, färg, storlek och förpackningsändringar granskas som ett OEM/ODM-omfattning. Dela ditt konstverk eller specifikation så att provkraven kan bekräftas före offert.
+    - question: Vilka dokument kan åtfölja provet?
+      answer: Gällande material och efterlevnadsdokumentation granskas mot din målmarknad och bekräftas per projekt. Be om de dokument som din marknad kräver i provbegäran.
+    - question: Kan en tredje part inspektera produktionen?
+      answer: Tredjepartsbesiktning kan ordnas. Besiktningens omfattning, tidpunkt och kostnad bekräftas per projekt.
+    - question: Vilket prov ska vi välja?
+      answer: Börja med produktformen, storleksintervallet och väggtjockleken som matchar din marknad. Specifikationssidan listar alla standardstorlekar och FOB-referenspriser, och vårt team kan hjälpa till att lista en plattform om du delar dina krav.
+entity:
+  title: Samordning av företag och exempel
+  intro: Varumärke, operativt team, juridisk enhet och produktionsbas anges konsekvent på våra B2B-sidor.
+  items:
+    - term: Varumärke
+      detail: Inflatable Pool Factory
+    - term: Driftsgrupp
+      detail: Inflatable Pool Team
+    - term: Juridisk person
+      detail: Aquafarer Sports Factory
+    - term: Produktionsbas
+      detail: Qingdao, Shandong, China
+    - term: Exempel på samordning
+      detail: Hanteras av teamet för uppblåsbar pool; villkor som bekräftas i offerten
+    - term: Exempel ledtid
+      detail: 7 dagar för lagerplattformar / 15 dagar för anpassade prover; provavgift återbetalas vid 30 st kumulativa beställningar
+  emailPrefix: E-post
+  phonePrefix: eller ring
+  aboutPrefix: Läs mer på
+  aboutLink: Om sidan
+related:
+  title: Relaterade B2B-sidor
+  items:
+    - label: Specifikationer och FOB-priser
+      href: /products/specs
+    - label: OEM / ODM-tillverkning
+      href: /oem-odm
+    - label: Privata etikettpooler
+      href: /private-label
+    - label: Grosshandelsprogram
+      href: /wholesale
+    - label: Kvalitetskontroll
+      href: /quality-control
+    - label: För företag
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

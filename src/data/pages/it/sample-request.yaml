@@ -1,0 +1,199 @@
+meta:
+  title: Richiesta di campione di piscina gonfiabile
+  description: Richiedi un pool Drop-Stitch o un campione SPA per la valutazione del mercato. Scegli una piattaforma, condividi il mercato di riferimento e i requisiti e conferma i termini di esempio nel tuo preventivo.
+breadcrumb: Richiesta di campione
+hero:
+  eyebrow: Richiesta di campione
+  title: Richiedi un campione di piscina gonfiabile prima di impegnarti a volume
+  lead: Valuta una piscina o una vasca SPA Drop-Stitch rispetto al tuo mercato, ai tuoi clienti e ai tuoi criteri di qualità. Scegli una piattaforma standard di seguito, comunicaci cosa devi verificare e confermeremo l'ambito e i termini del campione nel tuo preventivo.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Avvia una richiesta di campione
+  ctaSecondary: Visualizza specifiche e prezzi FOB
+  note: La quantità del campione, le spese, la disposizione del corriere e i tempi sono confermati per progetto nel preventivo.
+evaluation:
+  title: Che campione ti consente di valutare
+  intro: Un campione è una recensione di un prodotto funzionante, non una foto di catalogo. A seconda del modello e della portata concordata, è possibile verificare questi punti prima di un ordine in grandi quantità.
+  items:
+    - icon: tabler:layers-subtract
+      title: Costruzione del muro Drop-Stitch
+      body: Ispezionare la parete PVC a doppio strato, la finitura delle giunture e la rigidità di gonfiaggio alla pressione consigliata per il modello selezionato.
+    - icon: tabler:ruler-2
+      title: Dimensioni e ingombro
+      body: Verifica l'ingombro gonfiato, l'altezza delle pareti e la superficie d'acqua utilizzabile rispetto al tuo mercato, allo spazio espositivo e alle aspettative dei clienti.
+    - icon: tabler:circle-dot
+      title: Valvole e porte
+      body: Rivedi il posizionamento delle valvole, le porte del filtro 38 mm, le valvole di scarico e di sicurezza rispetto alla pompa e al piano degli accessori.
+    - icon: tabler:package
+      title: Rivestimento e accessori
+      body: Controllare la vestibilità della copertura, la pompa, il kit di riparazione e la custodia rispetto alla lista di imballaggio confermata per il modello selezionato.
+    - icon: tabler:color-swatch
+      title: Colore e finitura
+      body: Valuta la finitura blu o grigia o una direzione di colore personalizzata, in base alle tue condizioni di illuminazione e di esposizione al dettaglio.
+    - icon: tabler:box
+      title: Imballaggio ed etichettatura
+      body: Esamina i requisiti di cartone, manuale e marchio prima di una gamma di vendita al dettaglio o di un ciclo di produzione con marchio del distributore.
+platforms:
+  title: Scegli una piattaforma da provare
+  intro: Cinque piattaforme standard coprono la gamma attuale. Le richieste di campioni vengono esaminate rispetto al modello selezionato, alla configurazione richiesta e al mercato di riferimento.
+  sizeLabel: Intervallo di dimensioni
+  wallLabel: Muro
+  cta: Richiedi questo campione
+  details: Visualizza i dettagli del prodotto
+  helpTitle: Non sei sicuro di quale piattaforma sia adatta?
+  helpBody: Condividi il tuo mercato target, la forma preferita e la gamma di dimensioni. Aiuteremo a selezionare una piattaforma standard o a confermare se è necessaria una revisione OEM/ODM.
+  helpCta: Invia la tua richiesta
+  items:
+    - slug: piscina-rettangolare-Drop-Stitch
+      name: Piscina rettangolare gonfiabile Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Gamma di vendita al dettaglio e progetti che necessitano di una corsia di nuoto definita.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Piscina gonfiabile rettangolare Drop-Stitch
+      imageFit: copertina
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: piscina-rotonda-blu-Drop-Stitch
+      name: Piscina rotonda gonfiabile blu Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Piscine per famiglie e un classico assortimento di vendita al dettaglio blu.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Piscina gonfiabile rotonda Drop-Stitch blu
+      imageFit: copertina
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: tondo-blu-Drop-Stitch-pool#grigio
+      name: Piscina rotonda grigia gonfiabile Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Gamma di vendita al dettaglio premium e moderne ambientazioni per esterni.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Piscina gonfiabile rotonda Drop-Stitch grigia
+      imageFit: copertina
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: vasca idromassaggio-round
+      name: Piscina SPA con vasca idromassaggio gonfiabile rotonda
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Assortimenti SPA compatti, benessere e ospitalità.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Vasca idromassaggio rotonda gonfiabile SPA con sedili integrati
+      imageFit: contenere
+      productHref: /products/hot-tub-round
+    - slug: vasca-quadrata-rettangolare
+      name: Piscina SPA Gonfiabile Quadrata e Rettangolare
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Layout SPA più grandi e progetti di ospitalità commerciale.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Vasca idromassaggio quadrata gonfiabile SPA con sedili integrati
+      imageFit: contenere
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Come funziona il processo di campionamento
+  intro: La richiesta di campione utilizza lo stesso modulo RFQ delle nostre quotazioni di volume, quindi i dettagli del prodotto e del mercato rimangono in un unico posto.
+  items:
+    - step: '1'
+      title: Seleziona una piattaforma
+      body: Scegli una piscina standard o una piattaforma SPA di seguito. Se hai bisogno di aiuto per la selezione, invia invece il tuo mercato target e il caso d'uso.
+    - step: '2'
+      title: Invia la richiesta di campione
+      body: Utilizza il modulo RFQ esistente con la dimensione preferita, l'uso previsto, il mercato di riferimento ed eventuali requisiti di branding.
+    - step: '3'
+      title: Conferma i termini di esempio
+      body: Esaminiamo la richiesta e confermiamo la disponibilità del campione, la quantità, le spese, la disposizione del corriere e i tempi nel preventivo.
+    - step: '4'
+      title: Valutare e pianificare la produzione
+      body: Esamina il campione in base ai tuoi criteri, quindi conferma separatamente le specifiche di produzione, il MOQ, il prezzo e il programma di consegna.
+preparation:
+  title: Cosa includere nella richiesta del campione
+  intro: Quanto più precisamente descrivi la valutazione, tanto più velocemente potremo confermare il campione giusto e citarne i termini.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Termini commerciali di esempio
+  intro: I termini di esempio dipendono dal modello, dalla configurazione e dalla destinazione. I termini applicabili sono indicati nel preventivo del progetto.
+  items:
+    - icon: tabler:box
+      title: Quantità del campione
+      body: Il numero di unità campione viene confermato per progetto in base al modello, alla configurazione e all'ambito di valutazione.
+    - icon: tabler:receipt
+      title: Costi del campione
+      body: I costi dei campioni sono indicati nel preventivo del progetto. In questa pagina non viene pubblicata alcuna tariffa fissa per il campione o politica generale di campionamento gratuito.
+    - icon: tabler:truck-delivery
+      title: Corriere e destinazione
+      body: La disposizione del corriere, la destinazione e le eventuali spese di trasporto sono confermate nel preventivo per il tuo progetto.
+    - icon: tabler:clock
+      title: Tempistica del campione
+      body: 'Piattaforme azionarie: circa 7 giorni. Campioni personalizzati: circa 15 giorni. La tariffa del campione viene rimborsata una volta che gli ordini cumulativi per il modello campionato raggiungono i 30 pezzi.'
+    - icon: tabler:palette
+      title: Campioni personalizzati
+      body: I campioni di logo, colore, dimensione o imballaggio vengono esaminati come ambito del progetto OEM/ODM prima di essere quotati.
+    - icon: tabler:file-invoice
+      title: Ordini di volume
+      body: Un ordine di volume viene quotato separatamente dopo la valutazione del campione, con MOQ, tempi di produzione e termini di consegna confermati nei documenti dell'ordine.
+faq:
+  title: Domande frequenti sulla richiesta di campione
+  intro: Risposte dirette alle domande che gli acquirenti pongono prima di richiedere un campione di piscina o SPA.
+  items:
+    - question: Possiamo richiedere un campione prima di effettuare un ordine di volume?
+      answer: Sì. La valutazione del campione fa parte del processo di acquisto B2B. Scegli una piattaforma, invia la richiesta del campione tramite il modulo RFQ e confermeremo l'ambito e i termini del campione nel preventivo.
+    - question: I campioni sono gratuiti?
+      answer: Si applica una tariffa campione, indicata nel preventivo del progetto. La tariffa verrà rimborsata una volta che gli ordini cumulativi per il modello campionato raggiungono i 30 pezzi; le modalità di corriere sono confermate per progetto.
+    - question: Quanto tempo richiede un campione?
+      answer: I campioni della piattaforma stock vengono spediti in circa 7 giorni; i campioni personalizzati (modifiche logo, colore, taglia o confezione) richiedono circa 15 giorni. Il programma applicabile è confermato nel preventivo.
+    - question: Il campione può riportare il nostro logo o una confezione personalizzata?
+      answer: Le modifiche al logo, al colore, alle dimensioni e alla confezione vengono esaminate come ambito OEM/ODM. Condividi la tua grafica o specifica in modo che i requisiti del campione possano essere confermati prima del preventivo.
+    - question: Quali documenti possono accompagnare il campione?
+      answer: Il materiale applicabile e la documentazione di conformità vengono esaminati rispetto al mercato di riferimento e confermati per progetto. Richiedi i documenti richiesti dal tuo mercato nella richiesta del campione.
+    - question: Una terza parte può ispezionare la produzione?
+      answer: È possibile organizzare un'ispezione di terze parti. L'ambito dell'ispezione, i tempi e i costi sono confermati per progetto.
+    - question: Quale campione dovremmo scegliere?
+      answer: Inizia con la forma del prodotto, la gamma di dimensioni e lo spessore delle pareti adatti al tuo mercato. La pagina delle specifiche elenca tutte le dimensioni standard e i prezzi di riferimento FOB e il nostro team può aiutarti a selezionare una piattaforma se condividi le tue esigenze.
+entity:
+  title: Coordinamento Aziendale e Campione
+  intro: Marchio, team operativo, entità legale e base produttiva sono indicati in modo coerente nelle nostre pagine B2B.
+  items:
+    - term: Marchio
+      detail: Inflatable Pool Factory
+    - term: Squadra operativa
+      detail: Inflatable Pool Team
+    - term: Persona giuridica
+      detail: Aquafarer Sports Factory
+    - term: Base produttiva
+      detail: Qingdao, Shandong, China
+    - term: Coordinamento del campione
+      detail: Gestito dal team della piscina gonfiabile; termini confermati nel preventivo
+    - term: Tempo di consegna del campione
+      detail: 7 giorni per piattaforme stock / 15 giorni per campioni personalizzati; tariffa del campione rimborsata per ordini cumulativi di 30 pezzi
+  emailPrefix: E-mail
+  phonePrefix: o chiama
+  aboutPrefix: Leggi ulteriori informazioni su
+  aboutLink: Informazioni sulla pagina
+related:
+  title: Pagine B2B correlate
+  items:
+    - label: Specifiche e prezzi FOB
+      href: /products/specs
+    - label: Produzione OEM/ODM
+      href: /oem-odm
+    - label: Pool di marchi privati
+      href: /private-label
+    - label: Programma di vendita all'ingrosso
+      href: /wholesale
+    - label: Controllo qualità
+      href: /quality-control
+    - label: Per le imprese
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

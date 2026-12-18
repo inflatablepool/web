@@ -1,0 +1,199 @@
+meta:
+  title: Prošnja za vzorec napihljivega bazena
+  description: Zahtevajte vzorec skupine Drop-Stitch ali SPA za oceno trga. Izberite platformo, delite svoj ciljni trg in zahteve ter potrdite vzorčne pogoje v svoji ponudbi.
+breadcrumb: Vzorec zahteve
+hero:
+  eyebrow: Vzorec zahteve
+  title: Zahtevajte vzorec napihljivega bazena, preden se zavežete k količini
+  lead: Ocenite bazen Drop-Stitch ali SPA kad glede na vaš trg, vaše stranke in vaša merila kakovosti. Spodaj izberite standardno platformo, povejte nam, kaj morate preveriti, in potrdili bomo vzorčni obseg in pogoje v vaši ponudbi.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Začni vzorčno zahtevo
+  ctaSecondary: Oglejte si specifikacije in cene FOB
+  note: Vzorčna količina, stroški, dogovor s kurirjem in čas so potrjeni za posamezen projekt v ponudbi.
+evaluation:
+  title: Kakšen vzorec vam omogoča oceno
+  intro: Vzorec je delujoča ocena izdelka in ne kataloška fotografija. Odvisno od modela in dogovorjenega obsega lahko te točke pregledate pred naročilom količine.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch stenska konstrukcija
+      body: Preglejte dvoslojno steno PVC, zaključek šiva in napihnjeno togost pri priporočenem tlaku za izbrani model.
+    - icon: tabler:ruler-2
+      title: Velikost in odtis
+      body: Preverite napihnjen odtis, višino stene in uporabno vodno površino glede na vaš trg, razstavni prostor in pričakovanja strank.
+    - icon: tabler:circle-dot
+      title: Ventili in vrata
+      body: Preglejte postavitev ventilov, odprtine filtrov 38 mm, odtočne in varnostne ventile glede na načrt črpalke in dodatne opreme.
+    - icon: tabler:package
+      title: Ogled in dodatki
+      body: Preverite prileganje pokrova, črpalko, komplet za popravilo in vključene vrečke za shranjevanje glede na potrjeni seznam pakiranja za izbrani model.
+    - icon: tabler:color-swatch
+      title: Barva in zaključek
+      body: Ocenite modro ali sivo prevleko ali barvno usmeritev po meri glede na lastno osvetlitev in pogoje maloprodajnega prikaza.
+    - icon: tabler:box
+      title: Pakiranje in označevanje
+      body: Preglejte zahteve glede kartona, priročnika in blagovne znamke pred prodajo na drobno ali proizvodno serijo zasebne blagovne znamke.
+platforms:
+  title: Izberite platformo za vzorčenje
+  intro: Pet standardnih platform pokriva trenutno ponudbo. Vzorčne zahteve se pregledajo glede na izbrani model, zahtevano konfiguracijo in vaš ciljni trg.
+  sizeLabel: Razpon velikosti
+  wallLabel: Zid
+  cta: Zahtevaj ta vzorec
+  details: Oglejte si podrobnosti izdelka
+  helpTitle: Ne veste, katera platforma ustreza?
+  helpBody: Deli svoj ciljni trg, želeno obliko in obseg velikosti. Pomagali vam bomo izbrati standardno platformo ali potrditi, ali je potreben pregled OEM/ODM.
+  helpCta: Pošljite svojo zahtevo
+  items:
+    - slug: pravokotni-Drop-Stitch-bazen
+      name: Pravokotni napihljiv plavalni bazen Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Maloprodajne ponudbe in projekti, ki potrebujejo določeno plavalno stezo.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Pravokotni napihljiv bazen Drop-Stitch
+      imageFit: naslov
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: okrogel-moder-Drop-Stitch-bazen
+      name: Okrogel moder napihljiv bazen Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Družinski bazeni in klasični modri maloprodajni asortiman.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Okrogel moder napihljiv bazen Drop-Stitch
+      imageFit: naslov
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: okrogla-modra-Drop-Stitch-bazen#siva
+      name: Okrogel siv napihljiv plavalni bazen Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premijum maloprodajni asortiman in sodobna postavitev na prostem.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Okrogel siv napihljiv bazen Drop-Stitch
+      imageFit: naslov
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: krog masažne kadi
+      name: Okrogel napihljiv masažni SPA bazen
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Compact SPA, wellness in gostinski izbor.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Okrogla napihljiva masažna kad SPA bazen z vgrajenimi sedeži
+      imageFit: vsebujejo
+      productHref: /products/hot-tub-round
+    - slug: vroča-kad-kvadratna-pravokotna
+      name: Kvadratni in pravokotni napihljivi SPA bazen z masažno kadjo
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Večji načrti SPA in komercialni gostinski projekti.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadraten napihljiv masažni SPA bazen z vgrajenimi sedeži
+      imageFit: vsebujejo
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Kako deluje postopek vzorčenja
+  intro: Vzorčna zahteva uporablja isti obrazec RFQ kot naše količinske ponudbe, tako da vaši podatki o izdelku in trgu ostanejo na enem mestu.
+  items:
+    - step: '1'
+      title: Izberite platformo
+      body: Spodaj izberite standardni bazen ali SPA platformo. Če potrebujete pomoč pri ožjem izboru, namesto tega pošljite svoj ciljni trg in primer uporabe.
+    - step: '2'
+      title: Oddajte vzorčno zahtevo
+      body: Uporabite obstoječi obrazec RFQ z želeno velikostjo, predvideno uporabo, ciljnim trgom in zahtevami glede blagovne znamke.
+    - step: '3'
+      title: Potrdite vzorčne pogoje
+      body: Pregledamo zahtevo in potrdimo razpoložljivost vzorca, količino, stroške, kurirsko službo in časovni okvir v ponudbi.
+    - step: '4'
+      title: Ocenite in načrtujte proizvodnjo
+      body: Preglejte vzorec glede na vaša merila, nato ločeno potrdite proizvodno specifikacijo, MOQ, ceno in razpored dostave.
+preparation:
+  title: Kaj vključiti v svojo zahtevo za vzorec
+  intro: Natančneje kot opišete oceno, hitreje lahko potrdimo pravi vzorec in navedemo njegove pogoje.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Vzorci komercialnih pogojev
+  intro: Vzorci pogojev so odvisni od modela, konfiguracije in cilja. Veljavni pogoji so navedeni v vaši projektni ponudbi.
+  items:
+    - icon: tabler:box
+      title: Vzorčna količina
+      body: Število vzorčnih enot je potrjeno na projekt na podlagi modela, konfiguracije in obsega vrednotenja.
+    - icon: tabler:receipt
+      title: Vzorci stroškov
+      body: Vzorci stroškov so navedeni v ponudbi projekta. Na tej strani ni objavljena nobena fiksna pristojbina za vzorce ali splošna politika brezplačnih vzorcev.
+    - icon: tabler:truck-delivery
+      title: Kurir in cilj
+      body: Dogovor o kurirju, namembni kraj in vsi stroški prevoza so potrjeni v ponudbi za vaš projekt.
+    - icon: tabler:clock
+      title: Vzorec časa
+      body: 'Boržne platforme: približno 7 dni. Prilagojeni vzorci: približno 15 dni. Pristojbina za vzorec se povrne, ko kumulativna naročila za vzorčeni model dosežejo 30 kosov.'
+    - icon: tabler:palette
+      title: Vzorci po meri
+      body: Logotip, barva, velikost ali vzorci embalaže so pregledani kot obseg projekta OEM/ODM, preden so navedeni.
+    - icon: tabler:file-invoice
+      title: Količinska naročila
+      body: Količinsko naročilo je navedeno ločeno po oceni vzorca, pri čemer so MOQ, dobavni rok proizvodnje in dobavni pogoji potrjeni v naročilni dokumentaciji.
+faq:
+  title: Vzorec pogostih vprašanj o zahtevi
+  intro: Neposredni odgovori na vprašanja, ki si jih kupci zastavijo, preden zahtevajo vzorec bazena ali SPA.
+  items:
+    - question: Ali lahko pred oddajo količinskega naročila zahtevamo vzorec?
+      answer: Da. Vrednotenje vzorcev je del nakupovalnega procesa B2B. Izberite platformo, oddajte vzorčno zahtevo prek obrazca RFQ in potrdili bomo vzorčni obseg in pogoje v ponudbi.
+    - question: Ali so vzorci brezplačni?
+      answer: Zaračuna se pristojbina za vzorec, ki je navedena v ponudbi projekta. Pristojbina se povrne, ko vaša kumulativna naročila za vzorčeni model dosežejo 30 kosov; kurirski dogovori so potrjeni na projekt.
+    - question: Kako dolgo traja vzorec?
+      answer: Vzorci platforme zalog so poslani v približno 7 dneh; prilagojeni vzorci (spremembe logotipa, barve, velikosti ali embalaže) trajajo približno 15 dni. Veljavni urnik je potrjen v ponudbi.
+    - question: Ali lahko vzorec vsebuje naš logotip ali embalažo po meri?
+      answer: Spremembe logotipa, barve, velikosti in embalaže so pregledane kot obseg OEM/ODM. Delite svoje umetniško delo ali specifikacijo, tako da je mogoče vzorčne zahteve potrditi pred ponudbo.
+    - question: Kateri dokumenti lahko spremljajo vzorec?
+      answer: Uporabni material in dokumentacija o skladnosti se pregleda glede na vaš ciljni trg in potrdi za vsak projekt. V vzorčni zahtevi zahtevajte dokumente, ki jih zahteva vaš trg.
+    - question: Ali lahko tretja oseba pregleda proizvodnjo?
+      answer: Dogovorite se lahko za pregled tretje osebe. Obseg inšpekcijskega pregleda, časovni okvir in stroški so potrjeni za vsak projekt.
+    - question: Kateri vzorec naj izberemo?
+      answer: Začnite z obliko izdelka, obsegom velikosti in debelino stene, ki ustrezajo vašemu trgu. Na strani s specifikacijami so navedene vse standardne velikosti in referenčne cene FOB, naša ekipa pa vam lahko pomaga pri izboru platforme, če se strinjate z vašimi zahtevami.
+entity:
+  title: Koordinacija podjetij in vzorcev
+  intro: Blagovna znamka, operativna ekipa, pravna oseba in proizvodna baza so dosledno navedeni na naših straneh B2B.
+  items:
+    - term: Blagovna znamka
+      detail: Inflatable Pool Factory
+    - term: Operativna ekipa
+      detail: Inflatable Pool Team
+    - term: Pravna oseba
+      detail: Aquafarer Sports Factory
+    - term: Proizvodna baza
+      detail: Qingdao, Shandong, China
+    - term: Usklajevanje vzorcev
+      detail: Upravlja ekipa za napihljive bazene; pogoji potrjeni v predračunu
+    - term: Vzorec dobave časa
+      detail: 7 dni za platforme zalog / 15 dni za prilagojene vzorce; pristojbina za vzorec se povrne pri kumulativnih naročilih 30 kosov
+  emailPrefix: E-pošta
+  phonePrefix: ali pokličite
+  aboutPrefix: Preberite več na
+  aboutLink: Stran o tem
+related:
+  title: Sorodne B2B strani
+  items:
+    - label: Specifikacije in cene FOB
+      href: /products/specs
+    - label: OEM / ODM proizvodnja
+      href: /oem-odm
+    - label: Zbirke zasebnih blagovnih znamk
+      href: /private-label
+    - label: Program veleprodaje
+      href: /wholesale
+    - label: Kontrola kakovosti
+      href: /quality-control
+    - label: Za podjetja
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

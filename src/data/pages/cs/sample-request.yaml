@@ -1,0 +1,199 @@
+meta:
+  title: Požadavek na vzorek nafukovacího bazénu
+  description: Vyžádejte si vzorek fondu Drop-Stitch nebo SPA pro hodnocení trhu. Vyberte si platformu, sdílejte svůj cílový trh a požadavky a potvrďte vzorové podmínky ve své nabídce.
+breadcrumb: Vzorový požadavek
+hero:
+  eyebrow: Vzorový požadavek
+  title: Požádejte o vzorek nafukovacího bazénu, než se zavážete k objemu
+  lead: Zhodnoťte bazén nebo vířivku Drop-Stitch podle vašeho trhu, vašich zákazníků a vašich kritérií kvality. Níže vyberte standardní platformu, řekněte nám, co potřebujete ověřit, a my vám potvrdíme vzorový rozsah a podmínky ve vaší nabídce.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Spusťte vzorový požadavek
+  ctaSecondary: Zobrazit specifikace a ceny FOB
+  note: Množství vzorku, poplatky, kurýrní ujednání a načasování jsou potvrzeny pro projekt v nabídce.
+evaluation:
+  title: Jaký vzorek vám umožní vyhodnotit
+  intro: Ukázka je funkční recenze produktu, nikoli katalogová fotografie. V závislosti na modelu a dohodnutém rozsahu můžete tyto body zkontrolovat před hromadnou objednávkou.
+  items:
+    - icon: tabler:layers-subtract
+      title: Stěnová konstrukce Drop-Stitch
+      body: Zkontrolujte dvouvrstvou stěnu PVC, povrchovou úpravu švů a tuhost nafouknutí při doporučeném tlaku pro vybraný model.
+    - icon: tabler:ruler-2
+      title: Velikost a půdorys
+      body: Porovnejte nafouknutý půdorys, výšku stěny a použitelnou vodní plochu ve srovnání s vaším trhem, výstavním prostorem a očekáváními zákazníků.
+    - icon: tabler:circle-dot
+      title: Ventily a porty
+      body: Zkontrolujte umístění ventilu, porty filtru 38 mm, vypouštěcí a bezpečnostní ventily podle plánu čerpadla a příslušenství.
+    - icon: tabler:package
+      title: Kryt a příslušenství
+      body: Porovnejte usazení krytu, pumpy, sady na opravu a úložného sáčku podle seznamu balení potvrzeného pro vybraný model.
+    - icon: tabler:color-swatch
+      title: Barva a povrchová úprava
+      body: Vyhodnoťte modrou nebo šedou povrchovou úpravu nebo vlastní směr barev podle vlastních světelných podmínek a podmínek maloobchodního zobrazení.
+    - icon: tabler:box
+      title: Balení a označování
+      body: Před uvedením maloobchodního sortimentu nebo výroby pod privátní značkou zkontrolujte požadavky na karton, příručku a značku.
+platforms:
+  title: Vyberte platformu k ukázce
+  intro: Současnou řadu pokrývá pět standardních platforem. Vzorové požadavky jsou posuzovány podle vybraného modelu, požadované konfigurace a vašeho cílového trhu.
+  sizeLabel: Rozsah velikostí
+  wallLabel: Stěna
+  cta: Vyžádejte si tento vzorek
+  details: Zobrazit podrobnosti o produktu
+  helpTitle: Nejste si jisti, která platforma se hodí?
+  helpBody: Sdílejte svůj cílový trh, preferovaný tvar a rozsah velikostí. Pomůžeme vybrat standardní platformu do užšího výběru nebo potvrdíme, zda je potřeba revize OEM/ODM.
+  helpCta: Zašlete svůj požadavek
+  items:
+    - slug: obdélníkový-Drop-Stitch-bazén
+      name: Obdélníkový nafukovací bazén Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Maloobchodní sortimenty a projekty, které vyžadují definovanou plaveckou dráhu.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Obdélníkový nafukovací bazén Drop-Stitch
+      imageFit: obálka
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: kulatý-modrý-Drop-Stitch-pool
+      name: Kulatý modrý nafukovací bazén Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Rodinné bazény a klasický modrý maloobchodní sortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Kulatý modrý nafukovací bazén Drop-Stitch
+      imageFit: obálka
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: kulatý-modrý-Drop-Stitch-pool#grey
+      name: Kulatý šedý nafukovací bazén Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Prémiové maloobchodní řady a moderní venkovní prostředí.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Kulatý šedý nafukovací bazén Drop-Stitch
+      imageFit: obálka
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: vířivá vana
+      name: Kulatá nafukovací vířivka SPA bazén
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompaktní sortiment SPA, wellness a pohostinství.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Kulatý nafukovací bazén s vířivkou SPA s vestavěnými sedadly
+      imageFit: obsahují
+      productHref: /products/hot-tub-round
+    - slug: horká vana-čtverec-obdélník
+      name: Čtvercový a obdélníkový nafukovací bazén SPA s vířivkou
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Větší rozvržení SPA a komerční projekty pohostinství.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Čtvercový nafukovací bazén SPA s vířivkou se zabudovanými sedadly
+      imageFit: obsahují
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Jak funguje ukázkový proces
+  intro: Vzorový požadavek používá stejný formulář RFQ jako naše objemové nabídky, takže podrobnosti o vašem produktu a trhu zůstanou na jednom místě.
+  items:
+    - step: '1'
+      title: Vyberte platformu
+      body: Níže vyberte standardní bazén nebo platformu SPA. Pokud potřebujete pomoc s užším výběrem, pošlete místo toho svůj cílový trh a případ použití.
+    - step: '2'
+      title: Odešlete vzorovou žádost
+      body: Použijte existující formulář RFQ s preferovanou velikostí, zamýšleným použitím, cílovým trhem a jakýmikoli požadavky na značku.
+    - step: '3'
+      title: Potvrďte vzorové podmínky
+      body: Zkontrolujeme žádost a potvrdíme dostupnost vzorku, množství, poplatky, kurýrní ujednání a načasování v nabídce.
+    - step: '4'
+      title: Vyhodnoťte a naplánujte výrobu
+      body: Zkontrolujte vzorek podle svých kritérií a poté samostatně potvrďte výrobní specifikaci, MOQ, cenu a harmonogram dodávek.
+preparation:
+  title: Co zahrnout do vaší vzorové žádosti
+  intro: Čím přesněji popíšete hodnocení, tím rychleji potvrdíme správný vzorek a uvedeme jeho podmínky.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Vzorové obchodní podmínky
+  intro: Vzorové termíny závisí na modelu, konfiguraci a cíli. Příslušné podmínky jsou uvedeny ve vaší nabídce projektu.
+  items:
+    - icon: tabler:box
+      title: Vzorkové množství
+      body: Počet jednotek vzorku je potvrzen na projekt na základě modelu, konfigurace a rozsahu hodnocení.
+    - icon: tabler:receipt
+      title: Ukázkové poplatky
+      body: Vzorové poplatky jsou uvedeny v nabídce projektu. Na této stránce nejsou zveřejněny žádné fixní poplatky za vzorky ani všeobecné zásady bezplatného vzorku.
+    - icon: tabler:truck-delivery
+      title: Kurier a místo určení
+      body: Domluva kurýra, místo určení a případné poplatky za dopravu jsou potvrzeny v nabídce pro váš projekt.
+    - icon: tabler:clock
+      title: Ukázkové načasování
+      body: 'Skladové platformy: přibližně 7 dní. Přizpůsobené vzorky: asi 15 dní. Poplatek za vzorek je vrácen, jakmile kumulativní objednávky na vzorkovaný model dosáhnou 30 ks.'
+    - icon: tabler:palette
+      title: Vlastní vzorky
+      body: Vzorky loga, barvy, velikosti nebo balení jsou před uvedením cenové nabídky přezkoumány jako rozsah projektu OEM/ODM.
+    - icon: tabler:file-invoice
+      title: Množství objednávek
+      body: Množstevní objednávka je uvedena samostatně po vyhodnocení vzorku, přičemž MOQ, dodací lhůta výroby a dodací podmínky jsou potvrzeny v objednávkových dokumentech.
+faq:
+  title: Ukázka nejčastějších dotazů
+  intro: Přímé odpovědi na otázky, které si kupující kladou před žádostí o vzorek bazénu nebo SPA.
+  items:
+    - question: Můžeme si před zadáním objemové objednávky vyžádat vzorek?
+      answer: Ano. Vyhodnocení vzorku je součástí B2B nákupního procesu. Vyberte platformu, odešlete vzorový požadavek prostřednictvím formuláře RFQ a my vám potvrdíme rozsah vzorku a podmínky v nabídce.
+    - question: Jsou vzorky zdarma?
+      answer: Uplatňuje se vzorový poplatek, který je uveden v nabídce projektu. Poplatek bude vrácen, jakmile vaše kumulativní objednávky na vzorkovaný model dosáhnou 30 ks; kurýrní ujednání jsou potvrzena pro každý projekt.
+    - question: Jak dlouho vzorek trvá?
+      answer: Vzorky ze skladové platformy budou odeslány přibližně za 7 dní; přizpůsobené vzorky (změny loga, barvy, velikosti nebo balení) trvají asi 15 dní. Platný harmonogram je potvrzen v nabídce.
+    - question: Může vzorek nést naše logo nebo vlastní balení?
+      answer: Změny loga, barvy, velikosti a balení jsou posuzovány jako rozsah OEM/ODM. Sdílejte své umělecké dílo nebo specifikaci, aby bylo možné potvrdit požadavky na vzorek před cenovou nabídkou.
+    - question: Jaké dokumenty mohou doprovázet vzorek?
+      answer: Použitelný materiál a dokumentace shody je posouzena podle vašeho cílového trhu a potvrzena pro každý projekt. Ve vzorové žádosti si vyžádejte dokumenty, které váš trh vyžaduje.
+    - question: Může třetí strana kontrolovat výrobu?
+      answer: Lze zajistit kontrolu třetí stranou. Rozsah kontroly, načasování a náklady jsou potvrzeny pro každý projekt.
+    - question: Jaký vzorek bychom si měli vybrat?
+      answer: Začněte tvarem produktu, rozsahem velikostí a tloušťkou stěny, které odpovídají vašemu trhu. Stránka se specifikacemi uvádí všechny standardní velikosti a referenční ceny FOB a náš tým vám může pomoci vybrat platformu, pokud sdílíte své požadavky.
+entity:
+  title: Koordinace společnosti a vzorku
+  intro: Značka, provozní tým, právní subjekt a výrobní základna jsou konzistentně uvedeny na našich B2B stránkách.
+  items:
+    - term: Značka
+      detail: Inflatable Pool Factory
+    - term: Operační tým
+      detail: Inflatable Pool Team
+    - term: Právnická osoba
+      detail: Aquafarer Sports Factory
+    - term: Výrobní základna
+      detail: Qingdao, Shandong, China
+    - term: Koordinace vzorků
+      detail: Ovládá tým nafukovacího bazénu; podmínky potvrzené v nabídce
+    - term: Ukázková dodací lhůta
+      detail: 7 dní pro skladové platformy / 15 dní pro přizpůsobené vzorky; poplatek za vzorek vrácen u 30 ks kumulativních objednávek
+  emailPrefix: E-mail
+  phonePrefix: nebo zavolejte
+  aboutPrefix: Přečtěte si více na
+  aboutLink: O stránce
+related:
+  title: Související stránky B2B
+  items:
+    - label: Specifikace a ceny FOB
+      href: /products/specs
+    - label: OEM / ODM výroba
+      href: /oem-odm
+    - label: Skupiny soukromých značek
+      href: /private-label
+    - label: Velkoobchodní program
+      href: /wholesale
+    - label: Kontrola kvality
+      href: /quality-control
+    - label: Pro firmy
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

@@ -1,0 +1,199 @@
+meta:
+  title: Şişme Havuz Numune Talebi
+  description: Pazar değerlendirmesi için bir Drop-Stitch havuzu veya SPA örneği talep edin. Bir platform seçin, hedef pazarınızı ve gereksinimlerinizi paylaşın ve teklifinizdeki örnek koşulları onaylayın.
+breadcrumb: Numune İsteği
+hero:
+  eyebrow: Numune İsteği
+  title: Hacim Taahhüt Etmeden Önce Şişme Havuz Örneği İsteyin
+  lead: Drop-Stitch havuzunu veya SPA küvetini pazarınıza, müşterilerinize ve kalite kriterlerinize göre değerlendirin. Aşağıdan standart bir platform seçin, neyi doğrulamanız gerektiğini bize söyleyin; biz de teklifinizdeki örnek kapsamı ve şartları onaylayalım.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Örnek istek başlat
+  ctaSecondary: Teknik özellikleri ve FOB fiyatlarını görüntüleyin
+  note: Numune miktarı, ücretler, kurye düzenlemesi ve zamanlaması teklifte proje başına teyit edilir.
+evaluation:
+  title: Bir Örnek Neyi Değerlendirmenize Olanak Sağlar?
+  intro: Örnek, katalog fotoğrafı değil, çalışan bir ürün incelemesidir. Modele ve kararlaştırılan kapsama bağlı olarak toplu sipariş öncesinde bu noktaları inceleyebilirsiniz.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch duvar yapısı
+      body: Çift katmanlı PVC duvarını, dikiş yüzeyini ve şişirilmiş sertliği seçilen model için önerilen basınçta inceleyin.
+    - icon: tabler:ruler-2
+      title: Boyut ve kapladığı alan
+      body: Şişirilmiş ayak izini, duvar yüksekliğini ve kullanılabilir su alanını pazarınıza, teşhir alanınıza ve müşteri beklentilerine göre kontrol edin.
+    - icon: tabler:circle-dot
+      title: Vanalar ve bağlantı noktaları
+      body: Vana yerleşimini, 38 mm filtre portlarını, drenaj ve emniyet valflerini pompa ve aksesuar planınıza göre inceleyin.
+    - icon: tabler:package
+      title: Kapak ve aksesuarlar
+      body: Kapak yerleşimini, pompayı, tamir setini ve saklama çantası içeriğini seçilen model için onaylanan paketleme listesine göre kontrol edin.
+    - icon: tabler:color-swatch
+      title: Renk ve kaplama
+      body: Mavi veya gri kaplamayı veya özel renk yönünü kendi aydınlatma ve perakende teşhir koşullarınıza göre değerlendirin.
+    - icon: tabler:box
+      title: Paketleme ve etiketleme
+      body: Perakende ürün yelpazesi veya özel etiketli üretim çalıştırmasından önce karton, kılavuz ve markalama gerekliliklerini gözden geçirin.
+platforms:
+  title: Örneklemek İçin Bir Platform Seçin
+  intro: Beş standart platform mevcut ürün yelpazesini kapsamaktadır. Numune talepleri seçilen modele, talep edilen konfigürasyona ve hedef pazarınıza göre incelenir.
+  sizeLabel: Boyut aralığı
+  wallLabel: Duvar
+  cta: Bu örneği talep edin
+  details: Ürün ayrıntılarını görüntüle
+  helpTitle: Hangi platformun uygun olduğundan emin değil misiniz?
+  helpBody: Hedef pazarınızı, tercih ettiğiniz şekli ve boyut aralığını paylaşın. Standart bir platformun kısa listeye alınmasına yardımcı olacağız veya OEM/ODM incelemesinin gerekli olup olmadığını teyit edeceğiz.
+  helpCta: İhtiyacınızı gönderin
+  items:
+    - slug: dikdörtgen-Drop-Stitch-havuzu
+      name: Dikdörtgen Şişme Drop-Stitch Yüzme Havuzu
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Tanımlanmış bir yüzme şeridine ihtiyaç duyan perakende satış alanları ve projeler.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Dikdörtgen Drop-Stitch şişme yüzme havuzu
+      imageFit: kapak
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: yuvarlak-mavi-Drop-Stitch-havuz
+      name: Yuvarlak Mavi Şişme Drop-Stitch Yüzme Havuzu
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Aile havuzları ve klasik mavi perakende çeşitleri.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Yuvarlak mavi Drop-Stitch şişme yüzme havuzu
+      imageFit: kapak
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: yuvarlak-mavi-Drop-Stitch-havuz#gri
+      name: Yuvarlak Gri Şişme Drop-Stitch Yüzme Havuzu
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Birinci sınıf perakende çeşitleri ve modern dış mekan ayarları.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Yuvarlak gri Drop-Stitch şişme yüzme havuzu
+      imageFit: kapak
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: sıcak küvet turu
+      name: Yuvarlak Şişme Jakuzi SPA Havuzu
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakt SPA, sağlıklı yaşam ve konaklama çeşitleri.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Yerleşik koltuklara sahip yuvarlak şişme spa küveti SPA havuzu
+      imageFit: içeriyor
+      productHref: /products/hot-tub-round
+    - slug: jakuzi-kare-dikdörtgen
+      name: Kare ve Dikdörtgen Şişme Jakuzi SPA Havuzu
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Daha büyük SPA düzenleri ve ticari konaklama projeleri.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Yerleşik koltuklara sahip kare şişme spa küveti SPA havuzu
+      imageFit: içeriyor
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Örnek Süreç Nasıl Çalışır?
+  intro: Numune talebi, toplu tekliflerimizle aynı RFQ formunu kullanır, böylece ürününüz ve pazar bilgileriniz tek bir yerde kalır.
+  items:
+    - step: '1'
+      title: Bir platform seçin
+      body: Aşağıdan standart bir havuz veya SPA platformu seçin. Kısa liste oluşturma konusunda yardıma ihtiyacınız varsa, hedef pazarınızı gönderin ve bunun yerine örneği kullanın.
+    - step: '2'
+      title: Örnek isteğini gönder
+      body: Mevcut RFQ formunu tercih ettiğiniz boyut, kullanım amacı, hedef pazar ve marka gereksinimlerinizle birlikte kullanın.
+    - step: '3'
+      title: Örnek şartları onaylayın
+      body: Talebi inceliyoruz ve teklifteki numunenin kullanılabilirliğini, miktarını, ücretlerini, kurye düzenlemesini ve zamanlamasını onaylıyoruz.
+    - step: '4'
+      title: Üretimi değerlendirin ve planlayın
+      body: Numuneyi kriterlerinize göre inceleyin, ardından üretim spesifikasyonunu, MOQ'u, fiyatı ve teslimat programını ayrı ayrı onaylayın.
+preparation:
+  title: Numune İsteğinize Neleri Eklemelisiniz?
+  intro: Değerlendirmeyi ne kadar kesin bir şekilde tanımlarsanız, doğru örneği o kadar hızlı onaylayabilir ve koşullarını aktarabiliriz.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Örnek Ticari Şartlar
+  intro: Örnek terimler modele, konfigürasyona ve hedefe bağlıdır. Geçerli şartlar proje teklifinizde belirtilmiştir.
+  items:
+    - icon: tabler:box
+      title: Numune miktarı
+      body: Örnek birimlerin sayısı modele, konfigürasyona ve değerlendirme kapsamına göre proje başına doğrulanır.
+    - icon: tabler:receipt
+      title: Örnek ücretler
+      body: Örnek ücretler proje teklifinde belirtilmiştir. Bu sayfada herhangi bir sabit numune ücreti veya genel ücretsiz numune politikası yayınlanmamaktadır.
+    - icon: tabler:truck-delivery
+      title: Kurye ve hedef
+      body: Kurye düzenlemesi, varış yeri ve tüm navlun ücretleri, projenize ilişkin teklifte teyit edilir.
+    - icon: tabler:clock
+      title: Örnek zamanlaması
+      body: 'Hisse senedi platformları: yaklaşık 7 gün. Özelleştirilmiş örnekler: yaklaşık 15 gün. Numune alınan modelin toplam sipariş sayısı 30 adede ulaştığında numune ücreti iade edilir.'
+    - icon: tabler:palette
+      title: Özel örnekler
+      body: Logo, renk, beden veya ambalaj örnekleri teklif edilmeden önce OEM/ODM projesi kapsamında incelenir.
+    - icon: tabler:file-invoice
+      title: Toplu siparişler
+      body: Bir toplu sipariş, numune değerlendirmesinden sonra, MOQ, üretim teslim süresi ve teslimat koşulları sipariş belgelerinde onaylanarak ayrı olarak fiyatlandırılır.
+faq:
+  title: Örnek Talebi SSS
+  intro: Alıcıların havuz veya SPA örneği talep etmeden önce sordukları sorulara doğrudan yanıtlar.
+  items:
+    - question: Toplu sipariş vermeden önce numune talep edebilir miyiz?
+      answer: Evet. Numune değerlendirmesi B2B satın alma sürecinin bir parçasıdır. Bir platform seçin, RFQ formu aracılığıyla numune talebini gönderin; biz de teklifteki numune kapsamını ve koşullarını onaylayalım.
+    - question: Örnekler ücretsiz mi?
+      answer: Numune ücreti uygulanır ve proje teklifinde belirtilir. Numune alınan model için toplam siparişleriniz 30 adede ulaştığında ücret iade edilir; Kurye düzenlemeleri proje başına onaylanır.
+    - question: Bir numune ne kadar sürer?
+      answer: Stok platformu örnekleri yaklaşık 7 gün içinde gönderilir; özelleştirilmiş numuneler (logo, renk, boyut veya ambalaj değişiklikleri) yaklaşık 15 gün sürer. Uygulanabilir program teklifte onaylanmıştır.
+    - question: Numune logomuzu veya özel ambalajımızı taşıyabilir mi?
+      answer: Logo, renk, boyut ve ambalaj değişiklikleri OEM/ODM kapsamında inceleniyor. Teklif vermeden önce numune gereksinimlerinin onaylanabilmesi için çiziminizi veya teknik özelliklerinizi paylaşın.
+    - question: Numunenin yanında hangi belgeler bulunabilir?
+      answer: Geçerli malzeme ve uyumluluk belgeleri, hedef pazarınıza göre incelenir ve proje başına onaylanır. Numune talebinde pazarınızın ihtiyaç duyduğu belgeleri isteyin.
+    - question: Üçüncü bir taraf üretimi denetleyebilir mi?
+      answer: Üçüncü taraf denetimi ayarlanabilir. Denetim kapsamı, zamanlaması ve maliyeti proje başına onaylanır.
+    - question: Hangi örneği seçmeliyiz?
+      answer: Pazarınıza uygun ürün şekli, boyut aralığı ve duvar kalınlığıyla başlayın. Teknik özellikler sayfası tüm standart boyutları ve FOB referans fiyatlarını listeler ve gereksinimlerinizi paylaşmanız durumunda ekibimiz bir platformun kısa listesine yardımcı olabilir.
+entity:
+  title: Şirket ve Numune Koordinasyonu
+  intro: Marka, operasyon ekibi, tüzel kişilik ve üretim üssü, B2B sayfalarımızda tutarlı bir şekilde belirtilmektedir.
+  items:
+    - term: Marka
+      detail: Inflatable Pool Factory
+    - term: Operasyon ekibi
+      detail: Inflatable Pool Team
+    - term: Tüzel kişilik
+      detail: Aquafarer Sports Factory
+    - term: Üretim üssü
+      detail: Qingdao, Shandong, China
+    - term: Örnek koordinasyon
+      detail: Şişme Havuz Ekibi tarafından yönetiliyor; Teklifte onaylanan şartlar
+    - term: Örnek teslim süresi
+      detail: Stok platformları için 7 gün / özelleştirilmiş numuneler için 15 gün; 30 adet kümülatif siparişte numune ücreti iade edilir
+  emailPrefix: E-posta
+  phonePrefix: veya arayın
+  aboutPrefix: Daha fazlasını okuyun
+  aboutLink: Hakkında sayfası
+related:
+  title: İlgili B2B Sayfaları
+  items:
+    - label: Özellikler ve FOB Fiyatları
+      href: /products/specs
+    - label: OEM / ODM İmalatı
+      href: /oem-odm
+    - label: Özel Etiket Havuzları
+      href: /private-label
+    - label: Toptan Satış Programı
+      href: /wholesale
+    - label: Kalite Kontrol
+      href: /quality-control
+    - label: İşletmeler İçin
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

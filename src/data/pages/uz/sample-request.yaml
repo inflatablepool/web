@@ -1,0 +1,199 @@
+meta:
+  title: Puflanadigan hovuz namunasi soʻrovi
+  description: Bozor baholash uchun Drop-Stitch hovuz yoki SPA namunasini soʻrang. Platformani tanlang, maqsadli bozoringiz va talablaringizni baham ko'ring va kotirovkangizda namunaviy shartlarni tasdiqlang.
+breadcrumb: Soʻrov namunasi
+hero:
+  eyebrow: Soʻrov namunasi
+  title: Ovozni ko'paytirishga rozi bo'lishdan oldin puflanadigan hovuz namunasini so'rang
+  lead: Drop-Stitch hovuz yoki SPA vannasini bozoringiz, mijozlaringiz va sifat mezonlaringiz asosida baholang. Quyida standart platformani tanlang, bizga nimani tekshirishingiz kerakligini ayting va biz sizning taklifingizdagi namunaviy hajm va shartlarni tasdiqlaymiz.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Namunaviy soʻrovni boshlash
+  ctaSecondary: Xususiyatlar va FOB narxlarini ko‘rish
+  note: Namunalar miqdori, toʻlovlari, kurerlik xizmati va vaqti har bir loyiha uchun kotirovkada tasdiqlangan.
+evaluation:
+  title: Qanday namuna sizga baholash imkonini beradi
+  intro: Namuna - bu katalogdagi fotosurat emas, balki ishlayotgan mahsulot sharhidir. Modelga va kelishilgan doiraga qarab, siz ushbu nuqtalarni hajm buyurtmasidan oldin tekshirishingiz mumkin.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch devor qurilishi
+      body: Tanlangan model uchun tavsiya etilgan bosimda ikki qavatli PVC devorini, tikuv qoplamasini va shishgan qattiqligini tekshiring.
+    - icon: tabler:ruler-2
+      title: Hajmi va izi
+      body: Bozoringiz, displey maydoni va mijozlar kutganlari bilan solishtirganda kattalashtirilgan oyoq izini, devor balandligi va foydalanishga yaroqli suv maydonini tekshiring.
+    - icon: tabler:circle-dot
+      title: Vanalar va portlar
+      body: Vanlarning joylashishini, 38 mm filtr portlarini, drenaj va xavfsizlik klapanlarini nasos va aksessuarlar rejangizga muvofiq tekshiring.
+    - icon: tabler:package
+      title: Qopqoq va aksessuarlar
+      body: Tanlangan model uchun tasdiqlangan qadoqlash roʻyxatiga muvofiq qopqoq, nasos, taʼmirlash toʻplami va saqlash sumkasi qoʻshimchalarini tekshiring.
+    - icon: tabler:color-swatch
+      title: Rang va tugatish
+      body: O'zingizning yorug'lik va chakana displey sharoitlarida ko'k yoki kulrang qoplamani yoki maxsus rang yo'nalishini baholang.
+    - icon: tabler:box
+      title: Qadoqlash va etiketkalash
+      body: Chakana assortiment yoki xususiy yorliqli ishlab chiqarishni boshlashdan oldin karton quti, qoʻllanma va brending talablarini koʻrib chiqing.
+platforms:
+  title: Namuna olish uchun platformani tanlang
+  intro: Beshta standart platforma joriy diapazonni qamrab oladi. Namuna so'rovlari tanlangan modelga, so'ralgan konfiguratsiyaga va maqsadli bozoringizga nisbatan ko'rib chiqiladi.
+  sizeLabel: Oʻlcham oraligʻi
+  wallLabel: Devor
+  cta: Ushbu namunani soʻrang
+  details: Mahsulot tafsilotlarini koʻrish
+  helpTitle: Qaysi platforma mos kelishini bilmayapsizmi?
+  helpBody: Maqsadli bozor, afzal qilingan shakl va oʻlcham oraligʻini baham koʻring. Biz standart platformani roʻyxatga olishga yordam beramiz yoki OEM/ODM tekshiruvi zarurligini tasdiqlaymiz.
+  helpCta: Talabingizni yuboring
+  items:
+    - slug: to'rtburchak-Drop-Stitch-hovuz
+      name: To‘rtburchak shaklidagi shishiriladigan Drop-Stitch suzish havzasi
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Chakana savdo maydonchalari va suzish yoʻlagini talab qiladigan loyihalar.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Toʻrtburchak shaklidagi Drop-Stitch puflanadigan suzish havzasi
+      imageFit: qopqoq
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: dumaloq-ko‘k-Drop-Stitch-hovuz
+      name: Dumaloq koʻk shishiriladigan Drop-Stitch suzish havzasi
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Oilaviy basseynlar va klassik koʻk rangli chakana savdo assortimenti.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Dumaloq koʻk Drop-Stitch puflanadigan suzish havzasi
+      imageFit: qopqoq
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: yumaloq-ko‘k-Drop-Stitch-hovuz#kulrang
+      name: Dumaloq kulrang shishiriladigan Drop-Stitch suzish havzasi
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium chakana savdo qatorlari va zamonaviy tashqi makon sozlamalari.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Dumaloq kulrang Drop-Stitch puflanadigan suzish havzasi
+      imageFit: qopqoq
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: issiq vanna
+      name: Dumaloq shamollatiladigan issiq vannali SPA basseyni
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Ixcham SPA, sog'lomlashtirish va mehmondo'stlik assortimentlari.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Oʻrnatilgan oʻrindiqli dumaloq shamollatiladigan issiq vannali SPA basseyni
+      imageFit: oʻz ichiga oladi
+      productHref: /products/hot-tub-round
+    - slug: issiq vanna-kvadrat-to'g'ri
+      name: Kvadrat va toʻrtburchak shaklidagi shamollatiladigan issiq vannali SPA basseyni
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Yirik SPA sxemalari va tijoriy mehmondoʻstlik loyihalari.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadrat shaklidagi shamollatiladigan issiq vannali SPA basseyni, oʻrnatilgan oʻrindiqlar
+      imageFit: oʻz ichiga oladi
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Namunaviy jarayon qanday ishlaydi
+  intro: Namunaviy soʻrov bizning hajm kotirovkalari bilan bir xil RFQ shaklidan foydalanadi, shuning uchun mahsulotingiz va bozor tafsilotlari bir joyda qoladi.
+  items:
+    - step: '1'
+      title: Platformani tanlang
+      body: Quyida standart hovuz yoki SPA platformasini tanlang. Agar sizga qisqa ro'yxat bo'yicha yordam kerak bo'lsa, maqsadli bozoringizni yuboring va uning o'rniga misoldan foydalaning.
+    - step: '2'
+      title: Namunaviy soʻrovni yuboring
+      body: Mavjud RFQ shaklidan oʻzingiz xohlagan oʻlcham, maqsadli foydalanish, maqsadli bozor va har qanday brending talablari bilan foydalaning.
+    - step: '3'
+      title: Namunaviy shartlarni tasdiqlang
+      body: Biz soʻrovni koʻrib chiqamiz va kotirovkada namuna mavjudligi, miqdori, toʻlovlari, kurerlik tartibi va vaqtini tasdiqlaymiz.
+    - step: '4'
+      title: Ishlab chiqarishni baholang va rejalashtiring
+      body: Sizning mezonlaringiz boʻyicha namunani koʻrib chiqing, soʻngra ishlab chiqarish spetsifikatsiyasi, MOQ, narx va yetkazib berish jadvalini alohida tasdiqlang.
+preparation:
+  title: Namunaviy so'rovingizga nimani kiritish kerak
+  intro: Baholashni qanchalik aniq taʼriflasangiz, toʻgʻri namunani tezroq tasdiqlashimiz va uning shartlarini keltirishimiz mumkin.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Tijorat shartlari namunasi
+  intro: Namunaviy shartlar model, konfiguratsiya va belgilangan joyga bogʻliq. Amaldagi shartlar sizning loyiha kotirovkangizda ko'rsatilgan.
+  items:
+    - icon: tabler:box
+      title: Namunalar miqdori
+      body: Namunaviy birliklar soni har bir loyiha boʻyicha model, konfiguratsiya va baholash koʻlami asosida tasdiqlanadi.
+    - icon: tabler:receipt
+      title: Toʻlov namunalari
+      body: Namunaviy toʻlovlar loyiha kotirovkasida koʻrsatilgan. Ushbu sahifada qat'iy namunaviy to'lov yoki bepul namuna siyosati nashr etilmaydi.
+    - icon: tabler:truck-delivery
+      title: Kuryer va manzil
+      body: Kuryerning joylashishi, belgilangan manzil va har qanday yuk toʻlovlari loyihangiz taklifida tasdiqlangan.
+    - icon: tabler:clock
+      title: Namunaviy vaqt
+      body: "Birja platformalari: taxminan 7 kun. Tayyorlangan namunalar: taxminan 15 kun. Namuna olingan model uchun jami buyurtmalar 30 donaga yetganda, namunaviy to'lov qaytariladi."
+    - icon: tabler:palette
+      title: Maxsus namunalar
+      body: Logo, rang, oʻlcham yoki qadoqlash namunalari iqtibos keltirilishidan oldin OEM/ODM loyihasi doirasida koʻrib chiqiladi.
+    - icon: tabler:file-invoice
+      title: Buyurtmalar hajmi
+      body: Hajm buyurtmasi namunaviy baholashdan keyin alohida kotirovka qilinadi, MOQ, ishlab chiqarish muddati va yetkazib berish shartlari buyurtma hujjatlarida tasdiqlangan.
+faq:
+  title: Soʻrov namunasi
+  intro: Hovuz yoki SPA namunasini soʻrashdan oldin xaridorlar beradigan savollarga toʻgʻridan-toʻgʻri javoblar.
+  items:
+    - question: Hajmi buyurtma berishdan oldin namuna soʻrashimiz mumkinmi?
+      answer: Ha. Namuna baholash B2B sotib olish jarayonining bir qismidir. Platformani tanlang, namunaviy so'rovni RFQ shakli orqali yuboring va biz kotirovkada namuna ko'lami va shartlarini tasdiqlaymiz.
+    - question: Namunalar bepulmi?
+      answer: Namunaviy toʻlov qoʻllaniladi va loyiha kotirovkasida koʻrsatilgan. Namuna olingan model uchun jami buyurtmalaringiz 30 donaga yetgandan so'ng to'lov qaytariladi; kuryerlik kelishuvlari har bir loyiha tomonidan tasdiqlangan.
+    - question: Namuna qancha vaqt oladi?
+      answer: Birja platformasi namunalari taxminan 7 kun ichida jo'natiladi; moslashtirilgan namunalar (logotip, rang, o'lcham yoki qadoqdagi o'zgarishlar) taxminan 15 kun davom etadi. Amaldagi jadval kotirovkada tasdiqlangan.
+    - question: Namunada logotipimiz yoki maxsus qadoqlashimiz mumkinmi?
+      answer: Logo, rang, oʻlcham va qadoqdagi oʻzgarishlar OEM/ODM qamrovi sifatida koʻrib chiqiladi. Namuna talablari kotirovkadan oldin tasdiqlanishi uchun san'at asaringiz yoki spetsifikatsiyangizni baham ko'ring.
+    - question: Namunaga qanday hujjatlar ilova qilinishi mumkin?
+      answer: Tegishli materiallar va muvofiqlik hujjatlari maqsadli bozoringizga nisbatan koʻrib chiqiladi va har bir loyiha tasdiqlanadi. Namuna so'rovida bozoringiz talab qiladigan hujjatlarni so'rang.
+    - question: Uchinchi tomon ishlab chiqarishni tekshira oladimi?
+      answer: Uchinchi tomon tekshiruvini tashkil qilish mumkin. Tekshiruv hajmi, muddati va narxi har bir loyiha uchun tasdiqlanadi.
+    - question: Qaysi namunani tanlashimiz kerak?
+      answer: Bozoringizga mos keladigan mahsulot shakli, oʻlcham oraligʻi va devor qalinligidan boshlang. Xususiyatlar sahifasida barcha standart o'lchamlar va FOB ma'lumot narxlari ro'yxati keltirilgan va agar siz talablaringizni baham ko'rsangiz, bizning jamoamiz platformani qisqa ro'yxatga olishda yordam berishi mumkin.
+entity:
+  title: Kompaniya va namunani muvofiqlashtirish
+  intro: Brend, operatsion guruh, yuridik shaxs va ishlab chiqarish bazasi B2B sahifalarimizda doimiy ravishda bayon etilgan.
+  items:
+    - term: Tovar
+      detail: Inflatable Pool Factory
+    - term: Operativ guruh
+      detail: Inflatable Pool Team
+    - term: Yuridik shaxs
+      detail: Aquafarer Sports Factory
+    - term: Ishlab chiqarish bazasi
+      detail: Qingdao, Shandong, China
+    - term: Koordinatsiya namunasi
+      detail: Puflanadigan basseyn jamoasi tomonidan boshqariladi; kotirovkada tasdiqlangan shartlar
+    - term: Namunaviy yetkazib berish vaqti
+      detail: Birja platformalari uchun 7 kun / moslashtirilgan namunalar uchun 15 kun; namunaviy to'lov 30 dona jami buyurtmalarda qaytariladi
+  emailPrefix: E-pochta
+  phonePrefix: yoki qo‘ng‘iroq qiling
+  aboutPrefix: Batafsil oʻqing
+  aboutLink: Sahifa haqida
+related:
+  title: Tegishli B2B sahifalar
+  items:
+    - label: Xususiyatlar va FOB narxlari
+      href: /products/specs
+    - label: OEM / ODM ishlab chiqarish
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Ulgurji savdo dasturi
+      href: /wholesale
+    - label: Sifat nazorati
+      href: /quality-control
+    - label: Bizneslar uchun
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

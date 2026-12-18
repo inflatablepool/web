@@ -1,0 +1,199 @@
+meta:
+  title: Zahtjev za uzorak bazena na napuhavanje
+  description: Zatražite Drop-Stitch bazen ili SPA uzorak za procjenu tržišta. Odaberite platformu, podijelite svoje ciljno tržište i zahtjeve te potvrdite ogledne uvjete u svojoj ponudi.
+breadcrumb: Uzorak zahtjeva
+hero:
+  eyebrow: Uzorak zahtjeva
+  title: Zatražite uzorak bazena na napuhavanje prije nego što se posvetite količini
+  lead: Ocijenite Drop-Stitch bazen ili SPA kadu u odnosu na svoje tržište, svoje klijente i svoje kriterije kvalitete. Odaberite standardnu ​​platformu u nastavku, recite nam što trebate provjeriti, a mi ćemo potvrditi opseg uzorka i uvjete u vašoj ponudi.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Pokrenite zahtjev za uzorkom
+  ctaSecondary: Pogledajte specifikacije i FOB cijene
+  note: Količina uzorka, naknade, kurirska služba i vremenski raspored potvrđuju se po projektu u ponudi.
+evaluation:
+  title: Što vam uzorak omogućuje procjenu
+  intro: Uzorak je radna recenzija proizvoda, a ne kataloška fotografija. Ovisno o modelu i dogovorenom opsegu, možete pregledati ove točke prije narudžbe količine.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch zidna konstrukcija
+      body: Provjerite dvoslojni PVC zid, završetak šavova i napuhanu krutost pri preporučenom tlaku za odabrani model.
+    - icon: tabler:ruler-2
+      title: Veličina i otisak
+      body: Provjerite napuhani otisak, visinu zida i korisnu vodenu površinu u odnosu na vaše tržište, izložbeni prostor i očekivanja kupaca.
+    - icon: tabler:circle-dot
+      title: Ventili i priključci
+      body: Pregledajte položaj ventila, 38 mm filtarske otvore, odvodne i sigurnosne ventile u odnosu na svoju pumpu i plan dodatne opreme.
+    - icon: tabler:package
+      title: Navlaka i pribor
+      body: Provjerite prilagodbu poklopca, pumpu, komplet za popravak i dodatke vrećice za pohranu prema popisu pakiranja potvrđenom za odabrani model.
+    - icon: tabler:color-swatch
+      title: Boja i završna obrada
+      body: Procijenite plavu ili sivu završnicu, ili prilagođeni smjer boje, pod vlastitim uvjetima osvjetljenja i maloprodajnih izloga.
+    - icon: tabler:box
+      title: Pakiranje i označavanje
+      body: Pregledajte zahtjeve za karton, priručnik i robnu marku prije maloprodajnog asortimana ili proizvodnje privatne robne marke.
+platforms:
+  title: Odaberite platformu za uzorak
+  intro: Pet standardnih platformi pokriva trenutni raspon. Uzorci zahtjeva se uspoređuju s odabranim modelom, traženom konfiguracijom i vašim ciljnim tržištem.
+  sizeLabel: Raspon veličina
+  wallLabel: Zid
+  cta: Zatražite ovaj uzorak
+  details: Pogledajte pojedinosti o proizvodu
+  helpTitle: Niste sigurni koja platforma odgovara?
+  helpBody: Podijelite svoje ciljno tržište, željeni oblik i raspon veličina. Pomoći ćemo u odabiru standardne platforme ili potvrditi je li potreban OEM/ODM pregled.
+  helpCta: Pošaljite svoj zahtjev
+  items:
+    - slug: pravokutni-Drop-Stitch-bazen
+      name: Pravokutni bazen na napuhavanje Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Maloprodajni asortimani i projekti koji trebaju definiranu stazu za plivanje.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Pravokutni Drop-Stitch bazen na napuhavanje
+      imageFit: naslov
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: okrugli-plavi-Drop-Stitch-bazen
+      name: Okrugli plavi bazen na napuhavanje Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Obiteljski bazeni i klasični plavi maloprodajni asortiman.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Okrugli plavi bazen na napuhavanje Drop-Stitch
+      imageFit: naslov
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: okrugla-plava-Drop-Stitch-bazen#siva
+      name: Okrugli sivi bazen na napuhavanje Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premijum maloprodajni asortiman i moderno okruženje na otvorenom.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Okrugli sivi Drop-Stitch bazen na napuhavanje
+      imageFit: naslov
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: vruća kada
+      name: Okrugli SPA bazen s hidromasažnom kadom na napuhavanje
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompaktni SPA, wellness i ugostiteljski asortimani.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Okrugli SPA bazen s hidromasažnom kadom na napuhavanje s ugrađenim sjedalima
+      imageFit: sadržati
+      productHref: /products/hot-tub-round
+    - slug: vruća-kada-kvadratni-prav
+      name: Kvadratni i pravokutni SPA bazen s hidromasažnom kadom na napuhavanje
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Veći planovi SPA i komercijalni ugostiteljski projekti.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Četvrtasti SPA bazen s hidromasažnom kadom na napuhavanje s ugrađenim sjedalima
+      imageFit: sadržati
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Kako funkcionira proces uzorkovanja
+  intro: Uzorak zahtjeva koristi isti obrazac RFQ kao i naše količinske ponude, tako da detalji o vašem proizvodu i tržištu ostaju na jednom mjestu.
+  items:
+    - step: '1'
+      title: Odaberite platformu
+      body: U nastavku odaberite standardni bazen ili SPA platformu. Ako trebate pomoć u užem izboru, umjesto toga pošaljite svoje ciljno tržište i slučaj upotrebe.
+    - step: '2'
+      title: Pošalji zahtjev za uzorak
+      body: Upotrijebite postojeći RFQ obrazac sa željenom veličinom, predviđenom upotrebom, ciljnim tržištem i bilo kojim zahtjevima za robnu marku.
+    - step: '3'
+      title: Potvrdite ogledne uvjete
+      body: Pregledavamo zahtjev i potvrđujemo dostupnost uzorka, količinu, naknade, dogovor s kurirskom službom i vrijeme u ponudi.
+    - step: '4'
+      title: Procijenite i planirajte proizvodnju
+      body: Pregledajte uzorak prema svojim kriterijima, zatim zasebno potvrdite specifikaciju proizvodnje, MOQ, cijenu i raspored isporuke.
+preparation:
+  title: Što uključiti u svoj zahtjev za uzorak
+  intro: Što preciznije opišete procjenu, brže možemo potvrditi pravi uzorak i navesti njegove uvjete.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Ogledni komercijalni uvjeti
+  intro: Primjeri uvjeta ovise o modelu, konfiguraciji i odredištu. Važeći uvjeti navedeni su u vašoj ponudi projekta.
+  items:
+    - icon: tabler:box
+      title: Količina uzorka
+      body: Broj jedinica uzorka potvrđuje se po projektu na temelju modela, konfiguracije i opsega evaluacije.
+    - icon: tabler:receipt
+      title: Ogledni troškovi
+      body: Ogledni troškovi navedeni su u ponudi projekta. Na ovoj stranici nije objavljena fiksna naknada za uzorke ili opća politika besplatnih uzoraka.
+    - icon: tabler:truck-delivery
+      title: Kurir i odredište
+      body: Dogovor s kurirskom službom, odredište i svi troškovi prijevoza potvrđeni su u ponudi za vaš projekt.
+    - icon: tabler:clock
+      title: Uzorak vremena
+      body: 'Platforme dionica: oko 7 dana. Prilagođeni uzorci: oko 15 dana. Naknada za uzorak se vraća kada kumulativne narudžbe za uzorkovani model dosegnu 30 komada.'
+    - icon: tabler:palette
+      title: Prilagođeni uzorci
+      body: Logotip, boja, veličina ili uzorci pakiranja pregledavaju se kao opseg projekta OEM/ODM prije nego što se citiraju.
+    - icon: tabler:file-invoice
+      title: Narudžbe količine
+      body: Količinska narudžba navodi se zasebno nakon procjene uzorka, s MOQ-om, vremenom proizvodnje i uvjetima isporuke potvrđenim u dokumentima narudžbe.
+faq:
+  title: Česta pitanja o uzorku zahtjeva
+  intro: Izravni odgovori na pitanja koja kupci postavljaju prije nego što zatraže uzorak bazena ili SPA-a.
+  items:
+    - question: Možemo li zatražiti uzorak prije narudžbe količine?
+      answer: Da. Ocjenjivanje uzoraka dio je B2B procesa kupnje. Odaberite platformu, pošaljite uzorak zahtjeva putem RFQ obrasca, a mi ćemo potvrditi opseg uzorka i uvjete u ponudi.
+    - question: Jesu li uzorci besplatni?
+      answer: Primjenjuje se naknada za uzorak i navedena je u ponudi projekta. Naknada se vraća kada vaše kumulativne narudžbe za odabrani model dosegnu 30 komada; kurirski aranžmani potvrđuju se po projektu.
+    - question: Koliko dugo traje uzorak?
+      answer: Uzorci zaliha s platforme isporučuju se za oko 7 dana; prilagođeni uzorci (promjene logotipa, boje, veličine ili pakiranja) traju oko 15 dana. Važeći raspored je potvrđen u ponudi.
+    - question: Može li uzorak nositi naš logotip ili prilagođeno pakiranje?
+      answer: Promjene u logotipu, boji, veličini i pakiranju pregledavaju se kao opseg OEM/ODM. Podijelite svoje umjetničko djelo ili specifikaciju kako bi se zahtjevi uzorka mogli potvrditi prije ponude.
+    - question: Koji dokumenti mogu pratiti uzorak?
+      answer: Primjenjivi materijal i dokumentacija o usklađenosti pregledavaju se u odnosu na vaše ciljno tržište i potvrđuju po projektu. Zatražite dokumente koje vaše tržište zahtijeva u uzorku zahtjeva.
+    - question: Može li treća strana pregledati proizvodnju?
+      answer: Može se dogovoriti inspekcija treće strane. Opseg inspekcije, vrijeme i trošak potvrđuju se po projektu.
+    - question: Koji uzorak odabrati?
+      answer: Počnite s oblikom proizvoda, rasponom veličina i debljinom stjenke koji odgovaraju vašem tržištu. Stranica sa specifikacijama navodi sve standardne veličine i FOB referentne cijene, a naš tim vam može pomoći u odabiru platforme ako dijelite svoje zahtjeve.
+entity:
+  title: Koordinacija poduzeća i uzorka
+  intro: Brend, operativni tim, pravna osoba i proizvodna baza dosljedno su navedeni na našim B2B stranicama.
+  items:
+    - term: Brand
+      detail: Inflatable Pool Factory
+    - term: Operativni tim
+      detail: Inflatable Pool Team
+    - term: Pravna osoba
+      detail: Aquafarer Sports Factory
+    - term: Proizvodna baza
+      detail: Qingdao, Shandong, China
+    - term: Uzorak koordinacije
+      detail: Rukuje tim za bazene na napuhavanje; uvjeti potvrđeni u ponudi
+    - term: Primjer vremena isporuke
+      detail: 7 dana za skladišne platforme / 15 dana za prilagođene uzorke; Naknada za uzorak vraćena je u kumulativnim narudžbama od 30 komada
+  emailPrefix: E-pošta
+  phonePrefix: ili nazovite
+  aboutPrefix: Pročitajte više na
+  aboutLink: O stranici
+related:
+  title: Srodne B2B stranice
+  items:
+    - label: Specifikacije i FOB cijene
+      href: /products/specs
+    - label: OEM / ODM proizvodnja
+      href: /oem-odm
+    - label: Bazeni privatnih marki
+      href: /private-label
+    - label: Program veleprodaje
+      href: /wholesale
+    - label: Kontrola kvalitete
+      href: /quality-control
+    - label: Za tvrtke
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

@@ -1,0 +1,199 @@
+meta:
+  title: Forespørsel om prøve på oppblåsbart basseng
+  description: Be om en Drop-Stitch-pool eller SPA-prøve for markedsevaluering. Velg en plattform, del målmarkedet og kravene, og bekreft eksempelvilkår i tilbudet.
+breadcrumb: Eksempelforespørsel
+hero:
+  eyebrow: Eksempelforespørsel
+  title: Be om en oppblåsbar bassengprøve før du forplikter deg til volum
+  lead: Vurder et Drop-Stitch-basseng eller SPA-badekar i forhold til markedet, kundene og kvalitetskriteriene dine. Velg en standardplattform nedenfor, fortell oss hva du trenger for å bekrefte, så bekrefter vi prøveomfanget og vilkårene i tilbudet ditt.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Start en prøveforespørsel
+  ctaSecondary: Se spesifikasjoner og FOB-priser
+  note: Prøveantall, gebyrer, budarrangement og tidspunkt er bekreftet per prosjekt i tilbudet.
+evaluation:
+  title: Hva en prøve lar deg evaluere
+  intro: En prøve er en fungerende produktanmeldelse, ikke et katalogbilde. Avhengig av modell og avtalt omfang kan du inspisere disse punktene før en volumbestilling.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch veggkonstruksjon
+      body: Inspiser dobbeltlags PVC-veggen, sømfinish og oppblåst stivhet ved anbefalt trykk for den valgte modellen.
+    - icon: tabler:ruler-2
+      title: Størrelse og fotavtrykk
+      body: Sjekk det oppblåste fotavtrykket, vegghøyden og det brukbare vannområdet opp mot markedet, utstillingsplassen og kundenes forventninger.
+    - icon: tabler:circle-dot
+      title: Ventiler og porter
+      body: Se gjennom ventilplassering, 38 mm-filterporter, drenerings- og sikkerhetsventiler mot din pumpe og tilbehørsplan.
+    - icon: tabler:package
+      title: Deksel og tilbehør
+      body: Sjekk dekseltilpasningen, pumpen, reparasjonssettet og oppbevaringsposen mot den bekreftede pakkelisten for den valgte modellen.
+    - icon: tabler:color-swatch
+      title: Farge og finish
+      body: Vurder den blå eller grå finishen, eller en tilpasset fargeretning, under dine egne lysforhold og visningsforhold.
+    - icon: tabler:box
+      title: Emballasje og merking
+      body: Gjennomgå kartong-, manual- og merkevarekrav før et detaljhandelsutvalg eller produksjon av private merker.
+platforms:
+  title: Velg en plattform å prøve
+  intro: Fem standardplattformer dekker det gjeldende området. Eksempelforespørsler vurderes mot den valgte modellen, den forespurte konfigurasjonen og målmarkedet.
+  sizeLabel: Størrelsesområde
+  wallLabel: Vegg
+  cta: Be om denne prøven
+  details: Se produktdetaljer
+  helpTitle: Er du usikker på hvilken plattform som passer?
+  helpBody: Del målmarkedet, foretrukket form og størrelsesområde. Vi hjelper deg med å velge en standardplattform eller bekrefte om en OEM/ODM-gjennomgang er nødvendig.
+  helpCta: Send ditt krav
+  items:
+    - slug: rektangulær-Drop-Stitch-pool
+      name: Rektangulært oppblåsbart Drop-Stitch svømmebasseng
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Detaljhandelsområder og prosjekter som trenger en definert svømmebane.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Rektangulært Drop-Stitch oppblåsbart svømmebasseng
+      imageFit: omslag
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: rundt-blått-Drop-Stitch-basseng
+      name: Rundt blått oppblåsbart svømmebasseng Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Familiebassenger og et klassisk blått detaljsortiment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Rundt blått Drop-Stitch oppblåsbart svømmebasseng
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: rund-blå-Drop-Stitch-basseng#grå
+      name: Rundt grått oppblåsbart Drop-Stitch svømmebasseng
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium butikkserier og moderne utendørsmiljøer.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Rundt grått Drop-Stitch oppblåsbart svømmebasseng
+      imageFit: omslag
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: badekar-runde
+      name: Rundt oppblåsbart boblebad SPA-basseng
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakte SPA-, velvære- og gjestfrihetssortimenter.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Rundt oppblåsbart boblebad SPA-basseng med innebygde seter
+      imageFit: inneholder
+      productHref: /products/hot-tub-round
+    - slug: badestamp-kvadrat-rect
+      name: Kvadratisk og rektangulært oppblåsbart boblebad SPA-basseng
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Større SPA-oppsett og kommersielle gjestfrihetsprosjekter.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadratisk oppblåsbart boblebad SPA-basseng med innebygde seter
+      imageFit: inneholder
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Hvordan prøveprosessen fungerer
+  intro: Eksempelforespørselen bruker samme tilbudsforespørselsskjema som volumtilbudene våre, slik at produkt- og markedsdetaljer forblir på ett sted.
+  items:
+    - step: '1'
+      title: Velg en plattform
+      body: Velg en standard basseng eller SPA-plattform nedenfor. Hvis du trenger hjelp med å velge shortlist, send målmarkedet og bruk case i stedet.
+    - step: '2'
+      title: Send inn prøveforespørselen
+      body: Bruk det eksisterende tilbudsforespørselsskjemaet med ønsket størrelse, tiltenkt bruk, målmarked og eventuelle merkevarekrav.
+    - step: '3'
+      title: Bekreft eksempelvilkår
+      body: Vi gjennomgår forespørselen og bekrefter prøvetilgjengelighet, mengde, kostnader, budarrangement og tidspunkt i tilbudet.
+    - step: '4'
+      title: Vurdere og planlegge produksjonen
+      body: Se gjennom prøven mot kriteriene dine, og bekreft deretter produksjonsspesifikasjonen, MOQ, pris og leveringsplan separat.
+preparation:
+  title: Hva du skal inkludere i prøveforespørselen din
+  intro: Jo mer presist du beskriver evalueringen, desto raskere kan vi bekrefte den riktige prøven og sitere dens vilkår.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Eksempler på kommersielle vilkår
+  intro: Eksempler på termer avhenger av modell, konfigurasjon og destinasjon. Gjeldende vilkår er angitt i ditt prosjekttilbud.
+  items:
+    - icon: tabler:box
+      title: Prøveantall
+      body: Antall prøveenheter bekreftes per prosjekt basert på modell, konfigurasjon og evalueringsomfang.
+    - icon: tabler:receipt
+      title: Eksempler på kostnader
+      body: Eksempler på kostnader er oppgitt i prosjekttilbudet. Ingen fast prøveavgift eller generelle retningslinjer for gratisprøver er publisert på denne siden.
+    - icon: tabler:truck-delivery
+      title: Kurer og destinasjon
+      body: Kurer-arrangement, destinasjon og eventuelle fraktkostnader er bekreftet i tilbudet for prosjektet ditt.
+    - icon: tabler:clock
+      title: Eksempel på timing
+      body: 'Lagerplattformer: ca. 7 dager. Tilpassede prøver: ca 15 dager. Prøveavgiften refunderes når kumulative bestillinger for den utvalgte modellen når 30 stk.'
+    - icon: tabler:palette
+      title: Egendefinerte eksempler
+      body: Logo-, farge-, størrelses- eller emballasjeprøver vurderes som et OEM/ODM-prosjektomfang før de blir tilbudt.
+    - icon: tabler:file-invoice
+      title: Volumbestillinger
+      body: En volumbestilling oppgis separat etter prøveevaluering, med MOQ, produksjonstid og leveringsbetingelser bekreftet i ordredokumentene.
+faq:
+  title: Vanlige spørsmål om eksempelforespørsel
+  intro: Direkte svar på spørsmålene kjøpere stiller før de ber om et basseng eller SPA-prøve.
+  items:
+    - question: Kan vi be om en prøve før vi legger inn en volumbestilling?
+      answer: Ja. Prøveevaluering er en del av B2B-kjøpsprosessen. Velg en plattform, send inn prøveforespørselen via RFQ-skjemaet, og vi vil bekrefte prøveomfanget og vilkårene i tilbudet.
+    - question: Er prøver gratis?
+      answer: Et prøvehonorar gjelder og er oppgitt i prosjekttilbudet. Gebyret refunderes når dine kumulative bestillinger for den utvalgte modellen når 30 stk. bud-arrangementer bekreftes per prosjekt.
+    - question: Hvor lang tid tar en prøve?
+      answer: Lagerplattformprøver sendes om ca. 7 dager; tilpassede prøver (logo, farge, størrelse eller emballasjeendringer) tar ca. 15 dager. Gjeldende tidsplan bekreftes i tilbudet.
+    - question: Kan prøven bære logoen vår eller tilpasset emballasje?
+      answer: Endringer i logo, farge, størrelse og emballasje vurderes som et OEM/ODM-omfang. Del kunstverket eller spesifikasjonen din slik at prøvekravene kan bekreftes før tilbud.
+    - question: Hvilke dokumenter kan følge prøven?
+      answer: Gjeldende materiale og samsvarsdokumentasjon blir gjennomgått mot målmarkedet og bekreftet per prosjekt. Be om dokumentene markedet krever i prøveforespørselen.
+    - question: Kan en tredjepart inspisere produksjonen?
+      answer: Tredjepartsinspeksjon kan arrangeres. Inspeksjonsomfang, tidspunkt og kostnad bekreftes per prosjekt.
+    - question: Hvilken prøve skal vi velge?
+      answer: Begynn med produktformen, størrelsesområdet og veggtykkelsen som matcher markedet ditt. Spesifikasjonssiden viser alle standardstørrelser og FOB-referansepriser, og teamet vårt kan hjelpe deg med å velge en plattform hvis du deler dine krav.
+entity:
+  title: Bedrifts- og prøvekoordinering
+  intro: Merkevare, driftsteam, juridisk enhet og produksjonsbase er oppgitt konsekvent på tvers av B2B-sidene våre.
+  items:
+    - term: Merke
+      detail: Inflatable Pool Factory
+    - term: Operasjonsteam
+      detail: Inflatable Pool Team
+    - term: Juridisk enhet
+      detail: Aquafarer Sports Factory
+    - term: Produksjonsbase
+      detail: Qingdao, Shandong, China
+    - term: Eksempel på koordinering
+      detail: Håndteres av teamet for oppblåsbare bassenger; vilkår bekreftet i tilbudet
+    - term: Eksempel på ledetid
+      detail: 7 dager for lagerplattformer / 15 dager for tilpassede prøver; prøveavgift refundert ved 30 stk kumulative bestillinger
+  emailPrefix: E-post
+  phonePrefix: eller ring
+  aboutPrefix: Les mer på
+  aboutLink: Om side
+related:
+  title: Relaterte B2B-sider
+  items:
+    - label: Spesifikasjoner og FOB-priser
+      href: /products/specs
+    - label: OEM / ODM-produksjon
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Engrossalgsprogram
+      href: /wholesale
+    - label: Kvalitetskontroll
+      href: /quality-control
+    - label: For bedrifter
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

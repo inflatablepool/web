@@ -1,0 +1,199 @@
+meta:
+  title: Solicitud de muestra de piscina inflable
+  description: Solicite una muestra de pool o SPA Drop-Stitch para evaluación de mercado. Elija una plataforma, comparta su mercado objetivo y sus requisitos, y confirme los términos de muestra en su cotización.
+breadcrumb: Solicitud de muestra
+hero:
+  eyebrow: Solicitud de muestra
+  title: Solicite una muestra de piscina inflable antes de comprometerse con el volumen
+  lead: Evalúe una piscina o bañera de SPA Drop-Stitch frente a su mercado, sus clientes y sus criterios de calidad. Elija una plataforma estándar a continuación, díganos qué necesita verificar y confirmaremos el alcance y los términos de la muestra en su cotización.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Iniciar una solicitud de muestra
+  ctaSecondary: Ver especificaciones y precios FOB
+  note: La cantidad de muestra, los cargos, el acuerdo de mensajería y el tiempo se confirman por proyecto en la cotización.
+evaluation:
+  title: Qué le permite evaluar una muestra
+  intro: Una muestra es una reseña funcional del producto, no una fotografía de catálogo. Dependiendo del modelo y del alcance acordado, podrá inspeccionar estos puntos antes de realizar un pedido por volumen.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch construcción de muros
+      body: Inspeccionar la pared bicapa PVC, acabado de unión y rigidez de inflado a la presión recomendada para el modelo seleccionado.
+    - icon: tabler:ruler-2
+      title: Tamaño y huella
+      body: Compruebe la huella inflada, la altura de la pared y el área de agua utilizable con respecto a su mercado, espacio de exhibición y expectativas del cliente.
+    - icon: tabler:circle-dot
+      title: Válvulas y puertos
+      body: Revise la ubicación de la válvula, los puertos del filtro 38 mm, las válvulas de drenaje y de seguridad con su plan de bomba y accesorios.
+    - icon: tabler:package
+      title: Funda y accesorios
+      body: Compruebe el ajuste de la cubierta, la bomba, el kit de reparación y las inclusiones de la bolsa de almacenamiento con la lista de embalaje confirmada para el modelo seleccionado.
+    - icon: tabler:color-swatch
+      title: Color y acabado
+      body: Evalúe el acabado azul o gris, o una dirección de color personalizada, según sus propias condiciones de iluminación y exhibición minorista.
+    - icon: tabler:box
+      title: Embalaje y etiquetado
+      body: Revise los requisitos de caja, manual y marca antes de una producción minorista o de marca privada.
+platforms:
+  title: Elija una plataforma para probar
+  intro: Cinco plataformas estándar cubren la gama actual. Las solicitudes de muestra se revisan con respecto al modelo seleccionado, la configuración solicitada y su mercado objetivo.
+  sizeLabel: Rango de tallas
+  wallLabel: Muro
+  cta: Solicita esta muestra
+  details: Ver detalles del producto
+  helpTitle: ¿No estás seguro de qué plataforma encaja?
+  helpBody: Comparta su mercado objetivo, forma preferida y rango de tamaño. Le ayudaremos a seleccionar una plataforma estándar o a confirmar si se necesita una revisión OEM/ODM.
+  helpCta: Envía tu requerimiento
+  items:
+    - slug: rectangular-Drop-Stitch-piscina
+      name: Piscina Hinchable Rectangular Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Gamas comerciales y proyectos que necesitan un carril de nado definido.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Piscina hinchable rectangular Drop-Stitch
+      imageFit: portada
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: piscina-redonda-azul-Drop-Stitch
+      name: Piscina Hinchable Redonda Azul Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Piscinas familiares y un surtido minorista azul clásico.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Piscina hinchable redonda azul Drop-Stitch
+      imageFit: portada
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: redondo-azul-Drop-Stitch-piscina#gris
+      name: Piscina Hinchable Redonda Gris Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Gamas minoristas premium y entornos exteriores modernos.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Piscina hinchable redonda gris Drop-Stitch
+      imageFit: portada
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: jacuzzi-redondo
+      name: Piscina SPA con jacuzzi inflable redondo
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Surtidos compactos de SPA, bienestar y hostelería.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Piscina SPA hinchable redonda con asientos incorporados
+      imageFit: contienen
+      productHref: /products/hot-tub-round
+    - slug: jacuzzi-cuadrado-rect
+      name: Piscina SPA Hinchable Cuadrada y Rectangular
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Diseños de SPA más grandes y proyectos de hospitalidad comercial.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Jacuzzi hinchable cuadrado Piscina SPA con asientos incorporados
+      imageFit: contienen
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Cómo funciona el proceso de muestra
+  intro: La solicitud de muestra utiliza el mismo formulario de solicitud de cotización que nuestras cotizaciones por volumen, por lo que los detalles de su producto y mercado permanecen en un solo lugar.
+  items:
+    - step: '1'
+      title: Selecciona una plataforma
+      body: Elija una piscina estándar o una plataforma de SPA a continuación. Si necesita ayuda para preseleccionar, envíe su mercado objetivo y su caso de uso.
+    - step: '2'
+      title: Enviar la solicitud de muestra
+      body: Utilice el formulario de solicitud de cotización existente con su tamaño preferido, uso previsto, mercado objetivo y cualquier requisito de marca.
+    - step: '3'
+      title: Confirmar términos de muestra
+      body: Revisamos la solicitud y confirmamos la disponibilidad de la muestra, la cantidad, los cargos, el acuerdo de mensajería y el tiempo en la cotización.
+    - step: '4'
+      title: Evaluar y planificar la producción.
+      body: Revise la muestra según sus criterios, luego confirme las especificaciones de producción, MOQ, precio y cronograma de entrega por separado.
+preparation:
+  title: Qué incluir en su solicitud de muestra
+  intro: Cuanto más precisamente describa la evaluación, más rápido podremos confirmar la muestra correcta y citar sus términos.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Términos comerciales de muestra
+  intro: Los términos de muestra dependen del modelo, la configuración y el destino. Los términos aplicables se indican en la cotización de su proyecto.
+  items:
+    - icon: tabler:box
+      title: Cantidad de muestra
+      body: El número de unidades de muestra se confirma por proyecto según el modelo, la configuración y el alcance de la evaluación.
+    - icon: tabler:receipt
+      title: Cargos de muestra
+      body: Los cargos de muestra se indican en la cotización del proyecto. En esta página no se publica ninguna tarifa fija por muestra ni política general de muestra gratuita.
+    - icon: tabler:truck-delivery
+      title: Mensajería y destino
+      body: El arreglo de mensajería, el destino y los cargos de flete se confirman en la cotización de su proyecto.
+    - icon: tabler:clock
+      title: Tiempo de muestra
+      body: 'Plataformas de stock: alrededor de 7 días. Muestras personalizadas: unos 15 días. La tarifa de muestra se reembolsa una vez que los pedidos acumulados del modelo muestreado alcancen las 30 unidades.'
+    - icon: tabler:palette
+      title: Muestras personalizadas
+      body: Las muestras de logotipo, color, tamaño o empaque se revisan como un alcance del proyecto OEM/ODM antes de cotizarse.
+    - icon: tabler:file-invoice
+      title: Pedidos por volumen
+      body: Un pedido por volumen se cotiza por separado después de la evaluación de la muestra, con MOQ, tiempo de entrega de producción y términos de entrega confirmados en los documentos del pedido.
+faq:
+  title: Preguntas frecuentes sobre solicitudes de muestra
+  intro: Respuestas directas a las preguntas que hacen los compradores antes de solicitar una muestra de piscina o SPA.
+  items:
+    - question: ¿Podemos solicitar una muestra antes de realizar un pedido por volumen?
+      answer: Sí. La evaluación de muestras es parte del proceso de compra B2B. Elija una plataforma, envíe la solicitud de muestra a través del formulario de solicitud de cotización y confirmaremos el alcance y los términos de la muestra en la cotización.
+    - question: ¿Las muestras son gratuitas?
+      answer: Se aplica una tarifa de muestra y se indica en la cotización del proyecto. La tarifa se reembolsará una vez que sus pedidos acumulados del modelo de muestra alcancen las 30 unidades; Los arreglos de mensajería se confirman por proyecto.
+    - question: ¿Cuánto tiempo toma una muestra?
+      answer: Las muestras de plataforma estándar se envían en aproximadamente 7 días; Las muestras personalizadas (cambios de logotipo, color, tamaño o embalaje) tardan unos 15 días. El horario aplicable se confirma en la cotización.
+    - question: ¿La muestra puede llevar nuestro logo o packaging personalizado?
+      answer: Los cambios de logotipo, color, tamaño y empaque se revisan como un alcance OEM/ODM. Comparta su obra de arte o especificaciones para que los requisitos de la muestra puedan confirmarse antes de la cotización.
+    - question: ¿Qué documentos pueden acompañar a la muestra?
+      answer: El material aplicable y la documentación de cumplimiento se revisan con respecto a su mercado objetivo y se confirman por proyecto. Solicite los documentos que su mercado requiere en la solicitud de muestra.
+    - question: ¿Puede un tercero inspeccionar la producción?
+      answer: Se puede organizar una inspección por parte de terceros. El alcance, el momento y el costo de la inspección se confirman por proyecto.
+    - question: ¿Qué muestra deberíamos elegir?
+      answer: Comience con la forma del producto, el rango de tamaño y el espesor de pared que se adapten a su mercado. La página de especificaciones enumera todos los tamaños estándar y precios de referencia FOB, y nuestro equipo puede ayudarlo a seleccionar una plataforma si comparte sus requisitos.
+entity:
+  title: Coordinación de empresa y muestra
+  intro: La marca, el equipo operativo, la entidad legal y la base de producción se indican de manera consistente en nuestras páginas B2B.
+  items:
+    - term: Marca
+      detail: Inflatable Pool Factory
+    - term: Equipo operativo
+      detail: Inflatable Pool Team
+    - term: Entidad jurídica
+      detail: Aquafarer Sports Factory
+    - term: Base de producción
+      detail: Qingdao, Shandong, China
+    - term: Coordinación de muestra
+      detail: A cargo del Equipo de Piscina Inflable; términos confirmados en la cotización
+    - term: Tiempo de entrega de la muestra
+      detail: 7 días para plataformas en stock / 15 días para muestras personalizadas; Tarifa de muestra reembolsada en pedidos acumulativos de 30 unidades
+  emailPrefix: Correo electrónico
+  phonePrefix: o llama
+  aboutPrefix: Leer más en el
+  aboutLink: Acerca de la página
+related:
+  title: Páginas B2B relacionadas
+  items:
+    - label: Especificaciones y precios FOB
+      href: /products/specs
+    - label: Fabricación OEM/ODM
+      href: /oem-odm
+    - label: Grupos de etiquetas privadas
+      href: /private-label
+    - label: Programa Mayorista
+      href: /wholesale
+    - label: Control de calidad
+      href: /quality-control
+    - label: Para empresas
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

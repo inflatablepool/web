@@ -1,0 +1,199 @@
+meta:
+  title: Demande d'échantillon de piscine gonflable
+  description: Demandez un pool Drop-Stitch ou un échantillon SPA pour une évaluation du marché. Choisissez une plateforme, partagez votre marché cible et vos exigences, et confirmez les exemples de conditions dans votre devis.
+breadcrumb: Exemple de demande
+hero:
+  eyebrow: Exemple de demande
+  title: Demandez un échantillon de piscine gonflable avant de vous engager sur le volume
+  lead: Évaluez une piscine ou un spa Drop-Stitch par rapport à votre marché, vos clients et vos critères de qualité. Choisissez une plate-forme standard ci-dessous, dites-nous ce que vous devez vérifier et nous confirmerons la portée et les conditions de l'échantillon dans votre devis.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Lancer une demande d'échantillon
+  ctaSecondary: Afficher les spécifications et les prix FOB
+  note: La quantité d'échantillon, les frais, les modalités de messagerie et le calendrier sont confirmés par projet dans le devis.
+evaluation:
+  title: Ce qu'un échantillon vous permet d'évaluer
+  intro: Un échantillon est une revue de produit fonctionnelle, pas une photo de catalogue. Selon le modèle et l'étendue convenue, vous pouvez inspecter ces points avant une commande en volume.
+  items:
+    - icon: tabler:layers-subtract
+      title: Construction de mur Drop-Stitch
+      body: Inspectez la paroi PVC double couche, la finition des coutures et la rigidité gonflée à la pression recommandée pour le modèle sélectionné.
+    - icon: tabler:ruler-2
+      title: Taille et empreinte
+      body: Vérifiez l'empreinte au sol gonflée, la hauteur du mur et la surface d'eau utilisable par rapport à votre marché, à l'espace d'affichage et aux attentes des clients.
+    - icon: tabler:circle-dot
+      title: Vannes et ports
+      body: Examinez l'emplacement des vannes, les ports du filtre 38 mm, les vannes de vidange et de sécurité par rapport au plan de votre pompe et de vos accessoires.
+    - icon: tabler:package
+      title: Couverture et accessoires
+      body: Vérifiez l'ajustement du couvercle, la pompe, le kit de réparation et les inclusions du sac de rangement par rapport à la liste de colisage confirmée pour le modèle sélectionné.
+    - icon: tabler:color-swatch
+      title: Couleur et finition
+      body: Évaluez la finition bleue ou grise, ou une direction de couleur personnalisée, dans vos propres conditions d'éclairage et d'affichage au détail.
+    - icon: tabler:box
+      title: Emballage et étiquetage
+      body: Examinez les exigences en matière de carton, de manuel et de marque avant une gamme de vente au détail ou une production de marque privée.
+platforms:
+  title: Choisissez une plateforme à échantillonner
+  intro: Cinq plates-formes standards couvrent la gamme actuelle. Les demandes d'échantillons sont examinées par rapport au modèle sélectionné, à la configuration demandée et à votre marché cible.
+  sizeLabel: Gamme de tailles
+  wallLabel: Mur
+  cta: Demander cet échantillon
+  details: Afficher les détails du produit
+  helpTitle: Vous ne savez pas quelle plateforme convient ?
+  helpBody: Partagez votre marché cible, votre forme préférée et votre gamme de tailles. Nous vous aiderons à présélectionner une plate-forme standard ou à confirmer si un examen OEM/ODM est nécessaire.
+  helpCta: Envoyez votre demande
+  items:
+    - slug: piscine-Drop-Stitch-rectangulaire
+      name: Piscine gonflable rectangulaire Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Gammes de vente au détail et projets nécessitant un couloir de nage défini.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Piscine gonflable rectangulaire Drop-Stitch
+      imageFit: couverture
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: rond-bleu-Drop-Stitch-piscine
+      name: Piscine gonflable ronde bleue Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Piscines familiales et assortiment de vente au détail bleu classique.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Piscine gonflable ronde bleue Drop-Stitch
+      imageFit: couverture
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: rond-bleu-Drop-Stitch-piscine#gris
+      name: Piscine gonflable Drop-Stitch ronde grise
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Gammes de vente au détail haut de gamme et espaces extérieurs modernes.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Piscine gonflable ronde grise Drop-Stitch
+      imageFit: couverture
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: tour de spa
+      name: Piscine SPA gonflable ronde
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Assortiments compacts SPA, bien-être et hôtellerie.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Piscine SPA gonflable ronde avec sièges intégrés
+      imageFit: contiennent
+      productHref: /products/hot-tub-round
+    - slug: jacuzzi-carré-rect
+      name: Piscine SPA gonflable carrée et rectangulaire
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Aménagements de SPA plus grands et projets d'hospitalité commerciale.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Piscine SPA gonflable carrée avec sièges intégrés
+      imageFit: contiennent
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Fonctionnement du processus d'échantillonnage
+  intro: La demande d'échantillon utilise le même formulaire de demande de prix que nos devis en volume, de sorte que les détails de votre produit et de votre marché restent au même endroit.
+  items:
+    - step: '1'
+      title: Sélectionnez une plateforme
+      body: Choisissez une piscine standard ou une plateforme SPA ci-dessous. Si vous avez besoin d'aide pour présélectionner, envoyez plutôt votre marché cible et votre cas d'utilisation.
+    - step: '2'
+      title: Envoyer la demande d'échantillon
+      body: Utilisez le formulaire de demande de prix existant en indiquant votre taille préférée, votre utilisation prévue, votre marché cible et toutes les exigences en matière de marque.
+    - step: '3'
+      title: Confirmer les exemples de termes
+      body: Nous examinons la demande et confirmons la disponibilité des échantillons, la quantité, les frais, les modalités de messagerie et le calendrier dans le devis.
+    - step: '4'
+      title: Évaluer et planifier la production
+      body: Examinez l'échantillon par rapport à vos critères, puis confirmez séparément les spécifications de production, le MOQ, le prix et le calendrier de livraison.
+preparation:
+  title: Ce qu'il faut inclure dans votre demande d'échantillon
+  intro: Plus vous décrivez l'évaluation avec précision, plus vite nous pouvons confirmer le bon échantillon et citer ses termes.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Exemples de conditions commerciales
+  intro: Les exemples de termes dépendent du modèle, de la configuration et de la destination. Les conditions applicables sont indiquées dans votre devis de projet.
+  items:
+    - icon: tabler:box
+      title: Quantité d'échantillon
+      body: Le nombre d'unités d'échantillonnage est confirmé par projet en fonction du modèle, de la configuration et de la portée de l'évaluation.
+    - icon: tabler:receipt
+      title: Exemples de frais
+      body: Des exemples de frais sont indiqués dans le devis du projet. Aucun frais d'échantillonnage fixe ni politique générale d'échantillonnage gratuit n'est publié sur cette page.
+    - icon: tabler:truck-delivery
+      title: Messagerie et destination
+      body: Les modalités de messagerie, la destination et les éventuels frais de transport sont confirmés dans le devis de votre projet.
+    - icon: tabler:clock
+      title: Échantillonnage de synchronisation
+      body: "Plateformes boursières : environ 7 jours. Échantillons personnalisés : environ 15 jours. Les frais d'échantillonnage sont remboursés une fois que les commandes cumulées pour le modèle échantillonné atteignent 30 pièces."
+    - icon: tabler:palette
+      title: Échantillons personnalisés
+      body: Les échantillons de logo, de couleur, de taille ou d'emballage sont examinés dans le cadre du projet OEM/ODM avant d'être cités.
+    - icon: tabler:file-invoice
+      title: Commandes en volume
+      body: Une commande en volume est proposée séparément après évaluation de l'échantillon, avec le MOQ, le délai de production et les conditions de livraison confirmés dans les documents de commande.
+faq:
+  title: FAQ sur les demandes d'échantillons
+  intro: Réponses directes aux questions que se posent les acheteurs avant de demander un échantillon de piscine ou de SPA.
+  items:
+    - question: Pouvons-nous demander un échantillon avant de passer une commande en volume ?
+      answer: Oui. L'évaluation des échantillons fait partie du processus d'achat B2B. Choisissez une plate-forme, soumettez la demande d'échantillon via le formulaire RFQ et nous confirmerons la portée et les conditions de l'échantillon dans le devis.
+    - question: Les échantillons sont-ils gratuits ?
+      answer: Un exemple de frais s'applique et est indiqué dans le devis du projet. Les frais sont remboursés une fois que vos commandes cumulées pour le modèle échantillonné atteignent 30 pièces ; Les arrangements de messagerie sont confirmés par projet.
+    - question: Combien de temps prend un échantillon ?
+      answer: Les échantillons de la plateforme de stockage sont expédiés dans environ 7 jours ; les échantillons personnalisés (modifications du logo, de la couleur, de la taille ou de l’emballage) prennent environ 15 jours. Le calendrier applicable est confirmé dans le devis.
+    - question: L'échantillon peut-il porter notre logo ou un emballage personnalisé ?
+      answer: Les modifications apportées au logo, à la couleur, à la taille et à l'emballage sont examinées dans le cadre du OEM/ODM. Partagez votre illustration ou vos spécifications afin que les exigences en matière d'échantillon puissent être confirmées avant le devis.
+    - question: Quels documents peuvent accompagner l'échantillon ?
+      answer: Le matériel applicable et la documentation de conformité sont examinés par rapport à votre marché cible et confirmés par projet. Demandez les documents requis par votre marché dans la demande d’échantillon.
+    - question: Un tiers peut-il inspecter la production ?
+      answer: Une inspection par un tiers peut être organisée. La portée, le calendrier et le coût de l'inspection sont confirmés par projet.
+    - question: Quel échantillon choisir ?
+      answer: Commencez par la forme du produit, la gamme de tailles et l'épaisseur de paroi qui correspondent à votre marché. La page des spécifications répertorie toutes les tailles standard et les prix de référence FOB, et notre équipe peut vous aider à présélectionner une plateforme si vous partagez vos exigences.
+entity:
+  title: Coordination de l'entreprise et des échantillons
+  intro: La marque, l'équipe opérationnelle, l'entité juridique et la base de production sont indiquées de manière cohérente sur nos pages B2B.
+  items:
+    - term: Marque
+      detail: Inflatable Pool Factory
+    - term: Équipe opérationnelle
+      detail: Inflatable Pool Team
+    - term: Personne morale
+      detail: Aquafarer Sports Factory
+    - term: Base de production
+      detail: Qingdao, Shandong, China
+    - term: Coordination d'échantillons
+      detail: Géré par l'équipe de la piscine gonflable ; modalités confirmées dans le devis
+    - term: Exemple de délai de livraison
+      detail: 7 jours pour les plateformes de stock / 15 jours pour les échantillons personnalisés ; frais d'échantillonnage remboursés à partir de 30 commandes cumulées
+  emailPrefix: E-mail
+  phonePrefix: ou appelez
+  aboutPrefix: En savoir plus sur le
+  aboutLink: Page À propos
+related:
+  title: Pages B2B associées
+  items:
+    - label: Spécifications et prix FOB
+      href: /products/specs
+    - label: Fabrication OEM/ODM
+      href: /oem-odm
+    - label: Pools de marques privées
+      href: /private-label
+    - label: Programme de vente en gros
+      href: /wholesale
+    - label: Contrôle qualité
+      href: /quality-control
+    - label: Pour les entreprises
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

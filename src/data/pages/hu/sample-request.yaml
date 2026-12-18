@@ -1,0 +1,199 @@
+meta:
+  title: Felfújható medence minta kérése
+  description: Kérjen Drop-Stitch pool vagy SPA mintát a piaci értékeléshez. Válasszon platformot, ossza meg célpiacát és követelményeit, és erősítse meg a mintafeltételeket az árajánlatban.
+breadcrumb: Mintakérelem
+hero:
+  eyebrow: Mintakérelem
+  title: Kérjen felfújható medencemintát, mielőtt elkötelezi magát a térfogat mellett
+  lead: Értékelje fel a Drop-Stitch medencét vagy SPA kádat piaca, ügyfelei és minőségi kritériumai alapján. Válasszon alább egy szabványos platformot, mondja el, mit kell ellenőriznie, mi pedig megerősítjük az ajánlatában szereplő mintakört és feltételeket.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Indítson mintakérést
+  ctaSecondary: Tekintse meg a műszaki adatokat és a FOB-árakat
+  note: A mintamennyiség, a díjak, a futár megszervezése és az időzítés projektenként megerősítve az árajánlatban.
+evaluation:
+  title: Milyen minta alapján értékelheti?
+  intro: A minta működő termékértékelés, nem katalógusfotó. A modelltől és az egyeztetett terjedelemtől függően ezeket a pontokat mennyiségi rendelés előtt ellenőrizheti.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch falépítés
+      body: Ellenőrizze a kétrétegű PVC falat, a varrás felületét és a felfújt merevséget a kiválasztott modellhez javasolt nyomáson.
+    - icon: tabler:ruler-2
+      title: Méret és alapterület
+      body: Ellenőrizze a felfújt alapterületet, a falmagasságot és a felhasználható vízterületet a piac, a kijelzőterület és az ügyfelek elvárásai alapján.
+    - icon: tabler:circle-dot
+      title: Szelepek és csatlakozók
+      body: Tekintse át a szelepek elhelyezését, a 38 mm szűrőnyílásokat, a leeresztő- és biztonsági szelepeket a szivattyú és a tartozékterv alapján.
+    - icon: tabler:package
+      title: Borító és tartozékok
+      body: Ellenőrizze a burkolat illesztését, a szivattyút, a javítókészletet és a tárolótasak tartozékait a kiválasztott modellhez jóváhagyott csomagolási listán.
+    - icon: tabler:color-swatch
+      title: Szín és kivitel
+      body: Értékelje ki a kék vagy szürke felületet, vagy egyéni színirányt, saját megvilágítási és kiskereskedelmi megjelenítési körülményei között.
+    - icon: tabler:box
+      title: Csomagolás és címkézés
+      body: A kiskereskedelmi termékcsalád vagy a saját márkás gyártás megkezdése előtt tekintse át a kartonra, a kézikönyvre és a márkajelzésre vonatkozó követelményeket.
+platforms:
+  title: Válassz egy platformot a mintavételhez
+  intro: Öt szabványos platform fedi le a jelenlegi tartományt. A mintakérelmeket a kiválasztott modell, a kért konfiguráció és a célpiac alapján megvizsgáljuk.
+  sizeLabel: Mérettartomány
+  wallLabel: Fal
+  cta: Kérje ezt a mintát
+  details: Tekintse meg a termék részleteit
+  helpTitle: Nem biztos benne, hogy melyik platform illik hozzá?
+  helpBody: Ossza meg célpiacát, preferált formáját és mérettartományát. Segítünk kiválasztani egy szabványos platformot, vagy megerősítjük, hogy szükség van-e a OEM/ODM felülvizsgálatára.
+  helpCta: Küldje el igényét
+  items:
+    - slug: téglalap alakú Drop-Stitch-medence
+      name: Téglalap alakú felfújható Drop-Stitch úszómedence
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Kiskereskedelmi pályák és projektek, amelyekhez meghatározott úszósávra van szükség.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Téglalap alakú Drop-Stitch felfújható úszómedence
+      imageFit: borító
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: kör-kék-Drop-Stitch-pool
+      name: Kör, kék, felfújható Drop-Stitch úszómedence
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Családi medencék és klasszikus kék kiskereskedelmi választék.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Kerek kék Drop-Stitch felfújható úszómedence
+      imageFit: borító
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: kerek-kék-Drop-Stitch-medence#szürke
+      name: Kerek szürke, felfújható Drop-Stitch úszómedence
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Prémium kiskereskedelmi választék és modern kültéri beállítások.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Kerek szürke Drop-Stitch felfújható úszómedence
+      imageFit: borító
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: forrófürdő-kör
+      name: Kerek, felfújható pezsgőfürdős fürdőmedence
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakt fürdő-, wellness- és vendéglátó-kínálat.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Kör felfújható pezsgőfürdős SPA medence beépített ülőkékkel
+      imageFit: tartalmaz
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rect
+      name: Négyzet alakú és téglalap alakú felfújható pezsgőfürdős fürdőmedence
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Nagyobb gyógyfürdő-elrendezések és kereskedelmi vendéglátó-projektek.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Négyzet alakú felfújható pezsgőfürdős SPA medence beépített ülésekkel
+      imageFit: tartalmaz
+      productHref: /products/hot-tub-square-rect
+process:
+  title: A mintafolyamat működése
+  intro: A mintakérelem ugyanazt az ajánlatkérési űrlapot használja, mint a mennyiségi árajánlataink, így a termék és a piac adatai egy helyen maradnak.
+  items:
+    - step: '1'
+      title: Válasszon platformot
+      body: Válasszon egy szabványos medencét vagy SPA platformot alább. Ha segítségre van szüksége a szűkített listához, küldje el inkább a célpiacot és a használati esetet.
+    - step: '2'
+      title: Küldje be a mintakérést
+      body: Használja a meglévő ajánlatkérési űrlapot az előnyben részesített mérettel, tervezett felhasználással, célpiaccal és bármilyen márkanévvel kapcsolatos követelménynek megfelelően.
+    - step: '3'
+      title: Mintafeltételek megerősítése
+      body: Ellenőrizzük a kérelmet, és az árajánlatban megerősítjük a minta elérhetőségét, mennyiségét, díjait, futármegbízását és időzítését.
+    - step: '4'
+      title: A termelés értékelése és tervezése
+      body: Tekintse át a mintát a kritériumoknak megfelelően, majd külön erősítse meg a gyártási specifikációt, a MOQ-t, az árat és a szállítási ütemezést.
+preparation:
+  title: Mit tartalmazzon a mintakérelem?
+  intro: Minél pontosabban írja le az értékelést, annál gyorsabban tudjuk megerősíteni a megfelelő mintát és idézni annak feltételeit.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Minta kereskedelmi feltételek
+  intro: A mintafeltételek a modelltől, a konfigurációtól és a célállomástól függenek. Az alkalmazandó feltételeket a projekt árajánlat tartalmazza.
+  items:
+    - icon: tabler:box
+      title: Mintamennyiség
+      body: A mintaegységek számát a modell, a konfiguráció és az értékelési hatókör alapján projektenként megerősítjük.
+    - icon: tabler:receipt
+      title: Mintadíjak
+      body: A mintadíjak a projekt árajánlatban vannak feltüntetve. Ezen az oldalon nincs fix mintadíj vagy általános ingyenes mintavételi szabályzat.
+    - icon: tabler:truck-delivery
+      title: Futár és célállomás
+      body: A futár megszervezését, a célállomást és az esetleges szállítási díjakat a projekt árajánlatában erősítjük meg.
+    - icon: tabler:clock
+      title: Mintaidőzítés
+      body: 'Részvényplatformok: körülbelül 7 nap. Testreszabott minták: körülbelül 15 nap. A mintadíj visszatérítésre kerül, ha a mintavételezett modell összesített megrendelése eléri a 30 db-ot.'
+    - icon: tabler:palette
+      title: Egyedi minták
+      body: A logó-, szín-, méret- vagy csomagolásminták a OEM/ODM projekt hatóköreként kerülnek áttekintésre, mielőtt ajánlatot tesznek rájuk.
+    - icon: tabler:file-invoice
+      title: Tömegrendelések
+      body: A mennyiségi rendelést a minta értékelése után külön adjuk meg, a MOQ-val, a gyártási határidővel és a szállítási feltételekkel a rendelési dokumentumokban megerősítve.
+faq:
+  title: Mintakérelem GYIK
+  intro: Közvetlen válaszok a vásárlók által feltett kérdésekre, mielőtt medence- vagy SPA-mintát kérnének.
+  items:
+    - question: Kérhetünk mintát a mennyiségi rendelés leadása előtt?
+      answer: Igen. A mintaértékelés a B2B vásárlási folyamat része. Válasszon platformot, küldje el a mintakérést az ajánlatkérési űrlapon keresztül, és mi megerősítjük az árajánlatban szereplő minta terjedelmét és feltételeit.
+    - question: Ingyenesek a minták?
+      answer: Mintadíj vonatkozik, amely a projekt árajánlatában szerepel. A díjat visszatérítjük, ha a mintavételezett modellre vonatkozó összesített rendelései elérik a 30 darabot; A futár megállapodásokat projektenként visszaigazoljuk.
+    - question: Mennyi ideig tart egy minta?
+      answer: A tőzsdei platform mintái körülbelül 7 napon belül kiszállításra kerülnek; személyre szabott minták (logó, szín, méret vagy csomagolás módosítása) körülbelül 15 napot vesz igénybe. Az érvényes ütemezést az árajánlat erősíti meg.
+    - question: A mintán megtalálható logónk vagy egyedi csomagolásunk?
+      answer: A logó, a szín, a méret és a csomagolás változásait OEM/ODM távcsőként tekintjük át. Ossza meg alkotásait vagy specifikációit, hogy a mintakövetelmények megerősíthetők legyenek az árajánlat benyújtása előtt.
+    - question: Milyen dokumentumok kísérhetik a mintát?
+      answer: Az alkalmazandó anyagokat és megfelelőségi dokumentációt a célpiachoz viszonyítva megvizsgáljuk, és projektenként megerősítjük. Kérje a piac által igényelt dokumentumokat a mintakérelemben.
+    - question: Ellenőrizheti harmadik fél a gyártást?
+      answer: Külső szemle is megoldható. Az ellenőrzés hatóköre, időzítése és költsége projektenként kerül megerősítésre.
+    - question: Melyik mintát válasszunk?
+      answer: Kezdje az Ön piacának megfelelő termékformával, méretválasztékkal és falvastagsággal. A specifikációk oldalon az összes szabványos méret és FOB referenciaárak szerepelnek, csapatunk pedig segíthet a platformok kiválasztásában, ha megosztja igényeit.
+entity:
+  title: A vállalat és a minta koordinációja
+  intro: B2B oldalainkon következetesen feltüntetjük a márkát, a működési csapatot, a jogi személyt és a termelési bázist.
+  items:
+    - term: Márka
+      detail: Inflatable Pool Factory
+    - term: Üzemeltető csapat
+      detail: Inflatable Pool Team
+    - term: Jogi személy
+      detail: Aquafarer Sports Factory
+    - term: Termelési bázis
+      detail: Qingdao, Shandong, China
+    - term: Minta koordináció
+      detail: A felfújható medence csapata kezeli; az árajánlatban megerősített feltételek
+    - term: Minta átfutási idő
+      detail: 7 nap készletplatformok / 15 nap testreszabott minták; mintadíj visszatérítve 30 db halmozott rendelés esetén
+  emailPrefix: E-mail
+  phonePrefix: vagy hívjon
+  aboutPrefix: További információ a
+  aboutLink: A lapról
+related:
+  title: Kapcsolódó B2B oldalak
+  items:
+    - label: Specifikációk és FOB árak
+      href: /products/specs
+    - label: OEM/ODM gyártás
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Nagykereskedelmi program
+      href: /wholesale
+    - label: Minőségellenőrzés
+      href: /quality-control
+    - label: Vállalkozásoknak
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

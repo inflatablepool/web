@@ -1,0 +1,199 @@
+meta:
+  title: Inflatable Pool Sample Request
+  description: Humiling ng Drop-Stitch pool o sample ng SPA para sa pagsusuri sa merkado. Pumili ng platform, ibahagi ang iyong target na market at mga kinakailangan, at kumpirmahin ang mga sample na termino sa iyong quotation.
+breadcrumb: Sample na Kahilingan
+hero:
+  eyebrow: Sample na Kahilingan
+  title: Humiling ng Inflatable Pool Sample Bago Ka Mag-commit sa Volume
+  lead: Suriin ang isang Drop-Stitch pool o SPA tub kumpara sa iyong market, iyong mga customer at iyong pamantayan sa kalidad. Pumili ng karaniwang platform sa ibaba, sabihin sa amin kung ano ang kailangan mong i-verify, at kukumpirmahin namin ang sample na saklaw at mga tuntunin sa iyong quotation.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Magsimula ng sample na kahilingan
+  ctaSecondary: Tingnan ang mga detalye at presyo ng FOB
+  note: Ang sample na dami, singil, courier arrangement at timing ay nakumpirma sa bawat proyekto sa quotation.
+evaluation:
+  title: Anong Sample ang Nagbibigay-daan sa Iyong Suriin
+  intro: Ang isang sample ay isang gumaganang pagsusuri ng produkto, hindi isang larawan ng katalogo. Depende sa modelo at sa napagkasunduang saklaw, maaari mong suriin ang mga puntong ito bago ang isang order ng volume.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch pagtatayo ng pader
+      body: Suriin ang double-layer PVC wall, seam finish at inflated rigidity sa inirerekomendang pressure para sa napiling modelo.
+    - icon: tabler:ruler-2
+      title: Laki at bakas ng paa
+      body: Suriin ang napalaki na bakas ng paa, taas ng pader at magagamit na lugar ng tubig kumpara sa iyong market, espasyo sa display at mga inaasahan ng customer.
+    - icon: tabler:circle-dot
+      title: Mga balbula at port
+      body: Suriin ang pagkakalagay ng balbula, 38 mm filter port, drain at safety valve laban sa iyong pump at accessory plan.
+    - icon: tabler:package
+      title: Takip at mga accessory
+      body: Suriin ang pagkakabit ng takip, pump, repair kit at mga kasamang storage-bag laban sa listahan ng packing na nakumpirma para sa napiling modelo.
+    - icon: tabler:color-swatch
+      title: Kulayan at tapusin
+      body: Suriin ang asul o gray na finish, o isang custom na direksyon ng kulay, sa ilalim ng sarili mong mga kundisyon ng pag-iilaw at retail na display.
+    - icon: tabler:box
+      title: Pag-iimpake at pag-label
+      body: Suriin ang mga kinakailangan sa karton, manu-mano at pagba-brand bago ang isang retail na hanay o pribadong label na produksyon.
+platforms:
+  title: Pumili ng Platform na Sample
+  intro: Limang karaniwang platform ang sumasaklaw sa kasalukuyang hanay. Ang mga sample na kahilingan ay sinusuri laban sa napiling modelo, ang hiniling na configuration at ang iyong target na market.
+  sizeLabel: Hanay ng laki
+  wallLabel: Pader
+  cta: Hingin ang sample na ito
+  details: Tingnan ang mga detalye ng produkto
+  helpTitle: Hindi sigurado kung aling platform ang akma?
+  helpBody: Ibahagi ang iyong target na market, ginustong hugis at hanay ng laki. Tutulungan namin ang shortlist ng isang karaniwang platform o kumpirmahin kung kailangan ng OEM/ODM na pagsusuri.
+  helpCta: Ipadala ang iyong kinakailangan
+  items:
+    - slug: rectangular-Drop-Stitch-pool
+      name: Rectangular Inflatable Drop-Stitch Swimming Pool
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Mga retail range at proyekto na nangangailangan ng tinukoy na swim lane.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Rectangular Drop-Stitch inflatable swimming pool
+      imageFit: takip
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool
+      name: Round Blue Inflatable Drop-Stitch Swimming Pool
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Mga family pool at isang klasikong asul na retail assortment.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Round blue Drop-Stitch inflatable swimming pool
+      imageFit: takip
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool#grey
+      name: Round Grey Inflatable Drop-Stitch Swimming Pool
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Mga premium na retail range at modernong outdoor setting.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Round gray Drop-Stitch inflatable swimming pool
+      imageFit: takip
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: hot-tub-round
+      name: Round Inflatable Hot Tub SPA Pool
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Compact SPA, wellness at hospitality assortment.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Round inflatable hot tub SPA pool na may mga built-in na upuan
+      imageFit: naglalaman
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rect
+      name: Square at Rectangular Inflatable Hot Tub SPA Pool
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Mas malalaking SPA layout at commercial hospitality project.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Square inflatable hot tub SPA pool na may mga built-in na upuan
+      imageFit: naglalaman
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Paano Gumagana ang Sample na Proseso
+  intro: Ang sample na kahilingan ay gumagamit ng parehong RFQ form gaya ng aming mga volume quotation, kaya ang iyong mga detalye ng produkto at market ay manatili sa isang lugar.
+  items:
+    - step: '1'
+      title: Pumili ng platform
+      body: Pumili ng karaniwang pool o SPA platform sa ibaba. Kung kailangan mo ng tulong sa shortlisting, ipadala ang iyong target na market at use case sa halip.
+    - step: '2'
+      title: Isumite ang sample na kahilingan
+      body: Gamitin ang umiiral nang RFQ form na may gusto mong laki, nilalayon na paggamit, target na market at anumang mga kinakailangan sa pagba-brand.
+    - step: '3'
+      title: Kumpirmahin ang mga sample na tuntunin
+      body: Sinusuri namin ang kahilingan at kinukumpirma ang availability ng sample, dami, mga singil, pag-aayos ng courier at timing sa quotation.
+    - step: '4'
+      title: Suriin at planuhin ang produksyon
+      body: Suriin ang sample ayon sa iyong pamantayan, pagkatapos ay kumpirmahin ang detalye ng produksyon, MOQ, presyo at iskedyul ng paghahatid nang hiwalay.
+preparation:
+  title: Ano ang Isasama sa Iyong Sample na Kahilingan
+  intro: Kung mas tumpak mong inilalarawan ang pagsusuri, mas mabilis naming makumpirma ang tamang sample at masisipi ang mga tuntunin nito.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Sample na Mga Tuntunin sa Komersyal
+  intro: Nakadepende ang mga sample na termino sa modelo, configuration at destinasyon. Ang mga naaangkop na tuntunin ay nakasaad sa iyong sipi ng proyekto.
+  items:
+    - icon: tabler:box
+      title: Sample na dami
+      body: Ang bilang ng mga sample na unit ay nakumpirma sa bawat proyekto batay sa modelo, pagsasaayos at saklaw ng pagsusuri.
+    - icon: tabler:receipt
+      title: Mga halimbawang singil
+      body: Ang mga halimbawang singil ay nakasaad sa sipi ng proyekto. Walang nakapirming sample fee o blanket free-sample policy na nai-publish sa page na ito.
+    - icon: tabler:truck-delivery
+      title: Courier at destinasyon
+      body: Ang pag-aayos ng courier, destinasyon at anumang singil sa kargamento ay nakumpirma sa quotation para sa iyong proyekto.
+    - icon: tabler:clock
+      title: Sample na timing
+      body: 'Mga platform ng stock: mga 7 araw. Na-customize na mga sample: mga 15 araw. Ire-refund ang sample fee kapag umabot na sa 30 pcs ang pinagsama-samang order para sa sample na modelo.'
+    - icon: tabler:palette
+      title: Mga custom na sample
+      body: Ang mga sample ng logo, kulay, laki o packaging ay sinusuri bilang isang OEM/ODM na saklaw ng proyekto bago ang mga ito ay sinipi.
+    - icon: tabler:file-invoice
+      title: Mga order ng volume
+      body: Ang dami ng order ay hiwalay na sinipi pagkatapos ng sample na pagsusuri, na may MOQ, production lead time at mga tuntunin sa paghahatid na nakumpirma sa mga dokumento ng order.
+faq:
+  title: Sample Request FAQ
+  intro: Mga direktang sagot sa mga tanong ng mga mamimili bago humiling ng pool o sample ng SPA.
+  items:
+    - question: Puwede ba kaming humiling ng sample bago maglagay ng volume order?
+      answer: Oo. Ang sample na pagsusuri ay bahagi ng proseso ng pagbili ng B2B. Pumili ng platform, isumite ang sample na kahilingan sa pamamagitan ng RFQ form, at kukumpirmahin namin ang sample na saklaw at mga tuntunin sa quotation.
+    - question: Libre ba ang mga sample?
+      answer: May naaangkop na sample fee at nakasaad sa quotation ng proyekto. Ire-refund ang bayad kapag umabot na sa 30 pcs ang iyong pinagsama-samang mga order para sa sample na modelo; Ang mga pag-aayos ng courier ay nakumpirma sa bawat proyekto.
+    - question: Gaano katagal ang isang sample?
+      answer: Ipapadala ang mga sample ng stock-platform sa humigit-kumulang 7 araw; ang mga customized na sample (logo, kulay, laki o mga pagbabago sa packaging) ay tumatagal ng humigit-kumulang 15 araw. Ang naaangkop na iskedyul ay nakumpirma sa quotation.
+    - question: Maaari bang dalhin ng sample ang aming logo o custom na packaging?
+      answer: Ang mga pagbabago sa logo, kulay, laki at packaging ay sinusuri bilang isang saklaw ng OEM/ODM. Ibahagi ang iyong likhang sining o detalye para makumpirma ang mga sample na kinakailangan bago ang pagsipi.
+    - question: Anong mga dokumento ang maaaring isama sa sample?
+      answer: Ang naaangkop na materyal at dokumentasyon ng pagsunod ay sinusuri laban sa iyong target na market at nakumpirma bawat proyekto. Hilingin ang mga dokumentong kailangan ng iyong market sa sample request.
+    - question: Maaari bang suriin ng isang third party ang produksyon?
+      answer: Maaaring isaayos ang inspeksyon ng third-party. Ang saklaw ng inspeksyon, tiyempo at gastos ay nakumpirma sa bawat proyekto.
+    - question: Aling sample ang dapat nating piliin?
+      answer: Magsimula sa hugis ng produkto, hanay ng laki at kapal ng pader na tumutugma sa iyong market. Inililista ng page ng specs ang lahat ng standard na laki at FOB reference na presyo, at makakatulong ang aming team sa pag-shortlist ng isang platform kung ibinabahagi mo ang iyong mga kinakailangan.
+entity:
+  title: Kumpanya at Sample na Koordinasyon
+  intro: Ang brand, operating team, legal na entity at production base ay pare-parehong nakasaad sa aming mga B2B page.
+  items:
+    - term: Tatak
+      detail: Inflatable Pool Factory
+    - term: Operating team
+      detail: Inflatable Pool Team
+    - term: Legal na entity
+      detail: Aquafarer Sports Factory
+    - term: Base ng produksyon
+      detail: Qingdao, Shandong, China
+    - term: Sample na koordinasyon
+      detail: Hinahawakan ng Inflatable Pool Team; mga tuntuning nakumpirma sa sipi
+    - term: Sample na lead time
+      detail: 7 araw para sa mga stock platform / 15 araw para sa mga naka-customize na sample; sample fee na na-refund sa 30 pcs na pinagsama-samang mga order
+  emailPrefix: Email
+  phonePrefix: o tumawag
+  aboutPrefix: Magbasa pa sa
+  aboutLink: Tungkol sa pahina
+related:
+  title: Mga Kaugnay na Pahina ng B2B
+  items:
+    - label: Mga Detalye at Mga Presyo ng FOB
+      href: /products/specs
+    - label: Paggawa ng OEM / ODM
+      href: /oem-odm
+    - label: Mga Pribadong Label na Pool
+      href: /private-label
+    - label: Pakyawan na Programa
+      href: /wholesale
+    - label: Pagkontrol sa Kalidad
+      href: /quality-control
+    - label: Para sa Mga Negosyo
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

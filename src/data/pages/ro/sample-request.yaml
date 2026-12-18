@@ -1,0 +1,199 @@
+meta:
+  title: Solicitare eșantion de piscină gonflabilă
+  description: Solicitați un grup Drop-Stitch sau un eșantion SPA pentru evaluarea pieței. Alegeți o platformă, împărtășiți piața și cerințele dvs. țintă și confirmați termenii eșantionului în oferta dvs.
+breadcrumb: Solicitare eșantion
+hero:
+  eyebrow: Solicitare eșantion
+  title: Solicitați o mostră de piscină gonflabilă înainte de a vă angaja la volum
+  lead: Evaluați o piscină Drop-Stitch sau o cadă SPA în funcție de piața dvs., clienții și criteriile dvs. de calitate. Alegeți o platformă standard de mai jos, spuneți-ne ce trebuie să verificați și vă vom confirma domeniul de aplicare și termenii eșantionului din oferta dvs.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Începeți o cerere de eșantion
+  ctaSecondary: Vedeți specificațiile și prețurile FOB
+  note: Cantitatea de eșantion, taxele, aranjamentul curierului și calendarul sunt confirmate pe proiect în ofertă.
+evaluation:
+  title: Ce vă permite să evaluați un eșantion
+  intro: O mostră este o recenzie de produs funcțională, nu o fotografie de catalog. În funcție de model și de domeniul convenit, puteți inspecta aceste puncte înainte de o comandă de volum.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch construcție perete
+      body: Inspectați peretele PVC cu strat dublu, finisajul cusăturii și rigiditatea umflată la presiunea recomandată pentru modelul selectat.
+    - icon: tabler:ruler-2
+      title: Dimensiune și amprentă
+      body: Verificați amprenta umflată, înălțimea peretelui și suprafața de apă utilizabilă în raport cu piața dvs., spațiul de afișare și așteptările clienților.
+    - icon: tabler:circle-dot
+      title: Supape și orificii
+      body: Verificați amplasarea supapelor, porturile de filtru 38 mm, supapele de scurgere și de siguranță în raport cu planul dvs. de pompă și accesorii.
+    - icon: tabler:package
+      title: Copertă și accesorii
+      body: Verificați potrivirea capacului, pompa, trusa de reparare și includerea pungilor de depozitare în raport cu lista de ambalare confirmată pentru modelul selectat.
+    - icon: tabler:color-swatch
+      title: Colorează și finisează
+      body: Evaluați finisajul albastru sau gri sau o direcție personalizată a culorii, în condițiile dvs. de iluminare și de afișare cu amănuntul.
+    - icon: tabler:box
+      title: Ambalare și etichetare
+      body: Examinați cerințele de cutie, manual și branding înainte de o gamă de vânzare cu amănuntul sau de producție cu etichetă privată.
+platforms:
+  title: Alegeți o platformă de probă
+  intro: Cinci platforme standard acoperă gama actuală. Solicitările eșantioane sunt analizate în raport cu modelul selectat, configurația solicitată și piața țintă.
+  sizeLabel: Interval de dimensiuni
+  wallLabel: Perete
+  cta: Solicitați această mostră
+  details: Vedeți detaliile produsului
+  helpTitle: Nu sunteți sigur ce platformă se potrivește?
+  helpBody: Distribuiți-vă piața țintă, forma preferată și intervalul de dimensiuni. Vă vom ajuta pe lista scurtă a unei platforme standard sau vom confirma dacă este necesară o revizuire OEM/ODM.
+  helpCta: Trimiteți solicitarea dvs
+  items:
+    - slug: piscina dreptunghiulară-Drop-Stitch
+      name: Piscină gonflabilă dreptunghiulară Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Game și proiecte de vânzare cu amănuntul care au nevoie de o bandă de înot definită.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Piscină gonflabilă dreptunghiulară Drop-Stitch
+      imageFit: copertă
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: rotund-albastru-Drop-Stitch-piscina
+      name: Piscină gonflabilă rotundă albastră Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Piscine pentru familii și un sortiment clasic de retail albastru.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Piscină gonflabilă rotundă albastră Drop-Stitch
+      imageFit: copertă
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: rotund-albastru-Drop-Stitch-piscina#gri
+      name: Piscină gonflabilă rotundă gri Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Game de vânzare cu amănuntul premium și setări exterioare moderne.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Piscină gonflabilă rotundă gri Drop-Stitch
+      imageFit: copertă
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: cadă cu hidromasaj rotundă
+      name: Piscină SPA cu cadă cu hidromasaj gonflabilă rotundă
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Sortimente compacte SPA, wellness și ospitalitate.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Piscină SPA cu cadă cu hidromasaj gonflabilă rotundă cu scaune încorporate
+      imageFit: conțin
+      productHref: /products/hot-tub-round
+    - slug: cadă cu hidromasaj-pătrat-rect
+      name: Piscină SPA cu cadă cu hidromasaj gonflabilă pătrată și dreptunghiulară
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Amenajări SPA mai mari și proiecte de ospitalitate comercială.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Piscină SPA cu cadă cu hidromasaj gonflabilă pătrată cu scaune încorporate
+      imageFit: conțin
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Cum funcționează procesul de probă
+  intro: Solicitarea eșantionului folosește același formular de RFQ ca și cotațiile noastre de volum, astfel încât detaliile despre produs și piață rămân într-un singur loc.
+  items:
+    - step: '1'
+      title: Selectați o platformă
+      body: Alegeți o piscină standard sau o platformă SPA de mai jos. Dacă aveți nevoie de ajutor pentru lista scurtă, trimiteți piața țintă și cazul de utilizare.
+    - step: '2'
+      title: Trimiteți cererea de exemplu
+      body: Utilizați formularul RFQ existent cu dimensiunea preferată, utilizarea prevăzută, piața țintă și orice cerințe de branding.
+    - step: '3'
+      title: Confirmați termenii exemplu
+      body: Examinăm cererea și confirmăm disponibilitatea eșantionului, cantitatea, tarifele, aranjamentul curierului și calendarul în ofertă.
+    - step: '4'
+      title: Evaluați și planificați producția
+      body: Examinați eșantionul în funcție de criteriile dvs., apoi confirmați separat specificația de producție, MOQ, prețul și programul de livrare.
+preparation:
+  title: Ce să includeți în cererea dvs. de eșantion
+  intro: Cu cât descrieți mai precis evaluarea, cu atât mai repede putem confirma eșantionul potrivit și vom cita termenii acestuia.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Exemple de termeni comerciali
+  intro: Exemple de termeni depind de model, configurație și destinație. Termenii aplicabili sunt menționați în oferta dvs. de proiect.
+  items:
+    - icon: tabler:box
+      title: Cantitatea de probă
+      body: Numărul de unități de eșantion este confirmat per proiect pe baza modelului, configurației și domeniului de evaluare.
+    - icon: tabler:receipt
+      title: Eșantion de taxe
+      body: Taxele eșantionului sunt menționate în oferta de proiect. Pe această pagină nu este publicată nicio taxă fixă ​​pentru mostre sau o politică generală privind mostrele gratuite.
+    - icon: tabler:truck-delivery
+      title: Curier și destinație
+      body: Aranjamentul curierului, destinația și orice taxe de transport sunt confirmate în oferta pentru proiectul dvs.
+    - icon: tabler:clock
+      title: Eșantion de sincronizare
+      body: 'Platforme de stoc: aproximativ 7 zile. Mostre personalizate: aproximativ 15 zile. Taxa de eșantion este rambursată odată ce comenzile cumulate pentru modelul eșantionat ajung la 30 de buc.'
+    - icon: tabler:palette
+      title: Eșantioane personalizate
+      body: Eșantioanele de siglă, culoare, dimensiune sau ambalaj sunt analizate ca domeniu de aplicare al proiectului OEM/ODM înainte de a fi cotate.
+    - icon: tabler:file-invoice
+      title: Comenzi de volum
+      body: O comandă de volum este cotată separat după evaluarea eșantionului, cu MOQ, timpul de producție și termenii de livrare confirmați în documentele comenzii.
+faq:
+  title: Întrebări frecvente privind cererea de eșantion
+  intro: Răspunsuri directe la întrebările pe care le pun cumpărătorii înainte de a solicita un eșantion de piscină sau SPA.
+  items:
+    - question: Putem solicita o mostră înainte de a plasa o comandă de volum?
+      answer: Da. Evaluarea mostrelor face parte din procesul de cumpărare B2B. Alegeți o platformă, trimiteți cererea de eșantion prin formularul RFQ, iar noi vom confirma domeniul și termenii eșantionului din oferta.
+    - question: Eșantioanele sunt gratuite?
+      answer: Se aplică o taxă de probă și este menționată în oferta de proiect. Taxa este rambursată odată ce comenzile dvs. cumulate pentru modelul eșantionat ajung la 30 de buc; aranjamentele curierului sunt confirmate pe proiect.
+    - question: Cât timp durează o probă?
+      answer: Eșantioanele de pe platforma stoc sunt livrate în aproximativ 7 zile; mostrele personalizate (modificări de logo, culoare, dimensiune sau ambalaj) durează aproximativ 15 zile. Programul aplicabil este confirmat în cotație.
+    - question: Poate eșantionul să poarte sigla noastră sau ambalajul personalizat?
+      answer: Modificările siglei, culorii, mărimii și ambalajului sunt analizate ca domeniu OEM/ODM. Partajați opera de artă sau specificația dvs., astfel încât cerințele eșantionului să poată fi confirmate înainte de ofertă.
+    - question: Ce documente pot însoți eșantionul?
+      answer: Materialul aplicabil și documentația de conformitate sunt analizate în raport cu piața dvs. țintă și confirmate pe proiect. Solicitați documentele cerute de piața dvs. în cererea de eșantion.
+    - question: Poate o terță parte să inspecteze producția?
+      answer: Poate fi aranjate o inspecție terță parte. Domeniul de aplicare, calendarul și costul inspecției sunt confirmate pe proiect.
+    - question: Ce eșantion ar trebui să alegem?
+      answer: Începeți cu forma produsului, gama de dimensiuni și grosimea peretelui care se potrivesc cu piața dvs. Pagina cu specificații listează toate dimensiunile standard și prețurile de referință FOB, iar echipa noastră vă poate ajuta pe lista scurtă a unei platforme dacă vă împărtășiți cerințele.
+entity:
+  title: Coordonarea companiei și a mostrelor
+  intro: Marca, echipa de operare, entitatea juridică și baza de producție sunt menționate în mod consecvent în paginile noastre B2B.
+  items:
+    - term: Marcă
+      detail: Inflatable Pool Factory
+    - term: Echipa de operare
+      detail: Inflatable Pool Team
+    - term: Persoană juridică
+      detail: Aquafarer Sports Factory
+    - term: Baza de producție
+      detail: Qingdao, Shandong, China
+    - term: Coordonarea eșantionului
+      detail: Gestionat de echipa piscinei gonflabile; termeni confirmați în cotație
+    - term: Eșantion de timp de livrare
+      detail: 7 zile pentru platformele stoc / 15 zile pentru mostre personalizate; taxa de probă rambursată la comenzi cumulate de 30 buc
+  emailPrefix: E-mail
+  phonePrefix: sau sună
+  aboutPrefix: Citiți mai multe despre
+  aboutLink: Despre pagina
+related:
+  title: Pagini B2B similare
+  items:
+    - label: Specificații și prețuri FOB
+      href: /products/specs
+    - label: Producție OEM/ODM
+      href: /oem-odm
+    - label: Grupuri de etichete private
+      href: /private-label
+    - label: Programul de vânzare cu ridicata
+      href: /wholesale
+    - label: Controlul calității
+      href: /quality-control
+    - label: Pentru companii
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

@@ -1,0 +1,199 @@
+meta:
+  title: درخواست نمونه استخر بادی
+  description: برای ارزیابی بازار، استخر Drop-Stitch یا نمونه SPA را درخواست کنید. یک پلتفرم را انتخاب کنید، بازار هدف و الزامات خود را به اشتراک بگذارید و شرایط نمونه را در نقل قول خود تأیید کنید.
+breadcrumb: نمونه درخواست
+hero:
+  eyebrow: نمونه درخواست
+  title: قبل از تعهد به حجم، یک نمونه استخر بادی درخواست کنید
+  lead: استخر یا وان آبگرم Drop-Stitch را با بازار، مشتریان و معیارهای کیفیت خود ارزیابی کنید. یک پلت فرم استاندارد را در زیر انتخاب کنید، به ما بگویید چه چیزی را باید تأیید کنید، و ما محدوده و شرایط نمونه را در نقل قول شما تأیید خواهیم کرد.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: یک درخواست نمونه را شروع کنید
+  ctaSecondary: مشاهده مشخصات و قیمت FOB
+  note: تعداد نمونه، هزینه‌ها، ترتیب پیک و زمان‌بندی برای هر پروژه در قیمت‌گذاری تأیید شده است.
+evaluation:
+  title: چه نمونه ای به شما امکان می دهد ارزیابی کنید
+  intro: یک نمونه یک بررسی محصول کارآمد است، نه یک عکس کاتالوگ. بسته به مدل و محدوده مورد توافق، می توانید این نقاط را قبل از سفارش حجم بررسی کنید.
+  items:
+    - icon: tabler:layers-subtract
+      title: ساخت دیوار Drop-Stitch
+      body: دیوار دو لایه PVC، سطح درز و سفتی باد شده را در فشار توصیه شده برای مدل انتخابی بررسی کنید.
+    - icon: tabler:ruler-2
+      title: اندازه و ردپای
+      body: جای پای متورم، ارتفاع دیوار و سطح آب قابل استفاده را مطابق با بازار، فضای نمایش و انتظارات مشتری خود بررسی کنید.
+    - icon: tabler:circle-dot
+      title: شیرها و پورت ها
+      body: جایگاه شیر، پورت‌های فیلتر 38 mm، تخلیه و شیرهای ایمنی را در برابر طرح پمپ و لوازم جانبی خود بررسی کنید.
+    - icon: tabler:package
+      title: کاور و لوازم جانبی
+      body: تناسب پوشش، پمپ، کیت تعمیر و کیسه‌های ذخیره‌سازی در لیست بسته‌بندی تأیید شده برای مدل انتخابی را بررسی کنید.
+    - icon: tabler:color-swatch
+      title: رنگ و پایان
+      body: روی رنگ آبی یا خاکستری، یا جهت رنگ سفارشی را در شرایط نورپردازی و نمایش خرده فروشی خود ارزیابی کنید.
+    - icon: tabler:box
+      title: بسته بندی و برچسب زدن
+      body: شرایط کارتن، کتابچه راهنمای کاربر و نام تجاری را قبل از تولید در محدوده خرده‌فروشی یا تولید با برچسب خصوصی بررسی کنید.
+platforms:
+  title: یک پلتفرم را برای نمونه انتخاب کنید
+  intro: پنج پلت فرم استاندارد محدوده فعلی را پوشش می‌دهند. درخواست های نمونه بر اساس مدل انتخاب شده، پیکربندی درخواستی و بازار هدف شما بررسی می شوند.
+  sizeLabel: محدوده اندازه
+  wallLabel: دیوار
+  cta: این نمونه را درخواست کنید
+  details: مشاهده جزئیات محصول
+  helpTitle: مطمئن نیستید کدام پلتفرم مناسب است؟
+  helpBody: بازار هدف، شکل و اندازه ترجیحی خود را به اشتراک بگذارید. ما به فهرست نهایی یک پلتفرم استاندارد کمک می‌کنیم یا تأیید می‌کنیم که آیا بررسی OEM/ODM مورد نیاز است یا خیر.
+  helpCta: نیاز خود را ارسال کنید
+  items:
+    - slug: استخر مستطیلی-Drop-Stitch
+      name: استخر بادی مستطیلی Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: محدوده‌های خرده‌فروشی و پروژه‌هایی که به یک مسیر شنای مشخص نیاز دارند.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: استخر بادی مستطیلی Drop-Stitch
+      imageFit: جلد
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: استخر گرد-آبی-Drop-Stitch
+      name: استخر بادی گرد آبی Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: استخرهای خانوادگی و مجموعه‌ای کلاسیک خرده‌فروشی آبی.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: استخر بادی Drop-Stitch آبی گرد
+      imageFit: جلد
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: round-blue-Drop-Stitch-pool#grey
+      name: استخر بادی خاکستری گرد Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: محدوده‌های خرده‌فروشی ممتاز و تنظیمات مدرن در فضای باز.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: استخر بادی خاکستری گرد Drop-Stitch
+      imageFit: جلد
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: وان آب گرم
+      name: استخر آبگرم بادی گرد
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: SPA جمع و جور، سلامتی و مهمان نوازی.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: استخر آبگرم بادی گرد با صندلی‌های توکار
+      imageFit: حاوی
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rect
+      name: استخر آبگرم بادی مربعی و مستطیلی
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: طرح‌های بزرگ‌تر SPA و پروژه‌های مهمان‌نوازی تجاری.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: استخر آبگرم بادی مربع شکل با صندلی‌های توکار
+      imageFit: حاوی
+      productHref: /products/hot-tub-square-rect
+process:
+  title: فرآیند نمونه چگونه کار می کند
+  intro: درخواست نمونه از همان فرم RFQ به عنوان نقل قول‌های حجم ما استفاده می‌کند، بنابراین جزئیات محصول و بازار شما در یک مکان باقی می‌ماند.
+  items:
+    - step: '1'
+      title: یک پلتفرم را انتخاب کنید
+      body: یک استخر استاندارد یا پلت فرم SPA را در زیر انتخاب کنید. اگر در فهرست کوتاه به کمک نیاز دارید، بازار هدف خود را ارسال کنید و به جای آن مورد استفاده قرار دهید.
+    - step: '2'
+      title: درخواست نمونه را ارسال کنید
+      body: از فرم RFQ موجود با اندازه دلخواه، کاربرد مورد نظر، بازار هدف و هرگونه الزامات برندسازی استفاده کنید.
+    - step: '3'
+      title: شرایط نمونه را تأیید کنید
+      body: ما درخواست را بررسی می‌کنیم و در دسترس بودن نمونه، مقدار، هزینه‌ها، ترتیب پیک و زمان‌بندی را در نقل قول تأیید می‌کنیم.
+    - step: '4'
+      title: تولید را ارزیابی و برنامه ریزی کنید
+      body: نمونه را بر اساس معیارهای خود بررسی کنید، سپس مشخصات تولید، MOQ، قیمت و برنامه تحویل را به طور جداگانه تأیید کنید.
+preparation:
+  title: چه چیزی باید در درخواست نمونه خود لحاظ شود
+  intro: هرچه ارزیابی را دقیق‌تر توصیف کنید، سریع‌تر می‌توانیم نمونه درست را تأیید کنیم و شرایط آن را نقل کنیم.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: نمونه شرایط تجاری
+  intro: شرایط نمونه به مدل، پیکربندی و مقصد بستگی دارد. شرایط قابل اجرا در پیشنهاد پروژه شما بیان شده است.
+  items:
+    - icon: tabler:box
+      title: تعداد نمونه
+      body: تعداد واحدهای نمونه در هر پروژه بر اساس مدل، پیکربندی و محدوده ارزیابی تأیید می‌شود.
+    - icon: tabler:receipt
+      title: هزینه‌های نمونه
+      body: هزینه‌های نمونه در قیمت پروژه ذکر شده است. هیچ هزینه نمونه ثابت یا خط مشی رایگان نمونه رایگان در این صفحه منتشر نشده است.
+    - icon: tabler:truck-delivery
+      title: پیک و مقصد
+      body: ترتیب پیک، مقصد و هرگونه هزینه باربری در قیمت پروژه شما تأیید شده است.
+    - icon: tabler:clock
+      title: زمان‌بندی نمونه
+      body: 'سکوهای سهام: حدود 7 روز. نمونه های سفارشی: حدود 15 روز. هزینه نمونه زمانی بازپرداخت می شود که سفارشات انباشته برای مدل نمونه برداری شده به 30 عدد برسد.'
+    - icon: tabler:palette
+      title: نمونه‌های سفارشی
+      body: نمونه‌های لوگو، رنگ، اندازه یا بسته‌بندی به عنوان محدوده پروژه OEM/ODM قبل از نقل‌قول بررسی می‌شوند.
+    - icon: tabler:file-invoice
+      title: سفارشات حجم
+      body: سفارش حجمی پس از ارزیابی نمونه به طور جداگانه نقل می شود، با MOQ، زمان تولید و شرایط تحویل در اسناد سفارش تأیید شده است.
+faq:
+  title: سؤالات متداول درخواست نمونه
+  intro: پاسخ مستقیم به سؤالاتی که خریداران قبل از درخواست نمونه استخر یا SPA می‌پرسند.
+  items:
+    - question: آیا می‌توانیم قبل از سفارش حجم درخواست نمونه کنیم؟
+      answer: بله. ارزیابی نمونه بخشی از فرآیند خرید B2B است. یک پلت فرم را انتخاب کنید، درخواست نمونه را از طریق فرم RFQ ارسال کنید، و ما محدوده و شرایط نمونه را در نقل قول تایید خواهیم کرد.
+    - question: آیا نمونه ها رایگان هستند؟
+      answer: هزینه نمونه اعمال می شود و در قیمت پروژه ذکر شده است. هنگامی که سفارشات انباشته شما برای مدل نمونه برداری شده به 30 عدد برسد، هزینه بازپرداخت می شود. ترتیبات پیک در هر پروژه تایید می شود.
+    - question: یک نمونه چقدر طول می کشد؟
+      answer: نمونه‌های سکوی سهام در حدود 7 روز ارسال می‌شوند. نمونه های سفارشی (لوگو، رنگ، اندازه یا تغییر بسته بندی) حدود 15 روز طول می کشد. برنامه زمانی قابل اجرا در نقل قول تایید شده است.
+    - question: آیا نمونه می تواند آرم یا بسته بندی سفارشی ما را حمل کند؟
+      answer: تغییرات نشان‌واره، رنگ، اندازه و بسته‌بندی به عنوان محدوده OEM/ODM بررسی می‌شوند. آثار هنری یا مشخصات خود را به اشتراک بگذارید تا الزامات نمونه قبل از نقل قول تأیید شود.
+    - question: چه مدارکی می تواند همراه نمونه باشد؟
+      answer: مواد قابل اجرا و اسناد انطباق با بازار هدف شما بررسی شده و در هر پروژه تأیید می‌شود. اسناد مورد نیاز بازار خود را در درخواست نمونه بخواهید.
+    - question: آیا شخص ثالثی می‌تواند تولید را بازرسی کند؟
+      answer: بازرسی شخص ثالث را می توان ترتیب داد. محدوده بازرسی، زمان بندی و هزینه در هر پروژه تایید می شود.
+    - question: کدام نمونه را انتخاب کنیم؟
+      answer: با شکل محصول، محدوده اندازه و ضخامت دیوار که با بازار شما مطابقت دارد شروع کنید. صفحه مشخصات تمام اندازه‌های استاندارد و قیمت‌های مرجع FOB را فهرست می‌کند، و تیم ما می‌تواند در صورت اشتراک‌گذاری نیازهای خود، به فهرست کوتاه پلت‌فرم کمک کند.
+entity:
+  title: شرکت و هماهنگی نمونه
+  intro: نام تجاری، تیم عامل، شخص حقوقی و پایه تولید به طور مداوم در صفحات B2B ما بیان شده است.
+  items:
+    - term: نام تجاری
+      detail: Inflatable Pool Factory
+    - term: تیم عملیاتی
+      detail: Inflatable Pool Team
+    - term: شخصیت حقوقی
+      detail: Aquafarer Sports Factory
+    - term: پایه تولید
+      detail: Qingdao, Shandong, China
+    - term: هماهنگی نمونه
+      detail: توسط تیم استخر بادی اداره می شود. شرایط تایید شده در نقل قول
+    - term: زمان تحویل نمونه
+      detail: 7 روز برای سیستم عامل های سهام / 15 روز برای نمونه های سفارشی. هزینه نمونه در سفارشات تجمعی 30 عدد بازپرداخت می شود
+  emailPrefix: ایمیل
+  phonePrefix: یا تماس بگیرید
+  aboutPrefix: در ادامه مطلب بخوانید
+  aboutLink: درباره صفحه
+related:
+  title: صفحات B2B مرتبط
+  items:
+    - label: مشخصات و قیمت FOB
+      href: /products/specs
+    - label: تولید OEM / ODM
+      href: /oem-odm
+    - label: استخرهای برچسب خصوصی
+      href: /private-label
+    - label: برنامه عمده فروشی
+      href: /wholesale
+    - label: کنترل کیفیت
+      href: /quality-control
+    - label: برای مشاغل
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

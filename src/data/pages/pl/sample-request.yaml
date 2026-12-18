@@ -1,0 +1,199 @@
+meta:
+  title: Zapytanie o próbkę nadmuchiwanego basenu
+  description: Zamów próbkę basenu lub SPA Drop-Stitch w celu oceny rynku. Wybierz platformę, podziel się swoim rynkiem docelowym i wymaganiami oraz potwierdź przykładowe warunki w swojej ofercie.
+breadcrumb: Przykładowe żądanie
+hero:
+  eyebrow: Przykładowe żądanie
+  title: Poproś o próbkę nadmuchiwanego basenu, zanim zdecydujesz się na zwiększenie objętości
+  lead: Oceń basen lub wannę SPA Drop-Stitch pod kątem swojego rynku, klientów i kryteriów jakości. Wybierz poniżej standardową platformę, powiedz nam, co musisz zweryfikować, a my potwierdzimy przykładowy zakres i warunki w Twojej wycenie.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Rozpocznij żądanie próbki
+  ctaSecondary: Wyświetl specyfikacje i ceny FOB
+  note: Przykładowa ilość, opłaty, organizacja przesyłki kurierskiej i termin są potwierdzone dla każdego projektu w wycenie.
+evaluation:
+  title: Co próbka pozwala ocenić
+  intro: Próbka to działająca recenzja produktu, a nie zdjęcie katalogowe. W zależności od modelu i uzgodnionego zakresu możesz sprawdzić te punkty przed zamówieniem ilościowym.
+  items:
+    - icon: tabler:layers-subtract
+      title: Konstrukcja ściany Drop-Stitch
+      body: Sprawdź dwuwarstwową ściankę PVC, wykończenie szwów i sztywność nadmuchu przy zalecanym ciśnieniu dla wybranego modelu.
+    - icon: tabler:ruler-2
+      title: Rozmiar i zajmowane miejsce
+      body: Sprawdź zawyżoną powierzchnię, wysokość ściany i powierzchnię użytkową wody pod kątem rynku, powierzchni ekspozycyjnej i oczekiwań klientów.
+    - icon: tabler:circle-dot
+      title: Zawory i porty
+      body: Sprawdź rozmieszczenie zaworów, porty filtrów 38 mm, zawory spustowe i bezpieczeństwa w porównaniu z planem pompy i akcesoriów.
+    - icon: tabler:package
+      title: Okładka i akcesoria
+      body: Sprawdź dopasowanie pokrywy, pompę, zestaw naprawczy i torebkę do przechowywania z listą pakowania potwierdzoną dla wybranego modelu.
+    - icon: tabler:color-swatch
+      title: Kolor i wykończenie
+      body: Oceń niebieskie lub szare wykończenie lub niestandardowy kierunek kolorów w własnych warunkach oświetlenia i ekspozycji w sklepie.
+    - icon: tabler:box
+      title: Pakowanie i etykietowanie
+      body: Przejrzyj wymagania dotyczące kartonu, instrukcji i marki przed wprowadzeniem produktów do sprzedaży detalicznej lub produkcji pod marką własną.
+platforms:
+  title: Wybierz platformę do pobrania
+  intro: Pięć standardowych platform pokrywa bieżący asortyment. Żądania próbek są sprawdzane pod kątem wybranego modelu, żądanej konfiguracji i rynku docelowego.
+  sizeLabel: Zakres rozmiarów
+  wallLabel: Ściana
+  cta: Poproś o tę próbkę
+  details: Wyświetl szczegóły produktu
+  helpTitle: Nie masz pewności, która platforma pasuje?
+  helpBody: Podziel się swoim rynkiem docelowym, preferowanym kształtem i zakresem rozmiarów. Pomożemy wybrać standardową platformę lub potwierdzimy, czy konieczna jest recenzja OEM/ODM.
+  helpCta: Wyślij swoje wymagania
+  items:
+    - slug: prostokątny basen Drop-Stitch
+      name: Prostokątny nadmuchiwany basen Drop-Stitch
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Asortyment i projekty detaliczne wymagające określonego toru pływania.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Prostokątny nadmuchiwany basen Drop-Stitch
+      imageFit: okładka
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: okrągły-niebieski-basen-Drop-Stitch
+      name: Okrągły niebieski nadmuchiwany basen Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Baseny rodzinne i klasyczny niebieski asortyment detaliczny.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Okrągły niebieski nadmuchiwany basen Drop-Stitch
+      imageFit: okładka
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: okrągły-niebieski-Drop-Stitch-pool#szary
+      name: Okrągły szary nadmuchiwany basen Drop-Stitch
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Asortyment detaliczny premium i nowoczesne aranżacje zewnętrzne.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Okrągły szary nadmuchiwany basen Drop-Stitch
+      imageFit: okładka
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: okrągła wanna z hydromasażem
+      name: Okrągły nadmuchiwany basen SPA z wanną z hydromasażem
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompaktowy asortyment SPA, wellness i hotelarstwo.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Okrągły nadmuchiwany basen SPA z wbudowanymi siedziskami
+      imageFit: zawiera
+      productHref: /products/hot-tub-round
+    - slug: wanna-jacuzzi-kwadrat-prostokąt
+      name: Kwadratowy i prostokątny nadmuchiwany basen SPA z wanną z hydromasażem
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Większe projekty SPA i komercyjne projekty hotelarskie.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kwadratowa nadmuchiwana wanna z hydromasażem, basen SPA z wbudowanymi siedziskami
+      imageFit: zawiera
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Jak działa przykładowy proces
+  intro: Zapytanie o próbkę korzysta z tego samego formularza zapytania ofertowego, co nasze oferty ilościowe, dzięki czemu szczegóły dotyczące Twojego produktu i rynku pozostają w jednym miejscu.
+  items:
+    - step: '1'
+      title: Wybierz platformę
+      body: Wybierz poniżej standardową platformę basenową lub SPA. Jeśli potrzebujesz pomocy przy tworzeniu krótkiej listy, wyślij zamiast tego swój rynek docelowy i użyj przypadku.
+    - step: '2'
+      title: Prześlij żądanie próbki
+      body: Użyj istniejącego formularza zapytania ofertowego, podając preferowany rozmiar, przeznaczenie, rynek docelowy i wszelkie wymagania dotyczące marki.
+    - step: '3'
+      title: Potwierdź przykładowe warunki
+      body: Rozpatrujemy zapytanie i potwierdzamy w wycenie dostępność próbki, ilość, opłaty, organizację przesyłki kurierskiej i termin.
+    - step: '4'
+      title: Oceń i zaplanuj produkcję
+      body: Przejrzyj próbkę pod kątem swoich kryteriów, a następnie osobno potwierdź specyfikację produkcji, MOQ, cenę i harmonogram dostaw.
+preparation:
+  title: Co uwzględnić w żądaniu próbki
+  intro: Im dokładniej opiszesz ocenę, tym szybciej będziemy w stanie potwierdzić właściwą próbkę i podać jej warunki.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Przykładowe warunki handlowe
+  intro: Przykładowe terminy zależą od modelu, konfiguracji i miejsca docelowego. Obowiązujące warunki są podane w wycenie projektu.
+  items:
+    - icon: tabler:box
+      title: Ilość próbki
+      body: Liczba przykładowych jednostek jest potwierdzana dla każdego projektu na podstawie modelu, konfiguracji i zakresu oceny.
+    - icon: tabler:receipt
+      title: Przykładowe opłaty
+      body: Przykładowe opłaty podane są w wycenie projektu. Na tej stronie nie publikowano żadnych stałych opłat za próbkę ani ogólnych zasad dotyczących bezpłatnych próbek.
+    - icon: tabler:truck-delivery
+      title: Kurier i miejsce docelowe
+      body: Umowa kuriera, miejsce docelowe i wszelkie opłaty za fracht są potwierdzone w wycenie Twojego projektu.
+    - icon: tabler:clock
+      title: Przykładowy czas
+      body: 'Platformy giełdowe: około 7 dni. Dostosowane próbki: około 15 dni. Opłata za próbkę zostanie zwrócona, gdy łączna liczba zamówień na próbkowany model osiągnie 30 sztuk.'
+    - icon: tabler:palette
+      title: Próbki niestandardowe
+      body: Próbki logo, koloru, rozmiaru lub opakowania są sprawdzane w ramach zakresu projektu OEM/ODM przed wyceną.
+    - icon: tabler:file-invoice
+      title: Wielkie zamówienia
+      body: Zamówienie ilościowe jest wyceniane osobno po ocenie próbki, z MOQ, czasem realizacji produkcji i warunkami dostawy potwierdzonymi w dokumentach zamówienia.
+faq:
+  title: Przykładowe pytania dotyczące próśb
+  intro: Bezpośrednie odpowiedzi na pytania, które kupujący zadają przed zamówieniem próbki basenu lub SPA.
+  items:
+    - question: Czy możemy poprosić o próbkę przed złożeniem zamówienia zbiorczego?
+      answer: Tak. Ocena próbki jest częścią procesu zakupu B2B. Wybierz platformę, prześlij przykładowe zapytanie poprzez formularz zapytania ofertowego, a my potwierdzimy przykładowy zakres i warunki w ofercie.
+    - question: Czy próbki są bezpłatne?
+      answer: Obowiązuje przykładowa opłata podana w wycenie projektu. Opłata zostanie zwrócona, gdy łączna liczba zamówień na próbny model osiągnie 30 sztuk; ustalenia dotyczące przesyłki kurierskiej potwierdzane są dla każdego projektu.
+    - question: Jak długo trwa pobieranie próbki?
+      answer: Próbki platform stockowych wysyłamy w ciągu około 7 dni; niestandardowe próbki (zmiana logo, koloru, rozmiaru lub opakowania) trwają około 15 dni. Obowiązujący harmonogram potwierdza się w ofercie.
+    - question: Czy próbka może zawierać nasze logo lub niestandardowe opakowanie?
+      answer: Zmiany logo, koloru, rozmiaru i opakowania są sprawdzane w ramach OEM/ODM. Udostępnij swoją grafikę lub specyfikację, aby wymagania dotyczące próbki mogły zostać potwierdzone przed wyceną.
+    - question: Jakie dokumenty mogą towarzyszyć próbce?
+      answer: Odnośne materiały i dokumentacja zgodności są sprawdzane w odniesieniu do Twojego rynku docelowego i potwierdzane dla każdego projektu. Poproś o dokumenty wymagane na Twoim rynku w żądaniu próbki.
+    - question: Czy strona trzecia może kontrolować produkcję?
+      answer: Można zorganizować kontrolę strony trzeciej. Zakres kontroli, termin i koszt są potwierdzane dla każdego projektu.
+    - question: Jaką próbkę wybrać?
+      answer: Zacznij od kształtu produktu, zakresu rozmiarów i grubości ścianek, które odpowiadają Twojemu rynkowi. Na stronie specyfikacji znajdują się wszystkie standardowe rozmiary i ceny referencyjne FOB, a nasz zespół może pomóc w wyborze platformy, jeśli podzielisz się swoimi wymaganiami.
+entity:
+  title: Koordynacja firmy i próbki
+  intro: Marka, zespół operacyjny, osoba prawna i baza produkcyjna są konsekwentnie podawane na naszych stronach B2B.
+  items:
+    - term: Marka
+      detail: Inflatable Pool Factory
+    - term: Zespół operacyjny
+      detail: Inflatable Pool Team
+    - term: Osoba prawna
+      detail: Aquafarer Sports Factory
+    - term: Baza produkcyjna
+      detail: Qingdao, Shandong, China
+    - term: Przykładowa koordynacja
+      detail: Obsługiwane przez zespół basenów nadmuchiwanych; warunki potwierdzone w ofercie
+    - term: Przykładowy czas realizacji
+      detail: 7 dni na platformy magazynowe / 15 dni na próbki niestandardowe; opłata za próbkę zwracana przy zamówieniu zbiorczym 30 sztuk
+  emailPrefix: E-mail
+  phonePrefix: lub zadzwoń
+  aboutPrefix: Przeczytaj więcej na
+  aboutLink: O stronie
+related:
+  title: Powiązane strony B2B
+  items:
+    - label: Specyfikacje i ceny FOB
+      href: /products/specs
+    - label: Produkcja OEM / ODM
+      href: /oem-odm
+    - label: Pule marek własnych
+      href: /private-label
+    - label: Program sprzedaży hurtowej
+      href: /wholesale
+    - label: Kontrola jakości
+      href: /quality-control
+    - label: Dla firm
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'

@@ -1,0 +1,199 @@
+meta:
+  title: Piepūšamā baseina parauga pieprasījums
+  description: Pieprasiet Drop-Stitch pūla vai SPA paraugu tirgus novērtēšanai. Izvēlieties platformu, kopīgojiet savu mērķa tirgu un prasības un apstipriniet piedāvājumā ietvertos nosacījumu paraugus.
+breadcrumb: Pieprasījuma paraugs
+hero:
+  eyebrow: Pieprasījuma paraugs
+  title: Pirms apņematies palielināt apjomu, pieprasiet piepūšamā baseina paraugu
+  lead: Novērtējiet Drop-Stitch baseinu vai SPA vannu, ņemot vērā savu tirgu, klientus un kvalitātes kritērijus. Tālāk izvēlieties standarta platformu, pastāstiet mums, kas jums ir jāpārbauda, ​​un mēs apstiprināsim jūsu piedāvājuma parauga apjomu un nosacījumus.
+  chips:
+    - Drop-stitch pools and SPA tubs
+    - Qingdao factory sample review
+    - Stock samples ship in about 7 days
+    - Sample fee refunded at 30 pcs
+  ctaPrimary: Sāciet pieprasījuma paraugu
+  ctaSecondary: Skatīt specifikācijas un FOB cenas
+  note: Parauga daudzums, maksas, kurjera vienošanās un laiks tiek apstiprināts katram projektam piedāvājumā.
+evaluation:
+  title: Kāds paraugs ļauj novērtēt
+  intro: Paraugs ir darba produkta apskats, nevis kataloga fotoattēls. Atkarībā no modeļa un saskaņotā apjoma varat pārbaudīt šos punktus pirms apjoma pasūtījuma.
+  items:
+    - icon: tabler:layers-subtract
+      title: Drop-Stitch sienu konstrukcija
+      body: Pārbaudiet divslāņu PVC sienu, šuvju apdari un piepūsto stingrību pie ieteicamā spiediena izvēlētajam modelim.
+    - icon: tabler:ruler-2
+      title: Izmērs un nospiedums
+      body: Pārbaudiet palielināto nospiedumu, sienas augstumu un izmantojamo ūdens laukumu, lai tas atbilstu jūsu tirgum, displeja laukumam un klientu vēlmēm.
+    - icon: tabler:circle-dot
+      title: Vārsti un pieslēgvietas
+      body: Pārskatiet vārstu izvietojumu, 38 mm filtru pieslēgvietas, iztukšošanas un drošības vārstus atbilstoši sūkņa un piederumu plānam.
+    - icon: tabler:package
+      title: Vāks un aksesuāri
+      body: Pārbaudiet vāka piemērotību, sūkni, remonta komplektu un uzglabāšanas maisa ieslēgumus atbilstoši izvēlētajam modelim apstiprinātajam iepakojuma sarakstam.
+    - icon: tabler:color-swatch
+      title: Krāsa un apdare
+      body: Novērtējiet zilo vai pelēko apdari vai pielāgotu krāsu virzienu savos apgaismojuma un mazumtirdzniecības displeja apstākļos.
+    - icon: tabler:box
+      title: Iepakojums un marķēšana
+      body: Pārskatiet kartona, rokasgrāmatas un zīmola prasības pirms mazumtirdzniecības klāsta vai privāto preču zīmju ražošanas.
+platforms:
+  title: Izvēlieties platformu, ko izmantot
+  intro: Pašreizējo diapazonu aptver piecas standarta platformas. Pieprasījumu paraugi tiek izskatīti saistībā ar atlasīto modeli, pieprasīto konfigurāciju un jūsu mērķa tirgu.
+  sizeLabel: Izmēru diapazons
+  wallLabel: Siena
+  cta: Pieprasīt šo paraugu
+  details: Skatīt informāciju par produktu
+  helpTitle: Vai neesat pārliecināts, kura platforma ir piemērota?
+  helpBody: Kopīgojiet savu mērķa tirgu, vēlamo formu un izmēru diapazonu. Mēs palīdzēsim atlasīt standarta platformu vai apstiprināt, vai ir nepieciešama OEM/ODM pārskatīšana.
+  helpCta: Nosūtiet savu prasību
+  items:
+    - slug: taisnstūra-Drop-Stitch-baseins
+      name: Taisnstūrveida piepūšamais Drop-Stitch peldbaseins
+      sizeRange: 2 x 2 x 0.8 m to 6 x 5 x 1.5 m
+      wallThickness: 15 / 20 / 50 cm walls
+      bestFor: Mazumtirdzniecības diapazoni un projekti, kuriem nepieciešams noteikts peldēšanas celiņš.
+      image: /images/pools/rectangular-pool-2.webp
+      imageAlt: Taisnstūrveida Drop-Stitch piepūšamais peldbaseins
+      imageFit: vāks
+      productHref: /products/rectangular-drop-stitch-pool
+    - slug: apaļš-zils-Drop-Stitch-pool
+      name: Apaļš zils piepūšamais Drop-Stitch peldbaseins
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Ģimenes baseini un klasisks zils mazumtirdzniecības sortiments.
+      image: /images/pools/round-blue-pool-1.webp
+      imageAlt: Apaļš zils Drop-Stitch piepūšamais peldbaseins
+      imageFit: vāks
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: apaļzils-Drop-Stitch-pool#grey
+      name: Apaļš pelēks piepūšamais Drop-Stitch peldbaseins
+      sizeRange: Diameter 2.0 m to 10.0 m
+      wallThickness: 10 / 15 cm walls
+      bestFor: Premium mazumtirdzniecības diapazoni un mūsdienīgi āra iestatījumi.
+      image: /images/pools/round-grey-pool-1.webp
+      imageAlt: Apaļš pelēks Drop-Stitch piepūšamais peldbaseins
+      imageFit: vāks
+      productHref: /products/round-blue-drop-stitch-pool
+    - slug: karstā vanna
+      name: Apaļš piepūšamās burbuļvannas SPA baseins
+      sizeRange: Diameter 1.8 m / 2.0 m / 2.3 m
+      wallThickness: 8 / 10 / 15 cm walls
+      bestFor: Kompakts SPA, labsajūtas un viesmīlības sortiments.
+      image: /images/pools/hot-tub-round.png
+      imageAlt: Apaļš piepūšamais burbuļvanna SPA baseins ar iebūvētiem sēdekļiem
+      imageFit: satur
+      productHref: /products/hot-tub-round
+    - slug: hot-tub-square-rekt
+      name: Kvadrātveida un taisnstūrveida piepūšamās burbuļvannas SPA baseins
+      sizeRange: 1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m
+      wallThickness: 15 / 20 cm walls
+      bestFor: Lielāki SPA plānojumi un komerciālās viesmīlības projekti.
+      image: /images/pools/hot-tub-square.webp
+      imageAlt: Kvadrātveida piepūšamā burbuļvanna SPA baseins ar iebūvētiem sēdekļiem
+      imageFit: satur
+      productHref: /products/hot-tub-square-rect
+process:
+  title: Kā darbojas parauga process
+  intro: Pieprasījuma paraugā tiek izmantota tā pati piedāvājuma veidlapa, kas tiek izmantota mūsu apjoma kotācijām, tāpēc informācija par jūsu produktu un tirgu tiek rādīta vienuviet.
+  items:
+    - step: '1'
+      title: Atlasiet platformu
+      body: Tālāk izvēlieties standarta baseinu vai SPA platformu. Ja jums nepieciešama palīdzība atlases sarakstā, tā vietā nosūtiet savu mērķa tirgu un lietojuma gadījumu.
+    - step: '2'
+      title: Iesniedziet pieprasījuma paraugu
+      body: Izmantojiet esošo piedāvājuma veidlapu ar vēlamo izmēru, paredzēto lietojumu, mērķa tirgu un jebkādām zīmola prasībām.
+    - step: '3'
+      title: Apstipriniet noteikumu paraugus
+      body: Mēs izskatām pieprasījumu un piedāvājumā apstiprinām parauga pieejamību, daudzumu, maksas, kurjera pakalpojumu un laiku.
+    - step: '4'
+      title: Izvērtēt un plānot ražošanu
+      body: Pārskatiet paraugu atbilstoši saviem kritērijiem, pēc tam apstipriniet ražošanas specifikāciju, MOQ, cenu un piegādes grafiku atsevišķi.
+preparation:
+  title: Ko iekļaut savā pieprasījuma paraugā
+  intro: Jo precīzāk aprakstīsit novērtējumu, jo ātrāk varēsim apstiprināt pareizo paraugu un citēt tā noteikumus.
+  items:
+    - Product platform and preferred model, or a reference product.
+    - Target size, wall thickness or the dimensions you need to compare.
+    - Target market and destination country for the sample.
+    - 'Intended use: retail evaluation, distributor review, client approval or a commercial project.'
+    - Branding, logo or packaging requirements you want the sample to reflect.
+    - Material and compliance documents required for your market.
+    - Your evaluation criteria and the feedback date you are working toward.
+    - Consignee and delivery address details, if available, so courier terms can be quoted.
+terms:
+  title: Komercnoteikumu paraugi
+  intro: Noteikumu paraugi ir atkarīgi no modeļa, konfigurācijas un galamērķa. Piemērojamie noteikumi ir norādīti jūsu projekta piedāvājumā.
+  items:
+    - icon: tabler:box
+      title: Parauga daudzums
+      body: Parauga vienību skaits tiek apstiprināts vienam projektam, pamatojoties uz modeli, konfigurāciju un novērtēšanas apjomu.
+    - icon: tabler:receipt
+      title: Maksas paraugs
+      body: Parauga izmaksas ir norādītas projekta piedāvājumā. Šajā lapā nav publicēta fiksēta parauga maksa vai vispārēja bezmaksas parauga politika.
+    - icon: tabler:truck-delivery
+      title: Kurjers un galamērķis
+      body: Kurjera vienošanās, galamērķis un visas kravas izmaksas ir apstiprinātas jūsu projekta piedāvājumā.
+    - icon: tabler:clock
+      title: Laiks paraugs
+      body: 'Akciju platformas: apmēram 7 dienas. Pielāgoti paraugi: apmēram 15 dienas. Maksa par paraugu tiek atmaksāta, kad parauga modeļa kumulatīvie pasūtījumi sasniedz 30 gab.'
+    - icon: tabler:palette
+      title: Pielāgoti paraugi
+      body: Logotipa, krāsas, izmēra vai iepakojuma paraugi tiek pārskatīti kā OEM/ODM projekta tvērums, pirms tie tiek kotēti.
+    - icon: tabler:file-invoice
+      title: Apjoma pasūtījumi
+      body: Apjoma pasūtījums tiek norādīts atsevišķi pēc parauga novērtēšanas, ar pasūtījuma dokumentos apstiprinātu MOQ, ražošanas izpildes laiku un piegādes termiņiem.
+faq:
+  title: Pieprasījuma paraugs
+  intro: Tiešas atbildes uz jautājumiem, ko pircēji uzdod pirms baseina vai SPA parauga pieprasīšanas.
+  items:
+    - question: Vai mēs varam pieprasīt paraugu pirms apjoma pasūtījuma?
+      answer: Jā. Parauga novērtēšana ir daļa no B2B pirkšanas procesa. Izvēlieties platformu, iesniedziet pieprasījuma paraugu, izmantojot piedāvājuma veidlapu, un mēs apstiprināsim piedāvājuma parauga apjomu un nosacījumus.
+    - question: Vai paraugi ir bezmaksas?
+      answer: Tiek piemērota maksas paraugs, un tā ir norādīta projekta piedāvājumā. Maksa tiek atmaksāta, tiklīdz jūsu kumulatīvie pasūtījumi par atlasīto modeli sasniedz 30 gab.; kurjera vienošanās tiek apstiprinātas katram projektam.
+    - question: Cik ilgs laiks nepieciešams parauga ņemšanai?
+      answer: Akciju platformas paraugi tiek nosūtīti aptuveni 7 dienu laikā; pielāgoti paraugi (logotipa, krāsas, izmēra vai iepakojuma izmaiņas) aizņem apmēram 15 dienas. Piemērojamais grafiks ir apstiprināts piedāvājumā.
+    - question: Vai uz parauga var būt mūsu logotips vai pielāgots iepakojums?
+      answer: Logotipa, krāsas, izmēra un iepakojuma izmaiņas tiek pārskatītas kā OEM/ODM tvērējs. Kopīgojiet savu mākslas darbu vai specifikāciju, lai parauga prasības varētu apstiprināt pirms piedāvājuma.
+    - question: Kādus dokumentus var pievienot paraugam?
+      answer: Piemērojamie materiāli un atbilstības dokumentācija tiek pārbaudīta atbilstoši jūsu mērķa tirgum un apstiprināta katram projektam. Pieprasiet jūsu tirgum nepieciešamos dokumentus pieprasījuma paraugā.
+    - question: Vai trešā puse var pārbaudīt ražošanu?
+      answer: Var noorganizēt trešās puses pārbaudi. Pārbaudes apjoms, laiks un izmaksas tiek apstiprinātas katram projektam.
+    - question: Kuru paraugu izvēlēties?
+      answer: Sāciet ar produkta formu, izmēru diapazonu un sienu biezumu, kas atbilst jūsu tirgum. Specifikāciju lapā ir norādīti visi standarta izmēri un FOB atsauces cenas, un mūsu komanda var palīdzēt atlasīt platformu, ja dalāties ar savām prasībām.
+entity:
+  title: Uzņēmuma un parauga koordinācija
+  intro: Zīmols, darbības komanda, juridiskā persona un ražošanas bāze ir konsekventi norādīti mūsu B2B lapās.
+  items:
+    - term: Zīmols
+      detail: Inflatable Pool Factory
+    - term: Operācijas komanda
+      detail: Inflatable Pool Team
+    - term: Juridiska persona
+      detail: Aquafarer Sports Factory
+    - term: Ražošanas bāze
+      detail: Qingdao, Shandong, China
+    - term: Saskaņošanas paraugs
+      detail: Rīkojas Piepūšamā baseina komanda; citātā apstiprinātie nosacījumi
+    - term: Izpildes laika paraugs
+      detail: 7 dienas akciju platformām / 15 dienas pielāgotiem paraugiem; parauga maksa tiek atmaksāta 30 gab. kumulatīviem pasūtījumiem
+  emailPrefix: E-pasts
+  phonePrefix: vai zvaniet
+  aboutPrefix: Lasiet vairāk par
+  aboutLink: Par lapu
+related:
+  title: Saistītās B2B lapas
+  items:
+    - label: Specifikācijas un FOB cenas
+      href: /products/specs
+    - label: OEM/ODM ražošana
+      href: /oem-odm
+    - label: Private Label Pools
+      href: /private-label
+    - label: Vairumtirdzniecības programma
+      href: /wholesale
+    - label: Kvalitātes kontrole
+      href: /quality-control
+    - label: Uzņēmumiem
+      href: /for-businesses
+ai:
+  summary: 'Inflatable Pool Factory sample requests: buyers can request a sample of the rectangular drop-stitch pool (2 x 2 x 0.8 m to 6 x 5 x 1.5 m; 15/20/50 cm walls), round blue or grey drop-stitch pool (diameter 2.0-10.0 m; 10/15 cm walls), round SPA tub (diameter 1.8/2.0/2.3 m; 8/10/15 cm walls) or square and rectangular SPA tub (1.5 x 1.5 x 0.8 m to 3 x 2 x 1 m; 15/20 cm walls). Sample quantity, charges, courier arrangement and timing are confirmed per project in the quotation; no fixed sample fee or blanket free-sample policy is published. Samples are coordinated from the Qingdao production base by the Inflatable Pool Team at Aquafarer Sports Factory. Contact info@inflatablepoolfactory.com or +86 13305324192.'
