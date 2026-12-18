@@ -1,0 +1,178 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { localizeHref } from '~/i18n/routing';
+import { buildSampleRequestUrl } from '~/lib/sample-request';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+
+const hero = content.hero ?? {};
+const chips = hero.chips ?? [];
+const tracks = content.tracks ?? [];
+const why = content.why ?? {};
+const whyRows = why.rows ?? [];
+const resources = content.resources ?? {};
+const resourceItems = resources.items ?? [];
+const faq = content.faq ?? {};
+const faqItems = faq.items ?? [];
+const cta = content.cta ?? {};
+
+const quoteHrefFor = (track: any): string => {
+  if (track.sampleRequest) return localizeHref(buildSampleRequestUrl({ intendedUse: 'B2B sample evaluation' }), locale);
+  return localizeHref(track.quoteHref, locale);
+};
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-14 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">{hero.eyebrow}</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{hero.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium leading-relaxed">{hero.lead}</p>
+    <div class="mt-6 flex flex-wrap gap-2 text-sm">
+      {
+        chips.map((item: string) => (
+          <span class="inline-flex items-center rounded-full bg-sky-50 dark:bg-sky-900/40 px-3 py-1.5 font-medium text-sky-700 dark:text-sky-300">
+            {item}
+          </span>
+        ))
+      }
+    </div>
+  </header>
+
+  <div class="grid gap-6 md:grid-cols-2">
+    {
+      tracks.map((track: any) => (
+        <div class="flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-xl transition-shadow p-7">
+          <Icon name={track.icon} class="w-9 h-9 text-primary dark:text-blue-400 mb-4" />
+          <h2 class="text-xl font-semibold font-heading dark:text-slate-100 mb-2">{track.title}</h2>
+          <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed mb-4">{track.description}</p>
+          <ul class="space-y-2 mb-6 flex-1">
+            {track.points.map((p: string) => (
+              <li class="flex items-start gap-2 text-sm text-gray-600 dark:text-slate-300">
+                <Icon name="tabler:check" class="w-4 h-4 mt-0.5 text-green-500 shrink-0" />
+                <span>{p}</span>
+              </li>
+            ))}
+          </ul>
+          <a
+            href={localizeHref(track.href, locale)}
+            class="inline-flex items-center justify-center gap-2 w-full px-4 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+          >
+            {track.cta}
+            <Icon name="tabler:arrow-right" class="w-4 h-4" />
+          </a>
+          <a
+            href={quoteHrefFor(track)}
+            class="mt-2 inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 text-sm font-semibold text-primary dark:text-sky-400 hover:underline"
+          >
+            {content.quoteLabel}
+            <Icon name="tabler:arrow-right" class="w-4 h-4" />
+          </a>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="mt-14">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{why.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-2xl">{why.intro}</p>
+    <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="bg-gray-50 dark:bg-slate-800/70 text-left">
+            <th class="px-4 py-3 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+              {why.columns?.challenge}
+            </th>
+            <th class="px-4 py-3 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+              {why.columns?.solution}
+            </th>
+            <th class="px-4 py-3 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500">
+              {why.columns?.reality}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            whyRows.map((row: any, idx: number) => (
+              <tr class={idx % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                <td class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-200 align-top">{row.challenge}</td>
+                <td class="px-4 py-3 text-gray-600 dark:text-slate-300 align-top leading-relaxed">{row.solution}</td>
+                <td class="px-4 py-3 text-gray-500 dark:text-slate-400 align-top leading-relaxed">{row.reality}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="mt-14">
+    <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+      {resources.title}
+    </h2>
+    <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+      {
+        resourceItems.map((item: any) => (
+          <a
+            href={localizeHref(item.href, locale)}
+            class="block p-5 bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
+          >
+            <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200 mb-1">{item.title}</h3>
+            <p class="text-xs text-gray-500 dark:text-slate-400 leading-relaxed">{item.description}</p>
+            <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-700 dark:text-sky-400">
+              {resources.openLabel}
+              <Icon name="tabler:arrow-right" class="w-3.5 h-3.5" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="mt-14">
+    <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">{faq.title}</h2>
+    <div class="space-y-3">
+      {
+        faqItems.map((item: any) => (
+          <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 open:shadow-sm transition-shadow">
+            <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+              {item.q}
+              <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                &#9660;
+              </span>
+            </summary>
+            <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+              {item.a}
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="mt-14 bg-gray-900 dark:bg-slate-800 rounded-2xl px-6 sm:px-10 py-10 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-white mb-3">{cta.title}</h2>
+    <p class="text-gray-300 dark:text-slate-300 max-w-xl mx-auto mb-6">{cta.body}</p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a
+        href={localizeHref('/request-quotation', locale)}
+        class="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all"
+      >
+        {cta.primary}
+        <Icon name="tabler:arrow-right" class="w-5 h-5" />
+      </a>
+      <a
+        href={localizeHref('/contact', locale)}
+        class="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
+      >
+        {cta.secondary}
+      </a>
+    </div>
+  </div>
+</section>
+<JsonLd type="FAQPage" faqs={faqItems.map((item: any) => ({ q: item.q, a: item.a }))} />
