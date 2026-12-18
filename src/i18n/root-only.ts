@@ -12,7 +12,6 @@ export const ROOT_ONLY_ROUTES = [
   '/ai-answer-center',
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.
-  '/commercial-pools',
   '/find-your-pool',
   '/guides',
   '/news',

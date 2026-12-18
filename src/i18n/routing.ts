@@ -17,6 +17,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/quality-control',
   '/manufacturing',
   '/for-businesses',
+  '/commercial-pools',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

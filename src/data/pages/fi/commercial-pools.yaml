@@ -1,0 +1,96 @@
+meta:
+  title: Kaupalliset puhallettavat uima-altaat hotelleille, lomakeskuksille ja glampingille
+  description: Kaupalliset Drop-Stitch-altaat hotelleihin, lomakohteisiin, glampingiin ja tapahtumiin. Tarkista suurikokoiset koot, työpaikan valmius, turvallisuusvaatimukset ja projektin tarjouksen laajuus.
+breadcrumb: Kaupalliset poolit
+hero:
+  eyebrow: Kaupalliset ratkaisut
+  title: Kaupalliset puhallettavat uima-altaat vieraanvaraisuuteen ja tapahtumiin
+  lead: Raskaat Drop-Stitch-altaat, joiden halkaisija on jopa 10 metriä, vahvistetuilla 50 cm:n seinämillä, jotka tukevat sivuttaista vedenpainetta ilman metallirunkoa. Ne täyttyvät minuuteissa, säilyvät tyhjennettyinä sesongin ulkopuolella, ja ne on tarkoitettu kaupalliseen vieraanvaraisuuteen ja tapahtumakäyttöön. Kohteen valmistelu, vesihuolto, valvonta ja paikalliset hyväksynnät vahvistetaan projektikohtaisesti.
+  ctaPrimary: Keskustele kaupallisesta projektista
+  ctaSecondary: Koot ja FOB-hinnat
+useCases:
+  title: Missä kaupalliset poolit toimivat
+  items:
+    - icon: tabler:building
+      title: Hotellit ja lomakeskukset
+      description: Lisää kausiluonteinen uintimahdollisuus ilman rakentamista. Pyöreät altaat, joiden koko on Ø 10 m, ja suorakaiteen muotoiset altaat, joiden koko on 6 × 5 × 1,5 m, leviävät nurmikolla, terassilla tai sopivasti kuormitetulla katolla alle päivässä ja pakataan sitten sesongin ulkopuolella.
+    - icon: tabler:tent
+      title: Glamping ja loma-asunnot
+      description: Jäykkä Drop-Stitch-allas lisää suositun uintimahdollisuuden uintipaikoille ja loma-asunnoille – todellinen uintielämys ilman kaivauksia tai ympärivuotista huoltoa. Tarkista aina paikalliset lupasäännöt, jotka vaihtelevat lainkäyttöalueen mukaan.
+    - icon: tabler:ripple
+      title: Hyvinvointi ja kylpylä
+      description: Kannettavat kylpytynnyrit, joissa on sisäänrakennetut istuimet ja 5 mm:n eristetyt lämpöpohjat, yhteensopivat ulkoisten lämmitysyksiköiden kanssa (lämmitin ei sisälly hintaan) – vesiterapiatarjoilu sisäpihoille, kylpyläterasseille ja parvekkeille, jotka on mitoitettu täyteen painoon.
+    - icon: tabler:flag
+      title: Tapahtumat ja kampanjat
+      description: Blastittomat, kehyksettömät uima-altaat, jotka täyttyvät 5–15 minuutissa 1000 W:n pumpulla – ihanteellisia tuotemerkkiaktivointeja, näyttelyitä ja kausittaisia ​​tapahtumia varten, joiden on tultava esiin ja poistuttava nopeasti.
+specs:
+  title: Kaupalliset tekniset tiedot
+  intro: Suureissa malleissa on 50 cm vahvistetut erittäin paksut sivuseinät, jotka tukevat sivuttaista vedenpainetta ilman ulkoisia kehyksiä. Vanteen ja seinän käyttö riippuu tietystä mallista ja sen hyväksytystä käyttöohjeesta. Älä istu, seiso tai hyppää altaan seinillä, ellei kyseisen mallin dokumentaatio sitä nimenomaisesti salli.
+  items:
+    - label: Suurin pyöreä allas
+      value: Ø 10 × 1.2 m (S10012)
+    - label: Suurin suorakaiteen muotoinen allas
+      value: 6 × 5 × 1.5 m (SR561550)
+    - label: Vahvistetut seinävaihtoehdot
+      value: 15 / 20 / 50 cm
+    - label: Käyttöpaine
+      value: Per model specification (4–5 PSI where stated)
+    - label: Inflaatioaika
+      value: 5–15 minutes, one person; filling time depends on water supply
+    - label: QC-painetesti
+      value: Approved test specification
+package:
+  title: Suorita kaupallinen paketti
+  body1: 'Viimeistele asennus kaupallisilla lisävarusteilla: puhallettavat portaat (1,2 m / 1,5 m), 4-portaiset turvatikkaat, FS-12C hiekkasuodatinpumppu (370 W) veden kiertoon ja ladattavat pumput huoltoa varten. Jokainen kaupallinen tarjous on eritelty – allas, lisävarusteet, kannet ja varakorjaussarjat – joten operaatiotiimisi tietää tarkalleen, mitä paikan päällä tapahtuu.'
+  body2: Sesongin ulkopuolella koko laitteisto tyhjenee, tyhjenee ja rullautuu varastoon 5–10 % vastaavan jäykän altaan tilavuudesta – ei talvehtimista eikä pysyvää jalanjälkeä. Luvan myöntäminen on yleensä yksinkertaisempaa kuin pysyvän allas, mutta vaatimukset vaihtelevat lainkäyttöalueen mukaan, joten varmista paikalliselta viranomaiselta ennen asennusta.
+site:
+  title: Sivuston valmius ja toiminta
+  intro: Kaupallinen pooli on paikkakohtainen asennus. Ennen mallin vahvistamista projektiryhmän tulee tarkistaa nämä kohdat paikan omistajalta, insinööriltä ja paikalliselta viranomaiselta.
+  checks:
+    - icon: tabler:ruler-measure
+      title: Maa- ja rakenteellinen kuormitus
+      description: Uima-allas tarvitsee tasaisen, kantavan pinnan, jossa on viemäröinti. Katot, terassit ja parvekkeet vaativat pätevän rakennesuunnittelijan kirjallisen vahvistuksen siitä, että rakenne kestää täytetyn altaan painon sekä asukkaat, laitteet ja tuulikuormat. Rakennuslupa on edelleen tontin omistajan vastuulla.
+    - icon: tabler:droplet
+      title: Vesi, sähkö ja pääsy
+      description: Varmista vedensyöttö, letkun kapasiteetti, tyhjennys ja pumpun teho ennen toimitusta. Täyttö kestää minuutteja, mutta täyttöaika riippuu vedenpaineesta ja veden määrästä. Tarkista toimituspääsy, nostolaitteet ja reitti asennusalueelle.
+    - icon: tabler:shield-check
+      title: Turvallisuus ja valvonta
+      description: Vastaanottorajojen, valvonnan, esteiden, vedenkäsittelyn, hätätoimenpiteiden ja opasteiden on täytettävä käyttöalueen sääntöjä. Vahvista vaatimukset paikalliselta terveys- ja turvallisuusviranomaiselta; kannettava pooli ei automaattisesti vastaa koodin mukaista julkista poolia.
+    - icon: tabler:package
+      title: Kuljetus ja varastointi
+      description: Pakkauksen mitat, painot ja käsittelytapa vahvistetaan malli- ja tilauskohtaisesti. Suunnittele haarukkatrukilla tai ryhmähissillä pääsy. Säilytä allas puhtaana, kuivana ja tyhjennettynä poissa auringonvalolta, teräviltä esineiltä ja jyrsijöiltä; noudata mallin säilytysohjeita.
+  scopeLabel: 'Lainauksen laajuus:'
+  scopeBody: allas, tarvikkeet, kannet, varakorjaussarjat ja toimitusehdot on eritelty erikseen. Asennus, käyttöönotto, paikan päällä tapahtuva koulutus ja luvat eivät sisälly hintaan, ellei tarjouksessa toisin mainita. MOQ, läpimenoaika, näytteen laajuus ja kolmannen osapuolen tarkastus vahvistetaan jokaiselle projektille.
+  ctaPrimary: Lähetä sivuston tiedot tarjouspyyntösi kanssa
+  ctaSecondary: Patio- ja pintaopastus
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  items:
+    - label: Tukkumyyntiohjelma
+      href: /wholesale
+    - label: OEM / ODM
+      href: /oem-odm
+    - label: Laadunvalvonta
+      href: /quality-control
+    - label: Uima-allasluettelo
+      href: /products
+guides:
+  title: Opas ostajille
+  items:
+    - label: Valmistaja
+      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
+    - label: Säilön latausopas
+      href: /guides/inflatable-pool-container-loading-guide
+faq:
+  title: Kaupallisen projektin UKK
+  items:
+    - q: Voidaanko kaupallinen puhallettava uima-allas asentaa katolle tai terassille?
+      a: Vain kun pätevä rakennesuunnittelija vahvistaa kirjallisesti, että rakenne kestää täytetyn altaan painon sekä matkustajat, laitteet ja tuulikuormat, ja kun paikalliset säännöt sallivat asennuksen. Inflatable Pool Factory ei sertifioi rakennuksen rakennetta; paikan hyväksyntä ja luvat jäävät hankkeen omistajalle.
+    - q: Kuinka kauan asennus kestää?
+      a: Täyttö kestää tavallisesti 5–15 minuuttia määritetyllä pumpulla. Kokonaiskäyttöönotto riippuu paikan valmistelusta, toimitusmahdollisuuksista, vesihuollosta ja täytöstä; täyttöaika ei ole kiinteä ja riippuu vedenpaineesta ja letkun kapasiteetista. Suunnittele tyhjennys ja tyhjennys ennen asennusta.
+    - q: Soveltuvatko uima-altaat julkiseen tai kaupalliseen käyttöön?
+      a: Mallet on määritelty kaupallisiin vieraanvaraisuus- ja tapahtumaprojekteihin, mutta soveltuvuus riippuu käyttöasteesta, valvonnasta, esteistä, vedenkäsittelystä ja paikallisista määräyksistä. Varmista käyttövaatimukset paikalliselta terveys- ja turvallisuusviranomaiselta ennen asennusta.
+    - q: Mitä kaupallinen tarjous sisältää?
+      a: Tarjouksessa on eritelty allas, tarvikkeet, kannet, varakorjaussarjat ja toimitusehdot erikseen. Asennus, käyttöönotto, paikan päällä tapahtuva koulutus ja luvat eivät sisälly hintaan, ellei tarjouksessa toisin mainita. MOQ, läpimenoaika, näytteen laajuus ja kolmannen osapuolen tarkastus vahvistetaan jokaiselle projektille.
+ai:
+  summary: 'Inflatable Pool Factory commercial inflatable pools for hotels, resorts, glamping sites, vacation rentals, wellness spas and events. Large-format drop-stitch pools: round up to Ø 10 × 1.2 m (S10012), rectangular up to 6 × 5 × 1.5 m (SR561550) with 50 cm reinforced walls that support lateral water pressure without metal frames. Rim and wall use depends on the model and its approved user documentation. Portable hot tubs with built-in seats and 5 mm insulated thermal bottoms compatible with external heating units. Model-specific rigid operating pressure, single-person inflation in 5–15 minutes with the specified pump, filling time depending on water supply, and pressure/leak testing to the approved production specification. Site readiness covers level load-bearing ground, drainage, water and power access, and written structural confirmation for rooftops, terraces or balconies. Occupancy, supervision, barriers, water treatment and permits must meet local rules. Commercial quotations itemize pool, accessories, covers, spare kits and shipping terms; installation, commissioning, training and permits are excluded unless stated. Commercial accessories: inflatable boarding stairs 1.2/1.5 m, 4-step safety ladder, FS-12C 370 W sand filter pump, rechargeable pumps. Deflated storage at 5–10% of rigid pool volume — no winterizing or permanent footprint.'
