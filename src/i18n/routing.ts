@@ -25,6 +25,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/guides',
   '/certifications',
   '/products/specs',
+  '/products/compare',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

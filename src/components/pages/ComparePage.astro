@@ -1,0 +1,172 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+import { getProducts } from '~/utils/products';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Product Comparison'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: c.breadcrumb ?? c.meta?.title ?? 'Product Comparison' },
+];
+
+const products = await getProducts();
+
+const specGetter = (label: string) => {
+  return (p: (typeof products)[number]) => {
+    const s = p.specs?.find((spec) => spec.label.toLowerCase().includes(label));
+    return s?.value || '-';
+  };
+};
+
+const getters = [
+  (p: (typeof products)[number]) => p.categoryLabel,
+  specGetter('shape'),
+  specGetter('color'),
+  specGetter('material'),
+  specGetter('pressure'),
+  specGetter('thickness'),
+  specGetter('setup'),
+  specGetter('included'),
+  (p: (typeof products)[number]) => {
+    if (!p.price?.amount) return '-';
+    return p.price.currency === 'USD' || !p.price.currency
+      ? `$${p.price.amount}`
+      : `${p.price.currency} ${p.price.amount}`;
+  },
+];
+
+const labels: string[] = c.rows ?? [];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="max-w-6xl mx-auto py-24 px-6">
+    <a href={L('/products')} class="text-sm text-sky-700 hover:text-sky-800">&larr; {c.hero.back}</a>
+    <h1 class="mt-4 text-4xl font-semibold text-gray-900">{c.hero.title}</h1>
+    <p class="mt-4 text-lg text-gray-500">{c.hero.lead}</p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href="/spec-sheets/product-comparison.pdf"
+        download
+        class="inline-flex items-center gap-2 px-5 py-3 bg-sky-700 text-white text-sm font-semibold rounded-lg hover:bg-sky-800 transition-colors"
+      >
+        {c.hero.pdf}
+      </a>
+      <a
+        href={L('/products/specs')}
+        class="inline-flex items-center gap-2 px-5 py-3 border border-gray-300 text-gray-700 text-sm font-medium rounded-lg hover:bg-gray-50 transition-colors"
+      >
+        {c.hero.matrix}
+      </a>
+    </div>
+
+    <div class="mt-12 overflow-x-auto">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr>
+            <th
+              class="sticky left-0 bg-white z-10 px-4 py-3 text-left font-semibold text-gray-900 border-b-2 border-gray-200 min-w-[140px]"
+              >{c.table.specification}</th
+            >
+            {
+              products.map((p) => (
+                <th class="px-4 py-3 text-center font-semibold text-gray-900 border-b-2 border-gray-200 min-w-[120px]">
+                  <div class="text-xs uppercase tracking-wider text-gray-500 mb-1">{p.categoryLabel}</div>
+                  <a href={L(`/products/${p.slug}`)} class="hover:text-sky-600">
+                    {p.title}
+                  </a>
+                </th>
+              ))
+            }
+          </tr>
+        </thead>
+        <tbody>
+          {
+            labels.map((label: string, i: number) => (
+              <tr class={i % 2 === 0 ? 'bg-gray-50' : 'bg-white'}>
+                <td
+                  class="sticky left-0 px-4 py-3 font-medium text-gray-700 border-b border-gray-200"
+                  style={i % 2 === 0 ? 'background:#f9fafb' : 'background:white'}
+                >
+                  {label}
+                </td>
+                {products.map((p) => (
+                  <td class="px-4 py-3 text-center text-gray-600 border-b border-gray-200">
+                    {getters[i] ? getters[i](p) || '-' : '-'}
+                  </td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-semibold text-gray-900">{c.downloads.title}</h2>
+      <p class="mt-2 max-w-3xl text-sm text-gray-500">{c.downloads.intro}</p>
+      <div class="mt-6 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+        <a
+          href="/spec-sheets/product-comparison.pdf"
+          download
+          class="block p-4 bg-white border border-gray-200 rounded-xl hover:shadow-md hover:border-sky-300 transition-all"
+        >
+          <span class="block text-xs font-semibold uppercase tracking-wider text-sky-700"
+            >{c.downloads.allProducts}</span
+          >
+          <span class="mt-1 block font-semibold text-gray-900">{c.downloads.chart}</span>
+          <span class="mt-1 block text-xs text-gray-500">{c.downloads.chartSub} &darr;</span>
+        </a>
+        {
+          products.map((p) => (
+            <a
+              href={`/spec-sheets/${p.slug}.pdf`}
+              download
+              class="block p-4 bg-white border border-gray-200 rounded-xl hover:shadow-md hover:border-sky-300 transition-all"
+            >
+              <span class="block text-xs font-semibold uppercase tracking-wider text-sky-700">{p.categoryLabel}</span>
+              <span class="mt-1 block font-semibold text-gray-900">{p.title}</span>
+              <span class="mt-1 block text-xs text-gray-500">{c.downloads.sheet} &darr;</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+      {
+        products.map((p) => (
+          <a
+            href={L(`/products/${p.slug}`)}
+            class="block p-4 bg-white border border-gray-200 rounded-xl hover:shadow-md transition-shadow text-center"
+          >
+            <div class="text-xs uppercase tracking-wider text-sky-700 font-medium">{p.categoryLabel}</div>
+            <div class="mt-1 font-semibold text-gray-900">{p.title}</div>
+            <div class="mt-2 text-xs text-sky-700 underline underline-offset-2 hover:underline">
+              {c.cards.viewDetails} &rarr;
+            </div>
+          </a>
+        ))
+      }
+    </div>
+
+    <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+      <p>{c.ai}</p>
+    </section>
+  </section>
+</Layout>
