@@ -1,0 +1,175 @@
+breadcrumb: Materiais da piscina Drop-Stitch
+meta:
+  title: 'Materiais da piscina Drop-Stitch: 1000D vs 1500D PVC explicado'
+  description: O que 1000D e 1500D realmente significam no tecido da piscina Drop-Stitch, por que o denier não é a espessura da parede e quais dados de material solicitar antes de fazer o pedido.
+hero:
+  eyebrow: Materiais
+  title: 'Materiais da piscina Drop-Stitch: o que 1000D e 1500D realmente significam'
+  lead: Denier é uma especificação de fio, não uma espessura de parede acabada e não um índice de qualidade. Veja como lê-lo – e o que solicitar.
+  quote: Solicite um orçamento
+  technology: Centro de Tecnologia
+notice:
+  title: 'Leia isto primeiro:'
+  body: não publicamos um vencedor de 1000D vs 1500D com base apenas no rótulo de negador, porque essa comparação seria enganosa. O laminado, denier, peso do revestimento e dados de teste aplicáveis ​​ao seu projeto são confirmados na especificação do material aprovado antes da produção.
+toc:
+  - href: '#denier'
+    label: O que significa negador
+  - href: '#not-thickness'
+    label: Denier vs espessura
+  - href: '#comparison'
+    label: 1000D versus 1500D
+  - href: '#data'
+    label: Dados materiais
+  - href: '#tests'
+    label: Testes de materiais
+  - href: '#faq'
+    label: Perguntas frequentes
+denier:
+  title: O que "1000D" realmente mede
+  intro: Denier é uma densidade de massa linear. Um denier equivale a um grama por 9.000 metros de fio. Um fio 1000D pesa, portanto, 1.000 g por 9.000 m, e um fio 1.500D pesa 1.500 g por 9.000 m. O número não diz nada diretamente sobre a folha acabada que você pode medir com um paquímetro.
+  cards:
+    - title: É uma especificação de fio
+      body: Denier descreve o fio de reforço utilizado no tecido base. Não descreve o revestimento PVC, a camada adesiva ou o laminado acabado.
+    - title: Não é uma espessura
+      body: Um tecido 1500D não é automaticamente 1,5x mais grosso que um tecido 1000D. O peso do revestimento e a laminação alteram a espessura final de forma independente.
+    - title: Não é uma classificação
+      body: Dois tecidos 1000D de fornecedores diferentes podem ter aderência, resistência ao rasgo e desempenho UV diferentes. A folha de dados e o relatório de teste são mais importantes do que o rótulo.
+  headers:
+    - Prazo
+    - O que descreve
+  rows:
+    - term: Negador (D)
+      meaning: Massa em gramas de 9.000 metros de fio. Descreve o fio de reforço, não a chapa acabada.
+    - term: Peso básico do tecido
+      meaning: Massa por unidade de área do tecido de base tecido ou tricotado, normalmente indicada em g/m2.
+    - term: Peso do revestimento
+      meaning: Massa do revestimento PVC por unidade de área, geralmente g/m2. Não é o mesmo que o peso total do laminado.
+    - term: Espessura do laminado
+      meaning: Espessura da chapa acabada, informada em mm ou mícrons. Depende do tecido base, do revestimento e do processo.
+    - term: Parede / câmara inflada
+      meaning: A espessura da câmara de ar Drop-Stitch, por ex. 10, 15, 20 ou 50 cm em nosso catálogo. Não é a espessura da folha PVC.
+    - term: Altura da parede
+      meaning: Altura total da parede da piscina em relação ao solo. A profundidade da água é inferior à altura da parede.
+notThickness:
+  title: Por que denier não é o mesmo que espessura de parede
+  intro: Três números diferentes são frequentemente confundidos nas listas de produtos. Mantê-los separados evita a maioria dos erros de especificação.
+  cards:
+    - number: '01'
+      title: Negador
+      value: por exemplo 1000D/1500D
+      body: Massa do fio por 9.000 m. Uma especificação de entrada de material.
+    - number: '02'
+      title: Espessura do laminado
+      value: mm ou mícrons
+      body: Espessura da chapa revestida com PVC acabada. Confirmado na folha de dados do material.
+    - number: '03'
+      title: Parede inflada
+      value: por exemplo 10/15/20/50 centímetros
+      body: Espessura da câmara Drop-Stitch usada em nosso catálogo. Nem a espessura da folha, nem a profundidade da água.
+  p1: Em nosso catálogo publicado, 10, 15, 20 e 50 cm referem-se sempre à espessura da parede ou câmara inflada do Drop-Stitch. Eles não têm a espessura da folha PVC e não têm a profundidade da água. Veja o
+  link: seção de terminologia de pressão e parede
+  p2: do centro de tecnologia para as definições completas.
+comparison:
+  title: '1000D vs 1500D: uma comparação honesta'
+  intro: A tabela compara o que os rótulos fazem e o que não dizem. Deliberadamente, não classifica um material acima do outro.
+  headers:
+    - Aspecto
+    - Etiqueta 1000D
+    - Etiqueta 1500D
+  rows:
+    - subject: O que descreve
+      d1000: Um fio de reforço de 1.000 g / 9.000 m.
+      d1500: Um fio de reforço de 1.500 g/9.000 m.
+    - subject: Efeito típico com contagem igual de fios
+      d1000: Fio mais leve e geralmente um tecido com acabamento mais leve.
+      d1500: Fio mais pesado e geralmente um tecido com acabamento mais pesado.
+    - subject: O que não define
+      d1000: Peso do revestimento, espessura do laminado, adesão ou resistência do acabamento.
+      d1500: Peso do revestimento, espessura do laminado, adesão ou resistência do acabamento.
+    - subject: Pode ser a melhor escolha?
+      d1000: Sim, quando o laminado e o design da parede atendem aos requisitos de aplicação e teste.
+      d1500: Sim, quando a massa extra do fio suporta a aplicação - mas não automaticamente.
+    - subject: O que comparar
+      d1000: Folha de dados completa do laminado mais resultados de testes de modelo.
+      d1500: Folha de dados completa do laminado mais resultados de testes de modelo.
+  decideTitle: 'Como decidir:'
+  decide: indique a aplicação, o mercado-alvo, o ciclo de trabalho esperado e quaisquer limites de teste exigidos em sua RFQ. O material e a construção da parede devem ser selecionados de acordo com esses requisitos e depois verificados com uma amostra e um relatório de teste - não escolhido apenas a partir de um número de denier.
+data:
+  title: A lista de verificação de documentos materiais
+  intro: Peça esses itens para o laminado exato que você está aprovando. Um folheto genérico não substitui a ficha técnica e o relatório específicos do modelo.
+  items:
+    - Denier de fio e construção de tecido base
+    - Peso do revestimento PVC (g/m2) e espessura total do laminado
+    - Adesão de descascamento do revestimento (N/5 cm) e método de teste
+    - Resistência à tração e alongamento, urdidura e trama
+    - Resistência ao rasgo e método de teste
+    - Dobra a frio ou desempenho em baixa temperatura
+    - Exposição a UV ou intempéries, se exigido pelo mercado-alvo
+    - Declaração REACH, RoHS ou ftalato, se necessário
+    - Dados de estabilidade de cor ou migração para superfícies impressas ou coloridas
+    - Rastreabilidade do modelo e do lote, além de um relatório assinado
+tests:
+  title: Testes de materiais importantes para uma parede de piscina
+  intro: Uma ficha técnica de material só é útil se você souber qual propriedade ela mede. Estas são as verificações mais relevantes para uma parede de piscina revestida com Drop-Stitch.
+  requestLabel: 'Solicitação:'
+  rows:
+    - test: Aderência ao descascamento do revestimento
+      why: Mostra quão bem o revestimento PVC está aderido ao tecido base. A má adesão pode delaminar nas costuras ou dobras.
+      request: Valor medido de N/5 cm, método de teste, direção da amostra e critério de aprovação.
+    - test: Resistência à tração e alongamento
+      why: Descreve como o laminado se comporta quando puxado. A urdidura e a trama geralmente são diferentes.
+      request: Valores de urdidura e trama com unidades e padrão de teste.
+    - test: Resistência ao rasgo
+      why: Indica resistência ao rasgo após o início de um corte ou perfuração.
+      request: Método de teste, orientação da amostra e valor medido.
+    - test: Resistência à dobra a frio
+      why: Relevante para armazenamento e transporte em climas frios.
+      request: Teste de temperatura, ciclos de dobra e critérios de inspeção.
+    - test: UV / intemperismo
+      why: As piscinas exteriores estão expostas à luz solar. Os requisitos variam de acordo com o mercado.
+      request: Método de exposição, duração e critérios de aceitação - se necessário.
+    - test: Resistência de cor / migração
+      why: Superfícies impressas ou coloridas podem transferir ou desbotar.
+      request: Método de teste e resultado para o processo real de cores e impressão.
+  p1: Nossa campanha publicada do FB-DSP-400 inclui resultados de descascamento e perfuração de material, bem como testes estruturais de produtos acabados. Leia o
+  link: resultados medidos e relatórios assinados
+  p2: . Esses resultados se aplicam ao modelo e lote testados, não a todos os SKU.
+next:
+  title: Para onde ir em seguida
+  items:
+    - label: Centro de tecnologia Drop-Stitch
+      href: /drop-stitch-pool-technology
+      description: Como o conjunto de roscas, a geometria da parede, a pressão e a soldagem funcionam juntos.
+      icon: tabler:stack-2
+    - label: Especificações padrão do pool
+      href: /products/specs
+      description: Tamanhos publicados, opções de parede, pesos embalados e preços indicativos do FOB Qingdao.
+      icon: tabler:table
+    - label: Resultados de testes destrutivos
+      href: /quality-control/destructive-testing/results
+      description: Material medido e resultados estruturais para a campanha FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Calculadora de capacidade de água
+      href: /inflatable-pool-water-capacity
+      description: Estime o volume e o peso da água a partir das dimensões internas e da profundidade de preenchimento.
+      icon: tabler:calculator
+faq:
+  title: Perguntas frequentes sobre o material PVC
+  items:
+    - q: O que significa 1000D ou 1500D no tecido Drop-Stitch?
+      a: D é denier, a massa em gramas de 9.000 metros de fio. 1000D significa que o fio tem uma densidade de massa linear de 1.000 g por 9.000 m; 1500D é 1.500 g por 9.000 m. Descreve o fio de reforço, não a espessura da chapa PVC acabada. O mesmo denier pode ser revestido ou laminado de forma diferente, produzindo diferentes espessuras de acabamento, peso, adesão e resistência.
+    - q: 1500D é sempre melhor que 1000D?
+      a: Não. Um fio mais pesado pode melhorar algumas propriedades, mas também pode adicionar peso e custo. O desempenho do laminado acabado depende do tecido base, peso do revestimento, adesão, estabilizadores, processo de laminação e desenho da parede. Um laminado 1000D bem projetado pode superar um laminado 1500D mal feito. Compare planilhas de dados completas e resultados de testes de modelo.
+    - q: Como o revestimento PVC é medido?
+      a: Os fornecedores normalmente informam o peso do revestimento em g/m2, a espessura total do laminado em mm ou mícrons e, às vezes, o peso do tecido base. Solicite o método de teste e se o valor é nominal ou medido. Não compare o peso do revestimento de um fornecedor com o peso total do laminado de outro; confirme as unidades e o que está incluído.
+    - q: Quais testes de materiais são importantes para uma parede de piscina?
+      a: Verificações úteis incluem adesão ao descascamento do revestimento, resistência à tração e alongamento tanto na urdidura quanto na trama, resistência ao rasgo, resistência à dobra a frio e exposição a UV ou intempéries quando o mercado exigir. Para o produto acabado, os testes de pressão e vazamento e os testes estruturais são tão importantes quanto a ficha técnica do material. Solicite o padrão de teste, orientação da amostra, condicionamento e valores medidos.
+    - q: Você pode fornecer 1000D ou 1500D?
+      a: O laminado disponível é confirmado para o modelo e projeto específico. Nossa especificação de produto publicada identifica o material da parede como tecido PVC Drop-Stitch de camada dupla; o denier detalhado do tecido, o peso do revestimento e os dados de teste são confirmados na especificação do material aprovado antes da produção. Compartilhe seu mercado-alvo, caso de uso e requisitos de desempenho para que a opção aplicável possa ser analisada.
+    - q: Você publica um único vencedor da comparação 1000D vs 1500D?
+      a: Não. Publicar um vencedor baseado apenas no rótulo de negador seria enganoso. Pedimos aos compradores que comparem as especificações completas do laminado, a construção da parede e os resultados dos testes para o modelo que estão comprando. Se um projeto exigir um denier ou limite de teste específico, indique-o na RFQ e confirmaremos se ele pode ser suportado.
+cta:
+  body: Envie o mercado-alvo, a aplicação e quaisquer limites de teste de material necessários. Confirmaremos as especificações aplicáveis ​​do laminado e da parede para o projeto.
+  primary: Solicite uma cotação técnica
+  secondary: Ver especificações
+ai: No tecido para piscina Drop-Stitch, denier (D) é a massa em gramas de 9.000 metros de fio de reforço. Portanto, 1000D e 1500D descrevem o fio, e não a espessura da chapa PVC acabada. O desempenho final depende do tecido base, peso do revestimento, laminação, adesão, design da parede, soldagem e testes. Um negador mais alto não é automaticamente melhor. O catálogo publicado do Inflatable Pool Factory identifica o material da parede como tecido de camada dupla PVC Drop-Stitch; o denier aplicável, o peso do revestimento, a espessura do laminado e os valores de teste são confirmados na especificação de material aprovada para o modelo e projeto. Os compradores devem solicitar medidas de adesão ao descascamento, tração e alongamento, resistência ao rasgo, desempenho de dobra a frio e quaisquer dados necessários de resistência à cor ou UV, com o método de teste e critérios de aceitação. Os resultados de testes destrutivos publicados aplicam-se ao lote testado do FB-DSP-400, não a todos os SKU.

@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch Pool materialer
+meta:
+  title: 'Drop-Stitch Pool Materialer: 1000D vs 1500D PVC Forklaret'
+  description: Hvad 1000D og 1500D faktisk betyder i Drop-Stitch poolstof, hvorfor denier ikke er vægtykkelse, og hvilke materialedata der skal anmodes om inden bestilling.
+hero:
+  eyebrow: Materialer
+  title: 'Drop-Stitch Pool materialer: Hvad 1000D og 1500D virkelig betyder'
+  lead: Denier er en garnspecifikation, ikke en færdig vægtykkelse og ikke en kvalitetsscore. Sådan læser du det - og hvad du skal anmode om i stedet.
+  quote: Anmod om et tilbud
+  technology: Teknologicenter
+notice:
+  title: 'Læs dette først:'
+  body: vi offentliggør ikke en 1000D vs 1500D-vinder udelukkende baseret på denier-etiketten, fordi den sammenligning ville være vildledende. De gældende laminat-, denier-, belægningsvægt og testdata for dit projekt er bekræftet i den godkendte materialespecifikation før produktion.
+toc:
+  - href: '#denier'
+    label: Hvad benægter betyder
+  - href: '#not-thickness'
+    label: Denier vs tykkelse
+  - href: '#comparison'
+    label: 1000D vs 1500D
+  - href: '#data'
+    label: Materiale data
+  - href: '#tests'
+    label: Materialetest
+  - href: '#faq'
+    label: Ofte stillede spørgsmål
+denier:
+  title: Hvad "1000D" faktisk måler
+  intro: Denier er en lineær massetæthed. En denier er et gram pr. 9.000 meter garn. Et 1000D-garn vejer derfor 1.000 g pr. 9.000 m, og et 1500D-garn vejer 1.500 g pr. 9.000 m. Tallet siger intet direkte om det færdige ark, du kan måle med en skydelære.
+  cards:
+    - title: Det er en garnspecifikation
+      body: Denier beskriver den forstærkende tråd, der bruges i basisstoffet. Den beskriver ikke PVC-belægningen, det klæbende lag eller det færdige laminat.
+    - title: Det er ikke en tykkelse
+      body: Et 1500D-stof er ikke automatisk 1,5x tykkere end et 1000D-stof. Belægningsvægt og laminering ændrer den færdige tykkelse uafhængigt.
+    - title: Det er ikke en vurdering
+      body: To 1000D-stoffer fra forskellige leverandører kan have forskellig vedhæftning, rivestyrke og UV-ydeevne. Databladet og testrapporten betyder mere end etiketten.
+  headers:
+    - Viltid
+    - Hvad den beskriver
+  rows:
+    - term: Nægter (D)
+      meaning: Masse i gram af 9.000 meter garn. Den beskriver forstærkningstråden, ikke det færdige ark.
+    - term: Basisstofvægt
+      meaning: Mass pr. arealenhed af det vævede eller strikkede basisklæde, normalt angivet i g/m2.
+    - term: Belægningsvægt
+      meaning: Mass af PVC-belægning pr. arealenhed, normalt g/m2. Det er ikke det samme som total laminatvægt.
+    - term: Laminattykkelse
+      meaning: Færdig pladetykkelse, angivet i mm eller mikron. Det afhænger af basisstof plus belægning plus proces.
+    - term: Oppumpet væg/kammer
+      meaning: Drop-Stitch luftkammertykkelse, f.eks. 10, 15, 20 eller 50 cm i vores katalog. Det er ikke PVC-pladetykkelsen.
+    - term: Væghøjde
+      meaning: Samlet højde af poolvæggen fra jorden. Vanddybden er lavere end væghøjden.
+notThickness:
+  title: Hvorfor denier ikke er det samme som vægtykkelse
+  intro: Tre forskellige numre er ofte blandet sammen i produktlister. At holde dem adskilt forhindrer de fleste specifikationsfejl.
+  cards:
+    - number: '01'
+      title: Nægter
+      value: f.eks. 1000D / 1500D
+      body: Garnmasse pr. 9.000 m. En materialeinputspecifikation.
+    - number: '02'
+      title: Laminattykkelse
+      value: mm eller mikron
+      body: Færdig PVC-belagt pladetykkelse. Bekræftet på materialedatabladet.
+    - number: '03'
+      title: Oppumpet væg
+      value: f.eks. 10/15/20/50 cm
+      body: Drop-Stitch kammertykkelse brugt i vores katalog. Ikke pladetykkelsen og ikke vanddybden.
+  p1: I vores offentliggjorte katalog henviser 10, 15, 20 og 50 cm altid til den oppustede Drop-Stitch væg- eller kammertykkelse. De er ikke tykkelsen af ​​PVC-arket, og de er ikke vanddybden. Se den
+  link: tryk og vægterminologiafsnit
+  p2: af teknologicentret for de fulde definitioner.
+comparison:
+  title: '1000D vs 1500D: en ærlig sammenligning'
+  intro: Tabellen sammenligner, hvad etiketterne gør og ikke fortæller dig. Den rangerer bevidst ikke det ene materiale over det andet.
+  headers:
+    - Aspekt
+    - 1000D etiket
+    - 1500D etiket
+  rows:
+    - subject: Hvad den beskriver
+      d1000: Et 1.000 g / 9.000 m forstærkningsgarn.
+      d1500: Et 1.500 g / 9.000 m forstærkningsgarn.
+    - subject: Typisk effekt ved samme garnantal
+      d1000: Lettere garn og normalt et lettere færdigt stof.
+      d1500: Tyngre garn og normalt et tungere færdigt stof.
+    - subject: Hvad den ikke definerer
+      d1000: Belægningsvægt, laminattykkelse, vedhæftning eller færdig styrke.
+      d1500: Belægningsvægt, laminattykkelse, vedhæftning eller færdig styrke.
+    - subject: Kan det være det bedre valg?
+      d1000: Ja, når laminat- og vægdesignet opfylder applikations- og testkravene.
+      d1500: Ja, når den ekstra garnmasse understøtter applikationen – men ikke automatisk.
+    - subject: Hvad skal man sammenligne i stedet
+      d1000: Fuldstændig laminatdatablad plus modeltestresultater.
+      d1500: Fuldstændig laminatdatablad plus modeltestresultater.
+  decideTitle: 'Sådan beslutter du dig:'
+  decide: angiv applikationen, målmarkedet, den forventede driftscyklus og eventuelle påkrævede testtærskler i din tilbudsanmodning. Materialet og vægkonstruktionen bør vælges i forhold til disse krav og derefter verificeres med en prøve og testrapport - ikke valgt fra et denier-tal alene.
+data:
+  title: Tjeklisten for materialedokumenter
+  intro: Spørg efter disse varer til netop det laminat, du godkender. En generisk brochure er ikke en erstatning for det modelspecifikke datablad og rapport.
+  items:
+    - Garndenier og basisstofkonstruktion
+    - PVC belægningsvægt (g/m2) og samlet laminattykkelse
+    - Belægningskrælningsadhæsion (N/5 cm) og testmetoden
+    - Trækstyrke og forlængelse, kæde og skud
+    - Rivestyrke og testmetode
+    - Koldfoldet eller lav temperatur ydeevne
+    - UV- eller vejrpåvirkning, hvis det kræves af målmarkedet
+    - REACH-, RoHS- eller phthalat-erklæring, hvis det kræves
+    - Farveægthed eller migrationsdata for trykte eller farvede overflader
+    - Model- og batchsporbarhed plus en underskrevet rapport
+tests:
+  title: Materialetest, der betyder noget for en poolvæg
+  intro: Et materialedatablad er kun nyttigt, hvis du ved, hvilken egenskab det måler. Dette er de kontroller, der er mest relevante for en coated Drop-Stitch poolvæg.
+  requestLabel: 'Forespørgsel:'
+  rows:
+    - test: Belægningskrælvedhæftning
+      why: Viser, hvor godt PVC-belægningen er bundet til basisstoffet. Dårlig vedhæftning kan delaminere ved sømme eller folder.
+      request: Målt N/5 cm-værdi, testmetode, prøveretning og beståelseskriterium.
+    - test: Trækstyrke og forlængelse
+      why: Beskriver, hvordan laminatet opfører sig, når det trækkes. Kædning og skud er normalt forskellige.
+      request: Warp- og skudværdier med enheder og teststandard.
+    - test: Rivestyrke
+      why: Indikerer modstand mod rivning, når et snit eller punktering starter.
+      request: Testmetode, prøveretning og målt værdi.
+    - test: Koldfoldningsmodstand
+      why: Relevant til opbevaring og transport i kolde klimaer.
+      request: Testtemperatur, foldecyklusser og inspektionskriterier.
+    - test: UV/forvitring
+      why: Udendørs pools er udsat for sollys. Kravene varierer fra marked til marked.
+      request: Eksponeringsmetode, varighed og acceptkriterier - hvis påkrævet.
+    - test: Farveægthed/migrering
+      why: Trykte eller farvede overflader kan overføres eller falme.
+      request: Testmetode og resultat for selve farve- og printprocessen.
+  p1: Vores offentliggjorte FB-DSP-400 kampagne inkluderer materialeafskalning og punkteringsresultater samt færdige produkters strukturelle test. Læs
+  link: målte resultater og underskrevne rapporter
+  p2: . Disse resultater gælder for den testede model og batch, ikke for hver SKU.
+next:
+  title: Hvor skal man hen
+  items:
+    - label: Drop-Stitch teknologicenter
+      href: /drop-stitch-pool-technology
+      description: Hvordan gevindarrayet, væggeometrien, tryk og svejsning fungerer sammen.
+      icon: tabler:stack-2
+    - label: Standard pool specifikationer
+      href: /products/specs
+      description: Udgivne størrelser, vægmuligheder, pakkevægte og vejledende FOB Qingdao-priser.
+      icon: tabler:table
+    - label: Destruktive testresultater
+      href: /quality-control/destructive-testing/results
+      description: Målte materialer og strukturelle resultater for FB-DSP-400-kampagnen.
+      icon: tabler:report-analytics
+    - label: Vandkapacitetsberegner
+      href: /inflatable-pool-water-capacity
+      description: Estimer volumen og vandvægt ud fra indvendige mål og påfyldningsdybde.
+      icon: tabler:calculator
+faq:
+  title: Ofte stillede spørgsmål om PVC-materiale
+  items:
+    - q: Hvad betyder 1000D eller 1500D i Drop-Stitch-stof?
+      a: D er denier, massen i gram af 9.000 meter garn. 1000D betyder, at garnet har en lineær massetæthed på 1.000 g pr. 9.000 m; 1500D er 1.500 g pr. 9.000 m. Den beskriver forstærkningsgarnet, ikke den færdige PVC pladetykkelse. Den samme denier kan coates eller lamineres forskelligt, hvilket giver forskellige færdige tykkelser, vægt, vedhæftning og styrke.
+    - q: Er 1500D altid bedre end 1000D?
+      a: Nej. Et tungere garn kan forbedre nogle egenskaber, men det kan også tilføje vægt og omkostninger. Det færdige laminats ydeevne afhænger af grundstoffet, belægningsvægt, vedhæftning, stabilisatorer, lamineringsprocessen og vægdesignet. Et velkonstrueret 1000D-laminat kan overgå et dårligt fremstillet 1500D-laminat. Sammenlign komplette datablade og modeltestresultater.
+    - q: Hvordan måles PVC-belægningen?
+      a: Leverandører rapporterer typisk belægningsvægt i g/m2, samlet laminattykkelse i mm eller mikron og nogle gange basisstofvægten. Spørg efter testmetoden og om værdien er nominel eller målt. Sammenlign ikke en belægningsvægt fra én leverandør med en samlet laminatvægt fra en anden; bekræfte enhederne og hvad der er inkluderet.
+    - q: Hvilke materialetest betyder noget for en poolvæg?
+      a: Nyttige kontroller omfatter belægningsafskalning vedhæftning, trækstyrke og forlængelse i både kæde og skud, rivestyrke, koldfoldningsmodstand og UV- eller vejrpåvirkning, hvor markedet kræver det. For det færdige produkt betyder tryk- og lækagetest og strukturelle test lige så meget som materialedatabladet. Spørg efter teststandarden, prøvens orientering, konditionering og målte værdier.
+    - q: Kan du levere 1000D eller 1500D?
+      a: Det tilgængelige laminat er bekræftet for den specifikke model og projekt. Vores offentliggjorte produktspecifikation identificerer vægmaterialet som dobbeltlags PVC Drop-Stitch stof; den detaljerede stofdenier, belægningsvægt og testdata er bekræftet i den godkendte materialespecifikation før produktion. Del dit målmarked, use case og præstationskrav, så den relevante mulighed kan gennemgås.
+    - q: Udgiver du en enkelt 1000D vs 1500D sammenligningsvinder?
+      a: Nej. At offentliggøre en vinder udelukkende baseret på denier-etiketten ville være vildledende. Vi beder købere om at sammenligne den komplette laminatspecifikation, vægkonstruktionen og testresultaterne for den model, de køber. Hvis et projekt kræver en specifik denier- eller testtærskel, skal du angive det i RFQ'en, og vi vil bekræfte, om det kan understøttes.
+cta:
+  body: Send målmarkedet, ansøgningen og eventuelle nødvendige materialetesttærskler. Vi vil bekræfte den gældende laminat- og vægspecifikation for projektet.
+  primary: Anmod om et teknisk tilbud
+  secondary: Se specifikationer
+ai: I Drop-Stitch poolstof er denier (D) massen i gram af 9.000 meter armeringsgarn. 1000D og 1500D beskriver derfor garnet, ikke den færdige PVC pladetykkelse. Den færdige ydeevne afhænger af basisstof, belægningsvægt, laminering, vedhæftning, vægdesign, svejsning og test. En højere denier er ikke automatisk bedre. Inflatable Pool Factorys offentliggjorte katalog identificerer vægmaterialet som dobbeltlags PVC Drop-Stitch stof; den gældende denier, belægningsvægt, laminattykkelse og testværdier er bekræftet i den godkendte materialespecifikation for modellen og projektet. Købere bør anmode om målt afskalningsvedhæftning, trækstyrke og forlængelse, rivestyrke, koldfoldningsydelse og alle nødvendige UV- eller farveægthedsdata med testmetoden og acceptkriterierne. Offentliggjorte destruktive testresultater gælder for den testede FB-DSP-400 batch, ikke for hver SKU.

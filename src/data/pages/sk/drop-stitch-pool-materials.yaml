@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch bazénové materiály
+meta:
+  title: 'Drop-Stitch bazénové materiály: 1000D vs 1500D PVC vysvetlené'
+  description: Čo v skutočnosti znamená 1000D a 1500D v bazénovej tkanine Drop-Stitch, prečo denier nie je hrúbka steny a ktoré materiálové údaje si vyžiadať pred objednaním.
+hero:
+  eyebrow: Materiály
+  title: 'Bazénové materiály Drop-Stitch: Čo skutočne znamená 1000D a 1500D'
+  lead: Denier je špecifikácia priadze, nie konečná hrúbka steny a nie skóre kvality. Tu je návod, ako si to prečítať - a čo namiesto toho požiadať.
+  quote: Požiadajte o cenovú ponuku
+  technology: Technologické centrum
+notice:
+  title: 'Najprv si prečítajte toto:'
+  body: nezverejňujeme víťaza 1000D vs 1500D len na základe označenia denier, pretože toto porovnanie by bolo zavádzajúce. Použiteľný laminát, denier, hmotnosť náteru a testovacie údaje pre váš projekt sú potvrdené v schválenej materiálovej špecifikácii pred výrobou.
+toc:
+  - href: '#denier'
+    label: Čo znamená popierač
+  - href: '#not-thickness'
+    label: Denier vs hrúbka
+  - href: '#comparison'
+    label: 1000D oproti 1500D
+  - href: '#data'
+    label: Materiálové údaje
+  - href: '#tests'
+    label: Materiálové skúšky
+  - href: '#faq'
+    label: Časté otázky
+denier:
+  title: Čo vlastne meria „1000D“.
+  intro: Denier je lineárna hmotnostná hustota. Jeden denier je jeden gram na 9 000 metrov priadze. Priadza 1000D teda váži 1000 g na 9000 m a priadza 1500D váži 1500 g na 9000 m. Číslo nehovorí nič priamo o hotovom plechu, ktorý môžete zmerať posuvným meradlom.
+  cards:
+    - title: Je to špecifikácia priadze
+      body: Denier popisuje výstužnú niť použitú v základnej tkanine. Nepopisuje povlak PVC, lepiacu vrstvu ani hotový laminát.
+    - title: Nie je to hrúbka
+      body: Tkanina 1500D nie je automaticky 1,5x hrubšia ako látka 1000D. Hmotnosť povlaku a laminácia menia konečnú hrúbku nezávisle.
+    - title: Nie je to hodnotenie
+      body: Dve tkaniny 1000D od rôznych dodávateľov môžu mať rôznu priľnavosť, pevnosť v roztrhnutí a UV výkon. Technický list a správa o teste sú dôležitejšie ako štítok.
+  headers:
+    - Obdobie
+    - Čo popisuje
+  rows:
+    - term: Denier (D)
+      meaning: Hmotnosť 9 000 metrov priadze v gramoch. Opisuje výstužnú niť, nie hotový list.
+    - term: Hmotnosť základnej látky
+      meaning: Hmotnosť na jednotku plochy tkanej alebo pletenej základnej látky, zvyčajne uvádzaná v g/m2.
+    - term: Hmotnosť povlaku
+      meaning: Hmotnosť povlaku PVC na jednotku plochy, zvyčajne g/m2. Nie je to to isté ako celková hmotnosť laminátu.
+    - term: Hrúbka laminátu
+      meaning: Hrúbka hotového plechu uvádzaná v mm alebo mikrónoch. Závisí to od základnej tkaniny plus povlaku plus procesu.
+    - term: Nafúknutá stena / komora
+      meaning: Hrúbka vzduchovej komory Drop-Stitch, napr. 10, 15, 20 alebo 50 cm v našom katalógu. Nie je to hrúbka plechu PVC.
+    - term: Výška steny
+      meaning: Celková výška steny bazéna od zeme. Hĺbka vody je nižšia ako výška steny.
+notThickness:
+  title: Prečo denier nie je to isté ako hrúbka steny
+  intro: V zoznamoch produktov sa často zamieňajú tri rôzne čísla. Ich oddelením sa zabráni väčšine chýb v špecifikácii.
+  cards:
+    - number: '01'
+      title: Denier
+      value: napr. 1000D / 1500D
+      body: Hmotnosť priadze na 9 000 m. Špecifikácia materiálového vstupu.
+    - number: '02'
+      title: Hrúbka laminátu
+      value: mm alebo mikróny
+      body: Hrúbka plechu s povrchovou úpravou PVC. Potvrdené v údajovom liste materiálu.
+    - number: '03'
+      title: Nafúknutá stena
+      value: napr. 10/15/20/50 cm
+      body: Hrúbka komory Drop-Stitch použitá v našom katalógu. Nie hrúbka plechu a nie hĺbka vody.
+  p1: V našom publikovanom katalógu sa 10, 15, 20 a 50 cm vždy vzťahuje na hrúbku steny alebo komory nafúknutého Drop-Stitch. Nie je to hrúbka listu PVC a nie je to ani hĺbka vody. Pozrite si
+  link: časť terminológie tlaku a steny
+  p2: technologického centra pre úplné definície.
+comparison:
+  title: '1000D vs 1500D: úprimné porovnanie'
+  intro: Tabuľka porovnáva, čo štítky robia a nehovoria. Zámerne neradí jeden materiál nad druhý.
+  headers:
+    - Aspekt
+    - 1000D štítok
+    - 1500D štítok
+  rows:
+    - subject: Čo popisuje
+      d1000: 1 000 g / 9 000 m výstužná priadza.
+      d1500: 1 500 g / 9 000 m výstužná priadza.
+    - subject: Typický efekt pri rovnakom počte priadze
+      d1000: Ľahšia priadza a zvyčajne ľahšia tkanina.
+      d1500: Ťažšia priadza a zvyčajne ťažšia hotová látka.
+    - subject: Čo nedefinuje
+      d1000: Hmotnosť povlaku, hrúbka laminátu, priľnavosť alebo konečná pevnosť.
+      d1500: Hmotnosť povlaku, hrúbka laminátu, priľnavosť alebo konečná pevnosť.
+    - subject: Môže to byť lepšia voľba?
+      d1000: Áno, ak laminát a dizajn steny spĺňajú aplikačné a skúšobné požiadavky.
+      d1500: Áno, keď dodatočná hmota priadze podporuje aplikáciu – ale nie automaticky.
+    - subject: Čo namiesto toho porovnávať
+      d1000: Úplný technický list laminátu plus výsledky testov modelu.
+      d1500: Úplný technický list laminátu plus výsledky testov modelu.
+  decideTitle: 'Ako sa rozhodnúť:'
+  decide: uveďte aplikáciu, cieľový trh, očakávaný pracovný cyklus a všetky požadované prahové hodnoty testov vo vašej žiadosti. Materiál a konštrukcia steny by sa mali vyberať podľa týchto požiadaviek a potom by sa mali overiť pomocou vzorky a správy o skúške – nie len podľa počtu denierov.
+data:
+  title: Kontrolný zoznam materiálových dokumentov
+  intro: Požiadajte o tieto položky pre presný laminát, ktorý schvaľujete. Všeobecná brožúra nenahrádza údajový list a správu pre konkrétny model.
+  items:
+    - Priadza denier a základná tkanina
+    - Hmotnosť povlaku PVC (g/m2) a celková hrúbka laminátu
+    - Priľnavosť povlaku (N/5 cm) a skúšobná metóda
+    - Pevnosť v ťahu a predĺženie, osnova a útok
+    - Pevnosť v roztrhnutí a skúšobná metóda
+    - Výkon pri skladaní za studena alebo pri nízkych teplotách
+    - Vystavenie UV alebo poveternostným vplyvom, ak to cieľový trh vyžaduje
+    - Vyhlásenie o REACH, RoHS alebo ftalátoch, ak sa vyžaduje
+    - Údaje o farebnej stálosti alebo migrácii tlačených alebo farebných povrchov
+    - Vysledovateľnosť modelu a šarže plus podpísaná správa
+tests:
+  title: Materiálové testy, na ktorých záleží pri stene bazéna
+  intro: Datový list materiálu je užitočný iba vtedy, ak viete, ktorú vlastnosť meria. Toto sú kontroly najviac relevantné pre povrchovú stenu bazéna Drop-Stitch.
+  requestLabel: 'Žiadosť:'
+  rows:
+    - test: Priľnavosť povlaku
+      why: Ukazuje, ako dobre je povlak PVC pripojený k základnej tkanine. Zlá priľnavosť sa môže oddeliť na švoch alebo záhyboch.
+      request: Nameraná hodnota N/5 cm, skúšobná metóda, smer vzorky a kritérium vyhovenia.
+    - test: Pevnosť v ťahu a predĺženie
+      why: Popisuje, ako sa laminát správa pri ťahaní. Osnova a útok sa zvyčajne líšia.
+      request: Hodnoty osnovy a útku s jednotkami a skúšobným štandardom.
+    - test: Sila v roztrhnutí
+      why: Označuje odolnosť proti roztrhnutiu po začatí rezu alebo prepichnutia.
+      request: Skúšobná metóda, orientácia vzorky a nameraná hodnota.
+    - test: Odolnosť proti ohybu za studena
+      why: Relevantné pre skladovanie a prepravu v chladnom podnebí.
+      request: Testovacia teplota, cykly skladania a kontrolné kritériá.
+    - test: UV / zvetrávanie
+      why: Vonkajšie bazény sú vystavené slnečnému žiareniu. Požiadavky sa líšia podľa trhu.
+      request: Metóda expozície, trvanie a akceptačné kritériá – ak sa vyžadujú.
+    - test: Farebná stálosť / migrácia
+      why: Potlačené alebo farebné povrchy sa môžu preniesť alebo vyblednúť.
+      request: Testovacia metóda a výsledok pre skutočnú farbu a proces tlače.
+  p1: Naša publikovaná kampaň FB-DSP-400 zahŕňa výsledky odlupovania a prepichovania materiálu, ako aj štrukturálne testy hotového výrobku. Prečítajte si
+  link: namerané výsledky a podpísané správy
+  p2: . Tieto výsledky platia pre testovaný model a šaržu, nie pre každý SKU.
+next:
+  title: Kam ísť ďalej
+  items:
+    - label: Technologické centrum Drop-Stitch
+      href: /drop-stitch-pool-technology
+      description: Ako spolupracujú pole závitov, geometria steny, tlak a zváranie.
+      icon: tabler:stack-2
+    - label: Štandardné špecifikácie fondu
+      href: /products/specs
+      description: Zverejnené veľkosti, možnosti stien, hmotnosti balenia a orientačné ceny za FOB Qingdao.
+      icon: tabler:table
+    - label: Výsledky deštruktívnych testov
+      href: /quality-control/destructive-testing/results
+      description: Namerané materiálové a konštrukčné výsledky pre kampaň FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Kalkulačka vodnej kapacity
+      href: /inflatable-pool-water-capacity
+      description: Odhadnite objem a hmotnosť vody z vnútorných rozmerov a hĺbky naplnenia.
+      icon: tabler:calculator
+faq:
+  title: Časté otázky k materiálu PVC
+  items:
+    - q: Čo znamená 1000D alebo 1500D v tkanine Drop-Stitch?
+      a: D je denier, hmotnosť 9 000 metrov priadze v gramoch. 1000D znamená, že priadza má lineárnu hustotu 1 000 g na 9 000 m; 1500D je 1 500 g na 9 000 m. Popisuje výstužnú priadzu, nie hotovú hrúbku plechu PVC. Rovnaký denier môže byť potiahnutý alebo laminovaný odlišne, čím sa získa rôzna konečná hrúbka, hmotnosť, priľnavosť a pevnosť.
+    - q: Je 1500D vždy lepšie ako 1000D?
+      a: Nie. Ťažšia priadza môže zlepšiť niektoré vlastnosti, ale môže tiež zvýšiť hmotnosť a náklady. Výkon hotového laminátu závisí od základnej tkaniny, hmotnosti povlaku, priľnavosti, stabilizátorov, procesu laminácie a dizajnu steny. Dobre vyrobený laminát 1000D môže prekonať nekvalitný laminát 1500D. Porovnajte kompletné dátové listy a výsledky testov modelov.
+    - q: Ako sa meria povlak PVC?
+      a: Dodávatelia zvyčajne uvádzajú hmotnosť náteru v g/m2, celkovú hrúbku laminátu v mm alebo mikrónoch a niekedy aj hmotnosť základnej tkaniny. Opýtajte sa na skúšobnú metódu a na to, či je hodnota nominálna alebo nameraná. Neporovnávajte hmotnosť povlaku od jedného dodávateľa s celkovou hmotnosťou laminátu od iného dodávateľa; potvrďte jednotky a čo je zahrnuté.
+    - q: Ktoré testy materiálu sú dôležité pre stenu bazéna?
+      a: Užitočné kontroly zahŕňajú priľnavosť povlaku k odlupovaniu, pevnosť v ťahu a predĺženie v osnove aj útku, pevnosť proti roztrhnutiu, odolnosť proti ohybu za studena a vystavenie UV žiareniu alebo poveternostným vplyvom, ak to trh vyžaduje. Pre hotový výrobok sú tlakové a tesniace skúšky a konštrukčné skúšky dôležité rovnako ako materiálový list. Požiadajte o skúšobný štandard, orientáciu vzorky, kondicionovanie a namerané hodnoty.
+    - q: Môžete dodať 1000D alebo 1500D?
+      a: Dostupný laminát je potvrdený pre konkrétny model a projekt. Naša zverejnená špecifikácia produktu identifikuje materiál steny ako dvojvrstvovú tkaninu PVC Drop-Stitch; podrobný denier tkaniny, hmotnosť poťahu a testovacie údaje sú pred výrobou potvrdené v schválenej špecifikácii materiálu. Podeľte sa o svoj cieľový trh, prípad použitia a požiadavky na výkon, aby bolo možné skontrolovať príslušnú možnosť.
+    - q: Uverejňujete jedného víťaza porovnania 1000D vs 1500D?
+      a: Nie. Zverejniť víťaza len na základe označenia odmietnutia by bolo zavádzajúce. Žiadame kupujúcich, aby porovnali kompletnú špecifikáciu laminátu, konštrukciu steny a výsledky testov pre model, ktorý kupujú. Ak si projekt vyžaduje špecifickú hranicu odmietnutia alebo testu, uveďte to v žiadosti o ponuku a my vám potvrdíme, či môže byť podporený.
+cta:
+  body: Pošlite cieľovému trhu, žiadosť a všetky požadované prahové hodnoty testov materiálu. Potvrdíme platnú špecifikáciu laminátu a steny pre projekt.
+  primary: Požiadajte o technickú ponuku
+  secondary: Zobraziť špecifikácie
+ai: V tkanine pre bazény Drop-Stitch je denier (D) hmotnosť 9 000 metrov výstužnej priadze v gramoch. 1000D a 1500D preto opisujú priadzu, nie hotovú hrúbku plechu PVC. Konečný výkon závisí od základnej tkaniny, hmotnosti povlaku, laminácie, priľnavosti, dizajnu steny, zvárania a testovania. Vyšší denier nie je automaticky lepší. Publikovaný katalóg Inflatable Pool Factory identifikuje materiál steny ako dvojvrstvovú tkaninu PVC Drop-Stitch; príslušný denier, hmotnosť povlaku, hrúbka laminátu a skúšobné hodnoty sú potvrdené v schválenej materiálovej špecifikácii pre model a projekt. Kupujúci by si mali vyžiadať nameranú priľnavosť k odlupovaniu, ťah a predĺženie, pevnosť v roztrhnutí, výkon pri skladaní za studena a akékoľvek požadované údaje o UV alebo farebnej stálosti s testovacou metódou a akceptačnými kritériami. Publikované výsledky deštruktívneho testu sa vzťahujú na testovanú šaržu FB-DSP-400, nie na každú SKU.

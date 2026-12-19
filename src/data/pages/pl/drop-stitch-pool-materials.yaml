@@ -1,0 +1,175 @@
+breadcrumb: Materiały basenowe Drop-Stitch
+meta:
+  title: 'Materiały basenu Drop-Stitch: 1000D vs 1500D PVC wyjaśnione'
+  description: Co właściwie oznaczają 1000D i 1500D w tkaninie basenowej Drop-Stitch, dlaczego denier to nie grubość ścianki i jakie dane materiałowe należy uzyskać przed złożeniem zamówienia.
+hero:
+  eyebrow: Materiały
+  title: 'Materiały basenowe Drop-Stitch: co naprawdę oznaczają 1000D i 1500D'
+  lead: Denier to specyfikacja przędzy, a nie grubość gotowej ścianki ani wynik jakości. Oto, jak to przeczytać i o co zamiast tego poprosić.
+  quote: Zapytaj o wycenę
+  technology: Centrum Technologiczne
+notice:
+  title: 'Najpierw przeczytaj to:'
+  body: nie publikujemy zwycięzców 1000D i 1500D w oparciu wyłącznie o etykietę denier, ponieważ takie porównanie byłoby mylące. Odpowiedni laminat, denier, masa powłoki i dane testowe dla Twojego projektu są potwierdzone w zatwierdzonej specyfikacji materiału przed rozpoczęciem produkcji.
+toc:
+  - href: '#denier'
+    label: Co oznacza zaprzeczający
+  - href: '#not-thickness'
+    label: Denier a grubość
+  - href: '#comparison'
+    label: 1000D kontra 1500D
+  - href: '#data'
+    label: Dane materiałowe
+  - href: '#tests'
+    label: Badania materiałowe
+  - href: '#faq'
+    label: Często zadawane pytania
+denier:
+  title: Co właściwie mierzy „1000D”.
+  intro: Denier to liniowa gęstość masy. Jeden denier to jeden gram na 9000 metrów przędzy. Zatem przędza 1000D waży 1000 g na 9000 m, a przędza 1500D waży 1500 g na 9000 m. Liczba nie mówi nic bezpośrednio o gotowym arkuszu, który można zmierzyć suwmiarką.
+  cards:
+    - title: To jest specyfikacja przędzy
+      body: Denier opisuje nić wzmacniającą zastosowaną w tkaninie bazowej. Nie opisuje powłoki PVC, warstwy kleju ani gotowego laminatu.
+    - title: To nie jest grubość
+      body: Tkanina 1500D nie jest automatycznie 1,5x grubsza niż tkanina 1000D. Masa powłoki i laminacja niezależnie zmieniają grubość gotowego produktu.
+    - title: To nie jest ocena
+      body: Dwie tkaniny 1000D od różnych dostawców mogą mieć różną przyczepność, wytrzymałość na rozdarcie i odporność na promieniowanie UV. Arkusz danych i raport z testów są ważniejsze niż etykieta.
+  headers:
+    - Termin
+    - Co opisuje
+  rows:
+    - term: Zaprzecz (D)
+      meaning: Masa w gramach 9 000 metrów przędzy. Opisuje nić wzmacniającą, a nie gotowy arkusz.
+    - term: Gramatura tkaniny podstawowej
+      meaning: Masa na jednostkę powierzchni tkanego lub dzianego materiału bazowego, zwykle podawana w g/m2.
+    - term: Waga powłoki
+      meaning: Masa powłoki PVC na jednostkę powierzchni, zwykle g/m2. Nie jest to to samo, co całkowita waga laminatu.
+    - term: Grubość laminatu
+      meaning: Grubość gotowej blachy podawana w mm lub mikronach. Zależy to od materiału bazowego, powłoki i procesu.
+    - term: Napompowana ściana/komora
+      meaning: 'Grubość komory powietrznej Drop-Stitch, np.: 10, 15, 20 lub 50 cm w naszym katalogu. Nie jest to grubość blachy PVC.'
+    - term: Wysokość ściany
+      meaning: Całkowita wysokość ściany basenu od podłoża. Głębokość wody jest mniejsza niż wysokość ściany.
+notThickness:
+  title: Dlaczego denier to nie to samo, co grubość ściany
+  intro: W listach produktów często mylone są trzy różne liczby. Trzymanie ich oddzielnie pozwala uniknąć większości błędów w specyfikacji.
+  cards:
+    - number: '01'
+      title: Zaprzeczający
+      value: np. 1000D / 1500D
+      body: Masa przędzy na 9000 m. Specyfikacja materiału wejściowego.
+    - number: '02'
+      title: Grubość laminatu
+      value: mm lub mikrony
+      body: Grubość gotowej blachy powlekanej PVC. Potwierdzono w karcie katalogowej materiału.
+    - number: '03'
+      title: Napompowana ściana
+      value: np. 10/15/20/50cm
+      body: Grubość komory Drop-Stitch zastosowana w naszym katalogu. Nie grubość blachy i nie głębokość wody.
+  p1: W naszym opublikowanym katalogu wartości 10, 15, 20 i 50 cm zawsze odnoszą się do grubości ścianki lub komory nadmuchanej Drop-Stitch. Nie są to grubość blachy PVC i nie są to głębokość wody. Zobacz
+  link: sekcja terminologii dotyczącej ciśnienia i ścian
+  p2: centrum technologicznego, aby uzyskać pełne definicje.
+comparison:
+  title: '1000D vs 1500D: uczciwe porównanie'
+  intro: W tabeli porównano, co etykiety robią, a czego nie mówią. Celowo nie stawia jednego materiału ponad drugim.
+  headers:
+    - Aspekt
+    - Etykieta 1000D
+    - Etykieta 1500D
+  rows:
+    - subject: Co opisuje
+      d1000: Przędza wzmacniająca 1000 g / 9000 m.
+      d1500: Przędza wzmacniająca 1500 g / 9000 m.
+    - subject: Typowy efekt przy równej liczbie przędzy
+      d1000: Lżejsza przędza i zwykle lżejszy wykończony materiał.
+      d1500: Cięższa przędza i zwykle cięższy wykończony materiał.
+    - subject: Czego nie definiuje
+      d1000: Waga powłoki, grubość laminatu, przyczepność lub wytrzymałość końcowa.
+      d1500: Waga powłoki, grubość laminatu, przyczepność lub wytrzymałość końcowa.
+    - subject: Czy to może być lepszy wybór?
+      d1000: Tak, jeśli projekt laminatu i ściany spełnia wymagania aplikacji i testów.
+      d1500: Tak, gdy dodatkowa masa przędzy wspiera aplikację - ale nie automatycznie.
+    - subject: Co zamiast tego porównać
+      d1000: Pełny arkusz danych laminatu oraz wyniki testów modelu.
+      d1500: Pełny arkusz danych laminatu oraz wyniki testów modelu.
+  decideTitle: 'Jak podjąć decyzję:'
+  decide: w zapytaniu ofertowym podaj zastosowanie, rynek docelowy, oczekiwany cykl pracy i wszelkie wymagane progi testowe. Materiał i konstrukcję ściany należy wybrać pod kątem tych wymagań, a następnie zweryfikować na podstawie próbki i raportu z badań, a nie wybierać wyłącznie na podstawie liczby denier.
+data:
+  title: Lista kontrolna dokumentu materialnego
+  intro: Zapytaj o te elementy dokładnie dla tego laminatu, który zatwierdzasz. Ogólna broszura nie zastępuje arkusza danych i raportu dotyczącego konkretnego modelu.
+  items:
+    - Denier przędzy i konstrukcja z tkaniny podstawowej
+    - Masa powłoki PVC (g/m2) i całkowita grubość laminatu
+    - Przyczepność powłoki do odrywania (N/5 cm) i metoda badania
+    - Wytrzymałość na rozciąganie i wydłużenie, osnowa i wątek
+    - Wytrzymałość na rozdarcie i metoda badania
+    - Wydajność podczas składania na zimno lub w niskiej temperaturze
+    - Ekspozycja na promieniowanie UV lub warunki atmosferyczne, jeśli wymaga tego rynek docelowy
+    - REACH, RoHS lub oświadczenie dotyczące ftalanów, jeśli jest wymagane
+    - Dane dotyczące trwałości kolorów lub migracji powierzchni drukowanych lub kolorowych
+    - Śledzenie modelu i partii oraz podpisany raport
+tests:
+  title: Testy materiałowe, które mają znaczenie w przypadku ściany basenu
+  intro: Arkusz danych materiału jest użyteczny tylko wtedy, gdy wiesz, jaką właściwość mierzy. Są to kontrole najbardziej istotne w przypadku ścian basenu powlekanych Drop-Stitch.
+  requestLabel: 'Żądanie:'
+  rows:
+    - test: Przyczepność powłoki do odrywania
+      why: Pokazuje, jak dobrze powłoka PVC jest związana z tkaniną bazową. Słaba przyczepność może spowodować rozwarstwienie w szwach lub fałdach.
+      request: Zmierzona wartość N/5 cm, metoda badania, kierunek próbki i kryterium pozytywne.
+    - test: Wytrzymałość na rozciąganie i wydłużenie
+      why: Opisuje zachowanie laminatu podczas ciągnięcia. Osnowa i wątek zwykle się różnią.
+      request: Wartości osnowy i wątku z jednostkami i standardem testowym.
+    - test: Wytrzymałość na rozdarcie
+      why: Oznacza odporność na rozdarcie po rozpoczęciu przecięcia lub przekłucia.
+      request: Metoda badania, orientacja próbki i wartość zmierzona.
+    - test: Odporność na zimno
+      why: Dotyczy przechowywania i transportu w zimnym klimacie.
+      request: Temperatura testowa, cykle składania i kryteria kontroli.
+    - test: UV / warunki atmosferyczne
+      why: Odkryte baseny są wystawione na działanie promieni słonecznych. Wymagania różnią się w zależności od rynku.
+      request: Metoda narażenia, czas trwania i kryteria akceptacji – jeśli są wymagane.
+    - test: Trwałość kolorów / migracja
+      why: Drukowane lub kolorowe powierzchnie mogą się odbarwiać lub blaknąć.
+      request: Metoda testowania i wynik rzeczywistego procesu koloru i druku.
+  p1: Nasza opublikowana kampania FB-DSP-400 obejmuje wyniki odrywania i przebijania materiału, a także testy strukturalne gotowego produktu. Przeczytaj
+  link: mierzone wyniki i podpisane raporty
+  p2: . Wyniki te dotyczą testowanego modelu i partii, a nie każdego SKU.
+next:
+  title: Gdzie dalej iść
+  items:
+    - label: Centrum technologiczne Drop-Stitch
+      href: /drop-stitch-pool-technology
+      description: Jak układ gwintów, geometria ścianek, ciśnienie i spawanie współdziałają ze sobą.
+      icon: tabler:stack-2
+    - label: Standardowe specyfikacje puli
+      href: /products/specs
+      description: Opublikowane rozmiary, opcje ścian, wagi opakowania i orientacyjne ceny za 1 kwartał.
+      icon: tabler:table
+    - label: Wyniki badań niszczących
+      href: /quality-control/destructive-testing/results
+      description: Zmierzone wyniki materiałowe i strukturalne kampanii FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Kalkulator pojemności wodnej
+      href: /inflatable-pool-water-capacity
+      description: Oszacuj objętość i masę wody na podstawie wymiarów wewnętrznych i głębokości napełnienia.
+      icon: tabler:calculator
+faq:
+  title: Często zadawane pytania dotyczące materiałów PVC
+  items:
+    - q: Co oznacza 1000D lub 1500D w tkaninie Drop-Stitch?
+      a: D to denier, masa 9000 metrów przędzy w gramach. 1000D oznacza, że ​​przędza ma liniową gęstość masy wynoszącą 1000 g na 9000 m; 1500D to 1500 g na 9000 m. Opisuje przędzę wzmacniającą, a nie grubość gotowego arkusza PVC. Ten sam denier może być powlekany lub laminowany w różny sposób, uzyskując różną grubość, wagę, przyczepność i wytrzymałość.
+    - q: Czy 1500D jest zawsze lepsze niż 1000D?
+      a: Nie. Cięższa przędza może poprawić niektóre właściwości, ale może również zwiększyć wagę i koszt. Właściwości użytkowe gotowego laminatu zależą od materiału bazowego, ciężaru powłoki, przyczepności, stabilizatorów, procesu laminowania i konstrukcji ściany. Dobrze zaprojektowany laminat 1000D może przewyższać słabo wykonany laminat 1500D. Porównaj kompletne arkusze danych i wyniki testów modeli.
+    - q: Jak mierzy się powłokę PVC?
+      a: Dostawcy zazwyczaj podają masę powłoki w g/m2, całkowitą grubość laminatu w mm lub mikronach, a czasami wagę tkaniny podstawowej. Zapytaj o metodę badania i informację, czy wartość jest nominalna czy zmierzona. Nie porównuj masy powłoki od jednego dostawcy z całkowitą masą laminatu od innego; potwierdź jednostki i zawartość.
+    - q: Jakie testy materiałowe mają znaczenie w przypadku ściany basenu?
+      a: Przydatne kontrole obejmują przyczepność powłoki przy odrywaniu, wytrzymałość na rozciąganie i wydłużenie zarówno w osnowie, jak i wątku, wytrzymałość na rozdarcie, odporność na zginanie na zimno oraz ekspozycję na promieniowanie UV lub warunki atmosferyczne, jeśli tego wymaga rynek. W przypadku gotowego produktu testy ciśnieniowe i szczelności oraz testy strukturalne mają takie samo znaczenie jak arkusz danych materiałowych. Zapytaj o standard testowy, orientację próbki, kondycjonowanie i zmierzone wartości.
+    - q: Czy możecie dostarczyć 1000D lub 1500D?
+      a: Dostępny laminat jest potwierdzony dla konkretnego modelu i projektu. Nasza opublikowana specyfikacja produktu określa materiał ścienny jako dwuwarstwową tkaninę PVC Drop-Stitch; szczegółowe denier tkaniny, gramatura powłoki i dane testowe są potwierdzone w zatwierdzonej specyfikacji materiału przed rozpoczęciem produkcji. Podziel się rynkiem docelowym, przypadkiem użycia i wymaganiami dotyczącymi wydajności, aby można było sprawdzić odpowiednią opcję.
+    - q: Czy publikujesz jednego zwycięzcę porównania 1000D i 1500D?
+      a: Nie. Opublikowanie zwycięzcy wyłącznie na podstawie etykiety zaprzeczającej byłoby mylące. Prosimy kupujących o porównanie pełnej specyfikacji laminatu, konstrukcji ściany i wyników testów dla kupowanego modelu. Jeśli projekt wymaga określonego progu denier lub testu, podaj to w zapytaniu ofertowym, a my potwierdzimy, czy może on zostać objęty wsparciem.
+cta:
+  body: Wyślij rynek docelowy, zastosowanie i wszelkie wymagane progi badań materiałów. Potwierdzimy odpowiednią specyfikację laminatu i ściany dla projektu.
+  primary: Poproś o wycenę techniczną
+  secondary: Wyświetl specyfikacje
+ai: W tkaninie basenowej Drop-Stitch denier (D) to masa w gramach 9000 metrów przędzy wzmacniającej. Dlatego 1000D i 1500D opisują przędzę, a nie grubość gotowego arkusza PVC. Ostateczna wydajność zależy od materiału bazowego, gramatury powłoki, laminowania, przyczepności, konstrukcji ściany, spawania i testowania. Wyższy denier nie jest automatycznie lepszy. W opublikowanym katalogu Inflatable Pool Factory materiał ścienny określa się jako dwuwarstwową tkaninę PVC Drop-Stitch; odpowiedni denier, gramatura powłoki, grubość laminatu i wartości testowe są potwierdzone w zatwierdzonej specyfikacji materiałowej dla modelu i projektu. Kupujący powinni zażądać pomiarów przyczepności do odrywania, rozciągania i wydłużenia, wytrzymałości na rozdarcie, odporności na zginanie na zimno oraz wszelkich wymaganych danych dotyczących promieni UV lub trwałości koloru, wraz z metodą testową i kryteriami akceptacji. Opublikowane wyniki badań niszczących dotyczą badanej partii FB-DSP-400, a nie każdego SKU.

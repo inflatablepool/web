@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch Poolmaterialien
+meta:
+  title: 'Drop-Stitch Poolmaterialien: 1000D vs. 1500D PVC erklärt'
+  description: Was 1000D und 1500D im Drop-Stitch-Poolgewebe eigentlich bedeuten, warum Denier nicht die Wandstärke ist und welche Materialdaten vor der Bestellung angefragt werden müssen.
+hero:
+  eyebrow: Materialien
+  title: 'Drop-Stitch Poolmaterialien: Was 1000D und 1500D wirklich bedeuten'
+  lead: Denier ist eine Garnspezifikation, keine endgültige Wandstärke und kein Qualitätsfaktor. Hier erfahren Sie, wie Sie es lesen – und was Sie stattdessen anfordern können.
+  quote: Fordern Sie ein Angebot an
+  technology: Technologiezentrum
+notice:
+  title: 'Lesen Sie dies zuerst:'
+  body: Wir veröffentlichen keinen 1000D vs. 1500D-Gewinner, der nur auf der Denier-Kennzeichnung basiert, da dieser Vergleich irreführend wäre. Die für Ihr Projekt geltenden Laminat-, Denier-, Beschichtungsgewichts- und Testdaten werden vor der Produktion in der genehmigten Materialspezifikation bestätigt.
+toc:
+  - href: '#denier'
+    label: Was Leugner bedeutet
+  - href: '#not-thickness'
+    label: Denier vs. Dicke
+  - href: '#comparison'
+    label: 1000D vs. 1500D
+  - href: '#data'
+    label: Materialdaten
+  - href: '#tests'
+    label: Materialtests
+  - href: '#faq'
+    label: FAQ
+denier:
+  title: Was „1000D“ tatsächlich misst
+  intro: Denier ist eine lineare Massendichte. Ein Denier ist ein Gramm pro 9.000 Meter Garn. Ein 1000D-Garn wiegt also 1.000 g pro 9.000 m und ein 1500D-Garn wiegt 1.500 g pro 9.000 m. Die Zahl sagt nichts direkt über das fertige Blech aus, das Sie mit einem Messschieber messen können.
+  cards:
+    - title: Es handelt sich um eine Garnspezifikation
+      body: Denier beschreibt den Verstärkungsfaden, der im Grundgewebe verwendet wird. Es beschreibt nicht die PVC-Beschichtung, die Klebeschicht oder das fertige Laminat.
+    - title: Es ist keine Dicke
+      body: Ein 1500D-Stoff ist nicht automatisch 1,5x dicker als ein 1000D-Stoff. Beschichtungsgewicht und Laminierung verändern die Enddicke unabhängig voneinander.
+    - title: Es handelt sich nicht um eine Bewertung
+      body: Zwei 1000D-Stoffe von verschiedenen Lieferanten können unterschiedliche Haftung, Reißfestigkeit und UV-Leistung aufweisen. Das Datenblatt und der Testbericht sind wichtiger als das Etikett.
+  headers:
+    - Begriff
+    - Was es beschreibt
+  rows:
+    - term: Denier (D)
+      meaning: Masse in Gramm von 9.000 Metern Garn. Es beschreibt den Verstärkungsfaden, nicht das fertige Blatt.
+    - term: Basisstoffgewicht
+      meaning: Masse pro Flächeneinheit des gewebten oder gestrickten Grundstoffs, normalerweise angegeben in g/m2.
+    - term: Beschichtungsgewicht
+      meaning: Masse der PVC-Beschichtung pro Flächeneinheit, normalerweise g/m2. Es ist nicht dasselbe wie das Gesamtgewicht des Laminats.
+    - term: Laminatdicke
+      meaning: Dicke des fertigen Blechs, angegeben in mm oder Mikrometern. Es hängt vom Grundgewebe plus Beschichtung plus Prozess ab.
+    - term: Aufgeblasene Wand/Kammer
+      meaning: Die Dicke der Drop-Stitch-Luftkammer, z.B. 10, 15, 20 oder 50 cm in unserem Katalog. Es handelt sich nicht um die Blechdicke PVC.
+    - term: Wandhöhe
+      meaning: Gesamthöhe der Poolwand vom Boden. Die Wassertiefe ist geringer als die Wandhöhe.
+notThickness:
+  title: Warum Denier nicht gleich Wandstärke ist
+  intro: In Produktlisten werden oft drei verschiedene Zahlen verwechselt. Durch die getrennte Aufbewahrung werden die meisten Spezifikationsfehler vermieden.
+  cards:
+    - number: '01'
+      title: Leugner
+      value: z.B. 1000D / 1500D
+      body: Garnmasse pro 9.000 m. Eine Materialeingabespezifikation.
+    - number: '02'
+      title: Laminatdicke
+      value: mm oder Mikrometer
+      body: Fertige PVC-beschichtete Blechdicke. Im Materialdatenblatt bestätigt.
+    - number: '03'
+      title: Aufgeblasene Wand
+      value: z.B. 10 / 15 / 20 / 50 cm
+      body: Drop-Stitch-Kammerdicke, die in unserem Katalog verwendet wird. Nicht die Blechdicke und nicht die Wassertiefe.
+  p1: In unserem veröffentlichten Katalog beziehen sich 10, 15, 20 und 50 cm immer auf die aufgeblasene Drop-Stitch-Wand- oder Kammerdicke. Sie entsprechen nicht der Dicke der PVC-Platte und nicht der Wassertiefe. Siehe die
+  link: Abschnitt Druck- und Wandterminologie
+  p2: des Technologiezentrums für die vollständigen Definitionen.
+comparison:
+  title: '1000D vs. 1500D: ein ehrlicher Vergleich'
+  intro: Die Tabelle vergleicht, was die Etiketten Ihnen sagen und was nicht. Dabei wird bewusst darauf verzichtet, ein Material über das andere zu stellen.
+  headers:
+    - Aspekt
+    - 1000D-Label
+    - 1500D-Etikett
+  rows:
+    - subject: Was es beschreibt
+      d1000: Ein 1.000 g / 9.000 m Verstärkungsgarn.
+      d1500: Ein 1.500 g / 9.000 m Verstärkungsgarn.
+    - subject: Typischer Effekt bei gleicher Garndichte
+      d1000: Leichteres Garn und normalerweise ein leichter fertiger Stoff.
+      d1500: Schwereres Garn und normalerweise ein schwerer fertiger Stoff.
+    - subject: Was es nicht definiert
+      d1000: Beschichtungsgewicht, Laminatdicke, Haftung oder Endfestigkeit.
+      d1500: Beschichtungsgewicht, Laminatdicke, Haftung oder Endfestigkeit.
+    - subject: Kann es die bessere Wahl sein?
+      d1000: Ja, wenn das Laminat und die Wandgestaltung den Anwendungs- und Prüfanforderungen entsprechen.
+      d1500: Ja, wenn die zusätzliche Garnmasse die Anwendung unterstützt – aber nicht automatisch.
+    - subject: Was man stattdessen vergleichen sollte
+      d1000: Vollständiges Laminat-Datenblatt plus Modelltestergebnisse.
+      d1500: Vollständiges Laminat-Datenblatt plus Modelltestergebnisse.
+  decideTitle: 'So entscheiden Sie:'
+  decide: Geben Sie in Ihrer Ausschreibung die Anwendung, den Zielmarkt, den erwarteten Arbeitszyklus und alle erforderlichen Testschwellen an. Das Material und die Wandkonstruktion sollten anhand dieser Anforderungen ausgewählt und dann anhand eines Musters und eines Testberichts überprüft werden – und nicht allein anhand einer Denier-Zahl ausgewählt werden.
+data:
+  title: Die Checkliste für Materialdokumente
+  intro: Fragen Sie nach diesen Artikeln für genau das Laminat, das Sie genehmigen. Eine allgemeine Broschüre ist kein Ersatz für das modellspezifische Datenblatt und den modellspezifischen Bericht.
+  items:
+    - Garn-Denier und Grundstoffkonstruktion
+    - PVC-Beschichtungsgewicht (g/m2) und Gesamtlaminatdicke
+    - Beschichtungsschälhaftung (N/5 cm) und die Testmethode
+    - Zugfestigkeit und Dehnung, Kette und Schuss
+    - Reißfestigkeit und Testmethode
+    - Kaltfaltung oder Leistung bei niedrigen Temperaturen
+    - UV- oder Witterungseinflüsse, falls vom Zielmarkt gefordert
+    - REACH-, RoHS- oder Phthalat-Erklärung, falls erforderlich
+    - Farbechtheits- oder Migrationsdaten für bedruckte oder farbige Oberflächen
+    - Modell- und Chargenrückverfolgbarkeit sowie ein unterzeichneter Bericht
+tests:
+  title: Materialtests, die für eine Poolwand wichtig sind
+  intro: Ein Materialdatenblatt ist nur dann nützlich, wenn Sie wissen, welche Eigenschaft es misst. Dies sind die wichtigsten Prüfungen für eine beschichtete Drop-Stitch-Poolwand.
+  requestLabel: 'Anfrage:'
+  rows:
+    - test: Abziehhaftung der Beschichtung
+      why: Zeigt, wie gut die PVC-Beschichtung mit dem Grundgewebe verbunden ist. Bei schlechter Haftung kann es an Nähten oder Falten zu einer Delaminierung kommen.
+      request: Gemessener N/5 cm-Wert, Prüfmethode, Probenrichtung und Bestehenskriterium.
+    - test: Zugfestigkeit und Dehnung
+      why: Beschreibt, wie sich das Laminat beim Ziehen verhält. Kette und Schuss unterscheiden sich normalerweise.
+      request: Kett- und Schusswerte mit Einheiten und Prüfstandard.
+    - test: Reißfestigkeit
+      why: Zeigt die Reißfestigkeit an, sobald ein Schnitt oder ein Einstich beginnt.
+      request: Prüfmethode, Probenausrichtung und Messwert.
+    - test: Kältefaltenbeständigkeit
+      why: Relevant für Lagerung und Transport in kalten Klimazonen.
+      request: Prüftemperatur, Faltzyklen und Prüfkriterien.
+    - test: UV / Witterungseinflüsse
+      why: Außenpools sind dem Sonnenlicht ausgesetzt. Die Anforderungen unterscheiden sich je nach Markt.
+      request: Belichtungsmethode, Dauer und Akzeptanzkriterien – falls erforderlich.
+    - test: Farbechtheit / Migration
+      why: Bedruckte oder farbige Oberflächen können abfärben oder verblassen.
+      request: Testmethode und Ergebnis für den tatsächlichen Farb- und Druckprozess.
+  p1: Unsere veröffentlichte FB-DSP-400-Kampagne umfasst Materialschäl- und Durchstoßergebnisse sowie Strukturtests des fertigen Produkts. Lesen Sie die
+  link: gemessene Ergebnisse und unterzeichnete Berichte
+  p2: . Diese Ergebnisse gelten für das getestete Modell und die getestete Charge, nicht für jede SKU.
+next:
+  title: Wohin als nächstes gehen
+  items:
+    - label: Drop-Stitch Technologiezentrum
+      href: /drop-stitch-pool-technology
+      description: Wie Gewindeanordnung, Wandgeometrie, Druck und Schweißen zusammenarbeiten.
+      icon: tabler:stack-2
+    - label: Standard-Pool-Spezifikationen
+      href: /products/specs
+      description: Veröffentlichte Größen, Wandoptionen, Packgewichte und indikative FOB Qingdao-Preise.
+      icon: tabler:table
+    - label: Zerstörerische Testergebnisse
+      href: /quality-control/destructive-testing/results
+      description: Gemessene Material- und Strukturergebnisse für die FB-DSP-400-Kampagne.
+      icon: tabler:report-analytics
+    - label: Wasserkapazitätsrechner
+      href: /inflatable-pool-water-capacity
+      description: Schätzen Sie Volumen und Wassergewicht anhand der Innenabmessungen und der Fülltiefe.
+      icon: tabler:calculator
+faq:
+  title: PVC-Material-FAQ
+  items:
+    - q: Was bedeutet 1000D oder 1500D im Drop-Stitch-Gewebe?
+      a: D ist Denier, die Masse in Gramm von 9.000 Metern Garn. 1000D bedeutet, dass das Garn eine lineare Massendichte von 1.000 g pro 9.000 m hat; 1500D entspricht 1.500 g pro 9.000 m. Es beschreibt das Verstärkungsgarn, nicht die Dicke der fertigen PVC-Platte. Derselbe Denier kann unterschiedlich beschichtet oder laminiert werden, wodurch unterschiedliche Enddicken, Gewichte, Haftung und Festigkeit entstehen.
+    - q: Ist 1500D immer besser als 1000D?
+      a: Nein. Ein schwereres Garn kann einige Eigenschaften verbessern, aber auch das Gewicht und die Kosten erhöhen. Die Leistung des fertigen Laminats hängt vom Grundgewebe, dem Beschichtungsgewicht, der Haftung, den Stabilisatoren, dem Laminierverfahren und der Wandgestaltung ab. Ein ausgereiftes 1000D-Laminat kann ein schlecht verarbeitetes 1500D-Laminat übertreffen. Vergleichen Sie vollständige Datenblätter und Modelltestergebnisse.
+    - q: Wie wird die PVC-Beschichtung gemessen?
+      a: Lieferanten geben in der Regel das Beschichtungsgewicht in g/m2, die Gesamtlaminatdicke in mm oder Mikrometern und manchmal auch das Gewicht des Grundgewebes an. Fragen Sie nach der Testmethode und ob es sich um einen Nennwert oder einen gemessenen Wert handelt. Vergleichen Sie nicht das Beschichtungsgewicht eines Lieferanten mit dem Gesamtlaminatgewicht eines anderen. Bestätigen Sie die Einheiten und was enthalten ist.
+    - q: Welche Materialprüfungen sind für eine Poolwand wichtig?
+      a: Zu den nützlichen Prüfungen gehören die Abziehhaftung der Beschichtung, die Zugfestigkeit und Dehnung in Kette und Schuss, die Reißfestigkeit, die Kaltfaltfestigkeit und die UV- oder Witterungseinwirkung, sofern der Markt dies erfordert. Für das fertige Produkt sind Druck- und Dichtheitsprüfungen sowie Strukturtests ebenso wichtig wie das Materialdatenblatt. Fragen Sie nach Prüfstandard, Probenausrichtung, Konditionierung und Messwerten.
+    - q: Können Sie 1000D oder 1500D liefern?
+      a: Das verfügbare Laminat wird für das jeweilige Modell und Projekt bestätigt. Unsere veröffentlichte Produktspezifikation identifiziert das Wandmaterial als doppellagiges PVC Drop-Stitch-Gewebe; Die detaillierten Gewebedenier, Beschichtungsgewichte und Testdaten werden vor der Produktion in der genehmigten Materialspezifikation bestätigt. Teilen Sie Ihren Zielmarkt, Ihren Anwendungsfall und Ihre Leistungsanforderungen mit, damit die entsprechende Option überprüft werden kann.
+    - q: Veröffentlichen Sie einen einzigen Vergleichssieger zwischen 1000D und 1500D?
+      a: Nein. Es wäre irreführend, einen Gewinner nur auf der Grundlage des Denier-Labels zu veröffentlichen. Wir bitten Käufer, die vollständigen Laminatspezifikationen, den Wandaufbau und die Testergebnisse für das von ihnen gekaufte Modell zu vergleichen. Wenn für ein Projekt ein bestimmter Denier- oder Testschwellenwert erforderlich ist, geben Sie dies in der Ausschreibung an und wir bestätigen, ob es unterstützt werden kann.
+cta:
+  body: Senden Sie den Zielmarkt, die Anwendung und alle erforderlichen Schwellenwerte für Materialtests. Wir bestätigen Ihnen die für das Projekt geltenden Laminat- und Wandspezifikationen.
+  primary: Fordern Sie ein technisches Angebot an
+  secondary: Spezifikationen anzeigen
+ai: Im Drop-Stitch-Poolgewebe ist Denier (D) die Masse in Gramm von 9.000 Metern Verstärkungsgarn. 1000D und 1500D beschreiben daher das Garn, nicht die fertige PVC-Plattendicke. Die endgültige Leistung hängt vom Grundgewebe, dem Beschichtungsgewicht, der Laminierung, der Haftung, der Wandgestaltung, dem Schweißen und den Tests ab. Ein höherer Denier ist nicht automatisch besser. Der veröffentlichte Katalog von Inflatable Pool Factory identifiziert das Wandmaterial als zweilagiges PVC Drop-Stitch-Gewebe; Der anwendbare Denier, das Beschichtungsgewicht, die Laminatdicke und die Testwerte werden in der genehmigten Materialspezifikation für das Modell und das Projekt bestätigt. Käufer sollten gemessene Schälhaftung, Zug- und Dehnung, Reißfestigkeit, Kaltfaltleistung und alle erforderlichen UV- oder Farbechtheitsdaten zusammen mit der Testmethode und den Akzeptanzkriterien anfordern. Veröffentlichte Zerstörungstestergebnisse gelten für die getestete FB-DSP-400-Charge, nicht für jede SKU.

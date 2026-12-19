@@ -11,7 +11,6 @@ export const ROOT_ONLY_ROUTES = [
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.
   '/news',
-  '/drop-stitch-pool-materials',
   '/inflatable-pool-water-capacity',
   '/inflatable-pool-packaging-shipping',
   // Quality-control subpages remain EN-only until their localized routes ship.

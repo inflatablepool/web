@@ -1,0 +1,177 @@
+breadcrumb: Drop-Stitch medenceanyagok
+meta:
+  title: 'Drop-Stitch medence anyagok: 1000D vs 1500D PVC magyarázata'
+  description: Mit jelent valójában az 1000D és az 1500D a Drop-Stitch medenceszövetben, miért nem a denier a falvastagság, és milyen anyagadatokat kell kérni rendelés előtt.
+hero:
+  eyebrow: Anyagok
+  title: 'Drop-Stitch medenceanyagok: mit jelent valójában az 1000D és az 1500D'
+  lead: A Denier fonal specifikáció, nem kész falvastagság és nem minőségi pontszám. Itt van, hogyan kell elolvasni – és mit kérhet helyette.
+  quote: Kérjen árajánlatot
+  technology: Technológiai Központ
+notice:
+  title: 'Először ezt olvassa el:'
+  body: nem teszünk közzé 1000D vs 1500D győztest csak a denier címke alapján, mert ez az összehasonlítás félrevezető lenne. Az Ön projektjére vonatkozó laminátum, denier, bevonat tömeg és vizsgálati adatok a jóváhagyott anyagspecifikációban vannak megerősítve a gyártás előtt.
+toc:
+  - href: '#denier'
+    label: Mit jelent a tagadó
+  - href: '#not-thickness'
+    label: Denier vs vastagság
+  - href: '#comparison'
+    label: 1000D vs 1500D
+  - href: '#data'
+    label: Anyagadatok
+  - href: '#tests'
+    label: Anyagvizsgálatok
+  - href: '#faq'
+    label: GYIK
+denier:
+  title: Mit mér valójában az "1000D"?
+  intro: A denier egy lineáris tömegsűrűség. Egy denier egy gramm 9000 méter fonalra. Egy 1000D fonal tehát 1000 g/9000 m, az 1500D fonal pedig 1500 g/9000 m. A szám semmit nem mond közvetlenül a kész lapról, amit tolómérővel meg lehet mérni.
+  cards:
+    - title: Ez egy fonal specifikáció
+      body: A Denier az alapszövetben használt erősítőszálat írja le. Nem írja le a PVC bevonatot, a ragasztóréteget vagy a kész laminátumot.
+    - title: Nem vastagság
+      body: Egy 1500D szövet nem automatikusan másfélszer vastagabb, mint egy 1000D szövet. A bevonat tömege és a laminálás egymástól függetlenül változtatja a kész vastagságot.
+    - title: Ez nem minősítés
+      body: Két 1000D szövet különböző beszállítóktól eltérő tapadású, szakítószilárdságú és UV-teljesítményű lehet. Az adatlap és a vizsgálati jelentés többet jelent, mint a címke.
+  headers:
+    - Időtartam
+    - Amit leír
+  rows:
+    - term: tagadás (D)
+      meaning: 9000 méter fonal tömege grammban. Az erősítő szálat írja le, nem a kész lapot.
+    - term: Alapszövet súlya
+      meaning: A szövött vagy kötött alapszövet egységnyi területére eső tömege, általában g/m2-ben adják meg.
+    - term: Bevonat tömege
+      meaning: A PVC bevonat területegységenkénti tömege, általában g/m2. Ez nem azonos a teljes laminált tömeggel.
+    - term: Laminált vastagság
+      meaning: Kész lapvastagság, mm-ben vagy mikronban megadva. Ez az alapszövettől, valamint a bevonattól és az eljárástól függ.
+    - term: Felfújt fal/kamra
+      meaning: A Drop-Stitch légkamra vastagsága, pl. 10, 15, 20 vagy 50 cm a katalógusunkban. Ez nem a PVC lemezvastagság.
+    - term: Falmagasság
+      meaning: A medence falának teljes magassága a talajtól. A víz mélysége kisebb, mint a fal magassága.
+notThickness:
+  title: Miért nem egyenlő a denier a falvastagsággal
+  intro: A terméklistán gyakran három különböző szám keveredik. A legtöbb specifikációs hiba elkerülhető, ha ezeket külön tartjuk.
+  cards:
+    - number: '01'
+      title: Tagad
+      value: pl. 1000D / 1500D
+      body: Fonal tömege 9000 m-re. Anyagbeviteli specifikáció.
+    - number: '02'
+      title: Laminált vastagság
+      value: mm vagy mikron
+      body: Kész PVC bevonatú lemezvastagság. Az anyag adatlapján megerősítve.
+    - number: '03'
+      title: Felfújt fal
+      value: pl. 10/15/20/50 cm
+      body: Katalógusunkban használt Drop-Stitch kamravastagság. Nem a lemezvastagság, és nem a vízmélység.
+  p1: Kiadott katalógusunkban a 10, 15, 20 és 50 cm mindig a felfújt Drop-Stitch fal- vagy kamravastagságra vonatkozik. Nem a PVC lemez vastagsága, és nem a vízmélység. Lásd a
+  link: |-
+    nyomás és fal terminológiai rész
+    a technológiai központ
+  p2: teljes definícióit.
+comparison:
+  title: '1000D vs 1500D: őszinte összehasonlítás'
+  intro: A táblázat összehasonlítja, hogy a címkék mit tesznek, és mit nem. Szándékosan nem rangsorol egyik anyagot a másik fölé.
+  headers:
+    - Szempont
+    - 1000D címke
+    - 1500D címke
+  rows:
+    - subject: Amit leír
+      d1000: Egy 1000 g / 9000 m erősítőfonal.
+      d1500: Egy 1500 g / 9000 m erősítőfonal.
+    - subject: Tipikus hatás azonos fonalszám mellett
+      d1000: Könnyebb fonal és általában könnyebb kész szövet.
+      d1500: Nehezebb fonal és általában nehezebb kész anyag.
+    - subject: Amit nem határoz meg
+      d1000: Bevonat tömege, laminátum vastagsága, tapadása vagy kész szilárdsága.
+      d1500: Bevonat tömege, laminátum vastagsága, tapadása vagy kész szilárdsága.
+    - subject: Lehet, hogy ez a jobb választás?
+      d1000: Igen, ha a laminátum és a fal kialakítása megfelel az alkalmazási és vizsgálati követelményeknek.
+      d1500: Igen, ha az extra fonaltömeg támogatja az alkalmazást – de nem automatikusan.
+    - subject: Mit kell inkább összehasonlítani
+      d1000: Teljes laminált adatlap plusz modellvizsgálati eredmények.
+      d1500: Teljes laminált adatlap plusz modellvizsgálati eredmények.
+  decideTitle: 'Hogyan döntsünk:'
+  decide: ajánlatában adja meg az alkalmazást, a célpiacot, a várható munkaciklust és a szükséges tesztküszöböket. Az anyagot és a falszerkezetet ezeknek a követelményeknek megfelelően kell kiválasztani, majd mintával és vizsgálati jegyzőkönyvvel ellenőrizni – nem csak egy denier számból kell kiválasztani.
+data:
+  title: Az anyagi dokumentumok ellenőrző listája
+  intro: Kérje ezeket a tételeket pontosan az Ön által jóváhagyott laminátumhoz. Az általános brosúra nem helyettesíti a modellspecifikus adatlapot és jelentést.
+  items:
+    - Fonaldenier és alapszövet konstrukció
+    - A PVC bevonat tömege (g/m2) és a laminátum teljes vastagsága
+    - Bevonat leválási tapadása (N/5 cm) és a vizsgálati módszer
+    - Szakítószilárdság és nyúlás, lánc és vetülék
+    - Szakítószilárdság és a vizsgálati módszer
+    - Hidegen hajtogatott vagy alacsony hőmérsékletű teljesítmény
+    - UV vagy időjárási hatásoknak való kitettség, ha a célpiac ezt megköveteli
+    - REACH, RoHS vagy ftalát nyilatkozat, ha szükséges
+    - Nyomtatott vagy színes felületek színállósági vagy migrációs adatai
+    - Modell és köteg nyomon követhetőség, valamint aláírt jelentés
+tests:
+  title: A medencefalnál fontos anyagvizsgálatok
+  intro: Az anyag adatlapja csak akkor hasznos, ha tudja, melyik tulajdonságot méri. Ezek a legfontosabb ellenőrzések a bevont Drop-Stitch medencefal esetében.
+  requestLabel: 'Kérés:'
+  rows:
+    - test: Bevonat leválásának tapadása
+      why: Megmutatja, hogy a PVC bevonat milyen jól tapad az alapszövethez. A gyenge tapadás a varratoknál vagy a redőknél leválhat.
+      request: Mért N/5 cm érték, vizsgálati módszer, minta iránya és áthaladási kritérium.
+    - test: Szakítószilárdság és nyúlás
+      why: Leírja, hogyan viselkedik a laminátum húzáskor. A lánc és a vetülék általában különbözik.
+      request: A lánc- és vetülékértékek mértékegységekkel és vizsgálati standarddal.
+    - test: Tépőerő
+      why: A szakadással szembeni ellenállást jelzi, ha egy vágás vagy szúrás megkezdődik.
+      request: Vizsgálati módszer, minta tájolása és mért érték.
+    - test: Hideghajtási ellenállás
+      why: Hideg éghajlaton történő tárolás és szállítás szempontjából releváns.
+      request: Teszt hőmérséklet, hajtási ciklusok és ellenőrzési kritériumok.
+    - test: UV / időjárás
+      why: A kültéri medencék napfénynek vannak kitéve. A követelmények piaconként eltérőek.
+      request: Az expozíció módja, időtartama és elfogadási kritériumai – szükség esetén.
+    - test: Színtartósság / migráció
+      why: A nyomtatott vagy színes felületek átterjedhetnek vagy kifakulhatnak.
+      request: Tesztmódszer és eredmény a tényleges szín- és nyomtatási folyamathoz.
+  p1: Kiadott FB-DSP-400 kampányunk anyagleválasztási és szúrási eredményeket, valamint a késztermék szerkezeti vizsgálatait tartalmazza. Olvassa el a
+  link: mért eredményeket és aláírt jelentéseket
+  p2: . Ezek az eredmények a tesztelt modellre és kötegre vonatkoznak, nem minden cikkszámra.
+next:
+  title: Merre tovább?
+  items:
+    - label: Drop-Stitch technológiai központ
+      href: /drop-stitch-pool-technology
+      description: Hogyan működik együtt a menetsor, a falgeometria, a nyomás és a hegesztés.
+      icon: tabler:stack-2
+    - label: Szabványos medencespecifikációk
+      href: /products/specs
+      description: Megjelent méretek, fal opciók, csomagolt súlyok és tájékoztató jellegű FOB Qingdao árak.
+      icon: tabler:table
+    - label: Romboló vizsgálati eredmények
+      href: /quality-control/destructive-testing/results
+      description: Mért anyagi és szerkezeti eredmények az FB-DSP-400 kampányhoz.
+      icon: tabler:report-analytics
+    - label: Vízkapacitás-kalkulátor
+      href: /inflatable-pool-water-capacity
+      description: A térfogat és a víz tömegének becslése a belső méretek és a töltési mélység alapján.
+      icon: tabler:calculator
+faq:
+  title: PVC anyaggal kapcsolatos GYIK
+  items:
+    - q: Mit jelent az 1000D vagy az 1500D a Drop-Stitch szövetben?
+      a: D denier, 9000 méter fonal tömege grammban. Az 1000D azt jelenti, hogy a fonal lineáris tömegsűrűsége 1000 g/9000 m; Az 1500D 1500 g/9000 m. Az erősítő fonalat írja le, nem a kész PVC lapvastagságot. Ugyanazt a deniert különbözőképpen lehet bevonni vagy laminálni, így különböző vastagságú, tömegű, tapadási és szilárdsági tulajdonságokat eredményezhet.
+    - q: Az 1500D mindig jobb, mint az 1000D?
+      a: Nem. A nehezebb fonal javíthat bizonyos tulajdonságokat, de súlyt és költséget is növelhet. A kész laminátum teljesítménye az alapszövettől, a bevonat tömegétől, a tapadástól, a stabilizátoroktól, a laminálási eljárástól és a fal kialakításától függ. A jól megtervezett 1000D laminátum teljesítménye felülmúlja a rosszul elkészített 1500D laminátumot. Hasonlítsa össze a teljes adatlapokat és a modelltesztek eredményeit.
+    - q: Hogyan mérik a PVC bevonatot?
+      a: A beszállítók általában g/m2-ben, a teljes laminátum vastagságban mm-ben vagy mikronban, és néha az alapszövet tömegében is megadják. Ask for the test method and whether the value is nominal or measured. Do not compare a coating weight from one supplier with a total laminate weight from another; ellenőrizze az egységeket és a benne foglaltakat.
+    - q: Melyik anyagvizsgálatok számítanak a medence falánál?
+      a: A hasznos ellenőrzések közé tartozik a bevonat leválásának tapadása, a szakítószilárdság és a nyúlás mind a láncban, mind a vetülékben, a szakítószilárdság, a hideghajtogatással szembeni ellenállás, valamint az UV- vagy időjárási hatás, ahol a piac ezt megköveteli. A készterméknél a nyomás- és szivárgásvizsgálat, valamint a szerkezeti vizsgálatok ugyanolyan fontosak, mint az anyag adatlapja. Kérje a vizsgálati szabványt, a minta tájolását, a kondicionálást és a mért értékeket.
+    - q: Tudsz szállítani 1000D vagy 1500D?
+      a: A rendelkezésre álló laminátum megerősítése az adott modellhez és projekthez. A közzétett termékleírásunk a falanyagot kétrétegű PVC Drop-Stitch szövetként azonosítja; a részletes szövetdeniert, a bevonat tömegét és a vizsgálati adatokat a jóváhagyott anyagspecifikáció megerősíti a gyártás előtt. Ossza meg célpiacát, használati esetét és teljesítménykövetelményeit, hogy áttekinthesse a megfelelő lehetőséget.
+    - q: Egyetlen 1000D vs 1500D összehasonlítás győztest tesz közzé?
+      a: Nem. Félrevezető lenne, ha csak a denier címke alapján hirdetnék ki győztest. Kérjük a vásárlókat, hogy hasonlítsák össze a vásárolt modell teljes laminált specifikációját, a falszerkezetet és a vizsgálati eredményeket. If a project requires a specific denier or test threshold, state it in the RFQ and we will confirm whether it can be supported.
+cta:
+  body: Küldje el a célpiacot, az alkalmazást és a szükséges anyagvizsgálati küszöbértékeket. Megerősítjük a projektre vonatkozó laminált és fal specifikációt.
+  primary: Kérjen műszaki árajánlatot
+  secondary: Műszaki adatok megtekintése
+ai: In Drop-Stitch pool fabric, denier (D) is the mass in grams of 9,000 metres of reinforcing yarn. Az 1000D és 1500D ezért a fonalat írja le, nem a kész PVC lapvastagságot. Finished performance depends on base fabric, coating weight, lamination, adhesion, wall design, welding and testing. A nagyobb denier nem automatikusan jobb. A Inflatable Pool Factory közzétett katalógusa a falanyagot kétrétegű PVC Drop-Stitch szövetként azonosítja; az alkalmazandó denier, bevonat tömege, laminátum vastagsága és vizsgálati értékeit a modellre és projektre vonatkozó jóváhagyott anyagspecifikáció erősíti meg. A vásárlóknak kérniük kell a mért lehúzási tapadást, szakítószilárdságot, hideghajtási teljesítményt és minden szükséges UV- vagy színállósági adatot, a vizsgálati módszerrel és az elfogadási kritériumokkal együtt. A közzétett roncsolásos vizsgálati eredmények a tesztelt FB-DSP-400 kötegre vonatkoznak, nem minden SKU-ra.

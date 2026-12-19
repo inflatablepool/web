@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch-allasmateriaalit
+meta:
+  title: 'Drop-Stitch-allasmateriaalit: 1000D vs 1500D PVC selitetty'
+  description: Mitä 1000D ja 1500D oikeastaan tarkoittavat Drop-Stitch-allaskankaassa, miksi denier ei ole seinämän paksuus ja mitä materiaalitietoja pyydetään ennen tilaamista.
+hero:
+  eyebrow: Materiaalit
+  title: 'Drop-Stitch-allasmateriaalit: mitä 1000D ja 1500D todella tarkoittavat'
+  lead: Denier on langan spesifikaatio, ei valmis seinämän paksuus eikä laatupiste. Näin voit lukea sen - ja mitä pyytää sen sijaan.
+  quote: Pyydä tarjous
+  technology: Teknologiakeskus
+notice:
+  title: 'Lue tämä ensin:'
+  body: Emme julkaise 1000D vs 1500D voittajaa pelkän denier-tunnisteen perusteella, koska vertailu olisi harhaanjohtava. Projektiisi sovellettava laminaatti, denier, pinnoitteen paino ja testitiedot vahvistetaan hyväksytyssä materiaalispesifikaatiossa ennen tuotantoa.
+toc:
+  - href: '#denier'
+    label: Mitä denier tarkoittaa
+  - href: '#not-thickness'
+    label: Denieri vs paksuus
+  - href: '#comparison'
+    label: 1000D vs 1500D
+  - href: '#data'
+    label: Aineelliset tiedot
+  - href: '#tests'
+    label: Materiaalikokeet
+  - href: '#faq'
+    label: UKK
+denier:
+  title: Mitä "1000D" itse asiassa mittaa
+  intro: Denier on lineaarinen massatiheys. Yksi denier on yksi gramma 9 000 lankametriä kohden. 1000D lanka painaa siis 1000 g/9000 m ja 1500D lanka 1500 g/9000 m. Numero ei kerro suoraan valmiista arkista, jonka voit mitata jarrusatulalla.
+  cards:
+    - title: Se on langan spesifikaatio
+      body: Denier kuvaa pohjakankaassa käytettyä vahvistuslankaa. Se ei kuvaa PVC-pinnoitetta, liimakerrosta tai valmiita laminaattia.
+    - title: Se ei ole paksuus
+      body: 1500D-kangas ei ole automaattisesti 1,5x paksumpi kuin 1000D-kangas. Pinnoitteen paino ja laminointi muuttavat valmiin paksuuden itsenäisesti.
+    - title: Se ei ole luokitus
+      body: Kahdella eri toimittajien 1000D-kankaalla voi olla erilainen tarttuvuus, repäisylujuus ja UV-suorituskyky. Tekniset tiedot ja testiraportti ovat tärkeämpiä kuin etiketti.
+  headers:
+    - Kausikausi
+    - Mitä se kuvaa
+  rows:
+    - term: Deier (D)
+      meaning: 9 000 metrin langan massa grammoina. Se kuvaa vahvistuslankaa, ei valmista levyä.
+    - term: Peruskankaan paino
+      meaning: Kudotun tai neulotun pohjakankaan massa pinta-alayksikköä kohti, ilmoitetaan yleensä g/m2.
+    - term: Pinnoitepaino
+      meaning: PVC-pinnoitteen massa pinta-alayksikköä kohti, yleensä g/m2. Se ei ole sama kuin laminaatin kokonaispaino.
+    - term: Laminaatin paksuus
+      meaning: Valmis levyn paksuus, ilmoitettu millimetreinä tai mikroneina. Se riippuu pohjakankaasta ja pinnoitteesta sekä prosessista.
+    - term: Seinä/kammio ilmalla
+      meaning: Drop-Stitch-ilmakammion paksuus, esim. 10, 15, 20 tai 50 cm luettelossamme. Se ei ole PVC-levyn paksuus.
+    - term: Seinän korkeus
+      meaning: Altaan seinän kokonaiskorkeus maasta. Veden syvyys on pienempi kuin seinän korkeus.
+notThickness:
+  title: Miksi denier ei ole sama kuin seinämän paksuus
+  intro: Tuoteluettelossa on usein sekaisin kolme eri numeroa. Niiden pitäminen erillään estää useimmat määritysvirheet.
+  cards:
+    - number: '01'
+      title: Kiellää
+      value: esim. 1000D / 1500D
+      body: Langan massa per 9 000 m. Materiaalin syöttöspesifikaatio.
+    - number: '02'
+      title: Laminaatin paksuus
+      value: mm tai mikronia
+      body: Valmiin PVC-pinnoitetun levyn paksuus. Vahvistettu materiaalitiedotteessa.
+    - number: '03'
+      title: Paisunut seinä
+      value: esim. 10/15/20/50 cm
+      body: Katalogissamme käytetty Drop-Stitch-kammion paksuus. Ei levyn paksuus, eikä veden syvyys.
+  p1: Julkaistussa luettelossamme 10, 15, 20 ja 50 cm viittaavat aina täytetyn Drop-Stitch:n seinämän tai kammion paksuuteen. Ne eivät vastaa PVC-levyn paksuutta eivätkä veden syvyyttä. Katso
+  link: paine- ja seinäterminologiaosio
+  p2: teknologiakeskuksesta täydelliset määritelmät.
+comparison:
+  title: '1000D vs 1500D: rehellinen vertailu'
+  intro: Taulukko vertailee sitä, mitä tarrat tekevät ja mitä eivät kerro. Se ei tietoisesti aseta yhtä materiaalia toisen edelle.
+  headers:
+    - Aspekti
+    - 1000D-tarra
+    - 1500D-tarra
+  rows:
+    - subject: Mitä se kuvaa
+      d1000: 1 000 g / 9 000 m vahvikelanka.
+      d1500: 1 500 g / 9 000 m vahvistuslanka.
+    - subject: Tyypillinen vaikutus samalla lankamäärällä
+      d1000: Kevyempi lanka ja yleensä vaaleampi kangas.
+      d1500: Paksampi lanka ja yleensä raskaampi viimeistelty kangas.
+    - subject: Mitä se ei määrittele
+      d1000: Pinnoitteen paino, laminaatin paksuus, adheesio tai valmis lujuus.
+      d1500: Pinnoitteen paino, laminaatin paksuus, adheesio tai valmis lujuus.
+    - subject: Voiko se olla parempi valinta?
+      d1000: Kyllä, kun laminaatti ja seinärakenne täyttävät sovellus- ja testivaatimukset.
+      d1500: Kyllä, kun ylimääräinen lankamassa tukee sovellusta - mutta ei automaattisesti.
+    - subject: Mitä sen sijaan vertailla
+      d1000: Täydellinen laminaattitietolomake ja mallitestitulokset.
+      d1500: Täydellinen laminaattitietolomake ja mallitestitulokset.
+  decideTitle: 'Miten päätät:'
+  decide: ilmoita tarjouspyynnössäsi sovellus, kohdemarkkinat, odotettu käyttöjakso ja vaaditut testikynnykset. Materiaali ja seinärakenne tulee valita näiden vaatimusten mukaisesti, ja sitten ne on tarkistettava näytteellä ja testiraportilla - ei valita pelkästään denier-luvusta.
+data:
+  title: Aineellisen asiakirjan tarkistuslista
+  intro: Pyydä näitä tuotteita juuri sille laminaatille, jonka hyväksyt. Yleinen esite ei korvaa mallikohtaista tietolehteä ja raporttia.
+  items:
+    - Lankadenier ja pohjakangasrakenne
+    - PVC-pinnoitteen paino (g/m2) ja laminaatin kokonaispaksuus
+    - Pinnoitteen irtoamiskiinnitys (N/5 cm) ja testimenetelmä
+    - Vetolujuus ja venymä, loimi ja kude
+    - Repäisylujuus ja testimenetelmä
+    - Kylmätaitto tai matalan lämpötilan suorituskyky
+    - UV- tai sääaltistus, jos kohdemarkkinat sitä vaativat
+    - Tarvittaessa REACH-, RoHS- tai ftalaattilausunto
+    - Painettujen tai värillisten pintojen värinkestävyys tai siirtymätiedot
+    - Mallin ja erän jäljitettävyys sekä allekirjoitettu raportti
+tests:
+  title: Materiaalitestit, joilla on merkitystä altaan seinälle
+  intro: Materiaalitietolomakkeesta on hyötyä vain, jos tiedät mitä ominaisuutta se mittaa. Nämä ovat tärkeimmät tarkastukset pinnoitetulle Drop-Stitch-altaan seinälle.
+  requestLabel: 'Pyyntö:'
+  rows:
+    - test: Pinnoitteen kuoriutuminen
+      why: Näyttää kuinka hyvin PVC-pinnoite on sitoutunut pohjakankaaseen. Huono tarttuvuus voi irrota saumoista tai poimuista.
+      request: Mitattu N/5 cm arvo, testimenetelmä, näytteen suunta ja läpäisykriteeri.
+    - test: Vetolujuus ja venymä
+      why: Kuvaitsee, kuinka laminaatti käyttäytyy vedettäessä. Loimi ja kude eroavat yleensä toisistaan.
+      request: Loimi- ja kudearvot yksiköillä ja testistandardilla.
+    - test: Repäisylujuus
+      why: Osoittaa kestävyyttä repeytymiselle, kun viilto tai pisto alkaa.
+      request: Testausmenetelmä, näytteen suunta ja mitattu arvo.
+    - test: Kylmälaskostuksen kestävyys
+      why: Sopii varastoinnissa ja kuljetuksessa kylmissä ilmastoissa.
+      request: Testauslämpötila, taittojaksot ja tarkastuskriteerit.
+    - test: UV / sää
+      why: Ulkoaltaat altistuvat auringonvalolle. Vaatimukset vaihtelevat markkinakohtaisesti.
+      request: Altistumismenetelmä, kesto ja hyväksymiskriteerit - tarvittaessa.
+    - test: Värinkestävyys / migraatio
+      why: Painetut tai värilliset pinnat voivat siirtyä tai haalistua.
+      request: Testausmenetelmä ja tulos varsinaiselle väri- ja tulostusprosessille.
+  p1: Julkaistu FB-DSP-400-kampanjamme sisältää materiaalin kuorinta- ja puhkaisutuloksia sekä valmiiden tuotteiden rakennetestejä. Lue
+  link: mittaustulokset ja allekirjoitettu raportit
+  p2: . Nämä tulokset koskevat testattua mallia ja erää, eivät jokaista SKU:ta.
+next:
+  title: Minne seuraavaksi
+  items:
+    - label: Drop-Stitch-teknologiakeskus
+      href: /drop-stitch-pool-technology
+      description: Kuinka kierreryhmä, seinän geometria, paine ja hitsaus toimivat yhdessä.
+      icon: tabler:stack-2
+    - label: Altaan vakiotiedot
+      href: /products/specs
+      description: Julkaistut koot, seinävaihtoehdot, pakkauspainot ja ohjeelliset FOB Qingdao-hinnat.
+      icon: tabler:table
+    - label: Tuhoavat testitulokset
+      href: /quality-control/destructive-testing/results
+      description: FB-DSP-400-kampanjan materiaali- ja rakennetulokset.
+      icon: tabler:report-analytics
+    - label: Vesitilavuuslaskin
+      href: /inflatable-pool-water-capacity
+      description: Arvioi veden tilavuus ja paino sisämitoista ja täyttösyvyydestä.
+      icon: tabler:calculator
+faq:
+  title: PVC-materiaalin UKK
+  items:
+    - q: Mitä 1000D tai 1500D tarkoittaa Drop-Stitch-kankaassa?
+      a: D on denier, 9 000 metrin langan massa grammoina. 1000D tarkoittaa, että langan lineaarinen massatiheys on 1 000 g / 9 000 m; 1500D on 1 500 g / 9 000 m. Se kuvaa vahvistuslankaa, ei valmiin PVC-levyn paksuutta. Sama denier voidaan päällystää tai laminoida eri tavalla, jolloin saadaan erilainen lopullinen paksuus, paino, tarttuvuus ja lujuus.
+    - q: Onko 1500D aina parempi kuin 1000D?
+      a: Ei. Raskaampi lanka voi parantaa joitakin ominaisuuksia, mutta se voi myös lisätä painoa ja hintaa. Valmiin laminaatin suorituskyky riippuu pohjakankaasta, pinnoitteen painosta, tarttuvuudesta, stabilointiaineista, laminointiprosessista ja seinän suunnittelusta. Hyvin suunniteltu 1000D-laminaatti voi suorituskykyä paremmin kuin huonosti valmistettu 1500D-laminaatti. Vertaa täydellisiä tietolomakkeita ja mallitestien tuloksia.
+    - q: Miten PVC-pinnoite mitataan?
+      a: Toimittajat ilmoittavat yleensä pinnoitteen painon g/m2, laminaatin kokonaispaksuuden millimetreinä tai mikroneina ja joskus pohjakankaan painon. Kysy testimenetelmää ja onko arvo nimellinen vai mitattu. Älä vertaa yhden toimittajan pinnoitteen painoa toisen toimittajan laminaatin kokonaispainoon. vahvista yksiköt ja mitä se sisältää.
+    - q: Millä materiaalitesteillä on merkitystä altaan seinälle?
+      a: Hyödyllisiä tarkastuksia ovat pinnoitteen kuorinnan tarttuvuus, vetolujuus ja venymä sekä loimessa että kuteessa, repäisylujuus, kylmätaittumiskestävyys ja UV- tai sääaltistus silloin, kun markkinat sitä edellyttävät. Valmiin tuotteelle paine- ja vuototestaukset ja rakennetestit ovat yhtä tärkeitä kuin materiaalitiedot. Pyydä testistandardi, näytteen suunta, kuntoutus ja mitatut arvot.
+    - q: Voitko toimittaa 1000D tai 1500D?
+      a: Saatavilla oleva laminaatti on vahvistettu kyseiselle mallille ja projektille. Julkaisemme tuotespesifikaatiomme tunnistaa seinämateriaalin kaksikerroksiseksi PVC Drop-Stitch -kankaaksi; Yksityiskohtainen kankaan denier, pinnoitteen paino ja testitiedot vahvistetaan hyväksytyssä materiaalispesifikaatiossa ennen tuotantoa. Jaa kohdemarkkinasi, käyttötapasi ja suorituskykyvaatimukset, jotta sopiva vaihtoehto voidaan tarkistaa.
+    - q: Julkaisetko yhden 1000D vs 1500D -vertailuvoittajan?
+      a: Ei. Voittajan julkaiseminen vain denier-tunnisteen perusteella olisi harhaanjohtavaa. Pyydämme ostajia vertailemaan koko laminaattierittelyä, seinärakennetta ja testituloksia ostamansa mallin osalta. Jos projekti vaatii tietyn denierin tai testikynnyksen, ilmoita se tarjouspyynnössä, niin varmistamme, voidaanko sitä tukea.
+cta:
+  body: Lähetä kohdemarkkinat, sovellus ja tarvittavat materiaalitestirajat. Vahvistamme projektiin sovellettavan laminaatti- ja seinäerittelyn.
+  primary: Pyydä tekninen tarjous
+  secondary: Näytä tekniset tiedot
+ai: Drop-Stitch-allaskankaassa denier (D) on 9 000 metrin vahvistuslangan massa grammoina. 1000D ja 1500D kuvaavat siksi lankaa, eivät valmiin PVC-levyn paksuutta. Valmis suorituskyky riippuu pohjakankaasta, pinnoitteen painosta, laminoinnista, tarttuvuudesta, seinäsuunnittelusta, hitsauksesta ja testauksesta. Suurempi denier ei ole automaattisesti parempi. Inflatable Pool Factory:n julkaistu luettelo tunnistaa seinämateriaalin kaksikerroksiseksi PVC Drop-Stitch -kankaaksi; sovellettava denier, pinnoitteen paino, laminaatin paksuus ja testiarvot vahvistetaan mallin ja projektin hyväksytyssä materiaalispesifikaatiossa. Ostajien tulee pyytää mitattua kuoriutumiskiinnitystä, vetolujuutta ja venymistä, repäisylujuutta, kylmälaskostehoa ja kaikkia vaadittuja UV- tai värinkestävyystietoja testausmenetelmän ja hyväksymiskriteerien kera. Julkaistut destruktiiviset testitulokset koskevat testattua FB-DSP-400 erää, eivät jokaista SKU:ta.

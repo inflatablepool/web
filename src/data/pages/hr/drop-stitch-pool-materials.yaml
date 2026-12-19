@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch Materijali za bazen
+meta:
+  title: 'Drop-Stitch materijali bazena: objašnjenje 1000D naspram 1500D PVC'
+  description: Što zapravo znače 1000D i 1500D u tkanini za bazene Drop-Stitch, zašto denier nije debljina stijenke i koje podatke o materijalu zatražiti prije naručivanja.
+hero:
+  eyebrow: Materijali
+  title: 'Drop-Stitch materijali za bazene: Što 1000D i 1500D zapravo znače'
+  lead: Denier je specifikacija pređe, a ne gotova debljina stijenke i ne ocjena kvalitete. Evo kako ga čitati — i što tražiti umjesto toga.
+  quote: Zatražite ponudu
+  technology: Tehnološki centar
+notice:
+  title: 'Prvo pročitajte ovo:'
+  body: ne objavljujemo pobjednika 1000D naspram 1500D samo na temelju oznake denier jer bi ta usporedba dovela u zabludu. Primjenjivi laminat, denier, težina premaza i podaci o ispitivanju za vaš projekt potvrđeni su u odobrenoj specifikaciji materijala prije proizvodnje.
+toc:
+  - href: '#denier'
+    label: Što znači poricatelj
+  - href: '#not-thickness'
+    label: Denier u odnosu na debljinu
+  - href: '#comparison'
+    label: 1000D protiv 1500D
+  - href: '#data'
+    label: Podaci o materijalu
+  - href: '#tests'
+    label: Testovi materijala
+  - href: '#faq'
+    label: FAQ
+denier:
+  title: Što zapravo mjeri "1000D".
+  intro: Denier je linearna gustoća mase. Jedan denier je jedan gram na 9000 metara pređe. Prema tome, pređa 1000D teži 1000 g na 9000 m, a pređa 1500D teži 1500 g na 9000 m. Broj ne govori ništa izravno o gotovom listu koji možete mjeriti kalibrom.
+  cards:
+    - title: To je specifikacija pređe
+      body: Denier opisuje armaturnu nit korištenu u osnovnoj tkanini. Ne opisuje premaz PVC, ljepljivi sloj ili gotovi laminat.
+    - title: To nije debljina
+      body: Tkanina od 1500D nije automatski 1,5x deblja od tkanine od 1000D. Težina premaza i laminacija neovisno mijenjaju gotovu debljinu.
+    - title: To nije ocjena
+      body: Dvije 1000D tkanine različitih dobavljača mogu imati različitu adheziju, otpornost na trganje i UV učinak. Podatkovna tablica i izvješće o ispitivanju važniji su od oznake.
+  headers:
+    - Pojam
+    - Što opisuje
+  rows:
+    - term: Denijer (D)
+      meaning: Masa u gramima od 9000 metara pređe. Opisuje armaturnu nit, a ne gotov lim.
+    - term: Težina osnovne tkanine
+      meaning: Masa po jedinici površine tkane ili pletene osnovne tkanine, obično se navodi u g/m2.
+    - term: Težina premaza
+      meaning: Masa PVC premaza po jedinici površine, obično g/m2. Nije isto što i ukupna težina laminata.
+    - term: Debljina laminata
+      meaning: Debljina gotove ploče, navedena u mm ili mikronima. Ovisi o osnovnoj tkanini plus premazu plus procesu.
+    - term: Napuhani zid/komora
+      meaning: Debljina zračne komore Drop-Stitch, npr. 10, 15, 20 ili 50 cm u našem katalogu. To nije debljina ploče PVC.
+    - term: Visina zida
+      meaning: Ukupna visina zida bazena od tla. Dubina vode manja je od visine zida.
+notThickness:
+  title: Zašto denier nije isto što i debljina stijenke
+  intro: Tri različita broja često se miješaju u popisima proizvoda. Njihovo odvojeno držanje sprječava većinu grešaka u specifikacijama.
+  cards:
+    - number: '01'
+      title: Poricatelj
+      value: npr. 1000D / 1500D
+      body: Masa pređe na 9 000 m. Specifikacija ulaznog materijala.
+    - number: '02'
+      title: Debljina laminata
+      value: mm ili mikrona
+      body: Debljina gotove ploče presvučene PVC. Potvrđeno na podatkovnoj tablici materijala.
+    - number: '03'
+      title: Napuhani zid
+      value: npr. 10 / 15 / 20 / 50 cm
+      body: Drop-Stitch debljina komore koja se koristi u našem katalogu. Ne debljina lima, a ne dubina vode.
+  p1: U našem objavljenom katalogu, 10, 15, 20 i 50 cm uvijek se odnose na debljinu stijenke ili komore napuhanog Drop-Stitch. Oni nisu debljina PVC ploče i nisu dubina vode. Vidite
+  link: odjeljak o tlaku i zidnoj terminologiji
+  p2: tehnološkog centra za potpune definicije.
+comparison:
+  title: '1000D protiv 1500D: iskrena usporedba'
+  intro: Tablica uspoređuje što vam oznake rade, a što ne govore. Namjerno ne stavlja jedan materijal iznad drugog.
+  headers:
+    - Aspekt
+    - 1000D oznaka
+    - 1500D oznaka
+  rows:
+    - subject: Što opisuje
+      d1000: A 1000 g / 9000 m armaturne pređe.
+      d1500: A 1,500 g / 9,000 m armaturne pređe.
+    - subject: Tipični učinak pri jednakom broju niti
+      d1000: Svjetlija pređa i obično lakša završna tkanina.
+      d1500: Teža pređa i obično teža gotova tkanina.
+    - subject: Ono što ne definira
+      d1000: Težina premaza, debljina laminata, adhezija ili konačna čvrstoća.
+      d1500: Težina premaza, debljina laminata, adhezija ili konačna čvrstoća.
+    - subject: Može li to biti bolji izbor?
+      d1000: Da, kada dizajn laminata i zidova zadovoljava zahtjeve primjene i ispitivanja.
+      d1500: Da, kada dodatna masa pređe podržava primjenu - ali ne automatski.
+    - subject: Što umjesto toga usporediti
+      d1000: Cjelovita tablica podataka o laminatu plus rezultati testiranja modela.
+      d1500: Cjelovita tablica podataka o laminatu plus rezultati testiranja modela.
+  decideTitle: 'Kako odlučiti:'
+  decide: u svom Zahtjevu za ponudu navedite aplikaciju, ciljno tržište, očekivani radni ciklus i sve potrebne ispitne pragove. Materijal i zidnu konstrukciju treba odabrati u skladu s tim zahtjevima, zatim provjeriti uzorkom i izvješćem o ispitivanju - ne birati samo na temelju broja denija.
+data:
+  title: Kontrolni popis materijalnih dokumenata
+  intro: Zatražite ove stavke za točno onaj laminat koji odobravate. Generička brošura nije zamjena za podatkovnu tablicu i izvješće specifično za model.
+  items:
+    - Denier pređe i konstrukcija osnovne tkanine
+    - PVC težina premaza (g/m2) i ukupna debljina laminata
+    - Prionljivost premaza na ljuštenje (N/5 cm) i metoda ispitivanja
+    - Vlačna čvrstoća i istezanje, osnova i potka
+    - Čvrstoća na trganje i metoda ispitivanja
+    - Hladno savijanje ili performanse na niskim temperaturama
+    - Izloženost UV zračenju ili vremenskim uvjetima, ako to zahtijeva ciljno tržište
+    - REACH, RoHS ili izjava o ftalatima, ako je potrebno
+    - Podaci o postojanosti boja ili migraciji za tiskane ili obojene površine
+    - Sljedivost modela i serije plus potpisano izvješće
+tests:
+  title: Testovi materijala koji su važni za zid bazena
+  intro: Podatkovna tablica materijala korisna je samo ako znate koja svojstva mjeri. Ovo su provjere koje su najvažnije za obloženu stijenku bazena Drop-Stitch.
+  requestLabel: 'Zahtjev:'
+  rows:
+    - test: Prianjanje na ljuštenje premaza
+      why: Pokazuje koliko je dobro PVC premaz povezan s osnovnom tkaninom. Loše prianjanje može se raslojiti na šavovima ili naborima.
+      request: Izmjerena vrijednost N/5 cm, metoda ispitivanja, smjer uzorka i kriterij prolaza.
+    - test: Vlačna čvrstoća i istezanje
+      why: Opisuje kako se laminat ponaša kada se povuče. Osnova i potka obično se razlikuju.
+      request: Vrijednosti osnove i potke s jedinicama i ispitnim standardom.
+    - test: Snaga kidanja
+      why: Označava otpornost na trganje nakon što započne posjekotina ili ubod.
+      request: Metoda ispitivanja, orijentacija uzorka i izmjerena vrijednost.
+    - test: Otpornost na hladno savijanje
+      why: Relevantno za skladištenje i transport u hladnim klimatskim uvjetima.
+      request: Temperatura ispitivanja, ciklusi savijanja i kriteriji inspekcije.
+    - test: UV / vremenski uvjeti
+      why: Vanjski bazeni su izloženi sunčevoj svjetlosti. Zahtjevi se razlikuju ovisno o tržištu.
+      request: Način izlaganja, trajanje i kriteriji prihvatljivosti - ako je potrebno.
+    - test: Postojanost boja / migracija
+      why: Otisnute ili obojene površine mogu se prenijeti ili izblijedjeti.
+      request: Metoda testiranja i rezultat za stvarnu boju i proces ispisa.
+  p1: Naša objavljena FB-DSP-400 kampanja uključuje rezultate ljuštenja i probijanja materijala kao i strukturna ispitivanja gotovih proizvoda. Pročitajte
+  link: izmjereni rezultati i potpisana izvješća
+  p2: . Ti se rezultati odnose na testirani model i seriju, ne na svaki SKU.
+next:
+  title: Kamo dalje
+  items:
+    - label: Drop-Stitch tehnološki centar
+      href: /drop-stitch-pool-technology
+      description: Kako niz navoja, geometrija zida, pritisak i zavarivanje funkcioniraju zajedno.
+      icon: tabler:stack-2
+    - label: Specifikacije standardnog bazena
+      href: /products/specs
+      description: Objavljene veličine, zidne opcije, težine pakiranja i indikativne cijene FOB Qingdao.
+      icon: tabler:table
+    - label: Destruktivni rezultati testa
+      href: /quality-control/destructive-testing/results
+      description: Rezultati mjerenja materijala i konstrukcije za FB-DSP-400 kampanju.
+      icon: tabler:report-analytics
+    - label: Kalkulator kapaciteta vode
+      href: /inflatable-pool-water-capacity
+      description: Procijenite volumen i težinu vode na temelju unutarnjih dimenzija i dubine punjenja.
+      icon: tabler:calculator
+faq:
+  title: FAQ o materijalu PVC
+  items:
+    - q: Što znači 1000D ili 1500D u Drop-Stitch tkanini?
+      a: D je denier, masa u gramima od 9000 metara pređe. 1000D znači da pređa ima linearnu gustoću mase od 1000 g na 9000 m; 1500D je 1.500 g na 9.000 m. Opisuje pređu za ojačanje, a ne gotovu debljinu PVC lista. Isti denier može se premazati ili laminirati na različite načine, proizvodeći različite debljine, težine, adhezije i čvrstoće.
+    - q: Je li 1500D uvijek bolji od 1000D?
+      a: Ne. Teža pređa može poboljšati neka svojstva, ali također može povećati težinu i cijenu. Učinkovitost gotovog laminata ovisi o osnovnoj tkanini, težini premaza, adheziji, stabilizatorima, postupku laminiranja i dizajnu zida. Dobro konstruiran 1000D laminat može nadmašiti loše izrađen 1500D laminat. Usporedite kompletne podatkovne tablice i rezultate testiranja modela.
+    - q: Kako se mjeri PVC premaz?
+      a: Dobavljači obično navode težinu premaza u g/m2, ukupnu debljinu laminata u mm ili mikronima, a ponekad i težinu osnovne tkanine. Pitajte za metodu ispitivanja i je li vrijednost nominalna ili izmjerena. Nemojte uspoređivati ​​težinu premaza jednog dobavljača s ukupnom težinom laminata drugog; potvrdite jedinice i što je uključeno.
+    - q: Koji su testovi materijala važni za zid bazena?
+      a: Korisne provjere uključuju prianjanje premaza na ljuštenje, vlačnu čvrstoću i istezanje u osnovi i potki, čvrstoću na kidanje, otpornost na hladno savijanje i izloženost UV zračenju ili atmosferilijama gdje to tržište zahtijeva. Za gotov proizvod, ispitivanje tlaka i curenja te ispitivanje konstrukcije jednako su važni kao i lista podataka o materijalu. Zatražite standard za ispitivanje, orijentaciju uzorka, kondicioniranje i izmjerene vrijednosti.
+    - q: Možete li isporučiti 1000D ili 1500D?
+      a: Dostupan laminat je potvrđen za određeni model i projekt. Naša objavljena specifikacija proizvoda identificira zidni materijal kao dvoslojnu PVC Drop-Stitch tkaninu; detaljan denier tkanine, težina premaza i podaci o ispitivanju potvrđeni su u odobrenoj specifikaciji materijala prije proizvodnje. Podijelite svoje ciljno tržište, slučaj upotrebe i zahtjeve za performansama kako bi se primjenjiva opcija mogla pregledati.
+    - q: Objavljujete li jednog pobjednika usporedbe 1000D i 1500D?
+      a: Ne. Objavljivanje pobjednika samo na temelju oznake poricatelja bilo bi pogrešno. Molimo kupce da usporede kompletnu specifikaciju laminata, zidnu konstrukciju i rezultate testiranja za model koji kupuju. Ako projekt zahtijeva određeni denier ili testni prag, navedite to u Zahtjevu za ponudu i potvrdit ćemo je li moguće podržati.
+cta:
+  body: Pošaljite ciljano tržište, prijavu i sve potrebne pragove ispitivanja materijala. Potvrdit ćemo primjenjivu specifikaciju laminata i zidova za projekt.
+  primary: Zatražite tehničku ponudu
+  secondary: Pogledajte specifikacije
+ai: U tkanini za bazen Drop-Stitch, deni (D) je masa u gramima od 9000 metara pređe za ojačanje. 1000D i 1500D stoga opisuju pređu, a ne gotovu debljinu PVC lista. Završena izvedba ovisi o osnovnoj tkanini, težini premaza, laminaciji, adheziji, dizajnu zida, zavarivanju i ispitivanju. Veći denier nije automatski bolji. Objavljeni katalog Inflatable Pool Factory identificira zidni materijal kao dvoslojnu PVC Drop-Stitch tkaninu; primjenjivi denier, težina premaza, debljina laminata i ispitne vrijednosti potvrđene su u odobrenoj specifikaciji materijala za model i projekt. Kupci bi trebali zatražiti izmjerenu adheziju na ljuštenje, rastezanje i istezanje, čvrstoću na kidanje, performanse hladnog savijanja i sve potrebne podatke o UV ili postojanosti boja, s metodom ispitivanja i kriterijima prihvatljivosti. Objavljeni rezultati destruktivnog testa odnose se na testiranu seriju FB-DSP-400, ne na svaki SKU.

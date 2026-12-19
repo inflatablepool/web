@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch baseina materiāli
+meta:
+  title: 'Drop-Stitch baseina materiāli: 1000D pret 1500D PVC skaidrojums'
+  description: Ko 1000D un 1500D patiesībā nozīmē Drop-Stitch baseina audumā, kāpēc denjē nav sienas biezums un kādus materiālu datus pieprasīt pirms pasūtīšanas.
+hero:
+  eyebrow: Materiāli
+  title: 'Drop-Stitch baseina materiāli: ko īsti nozīmē 1000D un 1500D'
+  lead: Denier ir dzijas specifikācija, nevis gatavās sienas biezums un nevis kvalitātes rādītājs. Lūk, kā to lasīt — un ko tā vietā pieprasīt.
+  quote: Pieprasiet piedāvājumu
+  technology: Tehnoloģiju centrs
+notice:
+  title: 'Vispirms izlasiet šo:'
+  body: mēs nepublicējam 1000D pret 1500D uzvarētāju, pamatojoties tikai uz denieru etiķeti, jo šāds salīdzinājums būtu maldinošs. Piemērojamais lamināts, denjē, pārklājuma svars un testa dati jūsu projektam ir apstiprināti apstiprinātajā materiāla specifikācijā pirms ražošanas.
+toc:
+  - href: '#denier'
+    label: Ko nozīmē noliedzējs
+  - href: '#not-thickness'
+    label: Deniers pret biezumu
+  - href: '#comparison'
+    label: 1000D pret 1500D
+  - href: '#data'
+    label: Materiālie dati
+  - href: '#tests'
+    label: Materiālu pārbaudes
+  - href: '#faq'
+    label: Bieži uzdotie jautājumi
+denier:
+  title: Ko patiesībā mēra "1000D".
+  intro: Denjē ir lineārs masas blīvums. Viens denjē ir viens grams uz 9000 metriem dzijas. Tādējādi 1000D dzijas svars ir 1000 g uz 9000 m, bet 1500D dzija sver 1500 g uz 9000 m. Skaitlis neko tieši neizsaka par gatavo loksni, ko varat izmērīt ar suportu.
+  cards:
+    - title: Tā ir dzijas specifikācija
+      body: Denjē apraksta pamatnes audumā izmantoto pastiprinošo diegu. Tas neapraksta PVC pārklājumu, līmes slāni vai gatavo laminātu.
+    - title: Tas nav biezums
+      body: 1500D audums automātiski nav 1,5x biezāks par 1000D audumu. Pārklājuma svars un laminēšana maina gatavo biezumu neatkarīgi.
+    - title: Tas nav vērtējums
+      body: Diviem 1000D audumiem no dažādiem piegādātājiem var būt atšķirīga adhēzija, plīsuma izturība un UV veiktspēja. Datu lapai un testa ziņojumam ir lielāka nozīme nekā etiķetei.
+  headers:
+    - Termiņš
+    - Ko tas apraksta
+  rows:
+    - term: Liegums (D)
+      meaning: 9000 metru dzijas masa gramos. Tas apraksta pastiprinošo vītni, nevis gatavo loksni.
+    - term: Pamata auduma svars
+      meaning: Masa uz austa vai adīta pamata auduma laukuma vienību, ko parasti norāda g/m2.
+    - term: Pārklājuma svars
+      meaning: PVC pārklājuma masa uz laukuma vienību, parasti g/m2. Tas nav tas pats, kas kopējais lamināta svars.
+    - term: Lamināta biezums
+      meaning: Gatavās loksnes biezums, norādīts mm vai mikronos. Tas ir atkarīgs no pamata auduma plus pārklājuma un procesa.
+    - term: Piepūsta siena / kamera
+      meaning: Gaisa kameras Drop-Stitch biezums, piem. 10, 15, 20 vai 50 cm mūsu katalogā. Tas nav PVC loksnes biezums.
+    - term: Sienu augstums
+      meaning: Baseina sienas kopējais augstums no zemes. Ūdens dziļums ir zemāks par sienas augstumu.
+notThickness:
+  title: Kāpēc denjērs nav tas pats, kas sienas biezums
+  intro: Produktu sarakstos bieži tiek sajaukti trīs dažādi skaitļi. Turot tos atsevišķi, tiek novērsta lielākā daļa specifikāciju kļūdu.
+  cards:
+    - number: '01'
+      title: Noliedz
+      value: piem. 1000D / 1500D
+      body: Dzijas masa uz 9000 m. Materiāla ievades specifikācija.
+    - number: '02'
+      title: Lamināta biezums
+      value: mm vai mikroni
+      body: Gatavo PVC pārklājumu loksnes biezums. Apstiprināts materiāla datu lapā.
+    - number: '03'
+      title: Piepūsta siena
+      value: piem. 10/15/20/50 cm
+      body: Mūsu katalogā izmantotais Drop-Stitch kameras biezums. Ne loksnes biezums, ne ūdens dziļums.
+  p1: Mūsu publicētajā katalogā 10, 15, 20 un 50 cm vienmēr attiecas uz piepūstas Drop-Stitch sienas vai kameras biezumu. Tie neatbilst PVC loksnes biezumam un ūdens dziļumam. Skatīt
+  link: spiediena un sienu terminoloģijas sadaļa
+  p2: tehnoloģiju centra pilnām definīcijām.
+comparison:
+  title: '1000D pret 1500D: godīgs salīdzinājums'
+  intro: Tabulā ir salīdzināts, ko etiķetes dara un ko nestāsta. Tas apzināti nenorāda vienu materiālu augstāk par otru.
+  headers:
+    - Aspekts
+    - 1000D etiķete
+    - 1500D etiķete
+  rows:
+    - subject: Ko tas apraksta
+      d1000: 1000 g / 9000 m armatūras dzija.
+      d1500: 1500 g / 9000 m armatūras dzija.
+    - subject: Tipisks efekts pie vienāda dzijas skaita
+      d1000: Vieglāka dzija un parasti gaišāks audums.
+      d1500: Smagāka dzija un parasti smagāks gatavais audums.
+    - subject: Kas tajā nav definēts
+      d1000: Pārklājuma svars, lamināta biezums, adhēzija vai gatavā izturība.
+      d1500: Pārklājuma svars, lamināta biezums, adhēzija vai gatavā izturība.
+    - subject: Vai tā var būt labāka izvēle?
+      d1000: Jā, ja lamināta un sienas dizains atbilst pielietojuma un pārbaudes prasībām.
+      d1500: Jā, kad papildu dzijas masa atbalsta lietojumprogrammu, bet ne automātiski.
+    - subject: Ko tā vietā salīdzināt
+      d1000: Pilna lamināta datu lapa un modeļa testa rezultāti.
+      d1500: Pilna lamināta datu lapa un modeļa testa rezultāti.
+  decideTitle: 'Kā izlemt:'
+  decide: piedāvājumā norādiet lietojumprogrammu, mērķa tirgu, paredzamo darba ciklu un visus nepieciešamos pārbaudes sliekšņus. Materiāls un sienas konstrukcija ir jāizvēlas atbilstoši šīm prasībām, pēc tam jāpārbauda, ​​izmantojot paraugu un testa ziņojumu, nevis tikai no denieru skaitļa.
+data:
+  title: Materiālu dokumentu kontrolsaraksts
+  intro: Pieprasiet šīs preces tieši tādam laminātam, kuru jūs apstiprināt. Vispārēja brošūra neaizstāj modelim raksturīgo datu lapu un pārskatu.
+  items:
+    - Dzija denjē un pamata auduma konstrukcija
+    - PVC pārklājuma svars (g/m2) un kopējais lamināta biezums
+    - Pārklājuma nolobīšanās adhēzija (N/5 cm) un testa metode
+    - Stiepes izturība un pagarinājums, velki un audumi
+    - Plēsuma stiprums un pārbaudes metode
+    - Aukstā locīšanas vai zemas temperatūras veiktspēja
+    - UV vai laikapstākļu iedarbība, ja to pieprasa mērķa tirgus
+    - REACH, RoHS vai ftalātu paziņojums, ja nepieciešams
+    - Krāsu noturības vai migrācijas dati apdrukātām vai krāsainām virsmām
+    - Modeļa un partijas izsekojamība, kā arī parakstīts ziņojums
+tests:
+  title: Materiālu testi, kas ir svarīgi baseina sienai
+  intro: Materiāla datu lapa ir noderīga tikai tad, ja zināt, kuru īpašību tā mēra. Šīs ir pārbaudes, kas attiecas uz Drop-Stitch pārklājuma baseina sienu.
+  requestLabel: 'Pieprasījums:'
+  rows:
+    - test: Pārklājuma nolobīšanās adhēzija
+      why: Parāda, cik labi PVC pārklājums ir saistīts ar pamatnes audumu. Slikta adhēzija var atslāņoties šuvēs vai krokās.
+      request: Izmērītā N/5 cm vērtība, testa metode, parauga virziens un caurlaides kritērijs.
+    - test: Stiepes izturība un pagarinājums
+      why: Apraksta, kā lamināts uzvedas, kad to velk. Velki un audumi parasti atšķiras.
+      request: Metu un audu vērtības ar mērvienībām un testa standartu.
+    - test: Asaru spēks
+      why: Norāda izturību pret plīsumiem, kad sākas griezums vai punkcija.
+      request: Pārbaudes metode, parauga orientācija un izmērītā vērtība.
+    - test: Aukstuma pretestība
+      why: Attiecas uz glabāšanu un transportēšanu aukstā klimatā.
+      request: Pārbaudes temperatūra, locīšanas cikli un pārbaudes kritēriji.
+    - test: UV / laikapstākļi
+      why: Āra baseini ir pakļauti saules gaismai. Prasības atšķiras atkarībā no tirgus.
+      request: Iedarbības metode, ilgums un pieņemšanas kritēriji – ja nepieciešams.
+    - test: Krāsu noturība / migrācija
+      why: Apdrukātas vai krāsainas virsmas var pārnest vai izbalēt.
+      request: Pārbaudes metode un rezultāts faktiskajam krāsu un drukas procesam.
+  p1: Mūsu publicētajā FB-DSP-400 kampaņā ir iekļauti materiāla lobīšanās un caurduršanas rezultāti, kā arī gatavā produkta struktūras testi. Izlasiet
+  link: izmērītie rezultāti un parakstīti ziņojumi
+  p2: . Šie rezultāti attiecas uz pārbaudīto modeli un partiju, nevis uz katru SKU.
+next:
+  title: Kur doties tālāk
+  items:
+    - label: Drop-Stitch tehnoloģiju centrs
+      href: /drop-stitch-pool-technology
+      description: Kā vītņu bloks, sienas ģeometrija, spiediens un metināšana darbojas kopā.
+      icon: tabler:stack-2
+    - label: Standarta pūla specifikācijas
+      href: /products/specs
+      description: Publicēti izmēri, sienu iespējas, iepakojuma svars un indikatīvās FOB Qingdao cenas.
+      icon: tabler:table
+    - label: Destruktīvā testa rezultāti
+      href: /quality-control/destructive-testing/results
+      description: Izmērītie materiāli un strukturālie rezultāti kampaņai FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Ūdens tilpuma kalkulators
+      href: /inflatable-pool-water-capacity
+      description: Aprēķiniet tilpumu un ūdens svaru pēc iekšējiem izmēriem un uzpildes dziļuma.
+      icon: tabler:calculator
+faq:
+  title: PVC materiāla bieži uzdotie jautājumi
+  items:
+    - q: Ko Drop-Stitch audumā nozīmē 1000D vai 1500D?
+      a: D ir denjē, 9000 metru dzijas masa gramos. 1000D nozīmē, ka dzijas lineārais masas blīvums ir 1000 g uz 9000 m; 1500D ir 1500 g uz 9000 m. Tas apraksta pastiprinošo dziju, nevis gatavo PVC loksnes biezumu. Vienu un to pašu denieru var pārklāt vai laminēt atšķirīgi, radot atšķirīgu gatavo biezumu, svaru, adhēziju un izturību.
+    - q: Vai 1500D vienmēr ir labāks par 1000D?
+      a: Nē. Smagāka dzija var uzlabot dažas īpašības, taču tā var arī palielināt svaru un izmaksas. Gatavā lamināta veiktspēja ir atkarīga no pamatnes auduma, pārklājuma svara, adhēzijas, stabilizatoriem, laminēšanas procesa un sienas dizaina. Labi izstrādāts 1000D lamināts var pārspēt slikti izgatavotu 1500D laminātu. Salīdziniet pilnīgas datu lapas un modeļu testa rezultātus.
+    - q: Kā tiek mērīts PVC pārklājums?
+      a: Piegādātāji parasti norāda pārklājuma svaru g/m2, kopējo lamināta biezumu mm vai mikronos un dažreiz arī pamata auduma svaru. Jautājiet par pārbaudes metodi un to, vai vērtība ir nomināla vai izmērīta. Nesalīdziniet viena piegādātāja pārklājuma svaru ar cita piegādātāja kopējo lamināta svaru; apstipriniet vienības un to, kas ir iekļauts.
+    - q: Kuras materiālu pārbaudes ir svarīgas baseina sienai?
+      a: Noderīgas pārbaudes ietver pārklājuma nolobīšanās adhēziju, stiepes izturību un pagarinājumu gan šķēru, gan auduma daļā, izturību pret plīsumiem, izturību pret aukstumu un UV vai laikapstākļu iedarbību, ja tirgus to pieprasa. Gatavajam produktam spiediena un noplūdes pārbaude un strukturālās pārbaudes ir tikpat svarīgas kā materiāla datu lapa. Pieprasiet testa standartu, parauga orientāciju, kondicionēšanu un izmērītās vērtības.
+    - q: Vai varat piegādāt 1000D vai 1500D?
+      a: Pieejamais lamināts ir apstiprināts konkrētajam modelim un projektam. Mūsu publicētajā produkta specifikācijā sienas materiāls ir norādīts kā divslāņu PVC Drop-Stitch audums; detalizēts auduma deniers, pārklājuma svars un testa dati ir apstiprināti apstiprinātajā materiāla specifikācijā pirms ražošanas. Kopīgojiet savu mērķa tirgu, lietošanas gadījumu un veiktspējas prasības, lai varētu pārskatīt piemērojamo opciju.
+    - q: Vai jūs publicējat vienu 1000D un 1500D salīdzinājuma uzvarētāju?
+      a: Nē. Uzvarētāja publicēšana, pamatojoties tikai uz noliedzēju etiķeti, būtu maldinoša. Lūdzam pircējus salīdzināt visu lamināta specifikāciju, sienas konstrukciju un testa rezultātus pērkamajam modelim. Ja projektam ir nepieciešams noteikts deniers vai pārbaudes slieksnis, norādiet to piedāvājumā, un mēs pārliecināsimies, vai to var atbalstīt.
+cta:
+  body: Nosūtiet mērķa tirgu, pieteikumu un visus nepieciešamos materiālu pārbaudes sliekšņus. Mēs apstiprināsim projektam piemērojamo lamināta un sienas specifikāciju.
+  primary: Pieprasiet tehnisko piedāvājumu
+  secondary: Skatīt specifikācijas
+ai: Drop-Stitch baseina audumā denjē (D) ir 9000 metru armatūras dzijas masa gramos. Tāpēc 1000D un 1500D apraksta dziju, nevis gatavo PVC loksnes biezumu. Gatavā veiktspēja ir atkarīga no pamatnes auduma, pārklājuma svara, laminēšanas, adhēzijas, sienas dizaina, metināšanas un testēšanas. Lielāks deniers automātiski nav labāks. Inflatable Pool Factory publicētajā katalogā sienas materiāls ir identificēts kā divslāņu PVC Drop-Stitch audums; piemērojamais denjērs, pārklājuma svars, lamināta biezums un testa vērtības ir apstiprinātas modeļa un projekta apstiprinātajā materiāla specifikācijā. Pircējiem ir jāpieprasa izmērītā nolobīšanās adhēzija, stiepes spēja un pagarinājums, plīsuma izturība, aukstās locīšanas veiktspēja un visi nepieciešamie UV vai krāsas noturības dati, norādot testa metodi un pieņemšanas kritērijus. Publicētie destruktīvās pārbaudes rezultāti attiecas uz pārbaudīto FB-DSP-400 partiju, nevis katru SKU.

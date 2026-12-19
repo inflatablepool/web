@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch Poolmaterial
+meta:
+  title: 'Drop-Stitch poolmaterial: 1000D vs 1500D PVC förklarat'
+  description: Vad 1000D och 1500D egentligen betyder i Drop-Stitch pooltyg, varför denier inte är väggtjocklek och vilka materialdata som ska begäras innan beställning.
+hero:
+  eyebrow: Material
+  title: 'Drop-Stitch poolmaterial: vad 1000D och 1500D verkligen betyder'
+  lead: Denier är en garnspecifikation, inte en färdig väggtjocklek och inte ett kvalitetspoäng. Så här läser du det - och vad du kan begära istället.
+  quote: Begär en offert
+  technology: Technology Center
+notice:
+  title: 'Läs detta först:'
+  body: vi publicerar inte en 1000D vs 1500D vinnare endast baserat på denier-etiketten, eftersom den jämförelsen skulle vara missvisande. Tillämpliga laminat, denier, beläggningsvikt och testdata för ditt projekt bekräftas i den godkända materialspecifikationen före produktion.
+toc:
+  - href: '#denier'
+    label: Vad förnekare betyder
+  - href: '#not-thickness'
+    label: Denier vs tjocklek
+  - href: '#comparison'
+    label: 1000D vs 1500D
+  - href: '#data'
+    label: Materialdata
+  - href: '#tests'
+    label: Materialtester
+  - href: '#faq'
+    label: Vanliga frågor
+denier:
+  title: Vad "1000D" faktiskt mäter
+  intro: Denier är en linjär massdensitet. En denier är ett gram per 9 000 meter garn. Ett 1000D-garn väger därför 1 000 g per 9 000 m, och ett 1500D-garn väger 1 500 g per 9 000 m. Siffran säger inget direkt om den färdiga plåten man kan mäta med en bromsok.
+  cards:
+    - title: Det är en garnspecifikation
+      body: Denier beskriver förstärkningstråden som används i bastyget. Den beskriver inte PVC-beläggningen, limskiktet eller det färdiga laminatet.
+    - title: Det är ingen tjocklek
+      body: Ett 1500D-tyg är inte automatiskt 1,5x tjockare än ett 1000D-tyg. Beläggningsvikt och laminering ändrar den färdiga tjockleken oberoende av varandra.
+    - title: Det är inte ett betyg
+      body: Två 1000D-tyger från olika leverantörer kan ha olika vidhäftning, rivstyrka och UV-prestanda. Databladet och testrapporten är viktigare än etiketten.
+  headers:
+    - Tillstånd
+    - Vad den beskriver
+  rows:
+    - term: Förnekare (D)
+      meaning: Massa i gram av 9 000 meter garn. Den beskriver förstärkningstråden, inte det färdiga arket.
+    - term: Vikt av bastyg
+      meaning: Massan per ytenhet för den vävda eller stickade basduken, vanligtvis rapporterad i g/m2.
+    - term: Beläggningsvikt
+      meaning: Mass av PVC-beläggning per ytenhet, vanligtvis g/m2. Det är inte detsamma som total laminatvikt.
+    - term: Laminattjocklek
+      meaning: Färdig plåttjocklek, rapporterad i mm eller mikron. Det beror på bastyg plus beläggning plus process.
+    - term: Uppblåst vägg/kammare
+      meaning: Drop-Stitch-luftkammarens tjocklek, t.ex. 10, 15, 20 eller 50 cm i vår katalog. Det är inte PVC-plåttjockleken.
+    - term: Vägghöjd
+      meaning: Total höjd av poolväggen från marken. Vattendjupet är lägre än vägghöjden.
+notThickness:
+  title: Varför denier inte är detsamma som väggtjocklek
+  intro: Tre olika nummer blandas ofta ihop i produktlistor. Att hålla dem åtskilda förhindrar de flesta specifikationsfel.
+  cards:
+    - number: '01'
+      title: Förnekare
+      value: t.ex. 1000D / 1500D
+      body: Garnmassa per 9 000 m. En materialinmatningsspecifikation.
+    - number: '02'
+      title: Laminattjocklek
+      value: mm eller mikron
+      body: Färdig PVC-belagd plåttjocklek. Bekräftat på materialdatabladet.
+    - number: '03'
+      title: Uppblåst vägg
+      value: t.ex. 10/15/20/50 cm
+      body: Drop-Stitch kammartjocklek som används i vår katalog. Inte plåttjockleken och inte vattendjupet.
+  p1: I vår publicerade katalog hänvisar 10, 15, 20 och 50 cm alltid till den uppblåsta Drop-Stitch vägg- eller kammartjocklek. De är inte tjocka på PVC-arket, och de är inte vattendjupet. Se den
+  link: sektionen för tryck och väggterminologi
+  p2: av teknikcentret för fullständiga definitioner.
+comparison:
+  title: '1000D vs 1500D: en ärlig jämförelse'
+  intro: Tabellen jämför vad etiketterna gör och inte berättar för dig. Den rangordnar medvetet inte det ena materialet framför det andra.
+  headers:
+    - Aspekt
+    - 1000D-etikett
+    - 1500D-etikett
+  rows:
+    - subject: Vad den beskriver
+      d1000: Ett 1 000 g / 9 000 m armeringsgarn.
+      d1500: Ett 1 500 g / 9 000 m armeringsgarn.
+    - subject: Typisk effekt vid lika garnantal
+      d1000: Lättare garn och vanligtvis ett ljusare tyg.
+      d1500: Tyngre garn och vanligtvis ett tyngre färdigt tyg.
+    - subject: Vad den inte definierar
+      d1000: Beläggningsvikt, laminattjocklek, vidhäftning eller färdig styrka.
+      d1500: Beläggningsvikt, laminattjocklek, vidhäftning eller färdig styrka.
+    - subject: Kan det vara ett bättre val?
+      d1000: Ja, när laminatet och väggdesignen uppfyller applikations- och testkraven.
+      d1500: Ja, när den extra garnmassan stöder applikationen – men inte automatiskt.
+    - subject: Vad ska man jämföra istället
+      d1000: Fullständigt laminatdatablad plus modelltestresultat.
+      d1500: Fullständigt laminatdatablad plus modelltestresultat.
+  decideTitle: 'Hur man bestämmer sig:'
+  decide: ange applikationen, målmarknaden, förväntad driftcykel och eventuella testtrösklar i din offertförfrågan. Materialet och väggkonstruktionen bör väljas mot dessa krav och sedan verifieras med ett prov och en testrapport - inte enbart vald från ett deniernummer.
+data:
+  title: Materialdokumentets checklista
+  intro: Be om dessa föremål för exakt det laminat du godkänner. En generisk broschyr ersätter inte det modellspecifika databladet och rapporten.
+  items:
+    - Garndenier och bastygskonstruktion
+    - PVC beläggningsvikt (g/m2) och total laminattjocklek
+    - Beläggningsskalvidhäftning (N/5 cm) och testmetoden
+    - Träckhållfasthet och töjning, varp och inslag
+    - Rivhållfasthet och testmetoden
+    - Kallvikt eller lågtemperaturprestanda
+    - UV- eller väderexponering, om så krävs av målmarknaden
+    - REACH-, RoHS- eller ftalatdeklaration, om så krävs
+    - Färgbeständighet eller migreringsdata för tryckta eller färgade ytor
+    - Spårbarhet för modeller och partier plus en signerad rapport
+tests:
+  title: Materialtester som är viktiga för en poolvägg
+  intro: Ett materialdatablad är bara användbart om du vet vilken egenskap det mäter. Dessa är de kontroller som är mest relevanta för en belagd Drop-Stitch poolvägg.
+  requestLabel: 'Begäran:'
+  rows:
+    - test: Beläggning peeling vidhäftning
+      why: Visar hur väl PVC-beläggningen är fäst vid bastyget. Dålig vidhäftning kan delamineras vid sömmar eller veck.
+      request: Mätt N/5 cm värde, testmetod, provets riktning och godkänt kriterium.
+    - test: Träckhållfasthet och töjning
+      why: Beskriver hur laminatet beter sig när det dras. Varp och inslag brukar skilja sig åt.
+      request: Varp- och inslagsvärden med enheter och teststandard.
+    - test: Rivstyrka
+      why: Indikerar motstånd mot rivning när ett skärsår eller punktering börjar.
+      request: Testmetod, provets orientering och uppmätt värde.
+    - test: Kallveckningsmotstånd
+      why: Relevant för lagring och transport i kalla klimat.
+      request: Testtemperatur, vikcykler och inspektionskriterier.
+    - test: UV/vittring
+      why: Utomhuspooler utsätts för solljus. Kraven skiljer sig åt beroende på marknad.
+      request: Exponeringsmetod, varaktighet och acceptanskriterier - vid behov.
+    - test: Färgbeständighet/migrering
+      why: Tryckta eller färgade ytor kan överföras eller blekna.
+      request: Testmetod och resultat för själva färg- och tryckprocessen.
+  p1: Vår publicerade FB-DSP-400-kampanj inkluderar materialavskalnings- och punkteringsresultat samt strukturella tester för färdiga produkter. Läs
+  link: uppmätta resultat och signerade rapporter
+  p2: . Dessa resultat gäller för den testade modellen och batchen, inte för varje SKU.
+next:
+  title: Vart ska man gå härnäst
+  items:
+    - label: Drop-Stitch teknikcenter
+      href: /drop-stitch-pool-technology
+      description: Hur gängarrayen, vägggeometrin, trycket och svetsningen fungerar tillsammans.
+      icon: tabler:stack-2
+    - label: Standard poolspecifikationer
+      href: /products/specs
+      description: Publicerade storlekar, väggalternativ, packade vikter och vägledande FOB Qingdao-priser.
+      icon: tabler:table
+    - label: Destruktiva testresultat
+      href: /quality-control/destructive-testing/results
+      description: Mätat material och strukturella resultat för kampanjen FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Kalkylator för vattenkapacitet
+      href: /inflatable-pool-water-capacity
+      description: Uppskatta volym och vattenvikt från innermått och fyllningsdjup.
+      icon: tabler:calculator
+faq:
+  title: Vanliga frågor om PVC-material
+  items:
+    - q: Vad betyder 1000D eller 1500D i Drop-Stitch-tyg?
+      a: D är denier, massan i gram av 9 000 meter garn. 1000D betyder att garnet har en linjär masstäthet på 1 000 g per 9 000 m; 1500D är 1 500 g per 9 000 m. Den beskriver förstärkningsgarnet, inte den färdiga PVC-plåttjockleken. Samma denier kan beläggas eller lamineras på olika sätt, vilket ger olika sluttjocklek, vikt, vidhäftning och styrka.
+    - q: Är 1500D alltid bättre än 1000D?
+      a: Nej. Ett tyngre garn kan förbättra vissa egenskaper, men det kan också lägga till vikt och kostnad. Det färdiga laminatets prestanda beror på bastyget, beläggningens vikt, vidhäftning, stabilisatorer, lamineringsprocessen och väggdesignen. Ett välkonstruerat 1000D-laminat kan överträffa ett dåligt tillverkat 1500D-laminat. Jämför kompletta datablad och modelltestresultat.
+    - q: Hur mäts PVC-beläggningen?
+      a: Leverantörer rapporterar vanligtvis beläggningsvikt i g/m2, total laminattjocklek i mm eller mikron, och ibland bastygets vikt. Fråga efter testmetoden och om värdet är nominellt eller uppmätt. Jämför inte en beläggningsvikt från en leverantör med en total laminatvikt från en annan; bekräfta enheterna och vad som ingår.
+    - q: Vilka materialtester spelar roll för en poolvägg?
+      a: Användbara kontroller inkluderar vidhäftning av beläggningens avskalning, draghållfasthet och töjning i både varp och väft, rivhållfasthet, kallvikningsbeständighet och UV- eller väderexponering där marknaden kräver det. För den färdiga produkten spelar tryck- och läckagetestning och strukturella tester lika stor roll som materialdatabladet. Fråga efter teststandard, provets orientering, konditionering och uppmätta värden.
+    - q: Kan du leverera 1000D eller 1500D?
+      a: Det tillgängliga laminatet är bekräftat för den specifika modellen och projektet. Vår publicerade produktspecifikation identifierar väggmaterialet som dubbelskiktigt PVC Drop-Stitch-tyg; den detaljerade tygdenier, beläggningsvikt och testdata bekräftas i den godkända materialspecifikationen före produktion. Dela din målmarknad, användningsfall och prestandakrav så att det tillämpliga alternativet kan granskas.
+    - q: Publicerar du en enda 1000D vs 1500D jämförelsevinnare?
+      a: Nej. Att publicera en vinnare endast baserat på denier-etiketten skulle vara vilseledande. Vi ber köpare att jämföra den fullständiga laminatspecifikationen, väggkonstruktionen och testresultaten för den modell de köper. Om ett projekt kräver en specifik denier eller testtröskel, ange det i RFQ så bekräftar vi om det kan stödjas.
+cta:
+  body: Skicka målmarknaden, ansökan och eventuella nödvändiga materialtesttrösklar. Vi kommer att bekräfta tillämplig laminat- och väggspecifikation för projektet.
+  primary: Begär en teknisk offert
+  secondary: Visa specifikationer
+ai: I Drop-Stitch pooltyg är denier (D) massan i gram av 9 000 meter armeringsgarn. 1000D och 1500D beskriver därför garnet, inte den färdiga PVC-plåttjockleken. Färdig prestanda beror på basväv, beläggningsvikt, laminering, vidhäftning, väggdesign, svetsning och testning. En högre denier är inte automatiskt bättre. Inflatable Pool Factorys publicerade katalog identifierar väggmaterialet som dubbelskiktigt PVC Drop-Stitch-tyg; tillämplig denier, beläggningsvikt, laminattjocklek och testvärden bekräftas i den godkända materialspecifikationen för modellen och projektet. Köpare bör begära uppmätt avskalningsvidhäftning, drag och töjning, rivstyrka, kallvikningsprestanda och eventuella UV- eller färgäkthetsdata som krävs, med testmetoden och acceptanskriterierna. Publicerade destruktiva testresultat gäller för den testade FB-DSP-400-batchen, inte för varje SKU.

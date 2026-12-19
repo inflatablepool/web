@@ -1,0 +1,175 @@
+breadcrumb: Bahan Kolam Drop-Stitch
+meta:
+  title: 'Bahan Kolam Drop-Stitch: 1000D lwn 1500D PVC Diterangkan'
+  description: Maksud sebenarnya 1000D dan 1500D dalam fabrik kolam Drop-Stitch, mengapa denier bukan ketebalan dinding, dan data bahan mana yang perlu diminta sebelum membuat pesanan.
+hero:
+  eyebrow: Bahan
+  title: 'Bahan Kolam Drop-Stitch: Maksud 1000D dan 1500D Sebenarnya'
+  lead: Denier ialah spesifikasi benang, bukan ketebalan dinding siap dan bukan skor kualiti. Berikut ialah cara membacanya — dan perkara yang perlu diminta.
+  quote: Minta Sebutharga
+  technology: Pusat Teknologi
+notice:
+  title: 'Baca ini dahulu:'
+  body: kami tidak menerbitkan pemenang 1000D lwn 1500D hanya berdasarkan label penafi, kerana perbandingan itu akan mengelirukan. Data laminat, penolakan, berat salutan dan ujian yang berkenaan untuk projek anda disahkan dalam spesifikasi bahan yang diluluskan sebelum pengeluaran.
+toc:
+  - href: '#denier'
+    label: Apakah maksud penafian
+  - href: '#not-thickness'
+    label: Denier lwn ketebalan
+  - href: '#comparison'
+    label: 1000D lwn 1500D
+  - href: '#data'
+    label: Data bahan
+  - href: '#tests'
+    label: Ujian bahan
+  - href: '#faq'
+    label: Soalan Lazim
+denier:
+  title: Apa yang sebenarnya diukur oleh "1000D".
+  intro: Denier ialah ketumpatan jisim linear. Satu penafi ialah satu gram setiap 9,000 meter benang. Oleh itu, benang 1000D mempunyai berat 1,000 g setiap 9,000 m, dan benang 1500D mempunyai berat 1,500 g setiap 9,000 m. Nombor itu tidak mengatakan apa-apa secara langsung tentang helaian siap yang boleh anda ukur dengan angkup.
+  cards:
+    - title: Ia ialah spesifikasi benang
+      body: Denier menerangkan benang penguat yang digunakan dalam fabrik asas. Ia tidak menggambarkan salutan PVC, lapisan pelekat atau lamina siap.
+    - title: Ia bukan ketebalan
+      body: Kain 1500D tidak secara automatik 1.5x lebih tebal daripada kain 1000D. Berat salutan dan laminasi menukar ketebalan siap secara bebas.
+    - title: Ia bukan penilaian
+      body: Dua fabrik 1000D daripada pembekal berbeza boleh mempunyai lekatan, kekuatan koyak dan prestasi UV yang berbeza. Lembaran data dan laporan ujian lebih penting daripada label.
+  headers:
+    - Tempoh
+    - Apa yang diterangkan
+  rows:
+    - term: Penolakan (D)
+      meaning: Jisim dalam gram 9,000 meter benang. Ia menerangkan benang pengukuhan, bukan helaian siap.
+    - term: Berat kain asas
+      meaning: Jisim seunit luas kain asas tenunan atau rajutan, biasanya dilaporkan dalam g/m2.
+    - term: Berat salutan
+      meaning: Jisim salutan PVC seunit luas, biasanya g/m2. Ia tidak sama dengan jumlah berat lamina.
+    - term: Ketebalan lamina
+      meaning: Ketebalan helaian siap, dilaporkan dalam mm atau mikron. Ia bergantung kepada kain asas ditambah salutan ditambah proses.
+    - term: Dinding / ruang kembung
+      meaning: Ketebalan ruang udara Drop-Stitch, cth. 10, 15, 20 atau 50 cm dalam katalog kami. Ia bukan ketebalan kepingan PVC.
+    - term: Ketinggian dinding
+      meaning: Ketinggian keseluruhan dinding kolam dari tanah. Kedalaman air lebih rendah daripada ketinggian dinding.
+notThickness:
+  title: Mengapa denier tidak sama dengan ketebalan dinding
+  intro: Tiga nombor berbeza sering dicampur dalam penyenaraian produk. Menyimpannya berasingan menghalang kebanyakan kesilapan spesifikasi.
+  cards:
+    - number: '01'
+      title: Penyangkal
+      value: cth. 1000D / 1500D
+      body: Jisim benang setiap 9,000 m. Spesifikasi input bahan.
+    - number: '02'
+      title: Ketebalan lamina
+      value: mm atau mikron
+      body: Ketebalan kepingan bersalut PVC siap. Disahkan pada lembaran data bahan.
+    - number: '03'
+      title: Dinding melambung
+      value: cth. 10 / 15 / 20 / 50 cm
+      body: Ketebalan ruang Drop-Stitch yang digunakan dalam katalog kami. Bukan ketebalan kepingan, dan bukan kedalaman air.
+  p1: Dalam katalog kami yang diterbitkan, 10, 15, 20 dan 50 sm sentiasa merujuk kepada ketebalan dinding atau ruang Drop-Stitch yang melambung. Ia bukan ketebalan helaian PVC, dan ia bukan kedalaman air. Lihat
+  link: bahagian terminologi tekanan dan dinding
+  p2: pusat teknologi untuk definisi penuh.
+comparison:
+  title: '1000D lwn 1500D: perbandingan yang jujur'
+  intro: Jadual membandingkan perkara yang dilakukan oleh label dan tidak memberitahu anda. Ia sengaja tidak meletakkan satu bahan di atas yang lain.
+  headers:
+    - Aspek
+    - Label 1000D
+    - Label 1500D
+  rows:
+    - subject: Apa yang diterangkan
+      d1000: Benang penguat 1,000 g / 9,000 m.
+      d1500: Benang penguat 1,500 g / 9,000 m.
+    - subject: Kesan biasa pada kiraan benang yang sama
+      d1000: Benang yang lebih ringan dan biasanya fabrik siap yang lebih ringan.
+      d1500: Benang yang lebih berat dan biasanya kain siap yang lebih berat.
+    - subject: Apa yang tidak ditakrifkan
+      d1000: Berat salutan, ketebalan lamina, lekatan atau kekuatan siap.
+      d1500: Berat salutan, ketebalan lamina, lekatan atau kekuatan siap.
+    - subject: Bolehkah ia menjadi pilihan yang lebih baik?
+      d1000: Ya, apabila reka bentuk lamina dan dinding memenuhi keperluan aplikasi dan ujian.
+      d1500: Ya, apabila jisim benang tambahan menyokong aplikasi - tetapi tidak secara automatik.
+    - subject: Apa yang hendak dibandingkan
+      d1000: Lembaran data berlamina penuh serta keputusan ujian model.
+      d1500: Lembaran data berlamina penuh serta keputusan ujian model.
+  decideTitle: 'Cara membuat keputusan:'
+  decide: nyatakan aplikasi, pasaran sasaran, kitaran tugas yang dijangkakan dan sebarang ambang ujian yang diperlukan dalam RFQ anda. Bahan dan pembinaan dinding hendaklah dipilih berdasarkan keperluan tersebut, kemudian disahkan dengan sampel dan laporan ujian - bukan dipilih daripada nombor penafi sahaja.
+data:
+  title: Senarai semak dokumen bahan
+  intro: Minta item ini untuk laminate tepat yang anda luluskan. Brosur generik bukan pengganti untuk lembaran data dan laporan khusus model.
+  items:
+    - Pembinaan penafi benang dan asas-fabrik
+    - Berat salutan PVC (g/m2) dan jumlah ketebalan lamina
+    - Lekatan kulit salutan (N/5 cm) dan kaedah ujian
+    - Kekuatan tegangan dan pemanjangan, ledingan dan pakan
+    - Kekuatan koyakan dan kaedah ujian
+    - Prestasi lipatan sejuk atau suhu rendah
+    - Pendedahan UV atau luluhawa, jika diperlukan oleh pasaran sasaran
+    - REACH, RoHS atau pernyataan phthalate, jika diperlukan
+    - Data luntur warna atau penghijrahan untuk permukaan bercetak atau berwarna
+    - Kebolehkesanan model dan kelompok serta laporan yang ditandatangani
+tests:
+  title: Ujian bahan yang penting untuk dinding kolam
+  intro: Lembaran data bahan hanya berguna jika anda tahu sifat yang diukur. Ini adalah pemeriksaan yang paling berkaitan dengan dinding kolam Drop-Stitch bersalut.
+  requestLabel: 'Permintaan:'
+  rows:
+    - test: Lekatan kulit salutan
+      why: Menunjukkan sejauh mana salutan PVC diikat pada fabrik asas. Lekatan yang lemah boleh tertanggal pada jahitan atau lipatan.
+      request: Nilai N/5 cm diukur, kaedah ujian, arah spesimen dan kriteria lulus.
+    - test: Kekuatan tegangan dan pemanjangan
+      why: Menerangkan bagaimana lamina berkelakuan apabila ditarik. Warp dan weft biasanya berbeza.
+      request: Nilai ledingan dan pakan dengan unit dan standard ujian.
+    - test: Kekuatan koyak
+      why: Menunjukkan ketahanan terhadap koyakan sebaik sahaja luka atau tusukan bermula.
+      request: Kaedah ujian, orientasi spesimen dan nilai yang diukur.
+    - test: Rintangan lipatan sejuk
+      why: Relevan untuk penyimpanan dan pengangkutan dalam iklim sejuk.
+      request: Uji suhu, kitaran lipatan dan kriteria pemeriksaan.
+    - test: UV / luluhawa
+      why: Kolam renang luar terdedah kepada cahaya matahari. Keperluan berbeza mengikut pasaran.
+      request: Kaedah pendedahan, tempoh dan kriteria penerimaan - jika diperlukan.
+    - test: Ketahanan warna / penghijrahan
+      why: Permukaan bercetak atau berwarna boleh dipindahkan atau pudar.
+      request: Kaedah ujian dan keputusan untuk warna dan proses cetakan sebenar.
+  p1: Kempen FB-DSP-400 kami yang diterbitkan termasuk hasil pengelupasan dan tusukan bahan serta ujian struktur produk siap. Bacalah
+  link: keputusan diukur dan laporan yang ditandatangani
+  p2: . Keputusan tersebut digunakan pada model dan kelompok yang diuji, bukan pada setiap SKU.
+next:
+  title: Ke mana hendak pergi seterusnya
+  items:
+    - label: Pusat teknologi Drop-Stitch
+      href: /drop-stitch-pool-technology
+      description: Cara tatasusunan benang, geometri dinding, tekanan dan kimpalan berfungsi bersama.
+      icon: tabler:stack-2
+    - label: Spesifikasi kumpulan standard
+      href: /products/specs
+      description: Saiz yang diterbitkan, pilihan dinding, berat yang dibungkus dan harga FOB Qingdao indikatif.
+      icon: tabler:table
+    - label: Keputusan ujian yang merosakkan
+      href: /quality-control/destructive-testing/results
+      description: Hasil bahan dan struktur yang diukur untuk kempen FB-DSP-400.
+      icon: tabler:report-analytics
+    - label: Kalkulator kapasiti air
+      href: /inflatable-pool-water-capacity
+      description: Anggarkan isipadu dan berat air daripada dimensi dalaman dan kedalaman isian.
+      icon: tabler:calculator
+faq:
+  title: Soalan Lazim bahan PVC
+  items:
+    - q: Apakah maksud 1000D atau 1500D dalam fabrik Drop-Stitch?
+      a: D ialah denier, jisim dalam gram 9,000 meter benang. 1000D bermaksud benang mempunyai ketumpatan jisim linear 1,000 g setiap 9,000 m; 1500D ialah 1,500 g setiap 9,000 m. Ia menerangkan benang pengukuhan, bukan ketebalan kepingan PVC yang telah siap. Penafi yang sama boleh disalut atau dilaminasi secara berbeza, menghasilkan ketebalan, berat, lekatan dan kekuatan siap yang berbeza.
+    - q: Adakah 1500D sentiasa lebih baik daripada 1000D?
+      a: Tidak. Benang yang lebih berat boleh meningkatkan beberapa sifat, tetapi ia juga boleh menambah berat dan kos. Prestasi laminat siap bergantung pada fabrik asas, berat salutan, lekatan, penstabil, proses laminasi dan reka bentuk dinding. Laminat 1000D yang direka dengan baik boleh mengatasi prestasi lamina 1500D yang dibuat dengan buruk. Bandingkan lembaran data lengkap dan keputusan ujian model.
+    - q: Bagaimana salutan PVC diukur?
+      a: Pembekal biasanya melaporkan berat salutan dalam g/m2, jumlah ketebalan lamina dalam mm atau mikron, dan kadangkala berat asas fabrik. Minta kaedah ujian dan sama ada nilainya nominal atau diukur. Jangan bandingkan berat salutan daripada satu pembekal dengan jumlah berat lamina dari yang lain; mengesahkan unit dan apa yang disertakan.
+    - q: Ujian bahan manakah yang penting untuk dinding kolam?
+      a: Pemeriksaan berguna termasuk lekatan kulit salutan, kekuatan tegangan dan pemanjangan dalam kedua-dua meledingkan dan pakan, kekuatan koyak, rintangan lipatan sejuk dan pendedahan UV atau luluhawa di mana pasaran memerlukannya. Untuk produk siap, ujian tekanan dan kebocoran serta ujian struktur penting sama seperti lembaran data bahan. Minta standard ujian, orientasi spesimen, pelaziman dan nilai yang diukur.
+    - q: Bolehkah anda membekalkan 1000D atau 1500D?
+      a: Laminat yang tersedia disahkan untuk model dan projek tertentu. Spesifikasi produk kami yang diterbitkan mengenal pasti bahan dinding sebagai fabrik dua lapis PVC Drop-Stitch; penafi fabrik terperinci, berat salutan dan data ujian disahkan dalam spesifikasi bahan yang diluluskan sebelum pengeluaran. Kongsi pasaran sasaran, kes penggunaan dan keperluan prestasi anda supaya pilihan yang berkenaan boleh disemak.
+    - q: Adakah anda menerbitkan pemenang perbandingan 1000D vs 1500D tunggal?
+      a: Tidak. Menerbitkan pemenang berdasarkan hanya pada label penafi akan mengelirukan. Kami meminta pembeli membandingkan spesifikasi lamina lengkap, pembinaan dinding dan keputusan ujian untuk model yang mereka beli. Jika projek memerlukan penafian atau ambang ujian tertentu, nyatakan dalam RFQ dan kami akan mengesahkan sama ada ia boleh disokong.
+cta:
+  body: Hantar pasaran sasaran, aplikasi dan sebarang ambang ujian bahan yang diperlukan. Kami akan mengesahkan spesifikasi lamina dan dinding yang berkenaan untuk projek itu.
+  primary: Minta Sebut Harga Teknikal
+  secondary: Lihat Spesifikasi
+ai: Dalam fabrik kolam Drop-Stitch, denier (D) ialah jisim dalam gram 9,000 meter benang penguat. Oleh itu, 1000D dan 1500D menerangkan benang, bukan ketebalan kepingan PVC yang telah siap. Prestasi siap bergantung pada fabrik asas, berat salutan, laminasi, lekatan, reka bentuk dinding, kimpalan dan ujian. Penafian yang lebih tinggi tidak secara automatik lebih baik. Katalog terbitan Inflatable Pool Factory mengenal pasti bahan dinding sebagai fabrik dua lapis PVC Drop-Stitch; penafi yang berkenaan, berat salutan, ketebalan lamina dan nilai ujian disahkan dalam spesifikasi bahan yang diluluskan untuk model dan projek. Pembeli harus meminta lekatan kulit yang diukur, tegangan dan pemanjangan, kekuatan koyakan, prestasi lipatan sejuk dan sebarang data UV atau tahan warna yang diperlukan, dengan kaedah ujian dan kriteria penerimaan. Keputusan ujian merosakkan yang diterbitkan digunakan untuk kumpulan FB-DSP-400 yang diuji, bukan untuk setiap SKU.

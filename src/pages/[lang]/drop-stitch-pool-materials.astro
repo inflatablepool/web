@@ -1,0 +1,20 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/drop-stitch-pool-materials.ts';
+import { languages } from '~/i18n/config';
+import MaterialsPage from '~/components/pages/MaterialsPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'drop-stitch-pool-materials') || getPageContent('en', 'drop-stitch-pool-materials');
+---
+
+<MaterialsPage content={page} locale={locale} />

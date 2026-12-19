@@ -1,0 +1,175 @@
+breadcrumb: Drop-Stitch basseinimaterjalid
+meta:
+  title: 'Drop-Stitch basseini materjalid: 1000D vs 1500D PVC selgitatud'
+  description: Mida 1000D ja 1500D tegelikult Drop-Stitch basseinikangas tähendavad, miks denier ei ole seina paksus ja milliseid materjaliandmeid enne tellimist küsida.
+hero:
+  eyebrow: Materjalid
+  title: 'Drop-Stitch basseini materjalid: mida 1000D ja 1500D tegelikult tähendavad'
+  lead: Denier on lõnga spetsifikatsioon, mitte viimistletud seina paksus ega kvaliteediskoor. Siin on, kuidas seda lugeda – ja mida selle asemel taotleda.
+  quote: Küsi pakkumist
+  technology: Tehnoloogiakeskus
+notice:
+  title: 'Lugege kõigepealt seda:'
+  body: me ei avalda 1000D vs 1500D võitjat ainult eitaja sildi põhjal, kuna see võrdlus oleks eksitav. Teie projekti jaoks kohaldatav laminaat, denjeer, katte kaal ja katseandmed kinnitatakse enne tootmist heakskiidetud materjali spetsifikatsioonis.
+toc:
+  - href: '#denier'
+    label: Mida eitaja tähendab
+  - href: '#not-thickness'
+    label: Denier vs paksus
+  - href: '#comparison'
+    label: 1000D vs 1500D
+  - href: '#data'
+    label: Materiaalsed andmed
+  - href: '#tests'
+    label: Materjalikatsetused
+  - href: '#faq'
+    label: KKK
+denier:
+  title: Mida "1000D" tegelikult mõõdab
+  intro: Denier on lineaarne massitihedus. Üks denjeer on üks gramm 9000 meetri lõnga kohta. 1000D lõng kaalub seega 1000 g 9000 m kohta ja 1500D lõng 1500 g 9000 m kohta. Arv ei ütle midagi otseselt valmis lehe kohta, mida saate nihikuga mõõta.
+  cards:
+    - title: See on lõnga spetsifikatsioon
+      body: Denier kirjeldab aluskangas kasutatud tugevdusniiti. See ei kirjelda PVC katet, liimikihti ega valmis laminaati.
+    - title: See ei ole paksus
+      body: 1500D kangas ei ole automaatselt 1,5x paksem kui 1000D kangas. Katte kaal ja lamineerimine muudavad valmis paksust sõltumatult.
+    - title: See ei ole reiting
+      body: Kahel erinevate tarnijate 1000D kangal võib olla erinev nakkuvus, rebenemistugevus ja UV-kiirgus. Andmeleht ja katsearuanne on olulisemad kui etikett.
+  headers:
+    - Tähtaeg
+    - Mida see kirjeldab
+  rows:
+    - term: eitaja (D)
+      meaning: 9000 meetri lõnga mass grammides. See kirjeldab tugevdusniiti, mitte valmis lehte.
+    - term: Aluskanga kaal
+      meaning: Kootud või silmkoelise alusriide pindalaühiku mass, tavaliselt väljendatakse g/m2 kohta.
+    - term: Kate kaal
+      meaning: PVC katte mass pindalaühiku kohta, tavaliselt g/m2. See ei ole sama mis laminaadi kogumass.
+    - term: Laminaadi paksus
+      meaning: Lõppenud lehe paksus, esitatud millimeetrites või mikronites. See sõltub aluskangast pluss katmisest ja protsessist.
+    - term: Täispuhutud sein/kamber
+      meaning: Õhukambri Drop-Stitch paksus, nt. 10, 15, 20 või 50 cm meie kataloogis. See ei ole PVC lehe paksus.
+    - term: Seina kõrgus
+      meaning: Basseini seina üldkõrgus maapinnast. Vee sügavus on madalam kui seina kõrgus.
+notThickness:
+  title: Miks denjeer ei ole sama mis seina paksus
+  intro: Tihti aetakse tooteloendites segi kolm erinevat numbrit. Nende eraldi hoidmine hoiab ära enamiku spetsifikatsioonivigade tegemisest.
+  cards:
+    - number: '01'
+      title: Eitab
+      value: nt. 1000D / 1500D
+      body: Lõnga mass 9000 m kohta. Materjali sisendi spetsifikatsioon.
+    - number: '02'
+      title: Laminaadi paksus
+      value: mm või mikronit
+      body: Valmis PVC-kattega lehe paksus. Kinnitatud materjali andmelehel.
+    - number: '03'
+      title: Täispuhutud sein
+      value: nt. 10/15/20/50 cm
+      body: Meie kataloogis kasutatud Drop-Stitch kambri paksus. Mitte lehe paksus ega vee sügavus.
+  p1: Meie avaldatud kataloogis viitavad 10, 15, 20 ja 50 cm alati täispuhutud Drop-Stitch seina või kambri paksusele. Need ei vasta PVC lehe paksusele ega vee sügavusele. Vaadake
+  link: rõhu ja seina terminoloogia osa
+  p2: tehnoloogiakeskusest täielike määratluste saamiseks.
+comparison:
+  title: '1000D vs 1500D: aus võrdlus'
+  intro: Tabelis võrreldakse seda, mida sildid teevad ja mida mitte. See ei sea teadlikult üht materjali teisest kõrgemale.
+  headers:
+    - Aspekt
+    - 1000D silt
+    - 1500D silt
+  rows:
+    - subject: Mida see kirjeldab
+      d1000: 1000 g / 9000 m tugevduslõng.
+      d1500: 1500 g / 9000 m tugevduslõng.
+    - subject: Tüüpiline efekt võrdse lõngade arvu korral
+      d1000: Kergem lõng ja tavaliselt heledama viimistlusega kangas.
+      d1500: Raskem lõng ja tavaliselt raskem viimistletud kangas.
+    - subject: Mida see ei määratle
+      d1000: Katte kaal, laminaadi paksus, adhesioon või valmis tugevus.
+      d1500: Katte kaal, laminaadi paksus, adhesioon või valmis tugevus.
+    - subject: Kas see võib olla parem valik?
+      d1000: Jah, kui laminaat ja seinakujundus vastavad rakendus- ja katsenõuetele.
+      d1500: Jah, kui lisalõnga mass toetab rakendust – kuid mitte automaatselt.
+    - subject: Mida selle asemel võrrelda
+      d1000: Täielik laminaadi andmeleht ja mudelitesti tulemused.
+      d1500: Täielik laminaadi andmeleht ja mudelitesti tulemused.
+  decideTitle: Kuidas otsustada?
+  decide: märkige oma pakkumises rakendus, sihtturg, eeldatav töötsükkel ja kõik nõutavad testiläved. Materjal ja seinakonstruktsioon tuleks valida nende nõuete alusel ning seejärel kontrollida proovi ja katseprotokolliga – mitte ainult eitajanumbrite järgi.
+data:
+  title: Materiaalse dokumendi kontrollnimekiri
+  intro: Küsige neid esemeid täpselt selle laminaadi jaoks, mille kinnitate. Üldine brošüür ei asenda mudelipõhist andmelehte ja aruannet.
+  items:
+    - Lõngadenjeer ja aluskanga ehitus
+    - PVC katte kaal (g/m2) ja laminaadi kogupaksus
+    - Kate koorumise adhesioon (N/5 cm) ja katsemeetod
+    - Tõmbetugevus ja pikenemine, lõime ja koe
+    - Rebimistugevus ja katsemeetod
+    - Külmvolditav või madalal temperatuuril toimimine
+    - UV-kiirguse või ilmastikuga kokkupuude, kui sihtturg seda nõuab
+    - Vajadusel REACH-, RoHS- või ftalaaditeatis
+    - Prinditud või värviliste pindade värvikindluse või migratsiooni andmed
+    - Mudeli ja partii jälgitavus pluss allkirjastatud aruanne
+tests:
+  title: Materjalide testid, mis on basseini seina jaoks olulised
+  intro: Materjali andmeleht on kasulik ainult siis, kui tead, millist omadust see mõõdab. Need on kaetud Drop-Stitch basseini seina puhul kõige asjakohasemad kontrollid.
+  requestLabel: 'Taotlus:'
+  rows:
+    - test: Kate koorumise adhesioon
+      why: Näitab, kui hästi on PVC kate aluskangaga seotud. Halb adhesioon võib õmbluste või voltide juurest kihistada.
+      request: Mõõdetud N/5 cm väärtus, katsemeetod, proovi suund ja läbimise kriteerium.
+    - test: Tõmbetugevus ja venivus
+      why: Kirjeldab, kuidas laminaat tõmbamisel käitub. Lõim ja kude tavaliselt erinevad.
+      request: Lõime ja koe väärtused koos ühikute ja katsestandardiga.
+    - test: Rebimisjõud
+      why: Näitab rebenemiskindlust pärast lõike või torke algust.
+      request: Katsemeetod, proovi suund ja mõõdetud väärtus.
+    - test: Külmavoltimiskindlus
+      why: Asjakohane ladustamiseks ja transportimiseks külmas kliimas.
+      request: Testi temperatuur, voltimistsüklid ja kontrollikriteeriumid.
+    - test: UV / ilmastikuolud
+      why: Välibasseinid on päikesevalguse käes. Nõuded on turuti erinevad.
+      request: Kokkupuute meetod, kestus ja aktsepteerimiskriteeriumid – vajadusel.
+    - test: Värvikindlus / migratsioon
+      why: Prinditud või värvilised pinnad võivad üle kanda või tuhmuda.
+      request: Tegeliku värvi- ja trükiprotsessi katsemeetod ja tulemus.
+  p1: Meie avaldatud FB-DSP-400 kampaania hõlmab materjali koorimise ja läbitorkamise tulemusi ning valmistoote struktuuriteste. Lugege läbi
+  link: mõõdetud tulemused ja allkirjastatud aruanded
+  p2: . Need tulemused kehtivad testitud mudeli ja partii, mitte iga SKU kohta.
+next:
+  title: Kuhu edasi minna
+  items:
+    - label: Drop-Stitch tehnoloogiakeskus
+      href: /drop-stitch-pool-technology
+      description: Kuidas keermemassiivi, seina geomeetria, surve ja keevitamine koos töötavad.
+      icon: tabler:stack-2
+    - label: Standardsed basseini spetsifikatsioonid
+      href: /products/specs
+      description: Avaldatud suurused, seinavalikud, pakitud kaalud ja soovituslikud FOB Qingdao hinnad.
+      icon: tabler:table
+    - label: Hävitavad katsetulemused
+      href: /quality-control/destructive-testing/results
+      description: FB-DSP-400 kampaania mõõdetud materjali- ja struktuuritulemused.
+      icon: tabler:report-analytics
+    - label: Veevõimsuse kalkulaator
+      href: /inflatable-pool-water-capacity
+      description: Hinnake vee mahtu ja kaalu sisemõõtmete ja täitesügavuse järgi.
+      icon: tabler:calculator
+faq:
+  title: PVC materjali KKK
+  items:
+    - q: Mida tähendab 1000D või 1500D Drop-Stitch kangas?
+      a: D on denjee, 9000 meetri lõnga mass grammides. 1000D tähendab, et lõnga lineaarne massitihedus on 1000 g 9000 m kohta; 1500D on 1500 g 9000 m kohta. See kirjeldab tugevduslõnga, mitte valmis PVC lehe paksust. Sama denjee saab katta või lamineerida erinevalt, andes erineva paksuse, kaalu, nakkuvuse ja tugevuse.
+    - q: Kas 1500D on alati parem kui 1000D?
+      a: Ei. Raskem lõng võib mõningaid omadusi parandada, kuid võib lisada ka kaalu ja maksumust. Valmis laminaadi jõudlus sõltub aluskangast, katte kaalust, nakkevõimest, stabilisaatoritest, lamineerimisprotsessist ja seina kujundusest. Hästi konstrueeritud 1000D laminaat võib ületada halvasti valmistatud 1500D laminaati. Võrrelge täielikke andmelehti ja mudelitestide tulemusi.
+    - q: Kuidas PVC katet mõõdetakse?
+      a: Tarnijad teatavad tavaliselt katte massist g/m2, laminaadi kogupaksust mm või mikronites ja mõnikord ka aluskanga massi. Küsige katsemeetodit ja seda, kas väärtus on nominaalne või mõõdetud. Ärge võrrelge ühe tarnija katte massi teise tarnija laminaadi kogukaaluga; kinnitage ühikud ja mis on kaasas.
+    - q: Millised materjalikatsed on basseini seina jaoks olulised?
+      a: Kasulikud kontrollid hõlmavad kattekihi nakkumist, tõmbetugevust ja pikenemist nii lõimel kui koel, rebenemistugevust, külmavoltimiskindlust ja UV-kiirgust või ilmastikumõju, kui turg seda nõuab. Valmistoote puhul on rõhu- ja lekkekatsed ning konstruktsioonikatsed sama olulised kui materjali andmeleht. Küsige katsestandardit, proovi orientatsiooni, konditsioneerimist ja mõõdetud väärtusi.
+    - q: Kas saate pakkuda 1000D või 1500D?
+      a: Kinnitatud on saadaolev laminaat konkreetse mudeli ja projekti jaoks. Meie avaldatud tootespetsifikatsioonis on seinamaterjal identifitseeritud kahekihilise PVC Drop-Stitch kangana; üksikasjalik kangadenier, katte kaal ja katseandmed kinnitatakse enne tootmist heakskiidetud materjali spetsifikatsioonis. Jagage oma sihtturgu, kasutusjuhtu ja toimivusnõudeid, et kohaldatavat valikut saaks üle vaadata.
+    - q: Kas avaldate ühe 1000D vs 1500D võrdluse võitja?
+      a: Ei. Võitja avaldamine ainult eitaja sildi põhjal oleks eksitav. Palume ostjatel võrrelda ostetava mudeli täielikku laminaadi spetsifikatsiooni, seinakonstruktsiooni ja katsetulemusi. Kui projekt nõuab kindlat eitajat või testläve, märkige see pakkumises ja me kinnitame, kas seda saab toetada.
+cta:
+  body: Saada sihtturg, rakendus ja kõik nõutavad materjali testimise läved. Kinnitame projekti jaoks kehtiva laminaadi ja seina spetsifikatsiooni.
+  primary: Küsi tehnilist pakkumist
+  secondary: Vaadake tehnilisi andmeid
+ai: Drop-Stitch basseinikangas on denjeer (D) 9000 meetri tugevduslõnga mass grammides. 1000D ja 1500D kirjeldavad seega lõnga, mitte valmis PVC lehe paksust. Valmis jõudlus sõltub aluskangast, katte kaalust, lamineerimisest, nakkumisest, seina kujundusest, keevitusest ja testimisest. Suurem eitaja ei ole automaatselt parem. Inflatable Pool Factory avaldatud kataloogis on seinamaterjal identifitseeritud kahekihilise PVC Drop-Stitch kangana; kohaldatav denier, katte kaal, laminaadi paksus ja katseväärtused on kinnitatud mudeli ja projekti kinnitatud materjali spetsifikatsioonis. Ostjad peaksid taotlema mõõdetud koorumise adhesiooni, tõmbe- ja venivust, rebenemistugevust, külmvoltimise jõudlust ja kõiki nõutavaid UV- või värvikindluse andmeid koos katsemeetodi ja aktsepteerimiskriteeriumitega. Avaldatud destruktiivse testi tulemused kehtivad testitud FB-DSP-400 partii, mitte iga SKU kohta.

@@ -1,0 +1,302 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Drop Stitch Pool Materials'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+  openGraph: { type: 'article' },
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: c.breadcrumb ?? c.meta?.title ?? 'Drop Stitch Pool Materials' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {c.hero.eyebrow}
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{c.hero.lead}</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href={L('/request-quotation')}
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-4 h-4" />
+          {c.hero.quote}
+        </a>
+        <a
+          href={L('/drop-stitch-pool-technology')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:stack-2" class="w-4 h-4" />
+          {c.hero.technology}
+        </a>
+      </div>
+    </header>
+
+    <div class="rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/80 dark:bg-amber-900/20 p-4 mb-10">
+      <p class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
+        <strong>{c.notice.title}</strong>
+        {c.notice.body}
+      </p>
+    </div>
+
+    <nav
+      aria-label={c.hero.eyebrow}
+      class="mb-12 sticky top-16 z-10 -mx-4 px-4 py-2.5 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-gray-100 dark:border-slate-800"
+    >
+      <ul class="flex flex-wrap gap-1.5 max-w-6xl mx-auto">
+        {
+          c.toc.map((link: any) => (
+            <li>
+              <a
+                href={link.href}
+                class="inline-block px-3 py-1.5 text-xs font-medium rounded-full text-gray-600 dark:text-slate-300 bg-gray-100 dark:bg-slate-800 hover:bg-sky-100 hover:text-primary dark:hover:bg-sky-900/50 dark:hover:text-sky-300 transition-colors"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <section id="denier" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.denier.title}
+      </h2>
+      <p class="text-base text-gray-600 dark:text-slate-400 leading-relaxed mb-5 max-w-3xl">{c.denier.intro}</p>
+      <div class="grid md:grid-cols-3 gap-4 mb-6">
+        {
+          c.denier.cards.map((card: any) => (
+            <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{card.title}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{card.body}</p>
+            </div>
+          ))
+        }
+      </div>
+      <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+        <table class="w-full text-sm min-w-[640px]">
+          <thead>
+            <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+              {
+                c.denier.headers.map((header: string) => (
+                  <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{header}</th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              c.denier.rows.map((row: any, index: number) => (
+                <tr class={index % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-200 align-top whitespace-nowrap">
+                    {row.term}
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 align-top leading-relaxed">{row.meaning}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="not-thickness" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.notThickness.title}
+      </h2>
+      <p class="text-base text-gray-600 dark:text-slate-400 leading-relaxed mb-5 max-w-3xl">{c.notThickness.intro}</p>
+      <div class="grid md:grid-cols-3 gap-4">
+        {
+          c.notThickness.cards.map((item: any) => (
+            <div class="p-5 rounded-2xl bg-slate-900 text-white">
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-300">{item.number}</span>
+              <h3 class="mt-2 text-base font-bold">{item.title}</h3>
+              <p class="mt-1 text-sm text-sky-200 font-medium">{item.value}</p>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">{item.body}</p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="mt-4 text-sm text-gray-500 dark:text-slate-400 leading-relaxed max-w-3xl">
+        {c.notThickness.p1}
+        <a
+          href={L('/drop-stitch-pool-technology#pressure')}
+          class="text-primary dark:text-sky-400 underline underline-offset-2">{c.notThickness.link}</a
+        >
+        {c.notThickness.p2}
+      </p>
+    </section>
+
+    <section id="comparison" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.comparison.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.comparison.intro}</p>
+      <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+        <table class="w-full text-sm min-w-[720px]">
+          <thead>
+            <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+              {
+                c.comparison.headers.map((header: string) => (
+                  <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{header}</th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              c.comparison.rows.map((row: any, index: number) => (
+                <tr class={index % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-200 align-top">{row.subject}</td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 align-top leading-relaxed">{row.d1000}</td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 align-top leading-relaxed">{row.d1500}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-4 rounded-xl border border-sky-100 dark:border-sky-800/60 bg-sky-50 dark:bg-sky-900/20 p-4">
+        <p class="text-sm text-sky-900 dark:text-sky-200 leading-relaxed">
+          <strong>{c.comparison.decideTitle}</strong>
+          {c.comparison.decide}
+        </p>
+      </div>
+    </section>
+
+    <section id="data" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.data.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.data.intro}</p>
+      <div class="grid md:grid-cols-2 gap-3">
+        {
+          c.data.items.map((item: string) => (
+            <div class="flex gap-3 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <Icon name="tabler:file-check" class="w-4 h-4 mt-0.5 text-primary dark:text-sky-400 shrink-0" />
+              <span class="text-sm text-gray-700 dark:text-slate-300 leading-relaxed">{item}</span>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="tests" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.tests.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.tests.intro}</p>
+      <div class="space-y-3">
+        {
+          c.tests.rows.map((row: any) => (
+            <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{row.test}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-2">{row.why}</p>
+              <p class="text-xs text-gray-500 dark:text-slate-500 leading-relaxed">
+                <span class="font-semibold text-gray-600 dark:text-slate-400">{c.tests.requestLabel}</span>{' '}
+                {row.request}
+              </p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="mt-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed max-w-3xl">
+        {c.tests.p1}
+        <a
+          href={L('/quality-control/destructive-testing/results')}
+          class="text-primary dark:text-sky-400 underline underline-offset-2">{c.tests.link}</a
+        >{c.tests.p2}
+      </p>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{c.next.title}</h2>
+      <div class="grid sm:grid-cols-2 gap-3 mt-4">
+        {
+          c.next.items.map((doc: any) => (
+            <a
+              href={L(doc.href)}
+              class="p-4 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-sky-300 dark:hover:border-sky-700 transition-colors"
+            >
+              <span class="mb-2 flex w-9 h-9 items-center justify-center rounded-lg bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300">
+                <Icon name={doc.icon} class="w-4 h-4" />
+              </span>
+              <span class="block text-sm font-semibold text-gray-900 dark:text-slate-100">{doc.label}</span>
+              <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                {doc.description}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="faq" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">
+        {c.faq.title}
+      </h2>
+      <div class="space-y-3">
+        {
+          c.faq.items.map((faq: any) => (
+            <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+                {faq.q}
+                <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                  &#9660;
+                </span>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+                {faq.a}
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mt-14 text-center">
+      <p class="text-lg text-gray-600 dark:text-slate-400 mb-5 max-w-2xl mx-auto">{c.cta.body}</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a
+          href={L('/request-quotation')}
+          class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-5 h-5" />
+          {c.cta.primary}
+        </a>
+        <a
+          href={L('/products/specs')}
+          class="inline-flex items-center justify-center gap-2 px-8 py-3.5 border border-gray-300 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:table" class="w-5 h-5" />
+          {c.cta.secondary}
+        </a>
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="materials" aria-hidden="true">
+    <p>{c.ai}</p>
+  </section>
+</Layout>

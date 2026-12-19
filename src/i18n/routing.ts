@@ -27,6 +27,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/products/specs',
   '/products/compare',
   '/drop-stitch-pool-technology',
+  '/drop-stitch-pool-materials',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {
