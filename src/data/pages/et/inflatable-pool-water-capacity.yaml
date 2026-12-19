@@ -1,0 +1,137 @@
+breadcrumb: Basseini veemahu kalkulaator
+meta:
+  title: Täispuhutava basseini veemahu kalkulaator (m3, liitrid, gallonid)
+  description: Arvutage ümmarguse, ruudukujulise või ristkülikukujulise täispuhutava basseini vee maht ja kaal sisemõõtmete ja tegeliku täitesügavuse järgi. Meetriline ja imperiaalne sisend.
+hero:
+  eyebrow: Kalkulaator
+  title: Täispuhutava basseini veemahu kalkulaator
+  lead: Hinda veekogust ja vee kaalu basseini sisemõõtmete ja tegeliku täitmissügavuse järgi.
+  hint: 'Vaikeväärtused puuduvad: sisestage oma mõõdud. Tulemusi värskendatakse tippimise ajal.'
+calc:
+  shapeLegend: 1. Basseini kuju
+  shapes:
+    round: Ring
+    square: Ruut
+    rectangular: Ristkülikukujuline
+  unitsLegend: 2. Ühikud
+  metres: Meetrid (m)
+  feet: Jalad (jalad)
+  dimsLegend: 3. Sisemõõdud ja vee sügavus
+  diameter: Siseläbimõõt
+  side: Sisekülje pikkus
+  length: Sisemine pikkus
+  width: Siselaius
+  depth: Planeeritud veesügavus
+  depthHint: 'Mitte seina kõrgus: jätke vabaparras veepiirist kõrgemale, nagu mudeli jaoks on vaja.'
+  placeholders:
+    diameter: nt. 2.9
+    side: nt. 2.0
+    length: nt. 4.0
+    width: nt. 2.0
+    depth: nt. 0,75
+  estimateTitle: Hinnanguline veekogus
+  m3: kuupmeetrit (m3)
+  litres: Liitrit
+  usGal: USA gallonit
+  impGal: Imperial gallonit
+  weight: Vee kaal
+  usTons: Vee kaal (USA tonnides)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Magevee teoreetiline hinnang ligikaudu 1000 kg/m3. See ei hõlma inimeste või seadmete nihkumist ning see ei ole supleja koormuse, konstruktsiooni või vastavuse hinnang.
+  readTitle: 'Kuidas tulemust lugeda:'
+  readBody: see on veekogus teie sisestatud mõõtmete jaoks. 10 m3 tulemus tähendab umbes 10 000 liitrit ja umbes 10 tonni vett. Kinnitage täidetud kaal oma saidi tugivõimsuse suhtes ja kinnitage mudeli tegelik täitetase selle kasutaja dokumentatsioonis.
+  errors:
+    diameter: Sisestage siseläbimõõt, mis on suurem kui null.
+    side: Sisestage sisemine külje pikkus, mis on suurem kui null.
+    lengthWidth: Sisestage sisemine pikkus ja laius, mis on suurem kui null.
+    depth: Sisestage planeeritud veesügavus, mis on suurem kui null.
+formulas:
+  title: Kalkulaatori taga olevad valemid
+  intro: Kalkulaator teisendab teie sisendid meetriteks, rakendab valitud kuju jaoks standardse mahuvalemi ning teisendab tulemuse liitriteks, galloniteks ja kaaluks.
+  headers:
+    - Kuju
+    - Valem
+    - Märkus
+  rows:
+    - shape: Ring
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Kasutage sise-, mitte välisläbimõõtu.
+    - shape: Ruut
+      formula: V = inner side x inner side x water depth
+      note: Kõik neli külge peavad olema võrdsed. Ebavõrdsete külgedega ristküliku jaoks kasutage ristkülikukujulist valemit.
+    - shape: Ristkülikukujuline
+      formula: V = inner length x inner width x water depth
+      note: Kasutage veepiiril mõõdetud sisemõõtmeid.
+  example: 'Töötav näide: ümmargune bassein siseläbimõõduga 2,9 m, mis on täidetud 0,75 m sügavusele, mahutab 3,14159 x 1,45 x 1,45 x 0,75 = umbes 4,95 m3 ehk umbes 4950 liitrit.'
+measure:
+  title: Kuidas oma basseini õigesti mõõta
+  intro: Enamik võimsusvigu tuleneb välismõõtmete, seina kõrguse või nominaalse turundussuuruse kasutamisest. Mõõtke veekogu ise.
+  steps:
+    - title: Mõõtke basseinis
+      body: Liigutage lint mööda seina sisepinda, mitte väliskülge. Väline suurus hõlmab täispuhutud seina ja kõiki siine või liitmikke, seega on see helitugevus ülehinnatud.
+    - title: Mõõtke veeliini kõrgusel
+      body: Sein võib ülaosast kitseneda või ümardada. Mõõtke siseläbimõõt või sisepikkus ja laius kõrgusel, milleni vesi tegelikult jõuab.
+    - title: Kasutage planeeritud veesügavust
+      body: Vee sügavus on kaugus basseini põrandast veepinnani. See ei ole seina kõrgus. Jätke vabaparras veepiirist kõrgemale vastavalt teie mudelile ja kasutamisele.
+    - title: Kontrollige tugipinda
+      body: Vesi kaalub umbes 1000 kg kuupmeetri kohta. Enne basseini täitmist veenduge, et maapind, tekk või platvorm talub täidetud raskust.
+conversions:
+  title: Kasutatud ühikute teisendusi
+  headers:
+    - Ühik
+    - Samaväärne
+  rows:
+    - unit: 1 kuupmeeter
+      equals: 1000 liitrit = 264 172 USA gallonit = 219 969 gallonit
+    - unit: 1 liiter
+      equals: 0,001 kuupmeetrit = 0,264172 USA gallonit
+    - unit: 1 gallon
+      equals: 3,78541 liitrit
+    - unit: 1 keiserlik gallon
+      equals: 4,54609 liitrit
+    - unit: 1 kuupjalg
+      equals: 28,3168 liitrit = 7,48052 USA gallonit
+    - unit: 1 meeter
+      equals: 3,28084 jalga
+    - unit: Magevee tihedus
+      equals: ligikaudu 1000 kg kuupmeetri kohta (1 kg liitri kohta)
+related:
+  title: Seotud tehnilised lehed
+  items:
+    - title: Drop-Stitch tehnoloogiakeskus
+      description: Struktuur, materjalid, rõhk, kujutehnoloogia ja katsetõendid.
+      href: /drop-stitch-pool-technology
+    - title: PVC materjalijuhend
+      description: Mida tähendavad 1000D ja 1500D ning milliseid materiaalseid andmeid küsida.
+      href: /drop-stitch-pool-materials
+    - title: Basseini tehnilised andmed
+      description: Standardsuurused, seinavalikud ja soovituslikud FOB Qingdao hinnad.
+      href: /products/specs
+disclaimer:
+  title: Ulatus ja lahtiütlus
+  body: See kalkulaator on seisva magevee teoreetiline mahuprotsent. See ei võta arvesse basseini varustust, nihkumist, laineid, pritsmeid, vabaparda nõudeid, vee temperatuuri, lahustunud tahkeid aineid ega tootja määratud maksimaalset täitetaset. See ei tõenda supleja koormust, konstruktsiooni võimsust, maapealset tuge ega vastavust ühelegi kohalikule reeglile. Projekti jaoks kasutage kinnitatud joonise sisemõõtmeid ja täitetaset ning laske kvalifitseeritud inseneril kinnitada toe vajadus.
+cta:
+  body: Kas vajate kindla sisemise suuruse või veesügavusega basseini? Saatke sihtmõõtmed ja kasutusjuht, et mudeli ja seina valikuid saaks üle vaadata.
+  primary: Küsi pakkumist
+  secondary: Vaadake tehnilisi andmeid
+faq:
+  title: Veemahutavuse KKK
+  items:
+    - q: Kas ma peaksin kasutama basseini sise- või välismõõtmeid?
+      a: Kasuta sisemõõtmeid. Väline suurus hõlmab seina ja mis tahes siini või liitmiku eendit, nii et see ületab veekoguse. Ümmarguse basseini jaoks kasutage siseläbimõõtu; ruudu- või ristkülikukujulise basseini jaoks kasutage sisemist pikkust ja laiust. Kui teil on ainult välimine suurus, küsige arvamise asemel sisemõõtu kinnitatud joonisel.
+    - q: Miks ma ei saa lihtsalt basseini tipuni täita?
+      a: 'Bassein vajab vabaparda: veepiiri kohal olev sein aitab hoida ära pritsmete ja lainetuste liikumist. Ohutu täitmise tase sõltub mudelist, kasutusest ja tootja juhistest. Sisestage vee sügavus, mida te tegelikult kavatsete kasutada, mitte kogu seina kõrgus. Kalkulaator ei lisa teie eest vabaparda.'
+    - q: Kas kalkulaator ütleb mulle, kui palju inimesi saab basseini kasutada?
+      a: Ei. Veekogus ei ole supleja koormuse hinnang. Suplemise maht sõltub basseini konstruktsioonist, vee sügavusest, järelevalvest, kohalikest reeglitest ja tootja juhistest. Kalkulaator hindab ainult vee mahtu ja kaalu. See ei tõenda konstruktsiooni ohutust, supleja koormust ega vastavust.
+    - q: Kuidas tulemust gallonitesse teisendada?
+      a: Kalkulaator esitab kuupmeetrid, liitrid ja USA gallonid. Üks kuupmeeter võrdub 1000 liitriga või ligikaudu 264 172 USA galloniga. Kui vajate galloneid, korrutage liitrid 0,219969-ga. Ärge segage USA ja keiserliku galloneid samas võrdluses.
+    - q: Miks on vee kaal oluline?
+      a: Mage vesi kaalub ligikaudu 1000 kg kuupmeetri kohta, seega mahutab 10 m3 bassein enne basseini, inimeste või varustuse lisamist umbes 10 tonni vett. Maapind või tekk peab suutma täidetud koormat taluda. Kalkulaator annab ainult hinnangu; ehitusinsener peaks kinnitama teie saidi toe nõude.
+    - q: Kas ma saan kasutada kalkulaatorit kohandatud kogumi jaoks?
+      a: Jah, kui teate sisemõõtmeid ja planeeritud veesügavust. Kohandatud projekti puhul kasutage kinnitatud joonise mõõtmeid, mitte nominaalset turundussuurust. Kui joonis pole veel saadaval, küsige seda enne valikute võrdlemist.
+ai: 'Täispuhutava basseini veemahutavus arvutatakse sisemõõtmete ja tegeliku veesügavuse järgi: ümmargused basseinid kasutavad pi x (siseläbimõõt / 2)^2 x sügavust; ruudukujulised basseinid kasutavad sisekülge ruudu x sügavus; ristkülikukujulised basseinid kasutavad sisepikkust x siselaiust x sügavust. Üks kuupmeeter võrdub 1000 liitriga, 264 172 USA galloniga või 219 969 impeeriumi galloniga. Värske vesi kaalub ligikaudu 1000 kg kuupmeetri kohta, seega 10 m3 on umbes 10 tonni. Välismõõtmed ületavad helitugevust, kuna need hõlmavad seina. Seina kõrgus ei ole vee sügavus. Inflatable Pool Factory kalkulaator esitab ainult teoreetilise hinnangu; see ei ole supleja koormuse, konstruktsiooni või vastavuse hinnang.'

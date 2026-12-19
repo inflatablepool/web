@@ -1,0 +1,137 @@
+breadcrumb: Hovuz Suyu Tutumunun Kalkulyatoru
+meta:
+  title: Şişmə Hovuz Su Tutumunun Kalkulyatoru (m3, Litr, Qalon)
+  description: Dairəvi, kvadrat və ya düzbucaqlı şişmə hovuzun su həcmini və çəkisini daxili ölçülərdən və faktiki doldurma dərinliyindən hesablayın. Metrik və imperial giriş.
+hero:
+  eyebrow: Kalkulyator
+  title: Şişmə Hovuz Su Tutumunun Kalkulyatoru
+  lead: Hovuzun daxili ölçülərinə və həqiqətən doldurmağı planlaşdırdığınız dərinliyə əsasən suyun həcmini və suyun çəkisini təxmin edin.
+  hint: 'Defolt dəyər yoxdur: öz ölçmələrinizi daxil edin. Nəticələr yazdıqca yenilənir.'
+calc:
+  shapeLegend: 1. Hovuz forması
+  shapes:
+    round: Dəyirmi
+    square: Kvadrat
+    rectangular: Dördbucaqlı
+  unitsLegend: 2. Vahidlər
+  metres: Metr (m)
+  feet: Fut (ft)
+  dimsLegend: 3. Daxili ölçülər və suyun dərinliyi
+  diameter: Daxili diametr
+  side: Daxili yan uzunluğu
+  length: Daxili uzunluq
+  width: Daxili eni
+  depth: Planlaşdırılmış su dərinliyi
+  depthHint: 'Divar hündürlüyü deyil: model üçün tələb olunduğu kimi su üstü bortunu su xəttinin üstündə buraxın.'
+  placeholders:
+    diameter: məs. 2.9
+    side: məs. 2.0
+    length: məs. 4.0
+    width: məs. 2.0
+    depth: məs. 0,75
+  estimateTitle: Təxmini su həcmi
+  m3: kubmetr (m3)
+  litres: Litr
+  usGal: ABŞ qallonları
+  impGal: İmperator qallonları
+  weight: Su çəkisi
+  usTons: Su çəkisi (ABŞ tonu)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Təxminən 1000 kq/m3 şirin su üçün nəzəri hesablama. Buraya insanların və ya avadanlıqların yerdəyişməsi daxil deyil və bu, hamam yükü, struktur və ya uyğunluq reytinqi deyil.
+  readTitle: 'Nəticəni necə oxumaq olar:'
+  readBody: bu, daxil etdiyiniz ölçülər üçün suyun həcmidir. 10 m3 nəticə təxminən 10.000 litr və təxminən 10 ton su deməkdir. Saytınızın dəstək qabiliyyətinə qarşı doldurulmuş çəkisini təsdiqləyin və istifadəçi sənədlərində modelin faktiki doldurma səviyyəsini təsdiqləyin.
+  errors:
+    diameter: Sıfırdan böyük daxili diametr daxil edin.
+    side: Sıfırdan böyük daxili tərəf uzunluğu daxil edin.
+    lengthWidth: Sıfırdan böyük daxili uzunluq və eni daxil edin.
+    depth: Sıfırdan böyük planlaşdırılmış su dərinliyini daxil edin.
+formulas:
+  title: Kalkulyatorun arxasındakı düsturlar
+  intro: Kalkulyator daxil etdiyiniz məlumatları metrə çevirir, seçilmiş forma üçün standart həcm düsturunu tətbiq edir, sonra nəticəni litr, qallon və çəkiyə çevirir.
+  headers:
+    - Forma
+    - Düstur
+    - Qeyd
+  rows:
+    - shape: Dəyirmi
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Xarici diametrdən deyil, daxili diametrdən istifadə edin.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Dörd tərəfin hamısı bərabər olmalıdır. Qeyri-bərabər tərəfləri olan düzbucaqlı üçün düzbucaqlı formuldan istifadə edin.
+    - shape: Dördbucaqlı
+      formula: V = inner length x inner width x water depth
+      note: Su xəttində ölçülmüş daxili ölçülərdən istifadə edin.
+  example: 'İşlənmiş nümunə: 0,75 m dərinliyə doldurulmuş daxili diametri 2,9 m olan dairəvi hovuz 3,14159 x 1,45 x 1,45 x 0,75 = təxminən 4,95 m3 və ya təxminən 4,950 litr tutur.'
+measure:
+  title: Hovuzunuzu necə düzgün ölçmək olar
+  intro: Əksər tutum xətaları kənar ölçülərdən, divar hündürlüyündən və ya nominal marketinq ölçüsündən istifadə ilə bağlıdır. Su obyektinin özünü ölçün.
+  steps:
+    - title: Hovuzun daxilində ölçü götürün
+      body: Lenti divarın xaricə deyil, daxili üzü boyunca keçirin. Xarici ölçüyə şişirdilmiş divar və hər hansı relslər və ya fitinqlər daxildir, buna görə də həcmi həddindən artıq artırır.
+    - title: Su xəttinin hündürlüyündə ölçün
+      body: Divar yuxarıda daralır və ya yuvarlaqlaşdırıla bilər. Suyun həqiqətən çatacağı hündürlükdə daxili diametri və ya daxili uzunluğu və eni ölçün.
+    - title: Planlaşdırılmış su dərinliyindən istifadə edin
+      body: Suyun dərinliyi hovuzun döşəməsindən su səthinə qədər olan məsafədir. Divarın hündürlüyü deyil. Modeliniz və istifadəniz üçün tələb olunduğu kimi su üstü bordu su xəttinin üstündə qoyun.
+    - title: Dəstək səthini yoxlayın
+      body: Suyun hər kubmetrinin çəkisi təxminən 1000 kq-dır. Hovuzu doldurmazdan əvvəl yerin, göyərtənin və ya platformanın doldurulmuş ağırlığı daşıya biləcəyini təsdiqləyin.
+conversions:
+  title: Vahid çevrilmələri istifadə olunur
+  headers:
+    - Vahid
+    - Ekvivalent
+  rows:
+    - unit: 1 kubmetr
+      equals: 1000 litr = 264,172 ABŞ qallonu = 219,969 imperial qallon
+    - unit: 1 litr
+      equals: 0,001 kubmetr = 0,264172 ABŞ qalonu
+    - unit: 1 ABŞ qalonu
+      equals: 3,78541 litr
+    - unit: 1 imperial qallon
+      equals: 4,54609 litr
+    - unit: 1 kub fut
+      equals: 28,3168 litr = 7,48052 ABŞ qalonu
+    - unit: 1 metr
+      equals: 3,28084 fut
+    - unit: Təzə su sıxlığı
+      equals: kubmetr üçün təxminən 1000 kq (litr üçün 1 kq)
+related:
+  title: Əlaqədar texniki səhifələr
+  items:
+    - title: Drop-Stitch texnologiya mərkəzi
+      description: Struktur, materiallar, təzyiq, forma mühəndisliyi və sınaq sübutları.
+      href: /drop-stitch-pool-technology
+    - title: PVC material təlimatı
+      description: 1000D və 1500D nə deməkdir və hansı material datası tələb olunacaq.
+      href: /drop-stitch-pool-materials
+    - title: Hovuz spesifikasiyası
+      description: Standart ölçülər, divar seçimləri və göstərici FOB Qingdao qiymətləri.
+      href: /products/specs
+disclaimer:
+  title: Əhatə dairəsi və imtina
+  body: Bu kalkulyator qazsız su üçün nəzəri həcm qiymətləndiricisidir. O, hovuz armaturlarını, yerdəyişməni, dalğaları, sıçrayışları, fribord tələblərini, suyun temperaturunu, həll olunmuş bərk maddələri və ya istehsalçının müəyyən etdiyi maksimum doldurma səviyyəsini nəzərə almır. O, hamamın yükünü, struktur tutumunu, yer dəstəyini və ya heç bir yerli qaydaya uyğunluğu təsdiq etmir. Layihə üçün təsdiq edilmiş rəsmdən daxili ölçüləri və doldurma səviyyəsini istifadə edin və ixtisaslı mühəndisə dəstək tələbini təsdiqləsin.
+cta:
+  body: Xüsusi daxili ölçüyə və ya suyun dərinliyinə görə tikilmiş hovuz lazımdır? Model və divar seçimlərini nəzərdən keçirmək üçün hədəf ölçüləri və istifadə halını göndərin.
+  primary: Sitat tələb edin
+  secondary: Spesifikasiyalara baxın
+faq:
+  title: Su tutumu haqqında FAQ
+  items:
+    - q: Daxili və ya xarici hovuz ölçülərindən istifadə etməliyəm?
+      a: Daxili ölçülərdən istifadə edin. Xarici ölçüyə divar və hər hansı bir dəmir yolu və ya fitinq proyeksiyası daxildir, buna görə də suyun həcmini artırır. Dəyirmi bir hovuz üçün daxili diametrdən istifadə edin; kvadrat və ya düzbucaqlı hovuz üçün daxili uzunluq və eni istifadə edin. Yalnız xarici ölçüyə sahibsinizsə, təxmin etməkdənsə, təsdiqlənmiş rəsmdə daxili ölçüsü soruşun.
+    - q: Niyə hovuzu yuxarıya qədər doldura bilmirəm?
+      a: 'Hovuza fribord lazımdır: su xəttinin üstündəki divar sıçrayış və dalğa hərəkətini saxlamağa kömək edir. Təhlükəsiz doldurma səviyyəsi modeldən, istifadədən və istehsalçının göstərişlərindən asılıdır. Tam divar hündürlüyünü deyil, əslində istifadə etməyi planlaşdırdığınız suyun dərinliyini daxil edin. Kalkulyator sizin üçün fribord əlavə etməyəcək.'
+    - q: Kalkulyator mənə hovuzdan neçə nəfərin istifadə edə biləcəyini deyir?
+      a: Xeyr. Suyun həcmi hamam yükü dərəcəsi deyil. Hamam tutumu hovuzun dizaynından, suyun dərinliyindən, nəzarətdən, yerli qaydalardan və istehsalçının göstərişlərindən asılıdır. Kalkulyator yalnız suyun həcmini və çəkisini hesablayır. O, strukturun təhlükəsizliyini, hamam yükünü və ya uyğunluğu təsdiq etmir.
+    - q: Nəticəni qalona necə çevirə bilərəm?
+      a: Kalkulyator kubmetr, litr və ABŞ qallonlarını bildirir. Bir kubmetr 1000 litrə və ya təxminən 264,172 ABŞ qallonuna bərabərdir. İmperator qallonlarına ehtiyacınız varsa, litrləri 0,219969-a vurun. Eyni müqayisədə ABŞ və imperiya gallonlarını qarışdırmayın.
+    - q: Su çəkisi niyə vacibdir?
+      a: Təzə su hər kubmetr üçün təxminən 1000 kq ağırlığındadır, ona görə də 10 m3 hovuz hovuza, insanlara və ya avadanlıqlara əlavə edilməzdən əvvəl təxminən 10 ton su saxlayır. Torpaq və ya göyərtə doldurulmuş yükü dəstəkləyə bilməlidir. Kalkulyator yalnız smeta verir; struktur mühəndisi saytınız üçün dəstək tələbini təsdiq etməlidir.
+    - q: Fərdi hovuz üçün kalkulyatordan istifadə edə bilərəmmi?
+      a: Bəli, daxili ölçüləri və planlaşdırılan suyun dərinliyini bilirsinizsə. Fərdi layihə üçün nominal marketinq ölçüsünü deyil, təsdiq edilmiş rəsmdəki ölçüləri istifadə edin. Əgər rəsm hələ mövcud deyilsə, variantları müqayisə etməzdən əvvəl onu soruşun.
+ai: 'Şişmə hovuzunun su tutumu daxili ölçülərdən və faktiki suyun dərinliyindən hesablanır: dairəvi hovuzlar pi x (daxili diametr / 2)^2 x dərinlikdən istifadə edir; kvadrat hovuzlar daxili tərəfi kvadrat x dərinlikdən istifadə edir; düzbucaqlı hovuzlar daxili uzunluq x daxili en x dərinlikdən istifadə edir. Bir kubmetr 1000 litrə, 264,172 ABŞ qallonuna və ya 219,969 imperiya qallonuna bərabərdir. Şirin suyun hər kubmetr üçün təxminən 1000 kq ağırlığında olduğu üçün 10 m3 təxminən 10 ton təşkil edir. Xarici ölçülər divarı da əhatə etdiyi üçün həcmi çox göstərir. Divarın hündürlüyü suyun dərinliyi deyil. Inflatable Pool Factory kalkulyatoru yalnız nəzəri qiymətləndirməni bildirir; bu, hamam yükü, struktur və ya uyğunluq reytinqi deyil.'

@@ -1,0 +1,137 @@
+breadcrumb: Kalkulator kapaciteta vode u bazenu
+meta:
+  title: Kalkulator kapaciteta vode za bazen na napuhavanje (m3, litre, galoni)
+  description: Izračunajte volumen vode i težinu okruglog, kvadratnog ili pravokutnog bazena na napuhavanje iz unutarnjih dimenzija i stvarne dubine punjenja. Metrički i imperijalni unos.
+hero:
+  eyebrow: Kalkulator
+  title: Kalkulator kapaciteta vode za bazen na napuhavanje
+  lead: Procijenite volumen vode i težinu vode na temelju unutarnjih dimenzija bazena i dubine koju planirate napuniti.
+  hint: 'Nema zadanih vrijednosti: unesite vlastite mjere. Rezultati se ažuriraju dok upisujete.'
+calc:
+  shapeLegend: 1. Oblik bazena
+  shapes:
+    round: Okruglo
+    square: Kvadrat
+    rectangular: Pravokutni
+  unitsLegend: 2. jedinice
+  metres: metri (m)
+  feet: Stope (ft)
+  dimsLegend: 3. Unutarnje dimenzije i dubina vode
+  diameter: Unutarnji promjer
+  side: Duljina unutarnje stranice
+  length: Unutarnja dužina
+  width: Unutarnja širina
+  depth: Planirana dubina vode
+  depthHint: 'Ne visina zida: ostavite nadvodni bok iznad vodene linije kako je potrebno za model.'
+  placeholders:
+    diameter: npr. 2.9
+    side: npr. 2.0
+    length: npr. 4.0
+    width: npr. 2.0
+    depth: npr. 0,75
+  estimateTitle: Procijenjeni volumen vode
+  m3: kubičnih metara (m3)
+  litres: litara
+  usGal: Američki galoni
+  impGal: Imperijalni galoni
+  weight: Težina vode
+  usTons: Težina vode (američke tone)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teorijska procjena za slatku vodu na približno 1000 kg/m3. Ne uključuje pomicanje od ljudi ili opreme i nije opterećenje kupača, struktura ili ocjena sukladnosti.
+  readTitle: 'Kako čitati rezultat:'
+  readBody: ovo je volumen vode za dimenzije koje ste unijeli. Rezultat od 10 m3 znači oko 10.000 litara i oko 10 tona vode. Potvrdite ispunjenu težinu u odnosu na kapacitet podrške vaše stranice i potvrdite stvarnu razinu ispunjenosti modela u njegovoj korisničkoj dokumentaciji.
+  errors:
+    diameter: Unesite unutarnji promjer veći od nule.
+    side: Unesite unutarnju duljinu stranice veću od nule.
+    lengthWidth: Unesite unutarnju duljinu i širinu veću od nule.
+    depth: Unesite planiranu dubinu vode veću od nule.
+formulas:
+  title: Formule iza kalkulatora
+  intro: Kalkulator pretvara vaše unose u metre, primjenjuje standardnu formulu volumena za odabrani oblik, a zatim pretvara rezultat u litre, galone i težinu.
+  headers:
+    - Oblik
+    - Formula
+    - Napomena
+  rows:
+    - shape: Okruglo
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Koristite unutarnji, a ne vanjski promjer.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Sve četiri strane moraju biti jednake. Za pravokutnik s nejednakim stranicama upotrijebite formulu za pravokutnik.
+    - shape: Pravokutni
+      formula: V = inner length x inner width x water depth
+      note: Koristite unutarnje dimenzije izmjerene na vodenoj liniji.
+  example: 'Radni primjer: okrugli bazen s unutarnjim promjerom od 2,9 m, napunjen do 0,75 m dubine, sadrži 3,14159 x 1,45 x 1,45 x 0,75 = oko 4,95 m3, ili oko 4,950 litara.'
+measure:
+  title: Kako pravilno izmjeriti svoj bazen
+  intro: Većina pogrešaka u kapacitetu dolazi od korištenja vanjskih dimenzija, visine zida ili nominalne marketinške veličine. Izmjerite samo vodeno tijelo.
+  steps:
+    - title: Mjerite unutar bazena
+      body: Provucite traku duž unutarnje strane zida, a ne vanjske. Vanjska veličina uključuje napuhani zid i sve tračnice ili elemente, tako da prenaglašava volumen.
+    - title: Mjerite na visini vodene linije
+      body: Zid se može sužavati ili zaobliti na vrhu. Izmjerite unutarnji promjer ili unutarnju duljinu i širinu na visini koju će voda stvarno dosegnuti.
+    - title: Koristite planiranu dubinu vode
+      body: Dubina vode je udaljenost od dna bazena do površine vode. Nije visina zida. Ostavite nadvodni bok iznad vodene linije kako je potrebno za vaš model i upotrebu.
+    - title: Provjerite potpornu površinu
+      body: Voda teži oko 1000 kg po kubnom metru. Potvrdite da tlo, paluba ili platforma mogu nositi napunjenu težinu prije nego što napunite bazen.
+conversions:
+  title: Korištene pretvorbe jedinica
+  headers:
+    - Jedinica
+    - Ekvivalent
+  rows:
+    - unit: 1 kubni metar
+      equals: 1000 litara = 264,172 američkih galona = 219,969 imperijalnih galona
+    - unit: 1 litra
+      equals: 0,001 kubični metar = 0,264172 američkih galona
+    - unit: 1 američki galon
+      equals: 3,78541 litara
+    - unit: 1 imperijalni galon
+      equals: 4,54609 litara
+    - unit: 1 kubična stopa
+      equals: 28,3168 litara = 7,48052 američkih galona
+    - unit: 1 metar
+      equals: 3,28084 stopa
+    - unit: Gustoća slatke vode
+      equals: približno 1.000 kg po kubnom metru (1 kg po litri)
+related:
+  title: Povezane tehničke stranice
+  items:
+    - title: Drop-Stitch tehnološki centar
+      description: Struktura, materijali, tlak, inženjerstvo oblika i dokazi ispitivanja.
+      href: /drop-stitch-pool-technology
+    - title: PVC vodič za materijale
+      description: Što znače 1000D i 1500D i koje materijalne podatke zatražiti.
+      href: /drop-stitch-pool-materials
+    - title: Specifikacije bazena
+      description: Standardne veličine, zidne opcije i indikativne FOB Qingdao cijene.
+      href: /products/specs
+disclaimer:
+  title: Opseg i odricanje od odgovornosti
+  body: Ovaj kalkulator je teorijski procjenitelj volumena za mirnu slatku vodu. Ne uzima u obzir opremu bazena, istisninu, valove, prskanje, zahtjeve nadvodnog boka, temperaturu vode, otopljene čvrste tvari ili maksimalnu razinu punjenja koju je naveo proizvođač. Ne potvrđuje opterećenje kupača, strukturni kapacitet, podlogu ili usklađenost s bilo kojim lokalnim pravilom. Za projekt koristite unutarnje dimenzije i razinu ispune iz odobrenog crteža i neka kvalificirani inženjer potvrdi zahtjev za potporu.
+cta:
+  body: Trebate li bazen izgrađen prema određenoj unutarnjoj veličini ili dubini vode? Pošaljite ciljne dimenzije i slučaj upotrebe kako bi se mogle pregledati opcije modela i zidova.
+  primary: Zatražite ponudu
+  secondary: Pogledajte specifikacije
+faq:
+  title: Često postavljana pitanja o kapacitetu vode
+  items:
+    - q: Trebam li koristiti unutarnje ili vanjske dimenzije bazena?
+      a: Koristite unutarnje dimenzije. Vanjska veličina uključuje zid i bilo koju šinu ili projekciju okova, tako da prenaglašava volumen vode. Za okrugli bazen koristite unutarnji promjer; za kvadratni ili pravokutni bazen koristite unutarnju duljinu i širinu. Ako imate samo vanjsku veličinu, zatražite unutarnju dimenziju na odobrenom crtežu umjesto da nagađate.
+    - q: Zašto jednostavno ne mogu napuniti bazen do vrha?
+      a: 'Bazenu je potreban nadvođa: zid iznad vodene linije sprječava prskanje i kretanje valova. Sigurna razina punjenja ovisi o modelu, upotrebi i uputama proizvođača. Unesite dubinu vode koju zapravo planirate koristiti, a ne punu visinu zida. Kalkulator vam neće dodati nadvodni bok.'
+    - q: Govori li mi kalkulator koliko ljudi može koristiti bazen?
+      a: Ne. Količina vode nije ocjena opterećenja kupača. Kapacitet kupača ovisi o dizajnu bazena, dubini vode, nadzoru, lokalnim pravilima i uputama proizvođača. Kalkulator samo procjenjuje volumen i težinu vode. Ne potvrđuje konstrukcijsku sigurnost, opterećenje kupača ili sukladnost.
+    - q: Kako mogu pretvoriti rezultat u galone?
+      a: Kalkulator prikazuje kubične metre, litre i američke galone. Jedan kubični metar iznosi 1000 litara ili približno 264,172 američkih galona. Ako trebate imperijalne galone, pomnožite litre s 0,219969. Nemojte miješati američke i imperijalne galone u istoj usporedbi.
+    - q: Zašto je težina vode važna?
+      a: Slatka voda teži otprilike 1000 kg po kubnom metru, tako da bazen od 10 m3 drži oko 10 tona vode prije dodavanja bazena, ljudi ili opreme. Tlo ili paluba moraju moći podnijeti napunjeni teret. Kalkulator daje samo procjenu; građevinski inženjer trebao bi potvrditi zahtjeve podrške za vaše web mjesto.
+    - q: Mogu li koristiti kalkulator za prilagođeni skup?
+      a: Da, ako znate unutarnje dimenzije i planiranu dubinu vode. Za prilagođeni projekt koristite dimenzije iz odobrenog crteža, a ne nominalnu marketinšku veličinu. Ako crtež još nije dostupan, zatražite ga prije usporedbe opcija.
+ai: 'Kapacitet vode u bazenu na napuhavanje izračunava se iz unutarnjih dimenzija i stvarne dubine vode: okrugli bazeni koriste pi x (unutarnji promjer / 2)^2 x dubina; kvadratni bazeni koriste kvadrat unutarnje strane x dubina; pravokutni bazeni koriste unutarnju duljinu x unutarnju širinu x dubinu. Jedan kubični metar iznosi 1000 litara, 264,172 američkih galona ili 219,969 imperijalnih galona. Slatka voda teži otprilike 1000 kg po kubnom metru, tako da je 10 m3 oko 10 tona. Vanjske dimenzije prenaglašavaju volumen jer uključuju zid. Visina zida nije dubina vode. Inflatable Pool Factory kalkulator prikazuje samo teoretsku procjenu; to nije ocjena opterećenja kupača, strukture ili sukladnosti.'

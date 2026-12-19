@@ -1,0 +1,137 @@
+breadcrumb: Havuz Suyu Kapasitesi Hesaplayıcı
+meta:
+  title: Şişme Havuz Suyu Kapasitesi Hesaplayıcı (m3, Litre, Galon)
+  description: Yuvarlak, kare veya dikdörtgen bir şişirilebilir havuzun su hacmini ve ağırlığını iç boyutlardan ve gerçek dolum derinliğinden hesaplayın. Metrik ve emperyal giriş.
+hero:
+  eyebrow: Hesap Makinesi
+  title: Şişme Havuz Suyu Kapasitesi Hesaplayıcı
+  lead: Havuzun iç boyutlarına ve doldurmayı planladığınız derinliğe göre su hacmini ve su ağırlığını tahmin edin.
+  hint: 'Varsayılan değer yok: kendi ölçümlerinizi girin. Sonuçlar siz yazdıkça güncellenir.'
+calc:
+  shapeLegend: 1. Havuz şekli
+  shapes:
+    round: Yuvarlak
+    square: Kare
+    rectangular: Dikdörtgen
+  unitsLegend: 2. Birimler
+  metres: Metre (m)
+  feet: Feet (ft)
+  dimsLegend: 3. İç boyutlar ve su derinliği
+  diameter: İç çap
+  side: İç kenar uzunluğu
+  length: İç uzunluk
+  width: İç genişlik
+  depth: Planlanan su derinliği
+  depthHint: 'Duvar yüksekliği değil: model için gerektiği gibi fribordu su hattının üzerinde bırakın.'
+  placeholders:
+    diameter: örn. 2.9
+    side: örn. 2.0
+    length: örn. 4.0
+    width: örn. 2.0
+    depth: ör. 0,75
+  estimateTitle: Tahmini su hacmi
+  m3: metreküp (m3)
+  litres: Litre
+  usGal: ABD galonu
+  impGal: İmparatorluk galonu
+  weight: Su ağırlığı
+  usTons: Su ağırlığı (ABD tonu)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Tatlı su için yaklaşık 1.000 kg/m3 teorik tahmin. İnsanların veya ekipmanın neden olduğu yer değişimini içermez ve yüzücü yükü, yapısal veya uyumluluk derecelendirmesi değildir.
+  readTitle: 'Sonuç nasıl okunur:'
+  readBody: bu, girdiğiniz boyutlar için suyun hacmidir. 10 m3'lük bir sonuç, yaklaşık 10.000 litre ve yaklaşık 10 ton su anlamına gelir. Doldurulan ağırlığı sitenizin destek kapasitesine göre doğrulayın ve modelin gerçek dolum seviyesini kullanıcı belgelerinde doğrulayın.
+  errors:
+    diameter: Sıfırdan büyük bir iç çap girin.
+    side: Sıfırdan büyük bir iç kenar uzunluğu girin.
+    lengthWidth: Sıfırdan büyük bir iç uzunluk ve genişlik girin.
+    depth: Sıfırdan büyük planlanmış bir su derinliği girin.
+formulas:
+  title: Hesap makinesinin arkasındaki formüller
+  intro: Hesap makinesi girdilerinizi metreye dönüştürür, seçilen şekil için standart hacim formülünü uygular ve ardından sonucu litre, galon ve ağırlığa dönüştürür.
+  headers:
+    - Şekil
+    - Formül
+    - Not
+  rows:
+    - shape: Yuvarlak
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Dış çapı değil iç çapı kullanın.
+    - shape: Kare
+      formula: V = inner side x inner side x water depth
+      note: Dört kenarın tamamı eşit olmalıdır. Kenarları eşit olmayan bir dikdörtgen için dikdörtgen formülünü kullanın.
+    - shape: Dikdörtgen
+      formula: V = inner length x inner width x water depth
+      note: Su hattında ölçülen iç boyutları kullanın.
+  example: 'Çalışılan örnek: iç çapı 2,9 m, derinliği 0,75 m olan yuvarlak bir havuz 3,14159 x 1,45 x 1,45 x 0,75 = yaklaşık 4,95 m3 veya yaklaşık 4.950 litre tutar.'
+measure:
+  title: Havuzunuzu doğru şekilde nasıl ölçebilirsiniz?
+  intro: Kapasite hatalarının çoğu dış boyutların, duvar yüksekliğinin veya nominal pazarlama boyutunun kullanılmasından kaynaklanır. Su kütlesinin kendisini ölçün.
+  steps:
+    - title: Havuz içinde ölçüm yapın
+      body: Bandı duvarın dışından değil, iç yüzünden geçirin. Dış boyut, şişirilmiş duvarı ve tüm rayları veya bağlantı parçalarını içerir, dolayısıyla hacmi olduğundan fazla gösterir.
+    - title: Su hattı yüksekliğinde ölçüm yapın
+      body: Duvarın üst kısmı sivrilen veya yuvarlak olabilir. Suyun gerçekten ulaşacağı yükseklikte iç çapı veya iç uzunluğu ve genişliği ölçün.
+    - title: Planlanan su derinliğini kullan
+      body: Su derinliği havuz tabanından su yüzeyine olan mesafedir. Duvar yüksekliği değil. Modeliniz ve kullanımınız için gerektiği gibi fribordu su hattının üzerinde bırakın.
+    - title: Destek yüzeyini kontrol edin
+      body: Suyun ağırlığı metreküp başına yaklaşık 1.000 kg'dır. Havuzu doldurmadan önce zeminin, güvertenin veya platformun dolu ağırlığı taşıyabildiğinden emin olun.
+conversions:
+  title: Kullanılan birim dönüşümleri
+  headers:
+    - Birim
+    - Eşdeğer
+  rows:
+    - unit: 1 metreküp
+      equals: 1.000 litre = 264,172 ABD galonu = 219,969 İngiliz galonu
+    - unit: 1 litre
+      equals: 0,001 metreküp = 0,264172 ABD galonu
+    - unit: 1 ABD galonu
+      equals: 3,78541 litre
+    - unit: 1 İngiliz galonu
+      equals: 4,54609 litre
+    - unit: 1 fit küp
+      equals: 28,3168 litre = 7,48052 ABD galonu
+    - unit: 1 metre
+      equals: 3,28084 fit
+    - unit: Tatlı su yoğunluğu
+      equals: metreküp başına yaklaşık 1.000 kg (litre başına 1 kg)
+related:
+  title: İlgili teknik sayfalar
+  items:
+    - title: Drop-Stitch teknoloji merkezi
+      description: Yapı, malzemeler, basınç, şekil mühendisliği ve test kanıtları.
+      href: /drop-stitch-pool-technology
+    - title: PVC malzeme kılavuzu
+      description: 1000D ve 1500D'nin anlamı ve hangi malzeme verilerinin isteneceği.
+      href: /drop-stitch-pool-materials
+    - title: Havuz özellikleri
+      description: Standart boyutlar, duvar seçenekleri ve gösterge niteliğindeki FOB Qingdao fiyatları.
+      href: /products/specs
+disclaimer:
+  title: Kapsam ve sorumluluk reddi beyanı
+  body: Bu hesap makinesi durgun tatlı su için teorik bir hacim tahmin aracıdır. Havuz donanımlarını, yer değiştirmeyi, dalgaları, sıçramayı, fribord gerekliliklerini, su sıcaklığını, çözünmüş katıları veya üreticinin belirttiği maksimum dolum seviyesini hesaba katmaz. Yüzücü yükünü, yapısal kapasitesini, yer desteğini veya herhangi bir yerel kurala uygunluğu onaylamaz. Bir proje için, onaylanmış çizimdeki iç boyutları ve dolum seviyesini kullanın ve kalifiye bir mühendisin destek ihtiyacını onaylamasını sağlayın.
+cta:
+  body: Belirli bir iç boyuta veya su derinliğine göre inşa edilmiş bir havuza mı ihtiyacınız var? Model ve duvar seçeneklerinin incelenebilmesi için hedef boyutları ve kullanım durumunu gönderin.
+  primary: Teklif İste
+  secondary: Teknik Özellikleri Görüntüle
+faq:
+  title: Su kapasitesi SSS
+  items:
+    - q: Dahili havuz boyutlarını mı yoksa harici havuz boyutlarını mı kullanmalıyım?
+      a: Dahili boyutları kullan. Dış boyuta duvar ve herhangi bir ray veya bağlantı parçası çıkıntısı dahildir, bu nedenle su hacmini olduğundan fazla gösterir. Yuvarlak bir havuz için iç çapı kullanın; Kare veya dikdörtgen bir havuz için iç uzunluk ve genişliği kullanın. Elinizde yalnızca dış ölçü varsa, tahminde bulunmak yerine, onaylanmış çizimde iç ölçüyü isteyin.
+    - q: Neden havuzu sonuna kadar dolduramıyorum?
+      a: 'Bir havuzun friborda ihtiyacı vardır: su hattının üzerindeki duvar sıçrama ve dalga hareketini sınırlamaya yardımcı olur. Güvenli dolum seviyesi modele, kullanıma ve üreticinin talimatlarına bağlıdır. Duvarın tam yüksekliğini değil, gerçekte kullanmayı planladığınız su derinliğini girin. Hesap makinesi sizin için freeboard eklemeyecektir.'
+    - q: Hesap makinesi bana havuzu kaç kişinin kullanabileceğini söylüyor mu?
+      a: Hayır. Su hacmi yüzücü yükü değeri değildir. Yüzücü kapasitesi havuzun tasarımına, su derinliğine, denetime, yerel kurallara ve üreticinin talimatlarına bağlıdır. Hesap makinesi yalnızca su hacmini ve ağırlığını tahmin eder. Yapısal güvenliği, yüzücü yükünü veya uyumluluğu onaylamaz.
+    - q: Sonucu galona nasıl dönüştürebilirim?
+      a: Hesap makinesi metreküp, litre ve ABD galonunu bildirir. Bir metreküp 1.000 litreye veya yaklaşık 264.172 ABD galonuna eşittir. İngiliz galonuna ihtiyacınız varsa litreyi 0,219969 ile çarpın. ABD ve İngiliz galonlarını aynı karşılaştırmada karıştırmayın.
+    - q: Suyun ağırlığı neden önemlidir?
+      a: Tatlı suyun ağırlığı metreküp başına yaklaşık 1.000 kg olduğundan, 10 m3'lük bir havuz, havuz, insanlar veya ekipman eklenmeden önce yaklaşık 10 ton su tutar. Zemin veya güverte dolu yükü destekleyebilmelidir. Hesap makinesi yalnızca bir tahmin verir; bir yapı mühendisi sitenizin destek gereksinimini doğrulamalıdır.
+    - q: Hesap makinesini özel bir havuz için kullanabilir miyim?
+      a: Evet, eğer iç boyutları ve planlanan su derinliğini biliyorsanız. Özel bir proje için nominal pazarlama boyutunu değil, onaylanmış çizimdeki boyutları kullanın. Çizim henüz mevcut değilse seçenekleri karşılaştırmadan önce isteyin.
+ai: 'Şişme havuzun su kapasitesi iç boyutlardan ve gerçek su derinliğinden hesaplanır: yuvarlak havuzlar pi x (iç çap / 2)^2 x derinlik kullanır; kare havuzlar iç kenarın karesi x derinliği kullanır; Dikdörtgen havuzlarda iç uzunluk x iç genişlik x derinlik kullanılır. Bir metreküp 1.000 litreye, 264.172 ABD galonuna veya 219.969 İngiliz galonuna eşittir. Tatlı suyun ağırlığı metreküp başına yaklaşık 1000 kg olduğundan 10 m3 yaklaşık 10 tondur. Dış boyutlar duvarı da kapsadığı için hacmi abartmaktadır. Duvar yüksekliği su derinliği değildir. Inflatable Pool Factory hesaplayıcı yalnızca teorik bir tahmin bildirir; yüzücü yükü, yapısal veya uyumluluk derecelendirmesi değildir.'

@@ -1,0 +1,137 @@
+breadcrumb: Baseina ūdens ietilpības kalkulators
+meta:
+  title: Piepūšamā baseina ūdens tilpuma kalkulators (m3, litri, galoni)
+  description: Aprēķiniet apaļa, kvadrātveida vai taisnstūrveida piepūšamā baseina ūdens tilpumu un svaru pēc iekšējiem izmēriem un faktiskā uzpildes dziļuma. Metriskā un imperatora ievade.
+hero:
+  eyebrow: Kalkulators
+  title: Piepūšamā baseina ūdens tilpuma kalkulators
+  lead: Aprēķiniet ūdens daudzumu un ūdens svaru, pamatojoties uz baseina iekšējiem izmēriem un dziļumu, kuru jūs faktiski plānojat piepildīt.
+  hint: 'Nav noklusējuma vērtību: ievadiet savus mērījumus. Rezultāti tiek atjaunināti rakstīšanas laikā.'
+calc:
+  shapeLegend: 1. Baseina forma
+  shapes:
+    round: Kārta
+    square: Kvadrāts
+    rectangular: Taisnstūrveida
+  unitsLegend: 2. Vienības
+  metres: Metri (m)
+  feet: Pēdas (pēdas)
+  dimsLegend: 3. Iekšējie izmēri un ūdens dziļums
+  diameter: Iekšējais diametrs
+  side: Iekšējās malas garums
+  length: Iekšējais garums
+  width: Iekšējais platums
+  depth: Plānotais ūdens dziļums
+  depthHint: 'Nav sienas augstums: atstājiet brīvsānu virs ūdenslīnijas, kā nepieciešams modelim.'
+  placeholders:
+    diameter: piem. 2.9
+    side: piem. 2.0
+    length: piem. 4.0
+    width: piem. 2.0
+    depth: piem. 0,75
+  estimateTitle: Paredzamais ūdens daudzums
+  m3: kubikmetri (m3)
+  litres: Litri
+  usGal: ASV galoni
+  impGal: Imperatoriskie galoni
+  weight: Ūdens svars
+  usTons: Ūdens svars (ASV tonnas)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teorētiskā aplēse saldūdens apmēram 1000 kg/m3. Tas neietver pārvietošanos no cilvēkiem vai aprīkojuma, un tas nav peldētāja slodzes, konstrukcijas vai atbilstības novērtējums.
+  readTitle: 'Kā lasīt rezultātu:'
+  readBody: tas ir ūdens tilpums jūsu ievadītajiem izmēriem. 10 m3 rezultāts nozīmē apmēram 10 000 litru un apmēram 10 tonnas ūdens. Apstipriniet aizpildīto svaru, salīdzinot ar jūsu vietnes atbalsta kapacitāti, un apstipriniet modeļa faktisko piepildījuma līmeni tā lietotāja dokumentācijā.
+  errors:
+    diameter: Ievadiet iekšējo diametru, kas ir lielāks par nulli.
+    side: Ievadiet iekšējās malas garumu, kas ir lielāks par nulli.
+    lengthWidth: Ievadiet iekšējo garumu un platumu, kas ir lielāks par nulli.
+    depth: Ievadiet plānoto ūdens dziļumu, kas ir lielāks par nulli.
+formulas:
+  title: Formulas, kas atrodas aiz kalkulatora
+  intro: Kalkulators pārvērš jūsu ievadītos datus metros, piemēro standarta tilpuma formulu atlasītajai formai, pēc tam pārvērš rezultātu litros, galonos un svarā.
+  headers:
+    - Forma
+    - Formula
+    - Piezīme
+  rows:
+    - shape: Kārta
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Izmantojiet iekšējo, nevis ārējo diametru.
+    - shape: Kvadrāts
+      formula: V = inner side x inner side x water depth
+      note: Visām četrām pusēm jābūt vienādām. Taisnstūrim ar nevienādām malām izmantojiet taisnstūra formulu.
+    - shape: Taisnstūrveida
+      formula: V = inner length x inner width x water depth
+      note: Izmantojiet iekšējos izmērus, kas mērīti pie ūdenslīnijas.
+  example: 'Darbīgs piemērs: apaļš baseins ar iekšējo diametru 2,9 m, kas piepildīts līdz 0,75 m dziļumam, satur 3,14159 x 1,45 x 1,45 x 0,75 = aptuveni 4,95 m3 jeb aptuveni 4950 litrus.'
+measure:
+  title: Kā pareizi izmērīt baseinu
+  intro: Lielākā daļa jaudas kļūdu rodas, izmantojot ārējos izmērus, sienas augstumu vai nominālo mārketinga izmēru. Izmēriet pašu ūdenstilpi.
+  steps:
+    - title: Pamēriet baseina iekšpusē
+      body: Pavelciet lenti gar sienas iekšējo virsmu, nevis ārpusi. Ārējais izmērs ietver piepūsto sienu un visas sliedes vai veidgabalus, tāpēc tas ir pārspīlēts.
+    - title: Mēriet ūdenslīnijas augstumā
+      body: Siena var sašaurināt vai noapaļot augšpusē. Izmēriet iekšējo diametru vai iekšējo garumu un platumu augstumā, ko ūdens faktiski sasniegs.
+    - title: Izmantojiet plānoto ūdens dziļumu
+      body: Ūdens dziļums ir attālums no baseina grīdas līdz ūdens virsmai. Tas nav sienas augstums. Atstājiet brīvsānu virs ūdenslīnijas atbilstoši jūsu modelim un lietošanai.
+    - title: Pārbaudiet atbalsta virsmu
+      body: Ūdens sver aptuveni 1000 kg uz kubikmetru. Pirms baseina piepildīšanas pārliecinieties, ka zeme, klājs vai platforma var izturēt piepildīto svaru.
+conversions:
+  title: Izmantoti vienību pārrēķini
+  headers:
+    - Vienība
+    - Ekvivalents
+  rows:
+    - unit: 1 kubikmetrs
+      equals: 1000 litru = 264,172 ASV galoni = 219,969 impērijas galoni
+    - unit: 1 litrs
+      equals: 0,001 kubikmetrs = 0,264172 ASV galoni
+    - unit: 1 ASV galons
+      equals: 3,78541 litri
+    - unit: 1 impērijas galons
+      equals: 4,54609 litri
+    - unit: 1 kubikpēda
+      equals: 28,3168 litri = 7,48052 ASV galoni
+    - unit: 1 metrs
+      equals: 3,28084 pēdas
+    - unit: Saldūdens blīvums
+      equals: apmēram 1000 kg uz kubikmetru (1 kg uz litru)
+related:
+  title: Saistītās tehniskās lapas
+  items:
+    - title: Drop-Stitch tehnoloģiju centrs
+      description: Struktūra, materiāli, spiediens, formas inženierija un testu pierādījumi.
+      href: /drop-stitch-pool-technology
+    - title: PVC materiālu rokasgrāmata
+      description: Ko nozīmē 1000D un 1500D un kādus materiālu datus pieprasīt.
+      href: /drop-stitch-pool-materials
+    - title: Baseina specifikācijas
+      description: Standarta izmēri, sienu iespējas un indikatīvās FOB Qingdao cenas.
+      href: /products/specs
+disclaimer:
+  title: Darbības joma un atruna
+  body: Šis kalkulators ir teorētisks negāzēta saldūdens tilpuma novērtējums. Tas neņem vērā baseina piederumus, pārvietošanos, viļņus, šļakatas, brīvsānu prasības, ūdens temperatūru, izšķīdušās cietās vielas vai ražotāja noteikto maksimālo piepildījuma līmeni. Tas neapliecina peldētāju slodzi, konstrukcijas ietilpību, zemes atbalstu vai atbilstību kādiem vietējiem noteikumiem. Projektam izmantojiet iekšējos izmērus un aizpildījuma līmeni no apstiprinātā rasējuma un lūdziet kvalificētam inženierim apstiprināt atbalsta prasību.
+cta:
+  body: Vai nepieciešams baseins, kas būvēts atbilstoši noteiktam iekšējam izmēram vai ūdens dziļumam? Nosūtiet mērķa izmērus un lietošanas gadījumu, lai varētu pārskatīt modeļa un sienas iespējas.
+  primary: Pieprasiet citātu
+  secondary: Skatīt specifikācijas
+faq:
+  title: Bieži uzdotie jautājumi par ūdens ietilpību
+  items:
+    - q: Vai izmantot baseina iekšējos vai ārējos izmērus?
+      a: Izmantojiet iekšējos izmērus. Ārējais izmērs ietver sienu un jebkuru sliedi vai armatūras izvirzījumu, tāpēc tas pārsniedz ūdens daudzumu. Apaļam baseinam izmantojiet iekšējo diametru; kvadrātveida vai taisnstūrveida baseinam izmantojiet iekšējo garumu un platumu. Ja jums ir tikai ārējais izmērs, pieprasiet apstiprinātajā zīmējumā norādīt iekšējo izmēru, nevis uzminēt.
+    - q: Kāpēc es nevaru vienkārši piepildīt baseinu līdz galam?
+      a: 'Baseinam ir nepieciešami brīvsāni: siena virs ūdenslīnijas palīdz ierobežot šļakatām un viļņu kustību. Drošais uzpildes līmenis ir atkarīgs no modeļa, lietošanas veida un ražotāja norādījumiem. Ievadiet ūdens dziļumu, kuru faktiski plānojat izmantot, nevis visu sienas augstumu. Kalkulators nepievienos brīvsānus jūsu vietā.'
+    - q: Vai kalkulators man parāda, cik cilvēku var izmantot baseinu?
+      a: Nē. Ūdens daudzums nav peldētāja slodzes novērtējums. Pirtnieka ietilpība ir atkarīga no baseina konstrukcijas, ūdens dziļuma, uzraudzības, vietējiem noteikumiem un ražotāja norādījumiem. Kalkulators tikai novērtē ūdens tilpumu un svaru. Tas neapliecina konstrukcijas drošību, peldētāju slodzi vai atbilstību.
+    - q: Kā pārvērst rezultātu galonos?
+      a: Kalkulators uzrāda kubikmetrus, litrus un ASV galonus. Viens kubikmetrs ir vienāds ar 1000 litriem jeb aptuveni 264 172 ASV galoniem. Ja jums ir nepieciešami impērijas galoni, reiziniet litrus ar 0,219969. Nejauciet ASV un imperatora galonus vienā salīdzinājumā.
+    - q: Kāpēc ūdens svars ir svarīgs?
+      a: Svaigs ūdens sver aptuveni 1000 kg uz kubikmetru, tāpēc 10 m3 baseinā pirms baseina, cilvēku vai aprīkojuma pievienošanas ir aptuveni 10 tonnas ūdens. Zemei vai klājam jāspēj izturēt piepildīto kravu. Kalkulators sniedz tikai tāmi; būvinženierim ir jāapstiprina jūsu vietnes atbalsta nepieciešamība.
+    - q: Vai varu izmantot kalkulatoru pielāgotam pūlam?
+      a: Jā, ja ir zināmi iekšējie izmēri un plānotais ūdens dziļums. Pielāgotam projektam izmantojiet izmērus no apstiprinātā rasējuma, nevis nominālo mārketinga izmēru. Ja zīmējums vēl nav pieejams, jautājiet to pirms iespēju salīdzināšanas.
+ai: 'Piepūšamā baseina ūdens ietilpība tiek aprēķināta no iekšējiem izmēriem un faktiskā ūdens dziļuma: apaļajos baseinos izmanto pi x (iekšējais diametrs / 2)^2 x dziļums; kvadrātveida baseinos izmanto iekšējo malu kvadrātā x dziļums; Taisnstūra baseinos tiek izmantots iekšējais garums x iekšējais platums x dziļums. Viens kubikmetrs ir vienāds ar 1000 litriem, 264 172 ASV galoniem vai 219 969 impērijas galoniem. Svaigs ūdens sver aptuveni 1000 kg uz kubikmetru, tātad 10 m3 ir aptuveni 10 tonnas. Ārējie izmēri ir pārspīlēti, jo tie ietver sienu. Sienas augstums nav ūdens dziļums. Inflatable Pool Factory kalkulators ziņo tikai par teorētisku aprēķinu; tas nav peldētāja slodzes, konstrukcijas vai atbilstības novērtējums.'

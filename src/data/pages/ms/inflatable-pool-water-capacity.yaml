@@ -1,0 +1,137 @@
+breadcrumb: Kalkulator Kapasiti Air Kolam
+meta:
+  title: Kalkulator Kapasiti Air Kolam Kembung (m3, Liter, Gelen)
+  description: Kira isipadu air dan berat kolam kembung bulat, segi empat sama atau segi empat tepat daripada dimensi dalaman dan kedalaman isian sebenar. Input metrik dan imperial.
+hero:
+  eyebrow: Kalkulator
+  title: Kalkulator Kapasiti Air Kolam Kembung
+  lead: Anggarkan isipadu air dan berat air daripada dimensi dalaman kolam dan kedalaman yang sebenarnya anda rancang untuk isi.
+  hint: 'Tiada nilai lalai: masukkan ukuran anda sendiri. Keputusan dikemas kini semasa anda menaip.'
+calc:
+  shapeLegend: 1. Bentuk kolam
+  shapes:
+    round: Pusingan
+    square: Petak
+    rectangular: Segi empat tepat
+  unitsLegend: 2. Unit
+  metres: Meter (m)
+  feet: Kaki (kaki)
+  dimsLegend: 3. Dimensi dalaman dan kedalaman air
+  diameter: Diameter dalaman
+  side: Panjang sisi dalaman
+  length: Panjang dalaman
+  width: Lebar dalaman
+  depth: Kedalaman air yang dirancang
+  depthHint: 'Bukan ketinggian dinding: biarkan papan bebas di atas garis air seperti yang diperlukan untuk model.'
+  placeholders:
+    diameter: cth. 2.9
+    side: cth. 2.0
+    length: cth. 4.0
+    width: cth. 2.0
+    depth: cth. 0.75
+  estimateTitle: Anggaran isipadu air
+  m3: meter padu (m3)
+  litres: Liter
+  usGal: gelen AS
+  impGal: gelen empayar
+  weight: Berat air
+  usTons: Berat air (tan AS)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Anggaran teori untuk air tawar pada kira-kira 1,000 kg/m3. Ia tidak termasuk anjakan daripada orang atau peralatan, dan ia bukan penarafan beban mandi, struktur atau pematuhan.
+  readTitle: 'Cara membaca keputusan:'
+  readBody: ini ialah isipadu air untuk dimensi yang anda masukkan. Hasil 10 m3 bermakna kira-kira 10,000 liter dan kira-kira 10 tan air. Sahkan berat isian berbanding kapasiti sokongan tapak anda dan sahkan tahap isian sebenar model dalam dokumentasi penggunanya.
+  errors:
+    diameter: Masukkan diameter dalaman lebih besar daripada sifar.
+    side: Masukkan panjang sisi dalaman yang lebih besar daripada sifar.
+    lengthWidth: Masukkan panjang dan lebar dalaman yang lebih besar daripada sifar.
+    depth: Masukkan kedalaman air yang dirancang lebih besar daripada sifar.
+formulas:
+  title: Rumus di sebalik kalkulator
+  intro: Kalkulator menukar input anda kepada meter, menggunakan formula volum standard untuk bentuk yang dipilih, kemudian menukar hasilnya kepada liter, gelen dan berat.
+  headers:
+    - Bentuk
+    - Formula
+    - Nota
+  rows:
+    - shape: Pusingan
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Gunakan diameter dalam, bukan diameter luar.
+    - shape: Petak
+      formula: V = inner side x inner side x water depth
+      note: Keempat-empat bahagian mesti sama. Untuk segi empat tepat dengan sisi yang tidak sama, gunakan formula segi empat tepat.
+    - shape: Segi empat tepat
+      formula: V = inner length x inner width x water depth
+      note: Gunakan dimensi dalaman yang diukur pada garis air.
+  example: 'Contoh berfungsi: kolam bulat dengan diameter dalaman 2.9 m diisi hingga kedalaman 0.75 m menampung 3.14159 x 1.45 x 1.45 x 0.75 = kira-kira 4.95 m3, atau kira-kira 4,950 liter.'
+measure:
+  title: Cara mengukur kolam anda dengan betul
+  intro: Kebanyakan ralat kapasiti datang daripada menggunakan dimensi luar, ketinggian dinding atau saiz pemasaran nominal. Ukur badan air itu sendiri.
+  steps:
+    - title: Ukur di dalam kolam
+      body: Jalankan pita di sepanjang bahagian dalam dinding, bukan bahagian luar. Saiz luar termasuk dinding yang melambung dan sebarang rel atau kelengkapan, jadi ia melebih-lebihkan kelantangan.
+    - title: Ukur pada ketinggian garis air
+      body: Dinding boleh tirus atau bulat di bahagian atas. Ukur diameter dalaman atau panjang dan lebar dalaman pada ketinggian yang sebenarnya akan dicapai oleh air.
+    - title: Gunakan kedalaman air yang dirancang
+      body: Kedalaman air ialah jarak dari lantai kolam ke permukaan air. Ia bukan ketinggian dinding. Tinggalkan papan bebas di atas garis air seperti yang diperlukan untuk model dan kegunaan anda.
+    - title: Periksa permukaan sokongan
+      body: Air mempunyai berat kira-kira 1,000 kg setiap meter padu. Sahkan bahawa tanah, geladak atau platform boleh membawa berat yang diisi sebelum anda mengisi kolam.
+conversions:
+  title: Penukaran unit digunakan
+  headers:
+    - Unit
+    - Setaraf
+  rows:
+    - unit: 1 meter padu
+      equals: 1,000 liter = 264.172 gelen AS = 219.969 gelen empayar
+    - unit: 1 liter
+      equals: 0.001 meter padu = 0.264172 gelen AS
+    - unit: 1 gelen AS
+      equals: 3.78541 liter
+    - unit: 1 gelen empayar
+      equals: 4.54609 liter
+    - unit: 1 kaki padu
+      equals: 28.3168 liter = 7.48052 gelen AS
+    - unit: 1 meter
+      equals: 3.28084 kaki
+    - unit: Ketumpatan air tawar
+      equals: kira-kira 1,000 kg setiap meter padu (1 kg seliter)
+related:
+  title: Halaman teknikal yang berkaitan
+  items:
+    - title: Pusat teknologi Drop-Stitch
+      description: Struktur, bahan, tekanan, kejuruteraan bentuk dan bukti ujian.
+      href: /drop-stitch-pool-technology
+    - title: Panduan bahan PVC
+      description: Maksud 1000D dan 1500D, dan data material mana yang hendak diminta.
+      href: /drop-stitch-pool-materials
+    - title: Spesifikasi kolam
+      description: Saiz standard, pilihan dinding dan harga FOB Qingdao indikatif.
+      href: /products/specs
+disclaimer:
+  title: Skop dan penafian
+  body: Kalkulator ini ialah penganggar isipadu teori bagi air tawar. Ia tidak mengambil kira kelengkapan kolam, anjakan, ombak, percikan, keperluan papan bebas, suhu air, pepejal terlarut atau aras isian maksimum yang ditentukan oleh pengeluar. Ia tidak memperakui beban mandi, kapasiti struktur, sokongan tanah atau pematuhan dengan mana-mana peraturan tempatan. Untuk projek, gunakan dimensi dalaman dan tahap isian daripada lukisan yang diluluskan dan minta jurutera berkelayakan mengesahkan keperluan sokongan.
+cta:
+  body: Perlukan kolam yang dibina mengikut saiz dalaman atau kedalaman air tertentu? Hantar dimensi sasaran dan bekas supaya model dan pilihan dinding boleh disemak.
+  primary: Minta Sebutharga
+  secondary: Lihat Spesifikasi
+faq:
+  title: Soalan Lazim kapasiti air
+  items:
+    - q: Perlukah saya menggunakan dimensi kolam dalaman atau luaran?
+      a: Gunakan dimensi dalaman. Saiz luar termasuk dinding dan sebarang unjuran rel atau pemasangan, jadi ia melebihkan isipadu air. Untuk kolam bulat, gunakan diameter dalaman; untuk kolam segi empat sama atau segi empat tepat, gunakan panjang dan lebar dalaman. Jika anda hanya mempunyai saiz luar, tanyakan dimensi dalaman pada lukisan yang diluluskan dan bukannya meneka.
+    - q: Mengapa saya tidak boleh mengisi kolam hingga ke atas?
+      a: 'Kolam memerlukan papan bebas: dinding di atas garis air membantu mengandungi percikan dan pergerakan ombak. Tahap isian selamat bergantung pada model, penggunaan dan arahan pengilang. Masukkan kedalaman air yang sebenarnya anda rancang untuk digunakan, bukan ketinggian dinding penuh. Kalkulator tidak akan menambah papan percuma untuk anda.'
+    - q: Adakah kalkulator memberitahu saya berapa ramai orang boleh menggunakan kolam itu?
+      a: Tidak. Isipadu air bukan penarafan beban mandi. Kapasiti mandi bergantung pada reka bentuk kolam, kedalaman air, penyeliaan, peraturan tempatan dan arahan pengilang. Kalkulator hanya menganggarkan isipadu dan berat air. Ia tidak memperakui keselamatan struktur, beban mandi atau pematuhan.
+    - q: Bagaimanakah cara saya menukar keputusan kepada gelen?
+      a: Kalkulator melaporkan meter padu, liter dan gelen AS. Satu meter padu bersamaan dengan 1,000 liter atau lebih kurang 264.172 gelen AS. Jika anda memerlukan gelen imperial, darab liter dengan 0.219969. Jangan campurkan gelen AS dan empayar dalam perbandingan yang sama.
+    - q: Mengapa berat air penting?
+      a: Air tawar mempunyai berat kira-kira 1,000 kg setiap meter padu, jadi kolam 10 m3 menampung kira-kira 10 tan air sebelum menambah kolam, orang atau peralatan. Tanah atau geladak mesti mampu menampung beban yang diisi. Kalkulator memberikan anggaran sahaja; jurutera struktur harus mengesahkan keperluan sokongan untuk tapak anda.
+    - q: Bolehkah saya menggunakan kalkulator untuk kolam tersuai?
+      a: Ya, jika anda mengetahui dimensi dalaman dan kedalaman air yang dirancang. Untuk projek tersuai, gunakan dimensi daripada lukisan yang diluluskan, bukan saiz pemasaran nominal. Jika lukisan itu belum tersedia, minta lukisan itu sebelum membandingkan pilihan.
+ai: 'Kapasiti air kolam kembung dikira daripada dimensi dalaman dan kedalaman air sebenar: kolam bulat menggunakan pi x (diameter dalam / 2)^2 x kedalaman; kolam persegi menggunakan sisi dalaman kuasa dua x kedalaman; kolam segi empat tepat menggunakan panjang dalaman x lebar dalaman x kedalaman. Satu meter padu bersamaan dengan 1,000 liter, 264.172 gelen AS atau 219.969 gelen imperial. Air tawar mempunyai berat kira-kira 1,000 kg setiap meter padu, jadi 10 m3 adalah kira-kira 10 tan. Dimensi luar melebihkan kelantangan kerana ia termasuk dinding. Ketinggian dinding bukan kedalaman air. Kalkulator Inflatable Pool Factory melaporkan anggaran teori sahaja; ia bukan penarafan beban mandi, struktur atau pematuhan.'

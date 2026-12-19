@@ -1,0 +1,137 @@
+breadcrumb: Rechner für die Poolwasserkapazität
+meta:
+  title: Wasserkapazitätsrechner für aufblasbare Pools (m3, Liter, Gallonen)
+  description: Berechnen Sie das Wasservolumen und das Gewicht eines runden, quadratischen oder rechteckigen aufblasbaren Pools anhand der Innenabmessungen und der tatsächlichen Fülltiefe. Metrische und imperiale Eingabe.
+hero:
+  eyebrow: Rechner
+  title: Rechner für die Wasserkapazität aufblasbarer Pools
+  lead: Schätzen Sie das Wasservolumen und das Wassergewicht anhand der Innenabmessungen des Pools und der Tiefe, die Sie tatsächlich füllen möchten.
+  hint: 'Keine Standardwerte: Geben Sie Ihre eigenen Maße ein. Die Ergebnisse werden während der Eingabe aktualisiert.'
+calc:
+  shapeLegend: 1. Poolform
+  shapes:
+    round: Rund
+    square: Quadrat
+    rectangular: Rechteckig
+  unitsLegend: 2. Einheiten
+  metres: Meter (m)
+  feet: Fuß (ft)
+  dimsLegend: 3. Innenmaße und Wassertiefe
+  diameter: Innendurchmesser
+  side: Innenseitenlänge
+  length: Interne Länge
+  width: Innenbreite
+  depth: Geplante Wassertiefe
+  depthHint: 'Nicht die Wandhöhe: Lassen Sie den Freibord über der Wasserlinie, wie es für das Modell erforderlich ist.'
+  placeholders:
+    diameter: z.B. 2.9
+    side: z.B. 2,0
+    length: z.B. 4,0
+    width: z.B. 2,0
+    depth: z.B. 0,75
+  estimateTitle: Geschätzte Wassermenge
+  m3: Kubikmeter (m3)
+  litres: Liter
+  usGal: US-Gallonen
+  impGal: Imperial Gallonen
+  weight: Wassergewicht
+  usTons: Wassergewicht (US-Tonnen)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Theoretische Schätzung für Süßwasser bei etwa 1.000 kg/m3. Die Verschiebung durch Personen oder Geräte ist darin nicht enthalten und es handelt sich nicht um eine Bewertung der Badegastbelastung, der Struktur oder der Konformität.
+  readTitle: 'So lesen Sie das Ergebnis:'
+  readBody: Dies ist die Wassermenge für die von Ihnen eingegebenen Abmessungen. Ein Ergebnis von 10 m3 bedeutet etwa 10.000 Liter und etwa 10 Tonnen Wasser. Vergleichen Sie das Füllgewicht mit der Tragfähigkeit Ihres Standorts und überprüfen Sie den tatsächlichen Füllstand des Modells in der Benutzerdokumentation.
+  errors:
+    diameter: Geben Sie einen Innendurchmesser größer als Null ein.
+    side: Geben Sie eine innere Seitenlänge größer als Null ein.
+    lengthWidth: Geben Sie eine interne Länge und Breite größer als Null ein.
+    depth: Geben Sie eine geplante Wassertiefe größer als Null ein.
+formulas:
+  title: Die Formeln hinter dem Rechner
+  intro: Der Rechner rechnet Ihre Eingaben in Meter um, wendet die Standardvolumenformel für die ausgewählte Form an und rechnet das Ergebnis dann in Liter, Gallonen und Gewicht um.
+  headers:
+    - Form
+    - Formel
+    - Hinweis
+  rows:
+    - shape: Rund
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Verwenden Sie den Innendurchmesser, nicht den Außendurchmesser.
+    - shape: Quadrat
+      formula: V = inner side x inner side x water depth
+      note: Alle vier Seiten müssen gleich sein. Für ein Rechteck mit ungleichen Seiten verwenden Sie die Rechteckformel.
+    - shape: Rechteckig
+      formula: V = inner length x inner width x water depth
+      note: Verwenden Sie die an der Wasserlinie gemessenen Innenmaße.
+  example: 'Arbeitsbeispiel: Ein rundes Becken mit einem Innendurchmesser von 2,9 m, gefüllt bis zu einer Tiefe von 0,75 m, fasst 3,14159 x 1,45 x 1,45 x 0,75 = etwa 4,95 m3, also etwa 4.950 Liter.'
+measure:
+  title: So messen Sie Ihren Pool richtig
+  intro: Die meisten Kapazitätsfehler entstehen durch die Verwendung von Außenmaßen, Wandhöhen oder einer nominalen Marketinggröße. Messen Sie den Wasserkörper selbst.
+  steps:
+    - title: Messen Sie im Becken
+      body: Führen Sie das Klebeband an der Innenseite der Wand entlang, nicht an der Außenseite. Die Außengröße umfasst die aufgeblasene Wand und alle Schienen oder Beschläge, sodass das Volumen überbewertet ist.
+    - title: Messen Sie auf der Höhe der Wasserlinie
+      body: Die Wand kann oben konisch oder rund sein. Messen Sie den Innendurchmesser bzw. die Innenlänge und -breite in der Höhe, die das Wasser tatsächlich erreicht.
+    - title: Geplante Wassertiefe nutzen
+      body: Die Wassertiefe ist der Abstand vom Beckenboden bis zur Wasseroberfläche. Es ist nicht die Wandhöhe. Lassen Sie den Freibord über der Wasserlinie, wie es für Ihr Modell und Ihren Einsatzzweck erforderlich ist.
+    - title: Überprüfen Sie die Auflagefläche
+      body: Wasser wiegt etwa 1.000 kg pro Kubikmeter. Stellen Sie sicher, dass der Boden, das Deck oder die Plattform das gefüllte Gewicht tragen können, bevor Sie den Pool füllen.
+conversions:
+  title: Verwendete Einheitenumrechnungen
+  headers:
+    - Einheit
+    - Äquivalent
+  rows:
+    - unit: 1 Kubikmeter
+      equals: 1.000 Liter = 264,172 US-Gallonen = 219,969 britische Gallonen
+    - unit: 1 Liter
+      equals: 0,001 Kubikmeter = 0,264172 US-Gallonen
+    - unit: 1 US-Gallone
+      equals: 3,78541 Liter
+    - unit: 1 britische Gallone
+      equals: 4,54609 Liter
+    - unit: 1 Kubikfuß
+      equals: 28,3168 Liter = 7,48052 US-Gallonen
+    - unit: 1 Meter
+      equals: 3,28084 Fuß
+    - unit: Süßwasserdichte
+      equals: ungefähr 1.000 kg pro Kubikmeter (1 kg pro Liter)
+related:
+  title: Verwandte technische Seiten
+  items:
+    - title: Drop-Stitch Technologiezentrum
+      description: Struktur, Materialien, Druck, Formtechnik und Testnachweise.
+      href: /drop-stitch-pool-technology
+    - title: PVC Materialführer
+      description: Was 1000D und 1500D bedeuten und welche Materialdaten anzufordern sind.
+      href: /drop-stitch-pool-materials
+    - title: Pool-Spezifikationen
+      description: Standardgrößen, Wandoptionen und indikative FOB Qingdao-Preise.
+      href: /products/specs
+disclaimer:
+  title: Geltungsbereich und Haftungsausschluss
+  body: Dieser Rechner ist ein theoretischer Volumenschätzer für stilles Süßwasser. Dabei werden Poolausstattung, Verdrängung, Wellen, Spritzer, Freibordanforderungen, Wassertemperatur, gelöste Feststoffe oder der vom Hersteller angegebene maximale Füllstand nicht berücksichtigt. Es werden weder die Belastung der Badegäste, die strukturelle Kapazität, die Bodenunterstützung noch die Einhaltung örtlicher Vorschriften zertifiziert. Verwenden Sie für ein Projekt die Innenmaße und den Füllstand aus der genehmigten Zeichnung und lassen Sie den Unterstützungsbedarf von einem qualifizierten Ingenieur bestätigen.
+cta:
+  body: Benötigen Sie einen Pool mit einer bestimmten Innengröße oder Wassertiefe? Senden Sie die Zielabmessungen und den Anwendungsfall, damit die Modell- und Wandoptionen überprüft werden können.
+  primary: Fordern Sie ein Angebot an
+  secondary: Spezifikationen anzeigen
+faq:
+  title: FAQ zur Wasserkapazität
+  items:
+    - q: Soll ich interne oder externe Poolabmessungen verwenden?
+      a: Verwenden Sie Innenmaße. Die Außengröße umfasst die Wand und etwaige Schienen- oder Armaturenvorsprünge, sodass das Wasservolumen zu hoch angegeben wird. Verwenden Sie für ein rundes Becken den Innendurchmesser; Verwenden Sie für einen quadratischen oder rechteckigen Pool die Innenlänge und -breite. Wenn Sie nur das Außenmaß haben, fragen Sie nach dem Innenmaß auf der genehmigten Zeichnung, anstatt zu raten.
+    - q: Warum kann ich den Pool nicht einfach bis zum Rand füllen?
+      a: 'Ein Pool braucht Freibord: Die Wand über der Wasserlinie hilft, Spritzer und Wellenbewegungen einzudämmen. Der sichere Füllstand hängt vom Modell, der Verwendung und den Herstellerangaben ab. Geben Sie die Wassertiefe ein, die Sie tatsächlich nutzen möchten, nicht die volle Wandhöhe. Der Rechner berechnet für Sie kein Freibord.'
+    - q: Zeigt mir der Rechner an, wie viele Personen den Pool nutzen können?
+      a: Nein. Das Wasservolumen ist kein Maß für die Belastung der Badegäste. Die Anzahl der Badegäste hängt vom Design des Pools, der Wassertiefe, der Aufsicht, den örtlichen Vorschriften und den Anweisungen des Herstellers ab. Der Rechner schätzt nur Wasservolumen und -gewicht. Es werden weder die strukturelle Sicherheit noch die Belastung durch Badegäste oder die Einhaltung der Vorschriften zertifiziert.
+    - q: Wie rechne ich das Ergebnis in Gallonen um?
+      a: Der Rechner gibt Kubikmeter, Liter und US-Gallonen an. Ein Kubikmeter entspricht 1.000 Litern oder etwa 264,172 US-Gallonen. Wenn Sie imperiale Gallonen benötigen, multiplizieren Sie Liter mit 0,219969. Mischen Sie nicht US-Gallonen und britische Gallonen im gleichen Vergleich.
+    - q: Warum ist das Wassergewicht wichtig?
+      a: Süßwasser wiegt ungefähr 1.000 kg pro Kubikmeter, sodass ein 10-m3-Pool ungefähr 10 Tonnen Wasser fasst, bevor der Pool, die Personen oder die Ausrüstung hinzugefügt werden. Der Boden bzw. das Deck muss die gefüllte Ladung tragen können. Der Rechner liefert nur eine Schätzung; Ein Statiker sollte den Unterstützungsbedarf für Ihren Standort bestätigen.
+    - q: Kann ich den Rechner für einen benutzerdefinierten Pool verwenden?
+      a: Ja, wenn Sie die Innenmaße und die geplante Wassertiefe kennen. Verwenden Sie für ein kundenspezifisches Projekt die Abmessungen aus der genehmigten Zeichnung, nicht die nominale Marketinggröße. Wenn die Zeichnung noch nicht verfügbar ist, fragen Sie danach, bevor Sie Optionen vergleichen.
+ai: 'Die Wasserkapazität aufblasbarer Pools wird aus den Innenabmessungen und der tatsächlichen Wassertiefe berechnet: Runde Pools verwenden pi x (Innendurchmesser / 2)^2 x Tiefe; Bei quadratischen Pools wird die Innenseite im Quadrat x die Tiefe verwendet; Rechteckige Pools verwenden Innenlänge x Innenbreite x Tiefe. Ein Kubikmeter entspricht 1.000 Litern, 264,172 US-Gallonen oder 219,969 britischen Gallonen. Süßwasser wiegt etwa 1.000 kg pro Kubikmeter, 10 m3 sind also etwa 10 Tonnen. Außenmaße übertreiben das Volumen, da sie die Wand einschließen. Die Wandhöhe ist nicht die Wassertiefe. Der Inflatable Pool Factory-Rechner gibt nur eine theoretische Schätzung an; Es handelt sich nicht um eine Bewertung der Badegäste, der Struktur oder der Konformität.'

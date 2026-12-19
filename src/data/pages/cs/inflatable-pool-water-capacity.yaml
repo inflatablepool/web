@@ -1,0 +1,137 @@
+breadcrumb: Kalkulačka kapacity vody v bazénu
+meta:
+  title: Kalkulačka vodní kapacity nafukovacího bazénu (m3, litry, galony)
+  description: Vypočítejte objem vody a hmotnost kulatého, čtvercového nebo obdélníkového nafukovacího bazénu z vnitřních rozměrů a skutečné hloubky naplnění. Metrický a imperiální vstup.
+hero:
+  eyebrow: Kalkulačka
+  title: Kalkulačka vodní kapacity nafukovacího bazénu
+  lead: Odhadněte objem vody a hmotnost vody z vnitřních rozměrů bazénu a hloubky, kterou skutečně plánujete naplnit.
+  hint: 'Žádné výchozí hodnoty: zadejte vlastní měření. Výsledky se aktualizují během psaní.'
+calc:
+  shapeLegend: 1. Tvar bazénu
+  shapes:
+    round: Kolo
+    square: Čtverec
+    rectangular: Obdélníkový
+  unitsLegend: 2. Jednotky
+  metres: Metry (m)
+  feet: stopy (ft)
+  dimsLegend: 3. Vnitřní rozměry a hloubka vody
+  diameter: Vnitřní průměr
+  side: Vnitřní délka strany
+  length: Vnitřní délka
+  width: Vnitřní šířka
+  depth: Plánovaná hloubka vody
+  depthHint: 'Ne výška stěny: ponechte volný bok nad čarou ponoru, jak to vyžaduje model.'
+  placeholders:
+    diameter: např. 2.9
+    side: např. 2,0
+    length: např. 4,0
+    width: např. 2,0
+    depth: např. 0,75
+  estimateTitle: Odhadovaný objem vody
+  m3: metry krychlové (m3)
+  litres: Litry
+  usGal: amerických galonů
+  impGal: Imperiální galony
+  weight: Hmotnost vody
+  usTons: Hmotnost vody (americké tuny)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teoretický odhad pro sladkou vodu přibližně 1 000 kg/m3. Nezahrnuje posun od lidí nebo zařízení a nejedná se o hodnocení zátěže při koupání, konstrukce nebo shody.
+  readTitle: 'Jak číst výsledek:'
+  readBody: toto je objem vody pro zadané rozměry. Výsledek 10 m3 znamená asi 10 000 litrů a asi 10 tun vody. Potvrďte naplněnou hmotnost vzhledem k nosné kapacitě vašeho pracoviště a potvrďte skutečnou hladinu naplnění modelu v jeho uživatelské dokumentaci.
+  errors:
+    diameter: Zadejte vnitřní průměr větší než nula.
+    side: Zadejte délku vnitřní strany větší než nula.
+    lengthWidth: Zadejte vnitřní délku a šířku větší než nula.
+    depth: Zadejte plánovanou hloubku vody větší než nula.
+formulas:
+  title: Vzorce za kalkulačkou
+  intro: Kalkulačka převede vaše vstupy na metry, použije standardní objemový vzorec pro vybraný tvar a poté převede výsledek na litry, galony a hmotnost.
+  headers:
+    - Tvar
+    - Vzorec
+    - Poznámka
+  rows:
+    - shape: Kolo
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Použijte vnitřní průměr, nikoli vnější průměr.
+    - shape: Čtverec
+      formula: V = inner side x inner side x water depth
+      note: Všechny čtyři strany musí být stejné. Pro obdélník s nestejnými stranami použijte obdélníkový vzorec.
+    - shape: Obdélníkový
+      formula: V = inner length x inner width x water depth
+      note: Použijte vnitřní rozměry měřené u vodorysky.
+  example: 'Zpracovaný příklad: kulatý bazén o vnitřním průměru 2,9 m naplněný do hloubky 0,75 m pojme 3,14159 x 1,45 x 1,45 x 0,75 = asi 4,95 m3, neboli asi 4 950 litrů.'
+measure:
+  title: Jak správně změřit svůj bazén
+  intro: Většina chyb kapacity pochází z použití vnějších rozměrů, výšky stěny nebo nominální marketingové velikosti. Změřte samotný vodní útvar.
+  steps:
+    - title: Změřte uvnitř bazénu
+      body: Položte pásku podél vnitřní strany stěny, ne po vnější. Vnější velikost zahrnuje nafouknutou stěnu a jakékoli kolejnice nebo kování, takže nadhodnocuje objem.
+    - title: Změřte ve výšce vodorysky
+      body: Stěna se může nahoře zužovat nebo zaoblovat. Změřte vnitřní průměr nebo vnitřní délku a šířku ve výšce, kam voda skutečně dosáhne.
+    - title: Použijte plánovanou hloubku vody
+      body: Hloubka vody je vzdálenost od dna bazénu k vodní hladině. Není to výška stěny. Ponechejte volný bok nad vodoryskou, jak to vyžaduje váš model a použití.
+    - title: Zkontrolujte nosnou plochu
+      body: Voda váží asi 1 000 kg na metr krychlový. Před naplněním bazénu se ujistěte, že zem, paluba nebo plošina unesou naplněnou váhu.
+conversions:
+  title: Použity převody jednotek
+  headers:
+    - Jednotka
+    - Ekvivalent
+  rows:
+    - unit: 1 metr krychlový
+      equals: 1 000 litrů = 264,172 amerických galonů = 219,969 imperiálních galonů
+    - unit: 1 litr
+      equals: 0,001 metru krychlového = 0,264172 amerického galonu
+    - unit: 1 americký galon
+      equals: 3,78541 litrů
+    - unit: 1 imperiální galon
+      equals: 4,54609 litrů
+    - unit: 1 kubická stopa
+      equals: 28,3168 litrů = 7,48052 amerických galonů
+    - unit: 1 metr
+      equals: 3,28084 stop
+    - unit: Hustota čerstvé vody
+      equals: přibližně 1 000 kg na metr krychlový (1 kg na litr)
+related:
+  title: Související technické stránky
+  items:
+    - title: Technologické centrum Drop-Stitch
+      description: Struktura, materiály, tlak, tvarové inženýrství a důkazy o zkouškách.
+      href: /drop-stitch-pool-technology
+    - title: Průvodce materiálem PVC
+      description: Co znamená 1000D a 1500D a která materiálová data si vyžádat.
+      href: /drop-stitch-pool-materials
+    - title: Specifikace bazénu
+      description: Standardní velikosti, možnosti stěn a orientační ceny FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Rozsah a vyloučení odpovědnosti
+  body: Tato kalkulačka je teoretický odhad objemu neperlivé sladké vody. Nezahrnuje vybavení bazénu, výtlak, vlny, rozstřik, požadavky na volný bok, teplotu vody, rozpuštěné pevné látky nebo výrobcem specifikovanou maximální hladinu naplnění. Necertifikuje zatížení koupajícího se, konstrukční kapacitu, podporu země nebo shodu s místními pravidly. Pro projekt použijte vnitřní rozměry a úroveň naplnění ze schváleného výkresu a nechte kvalifikovaného technika potvrdit požadavek na podporu.
+cta:
+  body: Potřebujete postavit bazén na konkrétní vnitřní velikost nebo hloubku vody? Odešlete cílové rozměry a případ použití, aby bylo možné zkontrolovat možnosti modelu a stěny.
+  primary: Požádejte o cenovou nabídku
+  secondary: Zobrazit specifikace
+faq:
+  title: Časté otázky o kapacitě vody
+  items:
+    - q: Mám použít vnitřní nebo vnější rozměry bazénu?
+      a: Použít vnitřní rozměry. Vnější velikost zahrnuje stěnu a jakýkoli výstupek kolejnice nebo armatury, takže převyšuje objem vody. Pro kulatý bazén použijte vnitřní průměr; pro čtvercový nebo obdélníkový bazén použijte vnitřní délku a šířku. Pokud máte pouze vnější velikost, požádejte o vnitřní rozměr na schváleném výkresu, nikoli hádat.
+    - q: Proč nemůžu naplnit bazén až po okraj?
+      a: 'Bazén potřebuje volný bok: stěna nad čarou ponoru pomáhá udržet šplouchání a pohyb vln. Bezpečná hladina náplně závisí na modelu, použití a pokynech výrobce. Zadejte hloubku vody, kterou skutečně plánujete použít, nikoli celou výšku stěny. Kalkulačka vám freeboard nepřidá.'
+    - q: Říká mi kalkulačka, kolik lidí může bazén používat?
+      a: Ne. Objem vody není hodnocení zátěže koupajícího se. Kapacita koupání závisí na konstrukci bazénu, hloubce vody, dozoru, místních pravidlech a pokynech výrobce. Kalkulačka pouze odhaduje objem a hmotnost vody. Necertifikuje konstrukční bezpečnost, zatížení koupající se nebo shodu.
+    - q: Jak převedu výsledek na galony?
+      a: Kalkulačka uvádí metry krychlové, litry a americké galony. Jeden krychlový metr se rovná 1 000 litrům nebo přibližně 264,172 amerických galonů. Pokud potřebujete imperiální galony, vynásobte litry 0,219969. Nesměšujte americké a imperiální galony ve stejném srovnání.
+    - q: Proč je hmotnost vody důležitá?
+      a: Čerstvá voda váží přibližně 1 000 kg na metr krychlový, takže bazén o objemu 10 m3 pojme asi 10 tun vody, než přidáte bazén, lidi nebo zařízení. Země nebo paluba musí unést naplněný náklad. Kalkulačka poskytuje pouze odhad; statik by měl potvrdit požadavek na podporu pro váš web.
+    - q: Mohu použít kalkulačku pro vlastní fond?
+      a: Ano, pokud znáte vnitřní rozměry a plánovanou hloubku vody. U vlastního projektu použijte rozměry ze schváleného výkresu, nikoli nominální marketingovou velikost. Pokud výkres ještě není k dispozici, požádejte o něj před porovnáním možností.
+ai: 'Vodní kapacita nafukovacího bazénu se vypočítává z vnitřních rozměrů a skutečné hloubky vody: kulaté bazény používají pi x (vnitřní průměr / 2)^2 x hloubka; čtvercové bazény používají vnitřní stranu čtvercovou x hloubku; obdélníkové bazény používají vnitřní délku x vnitřní šířku x hloubku. Jeden metr krychlový se rovná 1 000 litrům, 264 172 americkým galonům nebo 219 969 imperiálním galonům. Sladká voda váží přibližně 1000 kg na metr krychlový, takže 10 m3 je asi 10 tun. Vnější rozměry nadhodnocují objem, protože zahrnují stěnu. Výška stěny není hloubka vody. Kalkulačka Inflatable Pool Factory uvádí pouze teoretický odhad; nejedná se o hodnocení zátěže, konstrukce nebo shody.'

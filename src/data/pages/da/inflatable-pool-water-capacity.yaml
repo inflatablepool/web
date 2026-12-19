@@ -1,0 +1,137 @@
+breadcrumb: Poolvandkapacitetsberegner
+meta:
+  title: Uppustelig poolvandskapacitetsberegner (m3, liter, gallons)
+  description: Beregn vandvolumen og vægten af en rund, firkantet eller rektangulær oppustelig pool ud fra indvendige mål og faktisk fyldningsdybde. Metrisk og imperialistisk input.
+hero:
+  eyebrow: Lommeregner
+  title: Uppustelig regnemaskine for poolvandkapacitet
+  lead: Estimer vandvolumen og vandvægt ud fra poolens indvendige dimensioner og den dybde, du rent faktisk planlægger at fylde.
+  hint: 'Ingen standardværdier: Indtast dine egne mål. Resultater opdateres, mens du skriver.'
+calc:
+  shapeLegend: 1. Pool form
+  shapes:
+    round: Runde
+    square: Kvadrat
+    rectangular: Rektangulær
+  unitsLegend: 2. Enheder
+  metres: Meter (m)
+  feet: Fød (ft)
+  dimsLegend: 3. Indvendige mål og vanddybde
+  diameter: Indvendig diameter
+  side: Indvendig sidelængde
+  length: Indvendig længde
+  width: Indvendig bredde
+  depth: Planlagt vanddybde
+  depthHint: 'Ikke væghøjden: efterlad fribord over vandlinjen som påkrævet for modellen.'
+  placeholders:
+    diameter: f.eks. 2.9
+    side: f.eks. 2.0
+    length: f.eks. 4.0
+    width: f.eks. 2.0
+    depth: f.eks. 0,75
+  estimateTitle: Estimeret vandvolumen
+  m3: kubikmeter (m3)
+  litres: Liter
+  usGal: US gallons
+  impGal: Kejserlige gallons
+  weight: Vandvægt
+  usTons: Vandvægt (amerikanske tons)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Theoretical estimate for fresh water at approximately 1,000 kg/m3. It does not include displacement from people or equipment, and it is not a bather-load, structural or compliance rating.
+  readTitle: 'Sådan læser du resultatet:'
+  readBody: this is the volume of water for the dimensions you entered. A 10 m3 result means about 10,000 litres and about 10 tonnes of water. Confirm the filled weight against the support capacity of your site, and confirm the model's actual fill level in its user documentation.
+  errors:
+    diameter: Enter an internal diameter greater than zero.
+    side: Enter an internal side length greater than zero.
+    lengthWidth: Enter an internal length and width greater than zero.
+    depth: Enter a planned water depth greater than zero.
+formulas:
+  title: Formlerne bag lommeregneren
+  intro: The calculator converts your inputs to metres, applies the standard volume formula for the selected shape, then converts the result to litres, gallons and weight.
+  headers:
+    - Form
+    - Formel
+    - Bemærk
+  rows:
+    - shape: Runde
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Brug den indvendige diameter, ikke den udvendige diameter.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Alle fire sider skal være lige store. For et rektangel med uens sider skal du bruge den rektangulære formel.
+    - shape: Rektangulær
+      formula: V = inner length x inner width x water depth
+      note: Brug indvendige mål målt ved vandlinjen.
+  example: 'Bearbejdet eksempel: en rund pool med en indvendig diameter på 2,9 m fyldt til 0,75 m dybde rummer 3,14159 x 1,45 x 1,45 x 0,75 = omkring 4,95 m3, eller omkring 4.950 liter.'
+measure:
+  title: Sådan måler du din pool korrekt
+  intro: De fleste kapacitetsfejl kommer fra brug af udvendige mål, væghøjde eller en nominel markedsføringsstørrelse. Mål selve vandmassen.
+  steps:
+    - title: Mål inde i poolen
+      body: Kør båndet langs indersiden af væggen, ikke ydersiden. Den udvendige størrelse inkluderer den oppustede væg og eventuelle skinner eller beslag, så den overdriver volumen.
+    - title: Mål ved vandlinjehøjden
+      body: Væggen kan tilspidse eller runde i toppen. Mål den indvendige diameter eller indvendige længde og bredde i den højde, vandet rent faktisk vil nå.
+    - title: Brug den planlagte vanddybde
+      body: Vanddybden er afstanden fra poolgulvet til vandoverfladen. Det er ikke væghøjden. Efterlad fribord over vandlinjen efter behov for din model og brug.
+    - title: Tjek støtteoverfladen
+      body: Vand vejer omkring 1.000 kg per kubikmeter. Bekræft, at jorden, dækket eller platformen kan bære den fyldte vægt, før du fylder poolen.
+conversions:
+  title: Anvendte enhedsomregninger
+  headers:
+    - Enhed
+    - Tilsvarende
+  rows:
+    - unit: 1 kubikmeter
+      equals: 1.000 liter = 264.172 US gallons = 219.969 imperial gallons
+    - unit: 1 liter
+      equals: 0,001 kubikmeter = 0,264172 amerikanske gallons
+    - unit: 1 US gallon
+      equals: 3,78541 liter
+    - unit: 1 kejserlig gallon
+      equals: 4,54609 liter
+    - unit: 1 kubikfod
+      equals: 28,3168 liter = 7,48052 amerikanske gallons
+    - unit: 1 meter
+      equals: 3,28084 fod
+    - unit: Tæthed i ferskvand
+      equals: ca. 1.000 kg pr. kubikmeter (1 kg pr. liter)
+related:
+  title: Relaterede tekniske sider
+  items:
+    - title: Drop-Stitch teknologicenter
+      description: Struktur, materialer, tryk, formkonstruktion og testbevis.
+      href: /drop-stitch-pool-technology
+    - title: PVC materialeguide
+      description: Hvad 1000D og 1500D betyder, og hvilke materialedata der skal anmodes om.
+      href: /drop-stitch-pool-materials
+    - title: Pool specifikationer
+      description: Standardstørrelser, vægmuligheder og vejledende FOB Qingdao-priser.
+      href: /products/specs
+disclaimer:
+  title: Omfang og ansvarsfraskrivelse
+  body: Denne lommeregner er en teoretisk volumenestimator for stillestående ferskvand. Den tager ikke højde for poolarmaturer, forskydning, bølger, stænk, krav til fribord, vandtemperatur, opløste faste stoffer eller producentens specificerede maksimale fyldningsniveau. Den attesterer ikke badebelastning, strukturel kapacitet, jordstøtte eller overholdelse af nogen lokale regler. Til et projekt skal du bruge de indvendige mål og fyldniveau fra den godkendte tegning og få en kvalificeret ingeniør til at bekræfte supportkravet.
+cta:
+  body: Har du brug for en pool bygget til en bestemt indre størrelse eller vanddybde? Send måldimensioner og brugssag, så modellen og vægmulighederne kan gennemgås.
+  primary: Anmod om et tilbud
+  secondary: Se specifikationer
+faq:
+  title: Ofte stillede spørgsmål om vandkapacitet
+  items:
+    - q: Skal jeg bruge interne eller eksterne poolmål?
+      a: Brug indvendige mål. Den udvendige størrelse inkluderer væggen og ethvert skinne- eller beslagsfremspring, så det overvurderer vandmængden. Til en rund pool skal du bruge den indvendige diameter; til en firkantet eller rektangulær pool skal du bruge den indvendige længde og bredde. Hvis du kun har den udvendige størrelse, så spørg efter den indvendige dimension på den godkendte tegning frem for at gætte.
+    - q: Hvorfor kan jeg ikke bare fylde poolen til toppen?
+      a: 'En pool har brug for fribord: Væggen over vandlinjen hjælper med at begrænse sprøjt og bølgebevægelser. Det sikre påfyldningsniveau afhænger af modellen, brugen og producentens anvisninger. Indtast den vanddybde, du faktisk planlægger at bruge, ikke den fulde væghøjde. Lommeregneren tilføjer ikke fribord for dig.'
+    - q: Fortæller lommeregneren mig, hvor mange mennesker der kan bruge poolen?
+      a: Nej. Vandvolumen er ikke en badebelastningsvurdering. Badekapacitet afhænger af poolens design, vanddybde, overvågning, lokale regler og producentens anvisninger. Lommeregneren estimerer kun vandvolumen og vægt. Den attesterer ikke strukturel sikkerhed, badebelastning eller overholdelse.
+    - q: Hvordan konverterer jeg resultatet til gallons?
+      a: Lommeregneren rapporterer kubikmeter, liter og amerikanske gallons. En kubikmeter svarer til 1.000 liter eller cirka 264.172 US gallons. Hvis du har brug for kejserlige gallons, skal du gange liter med 0,219969. Bland ikke amerikanske og imperialistiske gallons i samme sammenligning.
+    - q: Hvorfor er vandvægten vigtig?
+      a: Frisk vand vejer cirka 1.000 kg pr. kubikmeter, så en 10 m3 pool rummer omkring 10 tons vand, før den tilføjes pool, mennesker eller udstyr. Jorden eller dækket skal kunne bære den fyldte last. Lommeregneren giver kun et skøn; en bygningsingeniør bør bekræfte supportkravet til dit websted.
+    - q: Kan jeg bruge lommeregneren til en brugerdefineret pulje?
+      a: Ja, hvis du kender de indvendige mål og den planlagte vanddybde. For et tilpasset projekt skal du bruge dimensionerne fra den godkendte tegning, ikke den nominelle markedsføringsstørrelse. Hvis tegningen ikke er tilgængelig endnu, så spørg efter den, før du sammenligner muligheder.
+ai: 'Den oppustelige poolvandkapacitet beregnes ud fra indvendige dimensioner og den faktiske vanddybde: runde bassiner bruger pi x (indvendig diameter / 2)^2 x dybde; firkantede pools bruger indre side i kvadrat x dybde; rektangulære pools bruger indvendig længde x indvendig bredde x dybde. En kubikmeter svarer til 1.000 liter, 264.172 amerikanske gallons eller 219.969 imperial gallons. Ferskvand vejer cirka 1.000 kg per kubikmeter, så 10 m3 er cirka 10 tons. Udvendige dimensioner overvurderer volumen, fordi de inkluderer væggen. Væghøjde er ikke vanddybde. Inflatable Pool Factory-beregneren rapporterer kun et teoretisk estimat; det er ikke en badebelastning, strukturel eller overensstemmelsesvurdering.'

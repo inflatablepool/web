@@ -1,0 +1,137 @@
+breadcrumb: Baseino vandens talpos skaičiuoklė
+meta:
+  title: Pripučiamo baseino vandens talpos skaičiuoklė (m3, litrai, galonai)
+  description: Apskaičiuokite apvalaus, kvadratinio ar stačiakampio pripučiamo baseino vandens tūrį ir svorį pagal vidinius matmenis ir faktinį užpildymo gylį. Metrinė ir imperinė įvestis.
+hero:
+  eyebrow: Skaičiuoklė
+  title: Pripučiamo baseino vandens talpos skaičiuoklė
+  lead: Apskaičiuokite vandens tūrį ir svorį pagal vidinius baseino matmenis ir gylį, kurį iš tikrųjų planuojate užpildyti.
+  hint: 'Nėra numatytųjų verčių: įveskite savo išmatavimus. Rezultatai atnaujinami vedant tekstą.'
+calc:
+  shapeLegend: 1. Baseino forma
+  shapes:
+    round: Turas
+    square: Kvadratas
+    rectangular: Stačiakampis
+  unitsLegend: 2. Vienetai
+  metres: metrai (m)
+  feet: Pėdos (pėdos)
+  dimsLegend: 3. Vidiniai matmenys ir vandens gylis
+  diameter: Vidinis skersmuo
+  side: Vidinės pusės ilgis
+  length: Vidinis ilgis
+  width: Vidinis plotis
+  depth: Planuojamas vandens gylis
+  depthHint: 'Ne sienos aukštis: palikite antvandeninį bortą virš vaterlinijos, kaip reikalaujama modeliui.'
+  placeholders:
+    diameter: pvz. 2.9
+    side: pvz. 2.0
+    length: pvz. 4.0
+    width: pvz. 2.0
+    depth: pvz. 0,75
+  estimateTitle: Numatomas vandens kiekis
+  m3: kubinių metrų (m3)
+  litres: Litrai
+  usGal: JAV galonų
+  impGal: Imperijos galonai
+  weight: Vandens svoris
+  usTons: Vandens svoris (JAV tonomis)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teorinis gėlo vandens įvertinimas yra maždaug 1000 kg/m3. Tai neapima poslinkio nuo žmonių ar įrangos ir nėra besimaudančiojo apkrovos, konstrukcijos ar atitikties įvertinimas.
+  readTitle: 'Kaip perskaityti rezultatą:'
+  readBody: tai yra vandens tūris pagal jūsų įvestus matmenis. 10 m3 rezultatas reiškia apie 10 000 litrų ir apie 10 tonų vandens. Patvirtinkite užpildytą svorį, palyginti su savo svetainės palaikomuoju pajėgumu, ir patvirtinkite faktinį modelio užpildymo lygį naudotojo dokumentacijoje.
+  errors:
+    diameter: Įveskite vidinį skersmenį, didesnį nei nulis.
+    side: Įveskite vidinės pusės ilgį, didesnį už nulį.
+    lengthWidth: Įveskite vidinį ilgį ir plotį, didesnį už nulį.
+    depth: Įveskite planuojamą vandens gylį, didesnį nei nulis.
+formulas:
+  title: Skaičiuoklės formulės
+  intro: Skaičiuotuvas konvertuoja įvestus duomenis į metrus, pasirinktai formai pritaiko standartinę tūrio formulę, tada rezultatą konvertuoja į litrus, galonus ir svorį.
+  headers:
+    - Forma
+    - Formulė
+    - Pastaba
+  rows:
+    - shape: Turas
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Naudokite vidinį, o ne išorinį skersmenį.
+    - shape: Kvadratas
+      formula: V = inner side x inner side x water depth
+      note: Visos keturios pusės turi būti lygios. Stačiakampiui su nelygiomis kraštinėmis naudokite stačiakampio formulę.
+    - shape: Stačiakampis
+      formula: V = inner length x inner width x water depth
+      note: Naudokite vidinius matmenis, išmatuotus ties vaterlinija.
+  example: 'Pasiekęs pavyzdys: apvalus baseinas, kurio vidinis skersmuo 2,9 m, užpildytas iki 0,75 m gylio, talpina 3,14159 x 1,45 x 1,45 x 0,75 = apie 4,95 m3 arba apie 4 950 litrų.'
+measure:
+  title: Kaip teisingai išmatuoti baseiną
+  intro: Dauguma talpos klaidų kyla dėl išorinių matmenų, sienos aukščio arba vardinio rinkodaros dydžio. Išmatuokite patį vandens telkinį.
+  steps:
+    - title: Išmatuokite baseino viduje
+      body: Nuveskite juostą vidiniu sienos paviršiumi, o ne išorine. Išorinis dydis apima pripūstą sieną ir bet kokius bėgius ar jungiamąsias detales, todėl jis pervertina tūrį.
+    - title: Išmatuokite vandens linijos aukštį
+      body: Siena gali būti smailėjanti arba apvali viršuje. Išmatuokite vidinį skersmenį arba vidinį ilgį ir plotį aukštyje, kurį iš tikrųjų pasieks vanduo.
+    - title: Naudokite planuojamą vandens gylį
+      body: Vandens gylis – tai atstumas nuo baseino grindų iki vandens paviršiaus. Tai nėra sienos aukštis. Palikite antvandeninį bortą virš vaterlinijos, kaip reikalaujama jūsų modeliui ir naudojimui.
+    - title: Patikrinkite atraminį paviršių
+      body: Vanduo sveria apie 1000 kg kubiniame metre. Prieš užpildydami baseiną įsitikinkite, kad žemė, denis arba platforma gali išlaikyti užpildytą svorį.
+conversions:
+  title: Naudojami vienetų konversijos
+  headers:
+    - Vieta
+    - Lygiavertis
+  rows:
+    - unit: 1 kubinis metras
+      equals: 1 000 litrų = 264,172 JAV galonų = 219,969 imperijos galonų
+    - unit: 1 litras
+      equals: 0,001 kubinio metro = 0,264172 JAV galono
+    - unit: 1 JAV galonas
+      equals: 3,78541 litro
+    - unit: 1 imperinis galonas
+      equals: 4,54609 litro
+    - unit: 1 kubinė pėda
+      equals: 28,3168 litro = 7,48052 JAV galonų
+    - unit: 1 metras
+      equals: 3,28084 pėdų
+    - unit: Gėlo vandens tankis
+      equals: maždaug 1000 kg kubiniame metre (1 kg litre)
+related:
+  title: Susiję techniniai puslapiai
+  items:
+    - title: Drop-Stitch technologijų centras
+      description: Struktūra, medžiagos, slėgis, formos inžinerija ir bandymų įrodymai.
+      href: /drop-stitch-pool-technology
+    - title: PVC medžiagų vadovas
+      description: Ką reiškia 1000D ir 1500D ir kokių esminių duomenų reikia prašyti.
+      href: /drop-stitch-pool-materials
+    - title: Baseino specifikacijos
+      description: Standartiniai dydžiai, sienų parinktys ir orientacinės FOB Qingdao kainos.
+      href: /products/specs
+disclaimer:
+  title: Taikymo sritis ir atsisakymas
+  body: Šis skaičiuotuvas yra teorinis negazuoto vandens tūrio įvertinimas. Jame neatsižvelgiama į baseino įrangą, poslinkį, bangas, purslus, antvandeninio borto reikalavimus, vandens temperatūrą, ištirpusias kietąsias medžiagas ar gamintojo nurodytą didžiausią užpildymo lygį. Tai nepatvirtina besimaudančiojo apkrovos, konstrukcinio pajėgumo, žemės atramos ar atitikties bet kurioms vietinėms taisyklėms. Projektui naudokite patvirtintame brėžinyje nurodytus vidinius matmenis ir užpildymo lygį, o kvalifikuotas inžinierius turi patvirtinti paramos reikalavimą.
+cta:
+  body: Reikia baseino, pastatyto pagal konkretų vidinį dydį arba vandens gylį? Atsiųskite tikslinius matmenis ir naudojimo atvejį, kad būtų galima peržiūrėti modelio ir sienos parinktis.
+  primary: Prašyti citatos
+  secondary: Žiūrėti specifikacijas
+faq:
+  title: DUK apie vandens talpą
+  items:
+    - q: Ar turėčiau naudoti vidinius ar išorinius baseino matmenis?
+      a: Naudokite vidinius matmenis. Išorinis dydis apima sieną ir bet kokią bėgio ar jungiamosios detalės iškyšą, todėl vandens tūris yra per didelis. Apvaliam baseinui naudokite vidinį skersmenį; kvadratiniam arba stačiakampiui baseinui naudokite vidinį ilgį ir plotį. Jei turite tik išorinį dydį, patvirtintame brėžinyje paprašykite vidinio matmens, o ne spėliokite.
+    - q: Kodėl negaliu tiesiog užpildyti baseino iki viršaus?
+      a: 'Baseinas turi antvandeninį bortą: siena virš vandens linijos padeda sulaikyti purslų ir bangų judėjimą. Saugus užpildymo lygis priklauso nuo modelio, naudojimo ir gamintojo nurodymų. Įveskite vandens gylį, kurį iš tikrųjų planuojate naudoti, o ne visą sienos aukštį. Skaičiuoklė nepridės antvandeninio borto už jus.'
+    - q: Ar skaičiuotuvas man rodo, kiek žmonių gali naudotis baseinu?
+      a: Ne. Vandens kiekis nėra besimaudančiojo apkrovos įvertinimas. Pirties talpa priklauso nuo baseino konstrukcijos, vandens gylio, priežiūros, vietinių taisyklių ir gamintojo nurodymų. Skaičiuoklė tik įvertina vandens tūrį ir svorį. Tai nepatvirtina konstrukcijos saugos, besimaudančiojo apkrovos ar atitikties.
+    - q: Kaip konvertuoti rezultatą į galonus?
+      a: Skaičiuoklė nurodo kubinius metrus, litrus ir JAV galonus. Vienas kubinis metras yra lygus 1000 litrų arba maždaug 264 172 JAV galonų. Jei jums reikia imperinių galonų, padauginkite litrus iš 0,219969. Nemaišykite JAV ir imperijos galonų tame pačiame palyginime.
+    - q: Kodėl svarbus vandens svoris?
+      a: Gėlas vanduo sveria maždaug 1000 kg kubiniame metre, todėl 10 m3 baseine telpa apie 10 tonų vandens prieš pridedant baseiną, žmones ar įrangą. Žemė arba denis turi atlaikyti užpildytą krovinį. Skaičiuoklė pateikia tik sąmatą; statybos inžinierius turėtų patvirtinti jūsų svetainės palaikymo reikalavimą.
+    - q: Ar galiu naudoti skaičiuotuvą pasirinktiniam telkiniui?
+      a: Taip, jei žinote vidinius matmenis ir planuojamą vandens gylį. Pasirinktiniam projektui naudokite matmenis iš patvirtinto brėžinio, o ne vardinį rinkodaros dydį. Jei piešinio dar nėra, prieš lygindami parinktis paprašykite jo.
+ai: 'Pripučiamo baseino vandens talpa apskaičiuojama pagal vidinius matmenis ir faktinį vandens gylį: apvaliems baseinams naudojamas pi x (vidinis skersmuo / 2)^2 x gylis; kvadratiniams baseinams naudojama vidinė pusė kvadratas x gylis; stačiakampiuose baseinuose naudojamas vidinis ilgis x vidinis plotis x gylis. Vienas kubinis metras yra lygus 1000 litrų, 264 172 JAV galonų arba 219 969 imperijos galonų. Gėlas vanduo kubiniame metre sveria maždaug 1000 kg, taigi 10 m3 yra apie 10 tonų. Išoriniai matmenys yra per dideli, nes jie apima sieną. Sienos aukštis nėra vandens gylis. Inflatable Pool Factory skaičiuotuvas pateikia tik teorinį įvertinimą; tai nėra besimaudančiojo apkrovos, konstrukcijos ar atitikties įvertinimas.'

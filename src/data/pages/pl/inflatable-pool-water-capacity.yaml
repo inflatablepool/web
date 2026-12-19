@@ -1,0 +1,137 @@
+breadcrumb: Kalkulator pojemności wody w basenie
+meta:
+  title: Kalkulator pojemności wody w nadmuchiwanym basenie (m3, litry, galony)
+  description: Oblicz objętość wody i wagę okrągłego, kwadratowego lub prostokątnego nadmuchiwanego basenu na podstawie wymiarów wewnętrznych i rzeczywistej głębokości napełnienia. Wprowadzanie danych metrycznych i imperialnych.
+hero:
+  eyebrow: Kalkulator
+  title: Kalkulator pojemności wody w nadmuchiwanym basenie
+  lead: Oszacuj objętość i wagę wody na podstawie wewnętrznych wymiarów basenu i głębokości, którą faktycznie planujesz wypełnić.
+  hint: 'Brak wartości domyślnych: wprowadź własne pomiary. Wyniki są aktualizowane w miarę pisania.'
+calc:
+  shapeLegend: 1. Kształt basenu
+  shapes:
+    round: Okrągłe
+    square: Kwadrat
+    rectangular: Prostokątny
+  unitsLegend: 2. Jednostki
+  metres: Metry (m)
+  feet: Stopy (ft)
+  dimsLegend: 3. Wymiary wewnętrzne i głębokość wody
+  diameter: Średnica wewnętrzna
+  side: Długość boku wewnętrznego
+  length: Długość wewnętrzna
+  width: Szerokość wewnętrzna
+  depth: Planowana głębokość wody
+  depthHint: 'Nie wysokość ściany: zostaw wolną burtę powyżej linii wodnej zgodnie z wymaganiami modelu.'
+  placeholders:
+    diameter: np. 2.9
+    side: np. 2.0
+    length: np. 4,0
+    width: np. 2.0
+    depth: np. 0,75
+  estimateTitle: Szacowana objętość wody
+  m3: metry sześcienne (m3)
+  litres: Litry
+  usGal: Galony amerykańskie
+  impGal: Galony imperialne
+  weight: Waga wody
+  usTons: Waga wody (w tonach amerykańskich)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teoretyczne szacunki dla wody słodkiej na poziomie około 1000 kg/m3. Nie obejmuje przemieszczenia ludzi ani sprzętu i nie jest to ocena obciążenia kąpiących się, konstrukcji ani zgodności.
+  readTitle: 'Jak odczytać wynik:'
+  readBody: to jest objętość wody dla podanych wymiarów. Wynik 10 m3 oznacza około 10 000 litrów i około 10 ton wody. Potwierdź napełnioną masę w stosunku do nośności Twojej witryny i potwierdź rzeczywisty poziom napełnienia modelu w dokumentacji użytkownika.
+  errors:
+    diameter: Wprowadź średnicę wewnętrzną większą od zera.
+    side: Wprowadź długość boku wewnętrznego większą od zera.
+    lengthWidth: Wprowadź długość i szerokość wewnętrzną większą od zera.
+    depth: Wprowadź planowaną głębokość wody większą od zera.
+formulas:
+  title: Wzory kalkulatora
+  intro: Kalkulator przelicza wprowadzone dane na metry, stosuje standardowy wzór na objętość dla wybranego kształtu, a następnie przelicza wynik na litry, galony i wagę.
+  headers:
+    - Kształt
+    - Wzór
+    - Uwaga
+  rows:
+    - shape: Okrągłe
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Użyj średnicy wewnętrznej, a nie zewnętrznej.
+    - shape: Kwadrat
+      formula: V = inner side x inner side x water depth
+      note: Wszystkie cztery boki muszą być równe. W przypadku prostokąta o nierównych bokach użyj wzoru na prostokąt.
+    - shape: Prostokątny
+      formula: V = inner length x inner width x water depth
+      note: Użyj wymiarów wewnętrznych mierzonych na linii wodnej.
+  example: 'Przykład praktyczny: okrągły basen o średnicy wewnętrznej 2,9 m napełniony do głębokości 0,75 m mieści 3,14159 x 1,45 x 1,45 x 0,75 = około 4,95 m3, czyli około 4950 litrów.'
+measure:
+  title: Jak prawidłowo zmierzyć basen
+  intro: Większość błędów związanych z wydajnością wynika z zastosowania wymiarów zewnętrznych, wysokości ściany lub nominalnego rozmiaru marketingowego. Zmierz sam zbiornik wodny.
+  steps:
+    - title: Zmierz wewnątrz basenu
+      body: Naklej taśmę po wewnętrznej stronie ściany, a nie po zewnętrznej. Rozmiar zewnętrzny obejmuje napompowaną ścianę oraz wszelkie szyny i okucia, więc zawyża objętość.
+    - title: Zmierz na wysokości linii wodnej
+      body: Ściana może zwężać się lub zaokrąglać u góry. Zmierz średnicę wewnętrzną lub długość i szerokość wewnętrzną na wysokości, na którą faktycznie osiągnie woda.
+    - title: Użyj planowanej głębokości wody
+      body: Głębokość wody to odległość od dna basenu do powierzchni wody. To nie jest wysokość ściany. Pozostaw wolną burtę powyżej linii wodnej, zgodnie z wymaganiami dla Twojego modelu i zastosowania.
+    - title: Sprawdź powierzchnię podparcia
+      body: Woda waży około 1000 kg na metr sześcienny. Przed napełnieniem basenu upewnij się, że podłoże, pokład lub platforma wytrzyma napełniony ciężar.
+conversions:
+  title: Zastosowano konwersje jednostek
+  headers:
+    - Jednostka
+    - Odpowiednik
+  rows:
+    - unit: 1 metr sześcienny
+      equals: 1000 litrów = 264,172 galonów amerykańskich = 219,969 galonów imperialnych
+    - unit: 1 litr
+      equals: 0,001 metra sześciennego = 0,264172 galona amerykańskiego
+    - unit: 1 galon amerykański
+      equals: 3,78541 litrów
+    - unit: 1 galon imperialny
+      equals: 4,54609 litrów
+    - unit: 1 stopa sześcienna
+      equals: 28,3168 litrów = 7,48052 galonów amerykańskich
+    - unit: 1 metr
+      equals: 3,28084 stóp
+    - unit: Gęstość świeżej wody
+      equals: około 1000 kg na metr sześcienny (1 kg na litr)
+related:
+  title: Powiązane strony techniczne
+  items:
+    - title: Centrum technologiczne Drop-Stitch
+      description: Konstrukcja, materiały, ciśnienie, inżynieria kształtów i dowody testów.
+      href: /drop-stitch-pool-technology
+    - title: Przewodnik po materiałach PVC
+      description: Co oznaczają 1000D i 1500D i jakich danych materiałowych należy zażądać.
+      href: /drop-stitch-pool-materials
+    - title: Specyfikacje basenu
+      description: Standardowe rozmiary, opcje ścian i orientacyjne ceny FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Zakres i zastrzeżenie
+  body: Ten kalkulator jest teoretycznym oszacowaniem objętości świeżej wody niegazowanej. Nie uwzględnia wyposażenia basenu, wyporności, fal, rozprysków, wymagań dotyczących wolnej burty, temperatury wody, rozpuszczonych ciał stałych ani maksymalnego poziomu napełnienia określonego przez producenta. Nie potwierdza obciążenia kąpiącego się, nośności konstrukcyjnej, podparcia podłoża ani zgodności z żadnymi lokalnymi przepisami. W przypadku projektu użyj wymiarów wewnętrznych i poziomu napełnienia z zatwierdzonego rysunku i poproś wykwalifikowanego inżyniera o potwierdzenie wymagań dotyczących podpór.
+cta:
+  body: Potrzebujesz basenu o określonym rozmiarze wewnętrznym lub głębokości wody? Wyślij wymiary docelowe i przypadek użycia, aby można było sprawdzić opcje modelu i ściany.
+  primary: Zapytaj o wycenę
+  secondary: Wyświetl specyfikacje
+faq:
+  title: Pojemność wody – często zadawane pytania
+  items:
+    - q: Czy powinienem używać wewnętrznych czy zewnętrznych wymiarów basenu?
+      a: Użyj wymiarów wewnętrznych. Rozmiar zewnętrzny obejmuje ścianę oraz występ szyny lub okucia, dlatego zawyża objętość wody. W przypadku okrągłego basenu użyj średnicy wewnętrznej; w przypadku basenu kwadratowego lub prostokątnego użyj wewnętrznej długości i szerokości. Jeśli dysponujesz tylko rozmiarem zewnętrznym, zamiast zgadywać, poproś o wymiar wewnętrzny na zatwierdzonym rysunku.
+    - q: Dlaczego nie mogę po prostu napełnić basenu do pełna?
+      a: 'Basen wymaga wolnej burty: ściana nad linią wody pomaga powstrzymać rozpryski i ruch fal. Bezpieczny poziom napełnienia zależy od modelu, sposobu użytkowania i instrukcji producenta. Wprowadź głębokość wody, z której faktycznie planujesz korzystać, a nie pełną wysokość ściany. Kalkulator nie doda za Ciebie wolnej burty.'
+    - q: Czy kalkulator mówi mi, ile osób może korzystać z basenu?
+      a: Nie. Objętość wody nie jest wskaźnikiem obciążenia kąpiącego. Pojemność kąpiących się zależy od projektu basenu, głębokości wody, nadzoru, lokalnych przepisów i instrukcji producenta. Kalkulator szacuje jedynie objętość i wagę wody. Nie potwierdza bezpieczeństwa konstrukcji, obciążenia kąpiącego się ani zgodności.
+    - q: Jak przekonwertować wynik na galony?
+      a: Kalkulator podaje metry sześcienne, litry i galony amerykańskie. Jeden metr sześcienny to 1000 litrów, czyli około 264,172 galonów amerykańskich. Jeśli potrzebujesz galonów imperialnych, pomnóż litry przez 0,219969. Nie mieszaj galonów amerykańskich i imperialnych w tym samym porównaniu.
+    - q: Dlaczego masa wody jest ważna?
+      a: Śłodka woda waży około 1000 kg na metr sześcienny, więc basen o powierzchni 10 m3 mieści około 10 ton wody przed dodaniem basenu, ludzi i sprzętu. Podłoże lub pokład musi być w stanie utrzymać napełniony ładunek. Kalkulator podaje jedynie szacunki; inżynier budowlany powinien potwierdzić wymagania dotyczące wsparcia dla Twojej witryny.
+    - q: Czy mogę użyć kalkulatora do obliczenia niestandardowej puli?
+      a: Tak, jeśli znasz wymiary wewnętrzne i planowaną głębokość wody. W przypadku projektu niestandardowego użyj wymiarów z zatwierdzonego rysunku, a nie nominalnego rozmiaru marketingowego. Jeśli rysunek nie jest jeszcze dostępny, poproś o niego przed porównaniem opcji.
+ai: 'Pojemność wody w nadmuchiwanym basenie jest obliczana na podstawie wymiarów wewnętrznych i rzeczywistej głębokości wody: w basenach okrągłych stosuje się pi x (średnica wewnętrzna / 2)^2 x głębokość; w basenach kwadratowych stosuje się kwadrat wewnętrzny x głębokość; w basenach prostokątnych stosuje się długość wewnętrzną x szerokość wewnętrzną x głębokość. Jeden metr sześcienny to 1000 litrów, czyli 264,172 galonów amerykańskich lub 219,969 galonów imperialnych. Słodka woda waży około 1000 kg na metr sześcienny, więc 10 m3 to około 10 ton. Wymiary zewnętrzne zawyżają objętość, ponieważ obejmują ścianę. Wysokość ściany nie jest głębokością wody. Kalkulator Inflatable Pool Factory podaje jedynie szacunki teoretyczne; nie jest to ocena dotycząca obciążenia kąpiącego się, struktury ani zgodności.'

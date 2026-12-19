@@ -1,0 +1,137 @@
+breadcrumb: Calculator ng Kapasidad ng Tubig ng Pool
+meta:
+  title: Inflatable Pool Water Capacity Calculator (m3, Litro, Gallon)
+  description: Kalkulahin ang dami ng tubig at bigat ng isang bilog, parisukat o parihabang inflatable pool mula sa mga panloob na dimensyon at aktwal na lalim ng pagpuno. Sukatan at imperyal na input.
+hero:
+  eyebrow: Calculator
+  title: Inflatable Pool Water Capacity Calculator
+  lead: Tantyahin ang dami ng tubig at bigat ng tubig mula sa mga panloob na sukat ng pool at ang lalim na talagang pinaplano mong punan.
+  hint: 'Walang mga default na halaga: ilagay ang iyong sariling mga sukat. Ina-update ang mga resulta habang nagta-type ka.'
+calc:
+  shapeLegend: 1. Hugis ng pool
+  shapes:
+    round: Bilog
+    square: Kuwadrado
+    rectangular: Pahabang-parihaba
+  unitsLegend: 2. Mga yunit
+  metres: Metro (m)
+  feet: Paa (ft)
+  dimsLegend: 3. Mga panloob na sukat at lalim ng tubig
+  diameter: Internal na diameter
+  side: Haba ng panloob na gilid
+  length: Internal na haba
+  width: Internal na lapad
+  depth: Pinaplanong lalim ng tubig
+  depthHint: 'Hindi ang taas ng pader: iwanan ang freeboard sa itaas ng waterline kung kinakailangan para sa modelo.'
+  placeholders:
+    diameter: hal. 2.9
+    side: hal. 2.0
+    length: hal. 4.0
+    width: hal. 2.0
+    depth: hal. 0.75
+  estimateTitle: Tinantyang dami ng tubig
+  m3: kubiko metro (m3)
+  litres: Litro
+  usGal: US na mga galon
+  impGal: Mga imperyal na galon
+  weight: Timbang ng tubig
+  usTons: Timbang ng tubig (US tonelada)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teoretikal na pagtatantya para sa sariwang tubig sa humigit-kumulang 1,000 kg/m3. Hindi kasama dito ang pag-alis mula sa mga tao o kagamitan, at hindi ito isang bather-load, structural o compliance rating.
+  readTitle: 'Paano basahin ang resulta:'
+  readBody: ito ang dami ng tubig para sa mga sukat na iyong ipinasok. Ang 10 m3 na resulta ay nangangahulugang humigit-kumulang 10,000 litro at humigit-kumulang 10 tonelada ng tubig. Kumpirmahin ang napunan na timbang laban sa kapasidad ng suporta ng iyong site, at kumpirmahin ang aktwal na antas ng pagpuno ng modelo sa dokumentasyon ng user nito.
+  errors:
+    diameter: Maglagay ng panloob na diameter na mas malaki sa zero.
+    side: Maglagay ng panloob na haba ng gilid na mas malaki sa zero.
+    lengthWidth: Maglagay ng panloob na haba at lapad na mas malaki sa zero.
+    depth: Maglagay ng nakaplanong lalim ng tubig na higit sa zero.
+formulas:
+  title: Ang mga formula sa likod ng calculator
+  intro: Kino-convert ng calculator ang iyong mga input sa metro, inilalapat ang karaniwang formula ng volume para sa napiling hugis, pagkatapos ay kino-convert ang resulta sa mga litro, galon at timbang.
+  headers:
+    - Hugis
+    - Formula
+    - Tandaan
+  rows:
+    - shape: Bilog
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Gamitin ang panloob na diameter, hindi ang panlabas na diameter.
+    - shape: Kuwadrado
+      formula: V = inner side x inner side x water depth
+      note: Ang lahat ng apat na panig ay dapat na pantay. Para sa isang parihaba na may hindi pantay na panig, gamitin ang hugis-parihaba na formula.
+    - shape: Pahabang-parihaba
+      formula: V = inner length x inner width x water depth
+      note: Gumamit ng mga panloob na dimensyon na sinusukat sa waterline.
+  example: 'Gumawa na halimbawa: isang bilog na pool na may panloob na diameter na 2.9 m na puno hanggang 0.75 m ang lalim na mayroong 3.14159 x 1.45 x 1.45 x 0.75 = humigit-kumulang 4.95 m3, o humigit-kumulang 4,950 litro.'
+measure:
+  title: Paano sukatin nang tama ang iyong pool
+  intro: Karamihan sa mga error sa kapasidad ay nagmumula sa paggamit ng mga panlabas na dimensyon, taas ng pader, o isang nominal na laki ng marketing. Sukatin ang katawan ng tubig mismo.
+  steps:
+    - title: Sukatin sa loob ng pool
+      body: Patakbuhin ang tape sa loob ng dingding, hindi sa labas. Kasama sa sukat sa labas ang napalaki na pader at anumang riles o mga kabit, kaya't pinalalaki nito ang lakas ng tunog.
+    - title: Sukatin sa taas ng waterline
+      body: Ang dingding ay maaaring mag-taper o bilugan sa itaas. Sukatin ang panloob na diameter o panloob na haba at lapad sa taas na talagang maaabot ng tubig.
+    - title: Gamitin ang nakaplanong lalim ng tubig
+      body: Ang lalim ng tubig ay ang distansya mula sa sahig ng pool hanggang sa ibabaw ng tubig. Hindi ito ang taas ng pader. Iwanan ang freeboard sa itaas ng waterline kung kinakailangan para sa iyong modelo at paggamit.
+    - title: Suriin ang ibabaw ng suporta
+      body: Tubig ay tumitimbang ng humigit-kumulang 1,000 kg bawat metro kubiko. Kumpirmahin na ang lupa, kubyerta o platform ay maaaring dalhin ang napunong timbang bago mo punan ang pool.
+conversions:
+  title: Mga unit na conversion na ginamit
+  headers:
+    - Yunit
+    - Katumbas
+  rows:
+    - unit: 1 metro kubiko
+      equals: 1,000 liters = 264.172 US gallons = 219.969 imperial gallons
+    - unit: 1 litro
+      equals: 0.001 cubic meter = 0.264172 US gallons
+    - unit: 1 US gallon
+      equals: 3.78541 litro
+    - unit: 1 imperial gallon
+      equals: 4.54609 litro
+    - unit: 1 cubic foot
+      equals: 28.3168 liters = 7.48052 US gallons
+    - unit: 1 metro
+      equals: 3.28084 talampakan
+    - unit: Kakapalan ng sariwang tubig
+      equals: humigit-kumulang 1,000 kg bawat metro kubiko (1 kg bawat litro)
+related:
+  title: Mga kaugnay na teknikal na pahina
+  items:
+    - title: Drop-Stitch technology center
+      description: Istruktura, materyales, presyon, inhinyero ng hugis at ebidensya sa pagsubok.
+      href: /drop-stitch-pool-technology
+    - title: PVC materyal na gabay
+      description: Ano ang ibig sabihin ng 1000D at 1500D, at kung aling materyal na data ang hihilingin.
+      href: /drop-stitch-pool-materials
+    - title: Mga detalye ng pool
+      description: Mga karaniwang sukat, mga opsyon sa dingding at mga indikatibong presyo ng FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Saklaw at disclaimer
+  body: Ang calculator na ito ay isang theoretical volume estimator para sa sariwang tubig. Hindi nito isinasaalang-alang ang mga pool fitting, displacement, waves, splash, freeboard na kinakailangan, temperatura ng tubig, dissolved solids o ang tinukoy na maximum fill level ng manufacturer. Hindi nito pinatutunayan ang bather load, structural capacity, ground support o pagsunod sa anumang lokal na tuntunin. Para sa isang proyekto, gamitin ang mga panloob na dimensyon at antas ng pagpuno mula sa naaprubahang pagguhit at kumpirmahin ng isang kwalipikadong engineer ang kinakailangan sa suporta.
+cta:
+  body: Kailangan ng pool na binuo sa isang partikular na panloob na laki o lalim ng tubig? Ipadala ang mga target na dimensyon at use case para masuri ang modelo at mga opsyon sa dingding.
+  primary: Humiling ng Sipi
+  secondary: Tingnan ang Mga Detalye
+faq:
+  title: FAQ ng kapasidad ng tubig
+  items:
+    - q: Dapat ko bang gamitin ang panloob o panlabas na mga sukat ng pool?
+      a: Gumamit ng mga panloob na dimensyon. Kasama sa sukat sa labas ang dingding at anumang riles o angkop na projection, kaya nasobra na nito ang dami ng tubig. Para sa isang bilog na pool, gamitin ang panloob na diameter; para sa isang parisukat o parihabang pool, gamitin ang panloob na haba at lapad. Kung nasa labas lang ang sukat mo, hilingin ang panloob na dimensyon sa aprubadong pagguhit sa halip na hulaan.
+    - q: Bakit hindi ko na lang punuin ang pool hanggang sa itaas?
+      a: 'Ang pool ay nangangailangan ng freeboard: ang pader sa itaas ng waterline ay nakakatulong na maglaman ng splash at wave movement. Ang antas ng ligtas na pagpuno ay nakasalalay sa modelo, sa paggamit at mga tagubilin ng tagagawa. Ilagay ang lalim ng tubig na talagang plano mong gamitin, hindi ang buong taas ng pader. Ang calculator ay hindi magdaragdag ng freeboard para sa iyo.'
+    - q: Sinasabi ba sa akin ng calculator kung ilang tao ang maaaring gumamit ng pool?
+      a: Hindi. Ang dami ng tubig ay hindi isang bather-load rating. Ang kapasidad ng paliguan ay depende sa disenyo ng pool, lalim ng tubig, pangangasiwa, mga lokal na panuntunan at mga tagubilin ng tagagawa. Tinatantya lamang ng calculator ang dami at bigat ng tubig. Hindi nito pinatutunayan ang kaligtasan ng istruktura, pagkarga ng paliguan o pagsunod.
+    - q: Paano ko iko-convert ang resulta sa mga galon?
+      a: Ang calculator ay nag-uulat ng cubic meter, litro at US gallon. Ang isang metro kubiko ay katumbas ng 1,000 litro o humigit-kumulang 264.172 US gallons. Kung kailangan mo ng mga imperial gallon, i-multiply ang mga litro sa 0.219969. Huwag paghaluin ang US at imperial gallon sa parehong paghahambing.
+    - q: Bakit mahalaga ang timbang ng tubig?
+      a: Ang sariwang tubig ay tumitimbang ng humigit-kumulang 1,000 kg bawat metro kubiko, kaya ang isang 10 m3 pool ay naglalaman ng humigit-kumulang 10 tonelada ng tubig bago idagdag ang pool, mga tao o kagamitan. Ang lupa o kubyerta ay dapat kayang suportahan ang napunong karga. Ang calculator ay nagbibigay lamang ng pagtatantya; dapat kumpirmahin ng isang structural engineer ang kinakailangan ng suporta para sa iyong site.
+    - q: Maaari ko bang gamitin ang calculator para sa isang custom na pool?
+      a: Oo, kung alam mo ang mga panloob na sukat at nakaplanong lalim ng tubig. Para sa isang custom na proyekto, gamitin ang mga sukat mula sa naaprubahang drawing, hindi ang nominal na laki ng marketing. Kung hindi pa available ang drawing, hilingin ito bago ihambing ang mga opsyon.
+ai: 'Ang kapasidad ng tubig sa inflatable na pool ay kinakalkula mula sa mga panloob na dimensyon at ang aktwal na lalim ng tubig: ang mga bilog na pool ay gumagamit ng pi x (internal diameter / 2)^2 x depth; ang mga parisukat na pool ay gumagamit ng panloob na gilid squared x depth; Ang mga parihabang pool ay gumagamit ng panloob na haba x panloob na lapad x lalim. Ang isang cubic meter ay katumbas ng 1,000 liters, 264.172 US gallons o 219.969 imperial gallons. Ang sariwang tubig ay tumitimbang ng humigit-kumulang 1,000 kg kada metro kubiko, kaya ang 10 m3 ay humigit-kumulang 10 tonelada. Ang mga panlabas na dimensyon ay nagpapalaki ng lakas ng tunog dahil kasama nila ang dingding. Ang taas ng pader ay hindi lalim ng tubig. Ang Inflatable Pool Factory calculator ay nag-uulat ng isang teoretikal na pagtatantya lamang; ito ay hindi isang bather-load, structural o compliance rating.'

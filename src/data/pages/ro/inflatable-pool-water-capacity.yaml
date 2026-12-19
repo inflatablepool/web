@@ -1,0 +1,137 @@
+breadcrumb: Calculator pentru capacitatea apei din piscină
+meta:
+  title: Calculator pentru capacitatea apei din piscina gonflabilă (m3, litri, galoane)
+  description: Calculați volumul apei și greutatea unei piscine gonflabile rotunde, pătrate sau dreptunghiulare din dimensiunile interne și adâncimea reală de umplere. Intrare metrică și imperială.
+hero:
+  eyebrow: Calculator
+  title: Calculator pentru capacitatea apei din bazin gonflabil
+  lead: Estimați volumul și greutatea apei din dimensiunile interne ale piscinei și adâncimea pe care intenționați să o umpleți.
+  hint: 'Fără valori implicite: introduceți propriile măsurători. Rezultatele se actualizează pe măsură ce tastați.'
+calc:
+  shapeLegend: 1. Forma bazinului
+  shapes:
+    round: Rotundă
+    square: Pătrat
+    rectangular: Dreptunghiulară
+  unitsLegend: 2. Unități
+  metres: Metri (m)
+  feet: Picioare (ft)
+  dimsLegend: 3. Dimensiuni interioare și adâncimea apei
+  diameter: Diametrul interior
+  side: Lungimea laturii interioare
+  length: Lungime internă
+  width: Lățimea internă
+  depth: Adâncimea apei planificată
+  depthHint: 'Nu înălțimea peretelui: lăsați bordul liber deasupra liniei de plutire, așa cum este necesar pentru model.'
+  placeholders:
+    diameter: de ex. 2.9
+    side: de ex. 2.0
+    length: de ex. 4.0
+    width: de ex. 2.0
+    depth: de ex. 0,75
+  estimateTitle: Volumul de apă estimat
+  m3: metri cubi (m3)
+  litres: Litri
+  usGal: galoane SUA
+  impGal: galoane imperiale
+  weight: Greutatea apei
+  usTons: Greutatea apei (tone SUA)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Estimarea teoretică pentru apă dulce la aproximativ 1.000 kg/m3. Nu include deplasarea față de oameni sau echipamente și nu este o evaluare a sarcinii pentru baie, structurală sau de conformitate.
+  readTitle: 'Cum să citești rezultatul:'
+  readBody: acesta este volumul de apă pentru dimensiunile pe care le-ați introdus. Un rezultat de 10 m3 înseamnă aproximativ 10.000 de litri și aproximativ 10 tone de apă. Confirmați greutatea umplută în raport cu capacitatea de suport a site-ului dvs. și confirmați nivelul real de umplere al modelului în documentația utilizatorului.
+  errors:
+    diameter: Introduceți un diametru interior mai mare decât zero.
+    side: Introduceți o lungime a laturii interioare mai mare decât zero.
+    lengthWidth: Introduceți o lungime și o lățime internă mai mari decât zero.
+    depth: Introduceți o adâncime planificată a apei mai mare decât zero.
+formulas:
+  title: Formulele din spatele calculatorului
+  intro: Calculatorul transformă datele introduse în metri, aplică formula standard de volum pentru forma selectată, apoi convertește rezultatul în litri, galoane și greutate.
+  headers:
+    - Formă
+    - Formulă
+    - Notă
+  rows:
+    - shape: Rotundă
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Utilizați diametrul interior, nu diametrul exterior.
+    - shape: Pătrat
+      formula: V = inner side x inner side x water depth
+      note: Toate cele patru părți trebuie să fie egale. Pentru un dreptunghi cu laturile inegale, utilizați formula dreptunghiulară.
+    - shape: Dreptunghiulară
+      formula: V = inner length x inner width x water depth
+      note: Utilizați dimensiunile interne măsurate la linia de plutire.
+  example: 'Exemplu de lucru: o piscină rotundă cu un diametru interior de 2,9 m umplută la 0,75 m adâncime are 3,14159 x 1,45 x 1,45 x 0,75 = aproximativ 4,95 m3, sau aproximativ 4.950 litri.'
+measure:
+  title: Cum să vă măsurați piscina corect
+  intro: Cele mai multe erori de capacitate provin din utilizarea dimensiunilor exterioare, a înălțimii peretelui sau a unei dimensiuni de marketing nominale. Măsurați corpul de apă în sine.
+  steps:
+    - title: Măsurați în interiorul piscinei
+      body: Treceți banda de-a lungul părții interioare a peretelui, nu pe exterior. Dimensiunea exterioară include peretele umflat și orice șine sau fitinguri, așa că exagerează volumul.
+    - title: Măsurați la înălțimea liniei de plutire
+      body: Peretele se poate înclina sau rotunji în partea de sus. Măsurați diametrul interior sau lungimea și lățimea interioară la înălțimea la care apa va ajunge efectiv.
+    - title: Utilizați adâncimea planificată a apei
+      body: Adâncimea apei este distanța de la podeaua piscinei la suprafața apei. Nu este înălțimea peretelui. Lăsați bordul liber deasupra liniei de plutire, așa cum este necesar pentru modelul și utilizarea dumneavoastră.
+    - title: Verificați suprafața de sprijin
+      body: Apa cântărește aproximativ 1.000 kg pe metru cub. Confirmați că solul, puntea sau platforma pot suporta greutatea umplută înainte de a umple piscina.
+conversions:
+  title: Conversiile de unități utilizate
+  headers:
+    - Unitate
+    - Echivalent
+  rows:
+    - unit: 1 metru cub
+      equals: 1.000 de litri = 264,172 galoane SUA = 219,969 galoane imperiale
+    - unit: 1 litru
+      equals: 0,001 metru cub = 0,264172 galoane SUA
+    - unit: 1 galon american
+      equals: 3,78541 litri
+    - unit: 1 galon imperial
+      equals: 4,54609 litri
+    - unit: 1 picior cub
+      equals: 28,3168 litri = 7,48052 galoane SUA
+    - unit: 1 metru
+      equals: 3,28084 picioare
+    - unit: Densitatea apei proaspete
+      equals: aproximativ 1.000 kg pe metru cub (1 kg pe litru)
+related:
+  title: Pagini tehnice conexe
+  items:
+    - title: Centrul tehnologic Drop-Stitch
+      description: Structură, materiale, presiune, ingineria formei și dovezi de testare.
+      href: /drop-stitch-pool-technology
+    - title: Ghid de materiale PVC
+      description: Ce înseamnă 1000D și 1500D și ce date materiale să solicitați.
+      href: /drop-stitch-pool-materials
+    - title: Specificațiile piscinei
+      description: Dimensiuni standard, opțiuni de perete și prețuri orientative FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Domeniul de aplicare și declinarea răspunderii
+  body: Acest calculator este un estimator teoretic de volum pentru apa dulce. Nu ține cont de armăturile piscinei, deplasarea, valurile, stropirea, cerințele de bord liber, temperatura apei, solidele dizolvate sau nivelul maxim de umplere specificat de producător. Nu certifică încărcarea pentru baie, capacitatea structurală, suportul la sol sau conformitatea cu vreo normă locală. Pentru un proiect, utilizați dimensiunile interne și nivelul de umplere din desenul aprobat și solicitați unui inginer calificat să confirme cerința de suport.
+cta:
+  body: Aveți nevoie de o piscină construită la o anumită dimensiune interioară sau adâncime a apei? Trimiteți dimensiunile țintă și cazul de utilizare, astfel încât opțiunile de model și de perete să poată fi revizuite.
+  primary: Solicitați o cotație
+  secondary: Vedeți specificațiile
+faq:
+  title: Întrebări frecvente privind capacitatea de apă
+  items:
+    - q: Ar trebui să folosesc dimensiunile interne sau externe ale piscinei?
+      a: Utilizați dimensiunile interne. Dimensiunea exterioară include peretele și orice proiecție de șină sau fiting, deci exagerează volumul de apă. Pentru o piscină rotundă, folosiți diametrul interior; pentru o piscină pătrată sau dreptunghiulară, utilizați lungimea și lățimea interioară. Dacă aveți doar dimensiunea exterioară, cereți dimensiunea interioară pe desenul aprobat, mai degrabă decât să ghiciți.
+    - q: De ce nu pot umple piscina până sus?
+      a: 'O piscină are nevoie de bord liber: peretele de deasupra liniei de plutire ajută la limitarea stropilor și mișcării valurilor. Nivelul de umplere sigur depinde de model, utilizare și instrucțiunile producătorului. Introduceți adâncimea apei pe care intenționați să o utilizați, nu înălțimea completă a peretelui. Calculatorul nu va adăuga bord liber pentru dvs.'
+    - q: Îmi spune calculatorul câți oameni pot folosi piscina?
+      a: Nu. Volumul apei nu este o evaluare a sarcinii pentru baie. Capacitatea de baie depinde de designul piscinei, adâncimea apei, supraveghere, regulile locale și instrucțiunile producătorului. Calculatorul estimează doar volumul și greutatea apei. Nu certifică siguranța structurală, încărcarea pentru baie sau conformitatea.
+    - q: Cum convertesc rezultatul în galoane?
+      a: Calculatorul raportează metri cubi, litri și galoane americane. Un metru cub este egal cu 1.000 de litri sau aproximativ 264,172 galoane SUA. Dacă aveți nevoie de galoane imperiale, înmulțiți litrii cu 0,219969. Nu amestecați galoane americane și imperiale în aceeași comparație.
+    - q: De ce este importantă greutatea apei?
+      a: Apa dulce cântărește aproximativ 1.000 kg pe metru cub, așa că o piscină de 10 m3 conține aproximativ 10 tone de apă înainte de a adăuga piscina, oamenii sau echipamentele. Pamantul sau puntea trebuie sa poata sustine sarcina umpluta. Calculatorul oferă doar o estimare; un inginer structural ar trebui să confirme cerința de suport pentru șantierul dvs.
+    - q: Pot folosi calculatorul pentru un pool personalizat?
+      a: Da, dacă cunoașteți dimensiunile interne și adâncimea planificată a apei. Pentru un proiect personalizat, utilizați dimensiunile din desenul aprobat, nu dimensiunea nominală de marketing. Dacă desenul nu este încă disponibil, cereți-l înainte de a compara opțiunile.
+ai: 'Capacitatea de apă a piscinei gonflabile este calculată din dimensiunile interne și adâncimea reală a apei: piscinele rotunde folosesc pi x (diametru interior / 2)^2 x adâncime; piscinele pătrate folosesc latura internă pătrat x adâncime; piscinele dreptunghiulare folosesc lungime interioară x lățime interioară x adâncime. Un metru cub este egal cu 1.000 de litri, 264,172 galoane americane sau 219,969 galoane imperiale. Apa dulce cântărește aproximativ 1.000 kg pe metru cub, deci 10 m3 înseamnă aproximativ 10 tone. Dimensiunile exterioare exagerează volumul deoarece includ peretele. Înălțimea peretelui nu este adâncimea apei. Calculatorul Inflatable Pool Factory raportează doar o estimare teoretică; nu este o evaluare a sarcinii pentru baie, structurală sau de conformitate.'

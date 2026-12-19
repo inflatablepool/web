@@ -1,0 +1,137 @@
+breadcrumb: Kalkulator Kapasitas Air Kolam
+meta:
+  title: Kalkulator Kapasitas Air Kolam Tiup (m3, Liter, Galon)
+  description: Hitung volume air dan berat kolam tiup berbentuk bulat, persegi, atau persegi panjang dari dimensi internal dan kedalaman pengisian sebenarnya. Masukan metrik dan imperial.
+hero:
+  eyebrow: Kalkulator
+  title: Kalkulator Kapasitas Air Kolam Tiup
+  lead: Perkirakan volume air dan berat air dari dimensi internal kolam dan kedalaman yang sebenarnya Anda rencanakan untuk diisi.
+  hint: 'Tidak ada nilai default: masukkan pengukuran Anda sendiri. Pembaruan hasil saat Anda mengetik.'
+calc:
+  shapeLegend: 1. Bentuk kolam
+  shapes:
+    round: Bulat
+    square: Persegi
+    rectangular: Berbentuk Persegi Panjang
+  unitsLegend: 2. Satuan
+  metres: Meter (m)
+  feet: Kaki (kaki)
+  dimsLegend: 3. Dimensi internal dan kedalaman air
+  diameter: Diameter bagian dalam
+  side: Panjang sisi bagian dalam
+  length: Panjang bagian dalam
+  width: Lebar bagian dalam
+  depth: Kedalaman air yang direncanakan
+  depthHint: 'Bukan tinggi dinding: biarkan freeboard di atas permukaan air sesuai kebutuhan model.'
+  placeholders:
+    diameter: mis. 2.9
+    side: mis. 2.0
+    length: mis. 4.0
+    width: mis. 2.0
+    depth: mis. 0,75
+  estimateTitle: Perkiraan volume air
+  m3: meter kubik (m3)
+  litres: Liter
+  usGal: galon AS
+  impGal: galon kekaisaran
+  weight: Berat air
+  usTons: Berat air (US ton)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Perkiraan teoritis untuk air tawar sekitar 1.000 kg/m3. Nilai ini tidak termasuk perpindahan dari orang atau peralatan, dan bukan merupakan peringkat beban perendaman, struktur, atau kepatuhan.
+  readTitle: 'Cara membaca hasilnya:'
+  readBody: ini adalah volume air untuk dimensi yang Anda masukkan. Hasil 10 m3 berarti sekitar 10.000 liter dan sekitar 10 ton air. Konfirmasikan bobot yang diisi terhadap kapasitas dukungan situs Anda, dan konfirmasikan tingkat pengisian aktual model dalam dokumentasi penggunanya.
+  errors:
+    diameter: Masukkan diameter dalam yang lebih besar dari nol.
+    side: Masukkan panjang sisi dalam yang lebih besar dari nol.
+    lengthWidth: Masukkan panjang dan lebar internal yang lebih besar dari nol.
+    depth: Masukkan kedalaman air yang direncanakan lebih besar dari nol.
+formulas:
+  title: Rumus di balik kalkulator
+  intro: Kalkulator mengonversi input Anda menjadi meter, menerapkan rumus volume standar untuk bentuk yang dipilih, lalu mengonversi hasilnya menjadi liter, galon, dan berat.
+  headers:
+    - Bentuk
+    - Rumus
+    - Catatan
+  rows:
+    - shape: Bulat
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Gunakan diameter dalam, bukan diameter luar.
+    - shape: Persegi
+      formula: V = inner side x inner side x water depth
+      note: Keempat sisinya harus sama besar. Untuk persegi panjang yang sisi-sisinya tidak sama panjang, gunakan rumus persegi panjang.
+    - shape: Berbentuk Persegi Panjang
+      formula: V = inner length x inner width x water depth
+      note: Gunakan dimensi internal yang diukur pada permukaan air.
+  example: 'Contoh yang dikerjakan: sebuah kolam bundar dengan diameter dalam 2,9 m yang diisi hingga kedalaman 0,75 m dapat menampung 3,14159 x 1,45 x 1,45 x 0,75 = sekitar 4,95 m3, atau sekitar 4.950 liter.'
+measure:
+  title: Cara mengukur kolam Anda dengan benar
+  intro: Sebagian besar kesalahan kapasitas berasal dari penggunaan dimensi luar, tinggi dinding, atau ukuran pemasaran nominal. Ukur badan air itu sendiri.
+  steps:
+    - title: Ukur bagian dalam kolam
+      body: Jalankan selotip di sepanjang bagian dalam dinding, bukan bagian luarnya. Ukuran luar mencakup dinding yang menggembung dan rel atau perlengkapan apa pun, sehingga volumenya terlalu besar.
+    - title: Ukur pada ketinggian permukaan air
+      body: Dinding bisa meruncing atau membulat di bagian atas. Ukur diameter bagian dalam atau panjang dan lebar bagian dalam pada ketinggian yang sebenarnya dapat dicapai air.
+    - title: Gunakan kedalaman air yang direncanakan
+      body: Kedalaman air adalah jarak dari dasar kolam ke permukaan air. Ini bukan tinggi tembok. Biarkan freeboard di atas permukaan air sesuai kebutuhan model dan penggunaan Anda.
+    - title: Periksa permukaan penyangga
+      body: Air memiliki berat sekitar 1.000 kg per meter kubik. Pastikan bahwa tanah, dek, atau platform dapat menahan beban yang terisi sebelum Anda mengisi kolam.
+conversions:
+  title: Konversi unit yang digunakan
+  headers:
+    - Satuan
+    - Setara
+  rows:
+    - unit: 1 meter kubik
+      equals: 1.000 liter = 264.172 galon AS = 219.969 galon imperial
+    - unit: 1 liter
+      equals: 0,001 meter kubik = 0,264172 galon AS
+    - unit: 1 galon AS
+      equals: 3,78541 liter
+    - unit: 1 galon kekaisaran
+      equals: 4,54609 liter
+    - unit: 1 kaki kubik
+      equals: 28,3168 liter = 7,48052 galon AS
+    - unit: 1 meter
+      equals: 3,28084 kaki
+    - unit: Kepadatan air tawar
+      equals: sekitar 1.000 kg per meter kubik (1 kg per liter)
+related:
+  title: Halaman teknis terkait
+  items:
+    - title: Pusat teknologi Drop-Stitch
+      description: Struktur, material, tekanan, rekayasa bentuk dan bukti uji.
+      href: /drop-stitch-pool-technology
+    - title: panduan materi PVC
+      description: Apa yang dimaksud dengan 1000D dan 1500D, dan data material apa yang diminta.
+      href: /drop-stitch-pool-materials
+    - title: Spesifikasi kolam
+      description: Ukuran standar, opsi dinding, dan harga indikatif FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Cakupan dan penafian
+  body: Kalkulator ini adalah penduga volume teoritis untuk air tawar. Ini tidak memperhitungkan perlengkapan kolam, perpindahan, ombak, percikan, persyaratan freeboard, suhu air, padatan terlarut atau tingkat pengisian maksimum yang ditentukan pabrikan. Ini tidak mengesahkan beban perendam, kapasitas struktural, dukungan tanah atau kepatuhan terhadap peraturan setempat. Untuk sebuah proyek, gunakan dimensi internal dan tingkat pengisian dari gambar yang disetujui dan mintalah teknisi yang berkualifikasi untuk mengkonfirmasi persyaratan dukungan.
+cta:
+  body: Butuh kolam yang dibangun dengan ukuran internal atau kedalaman air tertentu? Kirimkan dimensi target dan kasus penggunaan sehingga model dan opsi dinding dapat ditinjau.
+  primary: Minta Penawaran
+  secondary: Lihat Spesifikasi
+faq:
+  title: FAQ kapasitas air
+  items:
+    - q: Haruskah saya menggunakan dimensi kumpulan internal atau eksternal?
+      a: Gunakan dimensi internal. Ukuran luarnya mencakup dinding dan rel atau proyeksi pemasangan apa pun, sehingga volume airnya terlalu besar. Untuk kolam bundar, gunakan diameter dalam; untuk kolam persegi atau persegi panjang, gunakan panjang dan lebar bagian dalam. Jika Anda hanya memiliki ukuran luar, tanyakan dimensi bagian dalam pada gambar yang disetujui daripada menebak-nebak.
+    - q: Mengapa saya tidak bisa mengisi kolam sampai ke atas saja?
+      a: 'Kolam membutuhkan freeboard: dinding di atas permukaan air membantu menahan percikan dan pergerakan gelombang. Tingkat pengisian yang aman bergantung pada model, penggunaan, dan instruksi pabrik. Masukkan kedalaman air yang sebenarnya ingin Anda gunakan, bukan tinggi seluruh dinding. Kalkulator tidak akan menambahkan freeboard untuk Anda.'
+    - q: Apakah kalkulator memberi tahu saya berapa banyak orang yang dapat menggunakan kolam tersebut?
+      a: Tidak. Volume air bukan merupakan ukuran beban perenang. Kapasitas pemandian tergantung pada desain kolam, kedalaman air, pengawasan, peraturan setempat, dan instruksi pabrik. Kalkulator hanya memperkirakan volume dan berat air. Itu tidak menyatakan keamanan struktural, beban perendam atau kepatuhan.
+    - q: Bagaimana cara mengubah hasilnya menjadi galon?
+      a: Kalkulator melaporkan meter kubik, liter, dan galon AS. Satu meter kubik sama dengan 1,000 liter atau sekitar 264.172 galon AS. Jika Anda membutuhkan galon imperial, kalikan liter dengan 0,219969. Jangan mencampur galon AS dan galon imperial dalam perbandingan yang sama.
+    - q: Mengapa berat air penting?
+      a: Air segar memiliki berat sekitar 1.000 kg per meter kubik, sehingga kolam berukuran 10 m3 dapat menampung sekitar 10 ton air sebelum ditambahkan kolam, manusia, atau peralatan. Tanah atau dek harus mampu menopang beban yang terisi. Kalkulator hanya memberikan perkiraan; seorang insinyur struktur harus mengkonfirmasi persyaratan dukungan untuk situs Anda.
+    - q: Dapatkah saya menggunakan kalkulator untuk kumpulan khusus?
+      a: Ya, jika Anda mengetahui dimensi internal dan kedalaman air yang direncanakan. Untuk proyek khusus, gunakan dimensi dari gambar yang disetujui, bukan ukuran pemasaran nominal. Jika gambarnya belum tersedia, tanyakan terlebih dahulu sebelum membandingkan pilihan.
+ai: 'Kapasitas air kolam tiup dihitung dari dimensi internal dan kedalaman air sebenarnya: kolam bundar menggunakan pi x (diameter dalam / 2)^2 x kedalaman; kolam persegi menggunakan sisi dalam kuadrat x kedalaman; kolam persegi panjang menggunakan panjang bagian dalam x lebar bagian dalam x kedalaman. Satu meter kubik sama dengan 1,000 liter, 264.172 galon AS atau 219.969 galon imperial. Berat air tawar kira-kira 1.000 kg per meter kubik, jadi 10 m3 sama dengan 10 ton. Dimensi luar melebih-lebihkan volume karena termasuk dinding. Ketinggian dinding bukanlah kedalaman air. Kalkulator Inflatable Pool Factory hanya melaporkan perkiraan teoritis; ini bukan peringkat beban perendaman, struktural, atau kepatuhan.'

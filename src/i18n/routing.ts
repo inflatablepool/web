@@ -28,6 +28,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/products/compare',
   '/drop-stitch-pool-technology',
   '/drop-stitch-pool-materials',
+  '/inflatable-pool-water-capacity',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

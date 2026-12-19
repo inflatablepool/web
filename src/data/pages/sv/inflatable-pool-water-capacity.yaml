@@ -1,0 +1,137 @@
+breadcrumb: Kalkylator för poolvattenkapacitet
+meta:
+  title: Kalkylator för uppblåsbar poolvattenkapacitet (m3, liter, gallon)
+  description: Beräkna vattenvolymen och vikten för en rund, kvadratisk eller rektangulär uppblåsbar pool utifrån inre mått och faktiska fyllnadsdjup. Metrisk och imperialistisk ingång.
+hero:
+  eyebrow: Kalkylator
+  title: Uppblåsbar räknare för poolvattenkapacitet
+  lead: Uppskatta vattenvolym och vattenvikt från poolens inre mått och djupet du faktiskt planerar att fylla.
+  hint: 'Inga standardvärden: ange dina egna mått. Resultaten uppdateras när du skriver.'
+calc:
+  shapeLegend: 1. Poolform
+  shapes:
+    round: Runda
+    square: Kvadrat
+    rectangular: Rektangulär
+  unitsLegend: 2. Enheter
+  metres: Meter (m)
+  feet: Fötter (ft)
+  dimsLegend: 3. Innermått och vattendjup
+  diameter: Inre diameter
+  side: Invändig sidolängd
+  length: Invändig längd
+  width: Intern bredd
+  depth: Planerat vattendjup
+  depthHint: 'Inte vägghöjden: lämna fribord ovanför vattenlinjen som krävs för modellen.'
+  placeholders:
+    diameter: t.ex. 2.9
+    side: t.ex. 2.0
+    length: t.ex. 4.0
+    width: t.ex. 2.0
+    depth: t.ex. 0,75
+  estimateTitle: Uppskattad vattenvolym
+  m3: kubikmeter (m3)
+  litres: Liter
+  usGal: US gallons
+  impGal: Imperial gallons
+  weight: Vattenvikt
+  usTons: Vattenvikt (ton i USA)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teoretisk uppskattning för sötvatten på cirka 1 000 kg/m3. Det inkluderar inte förskjutning från människor eller utrustning, och det är inte ett betyg för badbelastning, strukturell eller överensstämmelse.
+  readTitle: 'Så här läser du resultatet:'
+  readBody: detta är volymen vatten för de dimensioner du angav. Ett 10 m3 resultat innebär cirka 10 000 liter och cirka 10 ton vatten. Bekräfta den fyllda vikten mot stödkapaciteten på din webbplats och bekräfta modellens faktiska fyllnadsnivå i användardokumentationen.
+  errors:
+    diameter: Ange en inre diameter som är större än noll.
+    side: Ange en intern sidolängd som är större än noll.
+    lengthWidth: Ange en intern längd och bredd som är större än noll.
+    depth: Ange ett planerat vattendjup större än noll.
+formulas:
+  title: Formlerna bakom räknaren
+  intro: Kalkylatorn konverterar dina inmatningar till meter, tillämpar standardvolymformeln för den valda formen och konverterar sedan resultatet till liter, gallon och vikt.
+  headers:
+    - Form
+    - Formel
+    - Obs
+  rows:
+    - shape: Runda
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Använd den inre diametern, inte den yttre diametern.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Alla fyra sidor måste vara lika. För en rektangel med olika sidor, använd den rektangulära formeln.
+    - shape: Rektangulär
+      formula: V = inner length x inner width x water depth
+      note: Använd inre mått mätt vid vattenlinjen.
+  example: 'Arbetat exempel: en rund pool med en innerdiameter på 2,9 m fylld till 0,75 m djup rymmer 3,14159 x 1,45 x 1,45 x 0,75 = ca 4,95 m3, eller ca 4 950 liter.'
+measure:
+  title: Hur du mäter din pool korrekt
+  intro: De flesta kapacitetsfel kommer från användning av yttermått, vägghöjd eller en nominell marknadsföringsstorlek. Mät själva vattenförekomsten.
+  steps:
+    - title: Mät inuti poolen
+      body: Kör tejpen längs väggens insida, inte utsidan. Utsidans storlek inkluderar den uppblåsta väggen och eventuella skenor eller beslag, så det överdriver volymen.
+    - title: Mät vid vattenlinjehöjden
+      body: Väggen kan avsmalna eller runda upptill. Mät den inre diametern eller den inre längden och bredden på den höjd som vattnet faktiskt kommer att nå.
+    - title: Använd det planerade vattendjupet
+      body: Vattendjup är avståndet från poolgolvet till vattenytan. Det är inte vägghöjden. Lämna fribord ovanför vattenlinjen som krävs för din modell och användning.
+    - title: Kontrollera stödytan
+      body: Vatten väger cirka 1 000 kg per kubikmeter. Kontrollera att marken, däcket eller plattformen kan bära den fyllda vikten innan du fyller poolen.
+conversions:
+  title: Använda enhetsomvandlingar
+  headers:
+    - Enhet
+    - Motsvar
+  rows:
+    - unit: 1 kubikmeter
+      equals: 1 000 liter = 264,172 amerikanska gallon = 219,969 imperialistiska gallon
+    - unit: 1 liter
+      equals: 0,001 kubikmeter = 0,264172 US gallons
+    - unit: 1 US gallon
+      equals: 3,78541 liter
+    - unit: 1 kejserlig gallon
+      equals: 4,54609 liter
+    - unit: 1 kubikfot
+      equals: 28,3168 liter = 7,48052 US gallons
+    - unit: 1 meter
+      equals: 3,28084 fot
+    - unit: Färskvattendensitet
+      equals: ungefär 1 000 kg per kubikmeter (1 kg per liter)
+related:
+  title: Relaterade tekniska sidor
+  items:
+    - title: Drop-Stitch teknikcenter
+      description: Struktur, material, tryck, formteknik och testbevis.
+      href: /drop-stitch-pool-technology
+    - title: PVC materialguide
+      description: Vad 1000D och 1500D betyder och vilka materialdata som ska begäras.
+      href: /drop-stitch-pool-materials
+    - title: Poolspecifikationer
+      description: Standardstorlekar, väggalternativ och vägledande FOB Qingdao-priser.
+      href: /products/specs
+disclaimer:
+  title: Omfattning och ansvarsfriskrivning
+  body: Denna kalkylator är en teoretisk volymuppskattare för stillastående sötvatten. Den tar inte hänsyn till poolbeslag, förskjutning, vågor, stänk, krav på fribord, vattentemperatur, lösta fasta ämnen eller tillverkarens specificerade maximala fyllnadsnivå. Den intygar inte badarbelastning, strukturell kapacitet, markstöd eller överensstämmelse med någon lokal regel. För ett projekt, använd de inre måtten och fyllnadsnivån från den godkända ritningen och låt en kvalificerad ingenjör bekräfta supportkravet.
+cta:
+  body: Behöver du en pool byggd för en viss inre storlek eller vattendjup? Skicka in måldimensioner och användningsfall så att modellen och väggalternativen kan ses över.
+  primary: Begär en offert
+  secondary: Visa specifikationer
+faq:
+  title: Vanliga frågor om vattenkapacitet
+  items:
+    - q: Ska jag använda interna eller externa poolmått?
+      a: Använd inre mått. Utsidans storlek inkluderar väggen och eventuella skenor eller beslag, så det överskattar vattenvolymen. För en rund pool, använd den inre diametern; för en kvadratisk eller rektangulär pool, använd den inre längden och bredden. Om du bara har yttermåttet, fråga efter innermåttet på den godkända ritningen istället för att gissa.
+    - q: Varför kan jag inte bara fylla poolen till toppen?
+      a: 'En pool behöver fribord: väggen ovanför vattenlinjen hjälper till att förhindra stänk och vågrörelser. Den säkra påfyllningsnivån beror på modell, användning och tillverkarens instruktioner. Ange det vattendjup du faktiskt planerar att använda, inte hela vägghöjden. Kalkylatorn lägger inte till fribord åt dig.'
+    - q: Säger kalkylatorn mig hur många som kan använda poolen?
+      a: Nej. Vattenvolymen är inte ett värde för badande. Badarkapaciteten beror på poolens utformning, vattendjup, övervakning, lokala regler och tillverkarens instruktioner. Kalkylatorn uppskattar bara vattenvolym och vikt. Den intygar inte strukturell säkerhet, badbelastning eller överensstämmelse.
+    - q: Hur konverterar jag resultatet till gallon?
+      a: Kalkylatorn rapporterar kubikmeter, liter och US gallon. En kubikmeter motsvarar 1 000 liter eller cirka 264.172 US gallons. Om du behöver imperialistiska gallons, multiplicera liter med 0,219969. Blanda inte amerikanska och imperialistiska gallons i samma jämförelse.
+    - q: Varför är vattenvikten viktig?
+      a: Färskvatten väger cirka 1 000 kg per kubikmeter, så en 10 m3 pool rymmer cirka 10 ton vatten innan pool, människor eller utrustning tillsätts. Marken eller däcket måste kunna bära den fyllda lasten. Kalkylatorn ger endast en uppskattning; en konstruktionsingenjör bör bekräfta supportkravet för din webbplats.
+    - q: Kan jag använda kalkylatorn för en anpassad pool?
+      a: Ja, om du känner till de inre måtten och det planerade vattendjupet. För ett anpassat projekt, använd måtten från den godkända ritningen, inte den nominella marknadsföringsstorleken. Om ritningen inte är tillgänglig ännu, fråga efter den innan du jämför alternativen.
+ai: 'Uppblåsbar poolvattenkapacitet beräknas utifrån inre dimensioner och det faktiska vattendjupet: runda pooler använder pi x (inre diameter / 2)^2 x djup; kvadratiska pooler använder inre sida kvadratiskt x djup; rektangulära pooler använder invändig längd x inre bredd x djup. En kubikmeter motsvarar 1 000 liter, 264,172 US gallons eller 219,969 imperial gallons. Färskvatten väger cirka 1 000 kg per kubikmeter, så 10 m3 är cirka 10 ton. Yttermåtten överdriver volymen eftersom de inkluderar väggen. Vägghöjd är inte vattendjup. Kalkylatorn Inflatable Pool Factory rapporterar endast en teoretisk uppskattning; det är inte ett betyg för badbelastning, strukturell eller överensstämmelse.'

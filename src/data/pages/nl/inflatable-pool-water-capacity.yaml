@@ -1,0 +1,137 @@
+breadcrumb: Rekenmachine voor zwembadwatercapaciteit
+meta:
+  title: Rekenmachine voor de watercapaciteit van het opblaasbare zwembad (m3, liter, gallons)
+  description: Bereken het watervolume en het gewicht van een rond, vierkant of rechthoekig opblaasbaar zwembad op basis van de interne afmetingen en de werkelijke vuldiepte. Metrische en imperiale invoer.
+hero:
+  eyebrow: Rekenmachine
+  title: Rekenmachine voor de watercapaciteit van het opblaasbare zwembad
+  lead: Schat het watervolume en het watergewicht op basis van de interne afmetingen van het zwembad en de diepte die u daadwerkelijk wilt vullen.
+  hint: 'Geen standaardwaarden: voer uw eigen metingen in. De resultaten worden bijgewerkt terwijl u typt.'
+calc:
+  shapeLegend: 1. Vorm van het zwembad
+  shapes:
+    round: Rond
+    square: Vierkant
+    rectangular: Rechthoekig
+  unitsLegend: 2. Eenheden
+  metres: Meter (m)
+  feet: Voet (ft)
+  dimsLegend: 3. Interne afmetingen en waterdiepte
+  diameter: Binnendiameter
+  side: Lengte van de interne zijkant
+  length: Interne lengte
+  width: Binnenbreedte
+  depth: Geplande waterdiepte
+  depthHint: 'Niet de muurhoogte: laat vrijboord boven de waterlijn zoals vereist voor het model.'
+  placeholders:
+    diameter: Bijv. 2.9
+    side: Bijv. 2.0
+    length: Bijv. 4.0
+    width: Bijv. 2.0
+    depth: Bijv. 0,75
+  estimateTitle: Geschat watervolume
+  m3: kubieke meter (m3)
+  litres: Liter
+  usGal: Amerikaanse gallons
+  impGal: Imperiale gallons
+  weight: Watergewicht
+  usTons: Watergewicht (Amerikaanse ton)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Theoretische schatting voor zoet water op circa 1.000 kg/m3. Het omvat niet de verplaatsing van mensen of uitrusting, en het is geen classificatie voor zwemmers, structurele of conformiteit.
+  readTitle: 'Hoe het resultaat aflezen:'
+  readBody: dit is het watervolume voor de afmetingen die u heeft ingevoerd. Een resultaat van 10 m3 betekent ongeveer 10.000 liter en ongeveer 10 ton water. Bevestig het gevulde gewicht ten opzichte van de ondersteuningscapaciteit van uw locatie en bevestig het werkelijke vulniveau van het model in de gebruikersdocumentatie.
+  errors:
+    diameter: Voer een interne diameter in die groter is dan nul.
+    side: Voer een interne zijdelengte in die groter is dan nul.
+    lengthWidth: Voer een interne lengte en breedte in die groter is dan nul.
+    depth: Voer een geplande waterdiepte in die groter is dan nul.
+formulas:
+  title: De formules achter de rekenmachine
+  intro: De rekenmachine converteert uw invoer naar meters, past de standaardvolumeformule toe voor de geselecteerde vorm en converteert het resultaat vervolgens naar liters, gallons en gewicht.
+  headers:
+    - Vorm
+    - Formule
+    - Opmerking
+  rows:
+    - shape: Rond
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Gebruik de binnendiameter, niet de buitendiameter.
+    - shape: Vierkant
+      formula: V = inner side x inner side x water depth
+      note: Alle vier de zijden moeten gelijk zijn. Gebruik de rechthoekige formule voor een rechthoek met ongelijke zijden.
+    - shape: Rechthoekig
+      formula: V = inner length x inner width x water depth
+      note: Gebruik interne afmetingen gemeten op de waterlijn.
+  example: 'Uitgewerkt voorbeeld: een rond zwembad met een binnendiameter van 2,9 m, gevuld tot een diepte van 0,75 m, bevat 3,14159 x 1,45 x 1,45 x 0,75 = ongeveer 4,95 m3, of ongeveer 4.950 liter.'
+measure:
+  title: Hoe u uw zwembad correct kunt meten
+  intro: De meeste capaciteitsfouten worden veroorzaakt door het gebruik van buitenafmetingen, muurhoogte of een nominaal marketingformaat. Meet het waterlichaam zelf.
+  steps:
+    - title: Meet binnen in het zwembad
+      body: Laat de tape langs de binnenkant van de muur lopen, niet langs de buitenkant. De buitenmaat omvat de opgeblazen wand en eventuele rails of beslag, waardoor het volume wordt overschat.
+    - title: Meet op waterlijnhoogte
+      body: De wand kan bovenaan taps of rond zijn. Meet de interne diameter of interne lengte en breedte op de hoogte die het water daadwerkelijk zal bereiken.
+    - title: Gebruik de geplande waterdiepte
+      body: De waterdiepte is de afstand van de zwembadbodem tot het wateroppervlak. Het is niet de hoogte van de muur. Laat het vrijboord boven de waterlijn zoals vereist voor uw model en gebruik.
+    - title: Controleer het steunvlak
+      body: Water weegt ongeveer 1.000 kg per kubieke meter. Controleer of de grond, het dek of het platform het gevulde gewicht kan dragen voordat u het zwembad vult.
+conversions:
+  title: Gebruikte eenheidconversies
+  headers:
+    - Eenheid
+    - Equivalent
+  rows:
+    - unit: 1 kubieke meter
+      equals: 1.000 liter = 264,172 US gallons = 219,969 imperiale gallons
+    - unit: 1 liter
+      equals: 0,001 kubieke meter = 0,264172 US gallons
+    - unit: 1 Amerikaanse gallon
+      equals: 3,78541 liter
+    - unit: 1 imperiale gallon
+      equals: 4,54609 liter
+    - unit: 1 kubieke voet
+      equals: 28,3168 liter = 7,48052 US gallon
+    - unit: 1 meter
+      equals: 3,28084 voet
+    - unit: Zoetwaterdichtheid
+      equals: circa 1.000 kg per kubieke meter (1 kg per liter)
+related:
+  title: Gerelateerde technische pagina's
+  items:
+    - title: Drop-Stitch technologiecentrum
+      description: Structuur, materialen, druk, vormtechniek en testbewijs.
+      href: /drop-stitch-pool-technology
+    - title: PVC materiaalgids
+      description: Wat 1000D en 1500D betekenen en welke materiële gegevens u moet opvragen.
+      href: /drop-stitch-pool-materials
+    - title: Zwembadspecificaties
+      description: Standaardmaten, wandopties en indicatieve FOB Qingdao-prijzen.
+      href: /products/specs
+disclaimer:
+  title: Reikwijdte en disclaimer
+  body: Deze rekenmachine is een theoretische volumeschatter voor stilstaand zoet water. Er wordt geen rekening gehouden met zwembadfittingen, waterverplaatsing, golven, spatten, vrijboordvereisten, watertemperatuur, opgeloste vaste stoffen of het door de fabrikant opgegeven maximale vulniveau. Het certificeert niet de zwembelasting, structurele capaciteit, grondondersteuning of naleving van lokale regels. Gebruik voor een project de interne afmetingen en het vulniveau van de goedgekeurde tekening en laat een gekwalificeerde ingenieur de ondersteuningsvereiste bevestigen.
+cta:
+  body: Heeft u een zwembad nodig dat gebouwd is met een specifieke interne afmeting of waterdiepte? Stuur de doelafmetingen en use case zodat de model- en wandopties kunnen worden beoordeeld.
+  primary: Vraag een offerte aan
+  secondary: Bekijk specificaties
+faq:
+  title: Veelgestelde vragen over watercapaciteit
+  items:
+    - q: Moet ik interne of externe zwembadafmetingen gebruiken?
+      a: Gebruik interne afmetingen. De buitenmaat omvat de muur en eventuele rail- of fittinguitsteeksels, waardoor het watervolume wordt overschat. Gebruik voor een rond zwembad de binnendiameter; voor een vierkant of rechthoekig zwembad gebruikt u de interne lengte en breedte. Als u alleen de buitenmaat heeft, vraag dan naar de binnenmaat op de goedgekeurde tekening, in plaats van te gokken.
+    - q: Waarom kan ik het zwembad niet gewoon tot de rand vullen?
+      a: 'Een zwembad heeft vrijboord nodig: de muur boven de waterlijn helpt plons- en golfbewegingen tegen te gaan. Het veilige vulniveau is afhankelijk van het model, het gebruik en de instructies van de fabrikant. Voer de waterdiepte in die u daadwerkelijk wilt gebruiken, niet de volledige muurhoogte. De rekenmachine telt geen vrijboord voor u op.'
+    - q: Vertelt de rekenmachine mij hoeveel mensen het zwembad kunnen gebruiken?
+      a: Nee. Het watervolume is geen maatstaf voor de zwembelasting. De zwemcapaciteit is afhankelijk van het ontwerp van het zwembad, de waterdiepte, het toezicht, de plaatselijke regels en de instructies van de fabrikant. De calculator schat alleen het watervolume en het gewicht. Het certificeert geen structurele veiligheid, zwembelasting of naleving.
+    - q: Hoe converteer ik het resultaat naar gallons?
+      a: De rekenmachine rapporteert kubieke meters, liters en US gallons. Eén kubieke meter is gelijk aan 1.000 liter of ongeveer 264.172 US gallons. Als u imperiale gallons nodig heeft, vermenigvuldigt u liters met 0,219969. Meng geen Amerikaanse en imperiale gallons in dezelfde vergelijking.
+    - q: Waarom is het watergewicht belangrijk?
+      a: Zoet water weegt ongeveer 1.000 kg per kubieke meter, dus een zwembad van 10 m3 bevat ongeveer 10 ton water voordat het zwembad, de mensen of de uitrusting worden toegevoegd. De grond of het dek moet de gevulde lading kunnen dragen. De rekenmachine geeft alleen een schatting; een constructeur moet de ondersteuningsbehoefte voor uw locatie bevestigen.
+    - q: Kan ik de rekenmachine gebruiken voor een aangepaste pool?
+      a: Ja, als u de interne afmetingen en de geplande waterdiepte kent. Gebruik voor een project op maat de afmetingen van de goedgekeurde tekening, niet het nominale marketingformaat. Als de tekening nog niet beschikbaar is, vraag er dan naar voordat u de opties gaat vergelijken.
+ai: 'De watercapaciteit van het opblaasbare zwembad wordt berekend op basis van de interne afmetingen en de werkelijke waterdiepte: ronde zwembaden gebruiken pi x (interne diameter / 2)^2 x diepte; vierkante zwembaden gebruiken interne zijde kwadraat x diepte; rechthoekige zwembaden gebruiken interne lengte x interne breedte x diepte. Eén kubieke meter is gelijk aan 1.000 liter, 264.172 US gallons of 219.969 imperiale gallons. Zoet water weegt ongeveer 1.000 kg per kubieke meter, dus 10 m3 is ongeveer 10 ton. Buitenafmetingen overdrijven het volume omdat ze de muur omvatten. Wandhoogte is niet de waterdiepte. De Inflatable Pool Factory-calculator rapporteert alleen een theoretische schatting; het is geen classificatie voor zwemmers, structurele of conformiteit.'

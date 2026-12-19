@@ -1,0 +1,559 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Pool Water Capacity Calculator'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: c.breadcrumb ?? c.meta?.title ?? 'Pool Water Capacity Calculator' },
+];
+
+const calcI18n = {
+  locale,
+  errors: c.calc.errors,
+  units: c.calc.units,
+};
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {c.hero.eyebrow}
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{c.hero.lead}</p>
+      <p class="mt-3 text-sm text-gray-500 dark:text-slate-400">{c.hero.hint}</p>
+    </header>
+
+    <div class="grid lg:grid-cols-5 gap-6 mb-8">
+      <div
+        class="lg:col-span-3 rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 md:p-7"
+      >
+        <form id="capacity-form" novalidate data-locale={locale}>
+          <fieldset class="mb-6">
+            <legend class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3">{c.calc.shapeLegend}</legend>
+            <div class="grid grid-cols-3 gap-2">
+              <label class="cursor-pointer">
+                <input type="radio" name="shape" value="round" class="peer sr-only" checked />
+                <span
+                  class="flex flex-col items-center gap-1 rounded-xl border border-gray-200 dark:border-slate-700 px-2 py-3 text-xs font-medium text-gray-600 dark:text-slate-300 peer-checked:border-sky-500 peer-checked:bg-sky-50 peer-checked:text-sky-800 dark:peer-checked:bg-sky-900/30 dark:peer-checked:text-sky-300 transition-colors"
+                >
+                  <Icon name="tabler:circle" class="w-5 h-5" />
+                  {c.calc.shapes.round}
+                </span>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="shape" value="square" class="peer sr-only" />
+                <span
+                  class="flex flex-col items-center gap-1 rounded-xl border border-gray-200 dark:border-slate-700 px-2 py-3 text-xs font-medium text-gray-600 dark:text-slate-300 peer-checked:border-sky-500 peer-checked:bg-sky-50 peer-checked:text-sky-800 dark:peer-checked:bg-sky-900/30 dark:peer-checked:text-sky-300 transition-colors"
+                >
+                  <Icon name="tabler:square" class="w-5 h-5" />
+                  {c.calc.shapes.square}
+                </span>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="shape" value="rectangular" class="peer sr-only" />
+                <span
+                  class="flex flex-col items-center gap-1 rounded-xl border border-gray-200 dark:border-slate-700 px-2 py-3 text-xs font-medium text-gray-600 dark:text-slate-300 peer-checked:border-sky-500 peer-checked:bg-sky-50 peer-checked:text-sky-800 dark:peer-checked:bg-sky-900/30 dark:peer-checked:text-sky-300 transition-colors"
+                >
+                  <Icon name="tabler:rectangle" class="w-5 h-5" />
+                  {c.calc.shapes.rectangular}
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="mb-6">
+            <legend class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3">{c.calc.unitsLegend}</legend>
+            <div class="inline-flex rounded-full border border-gray-200 dark:border-slate-700 p-0.5">
+              <label class="cursor-pointer">
+                <input type="radio" name="unit" value="m" class="peer sr-only" checked />
+                <span
+                  class="inline-block px-4 py-1.5 text-xs font-semibold rounded-full text-gray-600 dark:text-slate-300 peer-checked:bg-gray-900 peer-checked:text-white dark:peer-checked:bg-slate-600"
+                >
+                  {c.calc.metres}
+                </span>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="unit" value="ft" class="peer sr-only" />
+                <span
+                  class="inline-block px-4 py-1.5 text-xs font-semibold rounded-full text-gray-600 dark:text-slate-300 peer-checked:bg-gray-900 peer-checked:text-white dark:peer-checked:bg-slate-600"
+                >
+                  {c.calc.feet}
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="mb-6">
+            <legend class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3">{c.calc.dimsLegend}</legend>
+            <div class="space-y-4">
+              <div id="field-diameter">
+                <label for="diameter" class="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">
+                  {c.calc.diameter}
+                  <span data-unit-label>(m)</span>
+                </label>
+                <input
+                  id="diameter"
+                  name="diameter"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  step="any"
+                  placeholder={c.calc.placeholders.diameter}
+                  class="w-full rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-4 py-3 text-base text-gray-900 dark:text-slate-100 placeholder:text-gray-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                />
+              </div>
+              <div id="field-side" class="hidden">
+                <label for="side" class="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">
+                  {c.calc.side}
+                  <span data-unit-label>(m)</span>
+                </label>
+                <input
+                  id="side"
+                  name="side"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  step="any"
+                  placeholder={c.calc.placeholders.side}
+                  class="w-full rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-4 py-3 text-base text-gray-900 dark:text-slate-100 placeholder:text-gray-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                />
+              </div>
+              <div id="field-length" class="hidden">
+                <label for="length" class="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">
+                  {c.calc.length}
+                  <span data-unit-label>(m)</span>
+                </label>
+                <input
+                  id="length"
+                  name="length"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  step="any"
+                  placeholder={c.calc.placeholders.length}
+                  class="w-full rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-4 py-3 text-base text-gray-900 dark:text-slate-100 placeholder:text-gray-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                />
+              </div>
+              <div id="field-width" class="hidden">
+                <label for="width" class="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">
+                  {c.calc.width}
+                  <span data-unit-label>(m)</span>
+                </label>
+                <input
+                  id="width"
+                  name="width"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  step="any"
+                  placeholder={c.calc.placeholders.width}
+                  class="w-full rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-4 py-3 text-base text-gray-900 dark:text-slate-100 placeholder:text-gray-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                />
+              </div>
+              <div>
+                <label for="depth" class="block text-xs font-medium text-gray-600 dark:text-slate-400 mb-1">
+                  {c.calc.depth}
+                  <span data-unit-label>(m)</span>
+                </label>
+                <input
+                  id="depth"
+                  name="depth"
+                  type="number"
+                  inputmode="decimal"
+                  min="0"
+                  step="any"
+                  placeholder={c.calc.placeholders.depth}
+                  class="w-full rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-4 py-3 text-base text-gray-900 dark:text-slate-100 placeholder:text-gray-400 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                />
+                <p class="mt-1.5 text-xs text-gray-500 dark:text-slate-500">{c.calc.depthHint}</p>
+              </div>
+            </div>
+          </fieldset>
+
+          <p
+            id="capacity-error"
+            class="hidden rounded-xl border border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-900/20 px-4 py-3 text-sm text-red-800 dark:text-red-300"
+            role="alert"
+          >
+          </p>
+        </form>
+      </div>
+
+      <div class="lg:col-span-2 rounded-2xl bg-slate-900 p-5 md:p-7 text-white">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-4">{c.calc.estimateTitle}</p>
+        <div aria-live="polite">
+          <div class="mb-5">
+            <div id="result-m3" class="text-3xl md:text-4xl font-bold tracking-tight">-</div>
+            <div class="text-xs text-slate-400 mt-1">{c.calc.m3}</div>
+          </div>
+          <dl class="space-y-3 text-sm border-t border-slate-700 pt-4">
+            <div class="flex items-baseline justify-between gap-3">
+              <dt class="text-slate-400">{c.calc.litres}</dt>
+              <dd id="result-l" class="font-semibold text-right">-</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-3">
+              <dt class="text-slate-400">{c.calc.usGal}</dt>
+              <dd id="result-gal" class="font-semibold text-right">-</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-3">
+              <dt class="text-slate-400">{c.calc.impGal}</dt>
+              <dd id="result-igal" class="font-semibold text-right">-</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-3 border-t border-slate-700 pt-3">
+              <dt class="text-slate-400">{c.calc.weight}</dt>
+              <dd id="result-kg" class="font-semibold text-right">-</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-3">
+              <dt class="text-slate-400">{c.calc.usTons}</dt>
+              <dd id="result-ton" class="font-semibold text-right">-</dd>
+            </div>
+          </dl>
+        </div>
+        <p class="mt-5 text-[11px] leading-relaxed text-slate-400">{c.calc.disclaimer}</p>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-800/50 p-4 mb-12">
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+        <strong class="text-gray-900 dark:text-slate-200">{c.calc.readTitle}</strong>
+        {c.calc.readBody}
+      </p>
+    </div>
+
+    <section id="formulas" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.formulas.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.formulas.intro}</p>
+      <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700 mb-4">
+        <table class="w-full text-sm min-w-[640px]">
+          <thead>
+            <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+              {
+                c.formulas.headers.map((header: string) => (
+                  <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{header}</th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              c.formulas.rows.map((row: any, index: number) => (
+                <tr class={index % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-200 align-top whitespace-nowrap">
+                    {row.shape}
+                  </td>
+                  <td class="px-4 py-3 text-gray-700 dark:text-slate-300 align-top font-mono text-xs">{row.formula}</td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 align-top leading-relaxed">{row.note}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 dark:text-slate-500">{c.formulas.example}</p>
+    </section>
+
+    <section id="measure" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.measure.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.measure.intro}</p>
+      <div class="grid md:grid-cols-2 gap-4">
+        {
+          c.measure.steps.map((step: any) => (
+            <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{step.title}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{step.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="conversions" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.conversions.title}
+      </h2>
+      <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+        <table class="w-full text-sm min-w-[520px]">
+          <thead>
+            <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+              {
+                c.conversions.headers.map((header: string) => (
+                  <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{header}</th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              c.conversions.rows.map((row: any, index: number) => (
+                <tr class={index % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-200 align-top whitespace-nowrap">
+                    {row.unit}
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 align-top">{row.equals}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">
+        {c.faq.title}
+      </h2>
+      <div class="space-y-3">
+        {
+          c.faq.items.map((faq: any) => (
+            <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+                {faq.q}
+                <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                  &#9660;
+                </span>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+                {faq.a}
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.related.title}</h2>
+      <div class="grid sm:grid-cols-3 gap-3">
+        {
+          c.related.items.map((page: any) => (
+            <a
+              href={L(page.href)}
+              class="p-4 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-sky-300 dark:hover:border-sky-700 transition-colors"
+            >
+              <span class="block text-sm font-semibold text-gray-900 dark:text-slate-100">{page.title}</span>
+              <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                {page.description}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section
+      class="rounded-2xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-800/50 p-5 md:p-6"
+    >
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{c.disclaimer.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.disclaimer.body}</p>
+    </section>
+
+    <section class="mt-12 text-center">
+      <p class="text-lg text-gray-600 dark:text-slate-400 mb-5 max-w-2xl mx-auto">{c.cta.body}</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a
+          href={L('/request-quotation')}
+          class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-5 h-5" />
+          {c.cta.primary}
+        </a>
+        <a
+          href={L('/products/specs')}
+          class="inline-flex items-center justify-center gap-2 px-8 py-3.5 border border-gray-300 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:table" class="w-5 h-5" />
+          {c.cta.secondary}
+        </a>
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="water-capacity" aria-hidden="true">
+    <p>{c.ai}</p>
+  </section>
+
+  <script type="application/json" id="capacity-i18n" set:html={JSON.stringify(calcI18n)} />
+</Layout>
+
+<script>
+  (() => {
+    const form = document.getElementById('capacity-form');
+    if (!form) return;
+
+    const raw = document.getElementById('capacity-i18n')?.textContent;
+    const i18n = raw ? JSON.parse(raw) : {};
+    const locale = i18n.locale || 'en';
+    const units = i18n.units || {};
+
+    const inputs = {
+      diameter: form.querySelector<HTMLInputElement>('#diameter'),
+      side: form.querySelector<HTMLInputElement>('#side'),
+      length: form.querySelector<HTMLInputElement>('#length'),
+      width: form.querySelector<HTMLInputElement>('#width'),
+      depth: form.querySelector<HTMLInputElement>('#depth'),
+    };
+
+    const fields = {
+      diameter: document.getElementById('field-diameter'),
+      side: document.getElementById('field-side'),
+      length: document.getElementById('field-length'),
+      width: document.getElementById('field-width'),
+    };
+
+    const out = {
+      m3: document.getElementById('result-m3'),
+      l: document.getElementById('result-l'),
+      gal: document.getElementById('result-gal'),
+      igal: document.getElementById('result-igal'),
+      kg: document.getElementById('result-kg'),
+      ton: document.getElementById('result-ton'),
+    };
+
+    const errorEl = document.getElementById('capacity-error');
+    const unitLabels = form.querySelectorAll('[data-unit-label]');
+
+    const valueOf = (el: HTMLInputElement | null) => (el ? el.value : '');
+    const setText = (el: HTMLElement | null, value: string) => {
+      if (el) el.textContent = value;
+    };
+
+    const FT_TO_M = 0.3048;
+    const M3_TO_L = 1000;
+    const L_TO_US_GAL = 0.264172052;
+    const L_TO_IMP_GAL = 0.219969157;
+    const KG_TO_US_TON = 1 / 907.18474;
+
+    const fmt = (value: number, digits: number) =>
+      new Intl.NumberFormat(locale, {
+        minimumFractionDigits: digits,
+        maximumFractionDigits: digits,
+      }).format(value);
+
+    const getShape = () => {
+      const checked = form.querySelector<HTMLInputElement>('input[name="shape"]:checked');
+      return checked ? checked.value : 'round';
+    };
+
+    const getUnit = () => {
+      const checked = form.querySelector<HTMLInputElement>('input[name="unit"]:checked');
+      return checked ? checked.value : 'm';
+    };
+
+    const toMetres = (value: string) => {
+      const n = Number.parseFloat(value);
+      if (!Number.isFinite(n) || n <= 0) return null;
+      return getUnit() === 'ft' ? n * FT_TO_M : n;
+    };
+
+    const syncFields = () => {
+      const shape = getShape();
+      if (fields.diameter) fields.diameter.classList.toggle('hidden', shape !== 'round');
+      if (fields.side) fields.side.classList.toggle('hidden', shape !== 'square');
+      if (fields.length) fields.length.classList.toggle('hidden', shape !== 'rectangular');
+      if (fields.width) fields.width.classList.toggle('hidden', shape !== 'rectangular');
+    };
+
+    const syncUnits = () => {
+      const unit = getUnit() === 'ft' ? '(ft)' : '(m)';
+      unitLabels.forEach((el) => {
+        el.textContent = unit;
+      });
+    };
+
+    const clearResults = () => {
+      Object.values(out).forEach((el) => {
+        if (el) el.textContent = '-';
+      });
+    };
+
+    const showError = (message: string) => {
+      if (!errorEl) return;
+      errorEl.textContent = message;
+      errorEl.classList.remove('hidden');
+    };
+
+    const hideError = () => {
+      if (!errorEl) return;
+      errorEl.textContent = '';
+      errorEl.classList.add('hidden');
+    };
+
+    const calculate = () => {
+      const shape = getShape();
+      const depth = toMetres(valueOf(inputs.depth));
+      const errors = i18n.errors || {};
+
+      let volume = 0;
+      let missing = '';
+
+      if (shape === 'round') {
+        const d = toMetres(valueOf(inputs.diameter));
+        if (!d) missing = errors.diameter;
+        else if (depth) volume = Math.PI * Math.pow(d / 2, 2) * depth;
+      } else if (shape === 'square') {
+        const s = toMetres(valueOf(inputs.side));
+        if (!s) missing = errors.side;
+        else if (depth) volume = s * s * depth;
+      } else {
+        const l = toMetres(valueOf(inputs.length));
+        const w = toMetres(valueOf(inputs.width));
+        if (!l || !w) missing = errors.lengthWidth;
+        else if (depth) volume = l * w * depth;
+      }
+
+      if (!depth && !missing) missing = errors.depth;
+
+      if (missing) {
+        clearResults();
+        showError(missing);
+        return;
+      }
+
+      hideError();
+
+      const litres = volume * M3_TO_L;
+      const kg = litres * 1;
+
+      setText(out.m3, fmt(volume, volume < 10 ? 2 : 1));
+      setText(out.l, fmt(litres, 0) + ' ' + (units.l || 'L'));
+      setText(out.gal, fmt(litres * L_TO_US_GAL, 0) + ' ' + (units.usGal || 'US gal'));
+      setText(out.igal, fmt(litres * L_TO_IMP_GAL, 0) + ' ' + (units.impGal || 'imp gal'));
+      setText(out.kg, fmt(kg, 0) + ' ' + (units.kg || 'kg'));
+      setText(out.ton, fmt(kg * KG_TO_US_TON, 1) + ' ' + (units.tons || 'tons'));
+    };
+
+    form.addEventListener('input', calculate);
+    form.addEventListener('change', () => {
+      syncFields();
+      syncUnits();
+      calculate();
+    });
+
+    syncFields();
+    syncUnits();
+    clearResults();
+  })();
+</script>

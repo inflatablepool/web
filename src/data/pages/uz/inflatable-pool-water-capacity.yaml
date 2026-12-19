@@ -1,0 +1,137 @@
+breadcrumb: Hovuzdagi suv hajmi kalkulyatori
+meta:
+  title: Havuzdagi suv sig'imi hisoblagichi (m3, litr, gallon)
+  description: Dumaloq, kvadrat yoki toʻrtburchak shakldagi shishiriladigan hovuzning suv hajmi va ogʻirligini ichki oʻlchamlari va haqiqiy toʻldirish chuqurligidan hisoblang. Metrik va imperial kiritish.
+hero:
+  eyebrow: Kalkulyator
+  title: Havuzdagi suv sig'imini hisoblash kalkulyatori
+  lead: Hovuzning ichki oʻlchamlari va siz toʻldirishni rejalashtirgan chuqurligidan kelib chiqqan holda suv hajmi va suv ogʻirligini hisoblang.
+  hint: 'Birlamchi qiymatlar yoʻq: oʻz oʻlchovlaringizni kiriting. Natijalar yozganingizda yangilanadi.'
+calc:
+  shapeLegend: 1. Hovuz shakli
+  shapes:
+    round: raund
+    square: Kvadrat
+    rectangular: Toʻrtburchak
+  unitsLegend: 2. Birliklar
+  metres: Metr (m)
+  feet: Fut (ft)
+  dimsLegend: 3. Ichki o'lchamlar va suv chuqurligi
+  diameter: Ichki diametri
+  side: Ichki tomon uzunligi
+  length: Ichki uzunlik
+  width: Ichki kenglik
+  depth: Rejalashtirilgan suv chuqurligi
+  depthHint: 'Devor balandligi emas: model uchun talab qilinganidek, suv sathidan yuqorida qoldiring.'
+  placeholders:
+    diameter: masalan, 2.9
+    side: masalan, 2.0
+    length: masalan, 4.0
+    width: masalan, 2.0
+    depth: m-n. 0,75
+  estimateTitle: Taxminiy suv hajmi
+  m3: kub metr (m3)
+  litres: Litr
+  usGal: AQSH gallonlari
+  impGal: Imperator gallonlari
+  weight: Suv og'irligi
+  usTons: Suv og'irligi (AQSh tonnasi)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Chuchuk suv uchun nazariy hisob-kitoblar taxminan 1000 kg/m3. Bu odamlar yoki asbob-uskunalardan joy o'zgartirishni o'z ichiga olmaydi va u cho'milish yuki, konstruktiv yoki muvofiqlik reytingi emas.
+  readTitle: 'Natijani qanday oʻqish mumkin:'
+  readBody: bu siz kiritgan oʻlchamlar uchun suv hajmi. 10 m3 natija taxminan 10 000 litr va taxminan 10 tonna suvni bildiradi. To'ldirilgan vaznni saytingizning qo'llab-quvvatlash quvvatiga nisbatan tasdiqlang va foydalanuvchi hujjatlarida modelning haqiqiy to'ldirish darajasini tasdiqlang.
+  errors:
+    diameter: Ichki diametrni noldan kattaroq kiriting.
+    side: Ichki tomon uzunligini noldan kattaroq kiriting.
+    lengthWidth: Ichki uzunlik va kenglikni noldan kattaroq kiriting.
+    depth: Rejalashtirilgan suv chuqurligini noldan kattaroq kiriting.
+formulas:
+  title: Kalkulyator orqasidagi formulalar
+  intro: Kalkulyator kiritilgan maʼlumotlarni metrga oʻzgartiradi, tanlangan shakl uchun standart hajm formulasini qoʻllaydi, soʻngra natijani litr, gallon va vaznga oʻzgartiradi.
+  headers:
+    - Shakl
+    - Formula
+    - Eslatma
+  rows:
+    - shape: raund
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Tashqi diametrdan emas, balki ichki diametrdan foydalaning.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Toʻrt tomoni teng boʻlishi kerak. Tomonlari teng bo'lmagan to'rtburchaklar uchun to'rtburchaklar formulasidan foydalaning.
+    - shape: Toʻrtburchak
+      formula: V = inner length x inner width x water depth
+      note: Suv chizig'ida o'lchangan ichki o'lchamlardan foydalaning.
+  example: 'Ishlagan misol: 0,75 m chuqurlikda to‘ldirilgan ichki diametri 2,9 m bo‘lgan dumaloq hovuz 3,14159 x 1,45 x 1,45 x 0,75 = taxminan 4,95 m3 yoki taxminan 4,950 litrni sig‘diradi.'
+measure:
+  title: Hovuzni qanday qilib toʻgʻri oʻlchash mumkin
+  intro: Koʻpchilik sigʻimdagi xatolar tashqi oʻlchamlar, devor balandligi yoki nominal marketing hajmidan foydalanishdan kelib chiqadi. Suv tanasining o'zini o'lchang.
+  steps:
+    - title: Hovuz ichidagi oʻlchov
+      body: Lentani devorning tashqi tomoniga emas, balki ichki tomoni bo'ylab o'tkazing. Tashqi o'lcham shishirilgan devor va har qanday relslar yoki armaturalarni o'z ichiga oladi, shuning uchun u hajmni oshirib yuboradi.
+    - title: Suv chizig'i balandligida o'lchang
+      body: Devor tepada torayishi yoki dumaloqlashishi mumkin. Suv haqiqatda erishadigan balandlikda ichki diametri yoki ichki uzunligi va kengligini o'lchang.
+    - title: Rejalashtirilgan suv chuqurligidan foydalaning
+      body: Suv chuqurligi — hovuz tagidan suv yuzasigacha boʻlgan masofa. Bu devor balandligi emas. Modelingiz va foydalanishingiz uchun zarur bo'lgan suv chizig'idan yuqorida fribord qoldiring.
+    - title: Qoʻllab-quvvatlash yuzasini tekshiring
+      body: Suv har bir kubometr uchun taxminan 1000 kg ni tashkil qiladi. Hovuzni to'ldirishdan oldin zamin, pastki yoki platforma to'ldirilgan og'irlikni ko'tarishi mumkinligini tasdiqlang.
+conversions:
+  title: Birlik konversiyalari ishlatilgan
+  headers:
+    - Birlik
+    - Ekvivalent
+  rows:
+    - unit: 1 kubometr
+      equals: 1000 litr = 264,172 AQSh gallon = 219,969 imperial gallon
+    - unit: 1 litr
+      equals: 0,001 kubometr = 0,264172 AQSh gallon
+    - unit: 1 AQSh gallon
+      equals: 3,78541 litr
+    - unit: 1 imperial gallon
+      equals: 4,54609 litr
+    - unit: 1 kub fut
+      equals: 28,3168 litr = 7,48052 AQSh gallon
+    - unit: 1 metr
+      equals: 3,28084 fut
+    - unit: Chuchuk suv zichligi
+      equals: kubometr uchun taxminan 1000 kg (litr uchun 1 kg)
+related:
+  title: Aloqador texnik sahifalar
+  items:
+    - title: Drop-Stitch texnologiya markazi
+      description: Tuzilish, materiallar, bosim, shakl muhandisligi va sinov dalillari.
+      href: /drop-stitch-pool-technology
+    - title: PVC material qoʻllanmasi
+      description: 1000D va 1500D nimani anglatadi va qaysi moddiy ma'lumotlarni so'rash kerak.
+      href: /drop-stitch-pool-materials
+    - title: Hovuzning texnik xususiyatlari
+      description: Standart oʻlchamlar, devor variantlari va indikativ FOB Qingdao narxlari.
+      href: /products/specs
+disclaimer:
+  title: Davom etish doirasi va rad etish
+  body: Ushbu kalkulyator toza suv uchun nazariy hajm hisoblagichidir. Bu basseyn armaturalari, joy almashish, to'lqinlar, chayqalish, suv osti suvi talablari, suv harorati, erigan qattiq moddalar yoki ishlab chiqaruvchi tomonidan belgilangan maksimal to'ldirish darajasini hisobga olmaydi. Bu cho'milish yukini, konstruktiv quvvatni, yerni qo'llab-quvvatlashni yoki biron bir mahalliy qoidaga muvofiqligini tasdiqlamaydi. Loyiha uchun tasdiqlangan chizmadagi ichki o'lchamlar va to'ldirish darajasidan foydalaning va malakali muhandisni qo'llab-quvvatlash talabini tasdiqlang.
+cta:
+  body: Ma'lum bir ichki o'lcham yoki suv chuqurligi uchun qurilgan hovuz kerakmi? Model va devor variantlarini ko'rib chiqish uchun maqsadli o'lchamlarni va foydalanish holatlarini yuboring.
+  primary: Iqtibos so'rash
+  secondary: Xususiyatlar koʻrish
+faq:
+  title: Suv sig‘imi haqida tez-tez so‘raladigan savollar
+  items:
+    - q: Hovuzning ichki yoki tashqi oʻlchamlarini ishlatishim kerakmi?
+      a: Ichki oʻlchamlardan foydalaning. Tashqi o'lcham devor va har qanday temir yo'l yoki fitting proektsiyasini o'z ichiga oladi, shuning uchun u suv hajmini oshirib yuboradi. Dumaloq hovuz uchun ichki diametrdan foydalaning; kvadrat yoki to'rtburchaklar hovuz uchun ichki uzunlik va kenglikdan foydalaning. Agar sizda faqat tashqi o'lcham bo'lsa, taxmin qilishdan ko'ra, tasdiqlangan chizmada ichki o'lchamni so'rang.
+    - q: Nega men basseynni tepaga to‘ldira olmayman?
+      a: "Hovuz uchun fribord kerak: suv chizig'i ustidagi devor chayqalish va to'lqin harakatini saqlashga yordam beradi. Xavfsiz to'ldirish darajasi modelga, foydalanishga va ishlab chiqaruvchining ko'rsatmalariga bog'liq. To'liq devor balandligini emas, aslida foydalanishni rejalashtirgan suv chuqurligini kiriting. Kalkulyator siz uchun fribord qo'shmaydi."
+    - q: Kalkulyator menga qancha odam hovuzdan foydalanishi mumkinligini aytadimi?
+      a: Yo‘q. Suv hajmi cho'milish uchun ko'rsatkich emas. Hammom sig'imi hovuzning dizayni, suv chuqurligi, nazorati, mahalliy qoidalar va ishlab chiqaruvchining ko'rsatmalariga bog'liq. Kalkulyator faqat suv hajmi va og'irligini hisoblaydi. Bu strukturaviy xavfsizlikni, cho'milish yukini yoki muvofiqlikni tasdiqlamaydi.
+    - q: Natijani qanday qilib gallonga aylantiraman?
+      a: Kalkulyator kubometr, litr va AQSh gallonlarini bildiradi. Bir kubometr 1000 litr yoki taxminan 264,172 AQSh galloniga teng. Agar sizga imperator gallonlari kerak bo'lsa, litrni 0,219969 ga ko'paytiring. AQSh va imperator gallonlarini bir xil taqqoslashda aralashtirmang.
+    - q: Suvning vazni nima uchun muhim?
+      a: Chuchuk suvning ogʻirligi har bir kubometr uchun taxminan 1000 kg ni tashkil qiladi, shuning uchun 10 m3 hajmli hovuzga hovuz, odamlar yoki jihozlarni qoʻshishdan oldin taxminan 10 tonna suv sigʻadi. Tuproq yoki pastki to'ldirilgan yukni ushlab turishi kerak. Kalkulyator faqat taxminni beradi; qurilish muhandisi saytingiz uchun qo'llab-quvvatlash talabini tasdiqlashi kerak.
+    - q: Kalkulyatordan maxsus hovuz uchun foydalansam bo'ladimi?
+      a: Ha, agar siz ichki o'lchamlarni va rejalashtirilgan suv chuqurligini bilsangiz. Maxsus loyiha uchun nominal marketing o'lchamidan emas, balki tasdiqlangan chizmadagi o'lchamlardan foydalaning. Agar chizma hali mavjud bo'lmasa, variantlarni solishtirishdan oldin uni so'rang.
+ai: "Puflanadigan hovuz suvining sig'imi ichki o'lchamlar va haqiqiy suv chuqurligidan hisoblab chiqiladi: dumaloq hovuzlar pi x (ichki diametr / 2) ^ 2 x chuqurlikdan foydalanadi; kvadrat hovuzlar ichki tomondan kvadrat x chuqurlikdan foydalanadi; to'rtburchaklar hovuzlar ichki uzunlik x ichki kenglik x chuqurlikdan foydalanadi. Bir kubometr 1000 litr, 264,172 AQSh gallon yoki 219,969 imperial gallonga teng. Toza suvning og'irligi har bir kubometr uchun taxminan 1000 kg ni tashkil qiladi, shuning uchun 10 m3 taxminan 10 tonnani tashkil qiladi. Tashqi o'lchamlar hajmni oshirib yuboradi, chunki ular devorni o'z ichiga oladi. Devor balandligi suvning chuqurligi emas. Inflatable Pool Factory kalkulyatori faqat nazariy taxminni bildiradi; Bu cho'milish, tizimli yoki muvofiqlik reytingi emas."

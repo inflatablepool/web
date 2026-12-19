@@ -1,0 +1,137 @@
+breadcrumb: Kalkulator for bassengvannkapasitet
+meta:
+  title: Oppblåsbar bassengvannkapasitetskalkulator (m3, liter, gallons)
+  description: Beregn vannvolumet og vekten til et rundt, kvadratisk eller rektangulært oppblåsbart basseng fra innvendige dimensjoner og faktisk fylldybde. Metrisk og imperialistisk input.
+hero:
+  eyebrow: Kalkulator
+  title: Oppblåsbar kalkulator for bassengvannkapasitet
+  lead: Estimer vannvolum og vannvekt fra bassengets indre dimensjoner og dybden du faktisk planlegger å fylle.
+  hint: 'Ingen standardverdier: skriv inn dine egne mål. Resultatene oppdateres mens du skriver.'
+calc:
+  shapeLegend: 1. Bassengform
+  shapes:
+    round: Runde
+    square: Kvadrat
+    rectangular: Rektangulær
+  unitsLegend: 2. Enheter
+  metres: Meter (m)
+  feet: Føtter (ft)
+  dimsLegend: 3. Innvendige mål og vanndybde
+  diameter: Indre diameter
+  side: Innvendig sidelengde
+  length: Indre lengde
+  width: Intern bredde
+  depth: Planlagt vanndybde
+  depthHint: 'Ikke vegghøyden: la fribord være over vannlinjen som kreves for modellen.'
+  placeholders:
+    diameter: f.eks. 2.9
+    side: f.eks. 2.0
+    length: f.eks. 4.0
+    width: f.eks. 2.0
+    depth: f.eks. 0,75
+  estimateTitle: Estimert vannvolum
+  m3: kubikkmeter (m3)
+  litres: Liter
+  usGal: US gallons
+  impGal: Imperial gallons
+  weight: Vannvekt
+  usTons: Vannvekt (tonn i USA)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Teoretisk estimat for ferskvann på ca. 1000 kg/m3. Det inkluderer ikke forskyvning fra mennesker eller utstyr, og det er ikke en badelast, strukturell eller samsvarsvurdering.
+  readTitle: 'Slik leser du resultatet:'
+  readBody: dette er vannvolumet for dimensjonene du skrev inn. Et 10 m3 resultat betyr ca 10 000 liter og ca 10 tonn vann. Bekreft den fylte vekten mot støttekapasiteten til nettstedet ditt, og bekreft modellens faktiske fyllingsnivå i brukerdokumentasjonen.
+  errors:
+    diameter: Skriv inn en indre diameter større enn null.
+    side: Skriv inn en indre sidelengde som er større enn null.
+    lengthWidth: Skriv inn en indre lengde og bredde som er større enn null.
+    depth: Skriv inn en planlagt vanndybde større enn null.
+formulas:
+  title: Formlene bak kalkulatoren
+  intro: Kalkulatoren konverterer inndataene dine til meter, bruker standardvolumformelen for den valgte formen, og konverterer deretter resultatet til liter, gallon og vekt.
+  headers:
+    - Form
+    - Formel
+    - Merk
+  rows:
+    - shape: Runde
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Bruk den indre diameteren, ikke den ytre diameteren.
+    - shape: Kvadrat
+      formula: V = inner side x inner side x water depth
+      note: Alle fire sidene må være like. For et rektangel med ulike sider, bruk den rektangulære formelen.
+    - shape: Rektangulær
+      formula: V = inner length x inner width x water depth
+      note: Bruk innvendige mål målt ved vannlinjen.
+  example: 'Utarbeidet eksempel: et rundt basseng med en innvendig diameter på 2,9 m fylt til 0,75 m dybde rommer 3,14159 x 1,45 x 1,45 x 0,75 = ca. 4,95 m3, eller ca. 4,950 liter.'
+measure:
+  title: Hvordan måler du bassenget ditt riktig
+  intro: De fleste kapasitetsfeil kommer fra bruk av ytre dimensjoner, vegghøyde eller en nominell markedsføringsstørrelse. Mål selve vannforekomsten.
+  steps:
+    - title: Mål inne i bassenget
+      body: Kjør båndet langs innsiden av veggen, ikke utsiden. Utvendig størrelse inkluderer den oppblåste veggen og eventuelle skinner eller beslag, så det overvurderer volumet.
+    - title: Mål ved vannlinjehøyden
+      body: Veggen kan avsmalne eller runde på toppen. Mål innvendig diameter eller innvendig lengde og bredde i høyden vannet faktisk vil nå.
+    - title: Bruk den planlagte vanndybden
+      body: Vanndybden er avstanden fra bassenggulvet til vannoverflaten. Det er ikke vegghøyden. La fribord stå over vannlinjen etter behov for din modell og bruk.
+    - title: Sjekk støtteoverflaten
+      body: Vann veier omtrent 1000 kg per kubikkmeter. Bekreft at bakken, dekket eller plattformen kan bære den fylte vekten før du fyller bassenget.
+conversions:
+  title: Enhetskonverteringer brukt
+  headers:
+    - Enhet
+    - Tilsvarende
+  rows:
+    - unit: 1 kubikkmeter
+      equals: 1000 liter = 264.172 amerikanske gallons = 219.969 imperial gallons
+    - unit: 1 liter
+      equals: 0,001 kubikkmeter = 0,264172 amerikanske gallons
+    - unit: 1 US gallon
+      equals: 3,78541 liter
+    - unit: 1 keiserlig gallon
+      equals: 4,54609 liter
+    - unit: 1 kubikkfot
+      equals: 28,3168 liter = 7,48052 amerikanske gallons
+    - unit: 1 meter
+      equals: 3,28084 fot
+    - unit: Tetthet av ferskvann
+      equals: omtrent 1000 kg per kubikkmeter (1 kg per liter)
+related:
+  title: Relaterte tekniske sider
+  items:
+    - title: Drop-Stitch teknologisenter
+      description: Struktur, materialer, trykk, formteknikk og testbevis.
+      href: /drop-stitch-pool-technology
+    - title: PVC materialveiledning
+      description: Hva 1000D og 1500D betyr, og hvilke materialdata du skal be om.
+      href: /drop-stitch-pool-materials
+    - title: Sammenbassengspesifikasjoner
+      description: Standardstørrelser, veggalternativer og veiledende FOB Qingdao-priser.
+      href: /products/specs
+disclaimer:
+  title: Omfang og ansvarsfraskrivelse
+  body: Denne kalkulatoren er en teoretisk volumestimator for stillestående ferskvann. Den tar ikke hensyn til bassengbeslag, forskyvning, bølger, sprut, krav til fribord, vanntemperatur, oppløste faste stoffer eller produsentens spesifiserte maksimale fyllingsnivå. Den bekrefter ikke badebelastning, strukturell kapasitet, bakkestøtte eller samsvar med noen lokale regler. For et prosjekt, bruk innvendige dimensjoner og fyllnivå fra den godkjente tegningen og få en kvalifisert ingeniør til å bekrefte støttekravet.
+cta:
+  body: Trenger du et basseng bygget til en bestemt indre størrelse eller vanndybde? Send måldimensjonene og brukssaken slik at modellen og veggalternativene kan gjennomgås.
+  primary: Be om et tilbud
+  secondary: Se spesifikasjoner
+faq:
+  title: Vanlige spørsmål om vannkapasitet
+  items:
+    - q: Bør jeg bruke interne eller eksterne bassengdimensjoner?
+      a: Bruk innvendige mål. Den utvendige størrelsen inkluderer veggen og eventuell skinne eller monteringsfremspring, så den overdriver vannvolumet. For et rundt basseng, bruk den indre diameteren; for et kvadratisk eller rektangulært basseng, bruk innvendig lengde og bredde. Hvis du kun har utvendig størrelse, be om innvendig mål på den godkjente tegningen i stedet for å gjette.
+    - q: Hvorfor kan jeg ikke bare fylle bassenget til toppen?
+      a: 'Et basseng trenger fribord: veggen over vannlinjen hjelper til med å begrense sprut og bølgebevegelser. Det sikre fyllingsnivået avhenger av modellen, bruken og produsentens anvisninger. Skriv inn vanndybden du faktisk planlegger å bruke, ikke hele vegghøyden. Kalkulatoren vil ikke legge til fribord for deg.'
+    - q: Forteller kalkulatoren meg hvor mange som kan bruke bassenget?
+      a: Nei. Vannvolum er ikke en badebelastningsvurdering. Badekapasiteten avhenger av bassengets design, vanndybde, tilsyn, lokale regler og produsentens anvisninger. Kalkulatoren estimerer kun vannvolum og vekt. Den sertifiserer ikke strukturell sikkerhet, badebelastning eller samsvar.
+    - q: Hvordan konverterer jeg resultatet til gallons?
+      a: Kalkulatoren rapporterer kubikkmeter, liter og amerikanske gallons. En kubikkmeter tilsvarer 1000 liter eller omtrent 264.172 amerikanske gallons. Hvis du trenger keiserlige gallons, multipliser liter med 0,219969. Ikke bland amerikanske og keiserlige gallons i samme sammenligning.
+    - q: Hvorfor er vannvekten viktig?
+      a: Ferskvann veier omtrent 1000 kg per kubikkmeter, så et basseng på 10 m3 rommer omtrent 10 tonn vann før bassenget, personer eller utstyr legges til. Bakken eller dekket skal kunne bære den fylte lasten. Kalkulatoren gir kun et estimat; en konstruksjonsingeniør bør bekrefte støttekravet for nettstedet ditt.
+    - q: Kan jeg bruke kalkulatoren for et tilpasset basseng?
+      a: Ja, hvis du kjenner de innvendige dimensjonene og den planlagte vanndybden. For et tilpasset prosjekt, bruk dimensjonene fra den godkjente tegningen, ikke den nominelle markedsføringsstørrelsen. Hvis tegningen ikke er tilgjengelig ennå, spør etter den før du sammenligner alternativer.
+ai: 'Kapasiteten for oppblåsbar bassengvann beregnes fra innvendige dimensjoner og den faktiske vanndybden: runde bassenger bruker pi x (innvendig diameter / 2)^2 x dybde; kvadratiske bassenger bruker innvendig side i kvadrat x dybde; rektangulære bassenger bruker innvendig lengde x innvendig bredde x dybde. En kubikkmeter tilsvarer 1000 liter, 264.172 amerikanske gallons eller 219.969 imperial gallons. Ferskvann veier cirka 1000 kg per kubikkmeter, så 10 m3 er cirka 10 tonn. Utvendige dimensjoner overvurderer volumet fordi de inkluderer veggen. Vegghøyde er ikke vanndybde. Inflatable Pool Factory-kalkulatoren rapporterer kun et teoretisk estimat; det er ikke en badelast, strukturell eller samsvarsvurdering.'

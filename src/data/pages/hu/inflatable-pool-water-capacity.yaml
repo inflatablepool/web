@@ -1,0 +1,137 @@
+breadcrumb: Medence vízkapacitás-kalkulátor
+meta:
+  title: Felfújható medence vízkapacitás-kalkulátor (m3, liter, gallon)
+  description: Kiszámítsa ki egy kerek, négyzet vagy téglalap alakú felfújható medence vízmennyiségét és tömegét a belső méretek és a tényleges töltési mélység alapján. Metrikus és angolszász bemenet.
+hero:
+  eyebrow: Számológép
+  title: Felfújható medence vízkapacitás-kalkulátor
+  lead: Becsülje meg a víz mennyiségét és tömegét a medence belső méretei és a ténylegesen megtölteni kívánt mélység alapján.
+  hint: 'Nincsenek alapértelmezett értékek: adja meg saját méretét. Az eredmények gépelés közben frissülnek.'
+calc:
+  shapeLegend: 1. Medence alakja
+  shapes:
+    round: Kerek
+    square: Tér
+    rectangular: Téglalap alakú
+  unitsLegend: 2. Egységek
+  metres: Méter (m)
+  feet: Láb (ft)
+  dimsLegend: 3. Belső méretek és vízmélység
+  diameter: Belső átmérő
+  side: Belső oldalhossz
+  length: Belső hossz
+  width: Belső szélesség
+  depth: Tervezett vízmélység
+  depthHint: 'Nem a fal magassága: hagyja a szabadoldalt a vízvonal felett, ahogy azt a modell megköveteli.'
+  placeholders:
+    diameter: pl. 2.9
+    side: pl. 2.0
+    length: pl. 4.0
+    width: pl. 2.0
+    depth: pl. 0,75
+  estimateTitle: Becsült vízmennyiség
+  m3: köbméter (m3)
+  litres: Liter
+  usGal: amerikai gallon
+  impGal: Birodalmi gallon
+  weight: Víztömeg
+  usTons: Víz tömege (amerikai tonna)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Az édesvíz elméleti becslése körülbelül 1000 kg/m3. Nem tartalmazza az emberektől vagy berendezésektől való elmozdulást, és nem fürdőző terhelés, szerkezeti vagy megfelelőségi minősítés.
+  readTitle: 'Hogyan olvasható az eredmény:'
+  readBody: ez a vízmennyiség az Ön által megadott méretekhez. A 10 m3-es eredmény körülbelül 10 000 litert és körülbelül 10 tonna vizet jelent. Erősítse meg a feltöltött súlyt a webhely támogatási kapacitásához képest, és erősítse meg a modell tényleges kitöltési szintjét a felhasználói dokumentációban.
+  errors:
+    diameter: Adjon meg egy nullánál nagyobb belső átmérőt.
+    side: Adjon meg egy nullánál nagyobb belső oldalhosszt.
+    lengthWidth: Adjon meg egy nullánál nagyobb belső hosszúságot és szélességet.
+    depth: Adjon meg egy nullánál nagyobb tervezett vízmélységet.
+formulas:
+  title: A képletek a számológép mögött
+  intro: A számológép méterekre konvertálja a bevitt adatokat, alkalmazza a szabványos térfogati képletet a kiválasztott alakzathoz, majd az eredményt literre, gallonra és tömegre konvertálja.
+  headers:
+    - Alak
+    - Képlet
+    - Megjegyzés
+  rows:
+    - shape: Kerek
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: A belső átmérőt használja, ne a külső átmérőt.
+    - shape: Tér
+      formula: V = inner side x inner side x water depth
+      note: Mind a négy oldalnak egyenlőnek kell lennie. Egyenlőtlen oldalú téglalap esetén használja a téglalap képletet.
+    - shape: Téglalap alakú
+      formula: V = inner length x inner width x water depth
+      note: A vízvonalon mért belső méreteket használja.
+  example: 'Működő példa: egy 2,9 m belső átmérőjű kerek medence 0,75 m mélységig megtöltve 3,14159 x 1,45 x 1,45 x 0,75 = körülbelül 4,95 m3, vagyis körülbelül 4950 liter méretű.'
+measure:
+  title: Hogyan mérjük helyesen a medencét
+  intro: A legtöbb kapacitáshiba a külső méretek, a falmagasság vagy a névleges marketingméret használatából származik. Mérje meg magát a víztestet.
+  steps:
+    - title: Mérés a medencében
+      body: Futtassa a szalagot a fal belső oldalán, ne a külső oldalán. A külső méret magában foglalja a felfújt falat és az esetleges síneket vagy szerelvényeket, tehát túlbecsüli a hangerőt.
+    - title: Mérés a vízvonal magasságában
+      body: A fal a tetején elvékonyodhat vagy kerekíthető. Mérje meg a belső átmérőt vagy a belső hosszt és szélességet azon a magasságon, amelyet a víz ténylegesen elér.
+    - title: Használja a tervezett vízmélységet
+      body: A vízmélység a medencefenék és a vízfelszín közötti távolság. Ez nem a fal magassága. Hagyja a szabadoldalt a vízvonal felett, amint azt a modellje és használata megköveteli.
+    - title: Ellenőrizze a támasztófelületet
+      body: A víz köbméterenként körülbelül 1000 kg-ot nyom. A medence feltöltése előtt győződjön meg arról, hogy a talaj, a fedélzet vagy a platform elbírja a megtöltött súlyt.
+conversions:
+  title: Használt mértékegység-átváltások
+  headers:
+    - Egység
+    - Egyenértékű
+  rows:
+    - unit: 1 köbméter
+      equals: 1000 liter = 264,172 amerikai gallon = 219,969 birodalmi gallon
+    - unit: 1 liter
+      equals: 0,001 köbméter = 0,264172 gallon
+    - unit: 1 gallon
+      equals: 3,78541 liter
+    - unit: 1 birodalmi gallon
+      equals: 4,54609 liter
+    - unit: 1 köbláb
+      equals: 28,3168 liter = 7,48052 gallon
+    - unit: 1 méter
+      equals: 3,28084 láb
+    - unit: Édesvíz sűrűsége
+      equals: körülbelül 1000 kg/köbméter (1 kg/liter)
+related:
+  title: Kapcsolódó műszaki oldalak
+  items:
+    - title: Drop-Stitch technológiai központ
+      description: Szerkezet, anyagok, nyomás, formatervezés és vizsgálati bizonyítékok.
+      href: /drop-stitch-pool-technology
+    - title: PVC anyagútmutató
+      description: Mit jelent az 1000D és az 1500D, és milyen anyagadatokat kell kérni.
+      href: /drop-stitch-pool-materials
+    - title: A medence specifikációi
+      description: Szabvány méretek, falopciók és tájékoztató jellegű FOB Qingdao árak.
+      href: /products/specs
+disclaimer:
+  title: Hatály és felelősség kizárása
+  body: Ez a számológép egy elméleti térfogatbecslő állóvízhez. Nem veszi figyelembe a medence szerelvényeit, az elmozdulást, a hullámokat, a fröccsenést, a szabadoldali követelményeket, a víz hőmérsékletét, az oldott szilárd anyagokat vagy a gyártó által megadott maximális feltöltési szintet. Nem igazolja a fürdőző terhelését, szerkezeti kapacitását, talajtámasztását vagy a helyi szabályok betartását. Egy projekthez használja a jóváhagyott rajzon szereplő belső méreteket és kitöltési szintet, és kérjen meg egy képzett mérnököt, hogy erősítse meg a támogatási igényt.
+cta:
+  body: Meghatározott belső méretre vagy vízmélységre épített medencére van szüksége? Küldje el a célméreteket és a használati esetet, hogy áttekinthesse a modell és a fal opcióit.
+  primary: Kérjen árajánlatot
+  secondary: Műszaki adatok megtekintése
+faq:
+  title: Vízkapacitás GYIK
+  items:
+    - q: Belső vagy külső medenceméreteket használjak?
+      a: Belső méretek használata. A külső méret magában foglalja a falat és az esetleges sín- vagy szerelvénykiemelkedéseket, tehát túlbecsüli a vízmennyiséget. Kerek medence esetén használja a belső átmérőt; négyzet vagy téglalap alakú medence esetén használja a belső hosszúságot és szélességet. Ha csak a külső mérete van, akkor találgatás helyett kérje a belső méretet a jóváhagyott rajzon.
+    - q: Miért nem tudom a medencét a tetejéig megtölteni?
+      a: 'Egy medencéhez szabadoldalra van szükség: a vízvonal feletti fal segít megfékezni a fröccsenést és a hullámmozgást. A biztonságos feltöltési szint a modelltől, a felhasználástól és a gyártó utasításaitól függ. Adja meg a ténylegesen használni kívánt vízmélységet, ne a teljes falmagasságot. A számológép nem ad szabadoldalt az Ön számára.'
+    - q: Megmondja a számológép, hogy hányan használhatják a medencét?
+      a: Nem. A vízmennyiség nem a fürdőző terhelése. A fürdő kapacitása a medence kialakításától, vízmélységétől, felügyeletétől, a helyi szabályoktól és a gyártó utasításaitól függ. A számológép csak a víz térfogatát és tömegét becsüli meg. Nem tanúsít szerkezeti biztonságot, fürdőterhelést vagy megfelelőséget.
+    - q: Hogyan konvertálhatom át az eredményt gallonra?
+      a: A számológép köbmétert, litert és amerikai gallont jelez. Egy köbméter 1000 liternek vagy körülbelül 264 172 amerikai gallonnak felel meg. Ha birodalmi gallonra van szüksége, szorozza meg a litereket 0,219969-cel. Ne keverje össze az amerikai és a birodalmi gallont ugyanabban az összehasonlításban.
+    - q: Miért fontos a víz súlya?
+      a: Az édesvíz köbméterenként körülbelül 1000 kg-ot nyom, tehát egy 10 m3-es medence körülbelül 10 tonna vizet tartalmaz, mielőtt hozzáadja a medencét, az embereket vagy a felszerelést. A talajnak vagy a fedélzetnek el kell bírnia a megtöltött terhet. A számológép csak becslést ad; egy építőmérnöknek meg kell erősítenie a webhely támogatási követelményét.
+    - q: Használhatom a számológépet egyéni készlethez?
+      a: Igen, ha ismeri a belső méreteket és a tervezett vízmélységet. Egyedi projekteknél használja a jóváhagyott rajz méreteit, ne a névleges marketingméretet. Ha a rajz még nem elérhető, kérje le, mielőtt összehasonlítja a lehetőségeket.
+ai: 'A felfújható medence vízkapacitása a belső méretekből és a tényleges vízmélységből kerül kiszámításra: a körmedencéknél pi x (belső átmérő / 2)^2 x mélység van; négyzet alakú medencék belső oldalának négyzet x mélysége; A téglalap alakú medencék belső hossza x belső szélesség x mélység. Egy köbméter 1000 liternek, 264 172 amerikai gallonnak vagy 219 969 birodalmi gallonnak felel meg. Az édesvíz köbméterenként megközelítőleg 1000 kg, tehát 10 m3 körülbelül 10 tonna. A külső méretek túlértékelik a hangerőt, mert a falat is magukban foglalják. A fal magassága nem vízmélység. A Inflatable Pool Factory számológép csak elméleti becslést közöl; ez nem fürdőzőterhelési, szerkezeti vagy megfelelőségi minősítés.'

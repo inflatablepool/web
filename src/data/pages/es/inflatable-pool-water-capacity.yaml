@@ -1,0 +1,137 @@
+breadcrumb: Calculadora de capacidad de agua de piscina
+meta:
+  title: Calculadora de capacidad de agua de piscina inflable (m3, litros, galones)
+  description: Calcule el volumen de agua y el peso de una piscina inflable redonda, cuadrada o rectangular a partir de las dimensiones internas y la profundidad de llenado real. Entrada métrica e imperial.
+hero:
+  eyebrow: Calculadora
+  title: Calculadora de capacidad de agua de piscinas inflables
+  lead: Estime el volumen y el peso del agua a partir de las dimensiones internas de la piscina y la profundidad que realmente planea llenar.
+  hint: 'Sin valores predeterminados: ingresa tus propias medidas. Los resultados se actualizan a medida que escribe.'
+calc:
+  shapeLegend: 1. Forma de piscina
+  shapes:
+    round: Ronda
+    square: Cuadrado
+    rectangular: Rectangular
+  unitsLegend: 2. Unidades
+  metres: Metros (m)
+  feet: Pies (pies)
+  dimsLegend: 3. Dimensiones internas y profundidad del agua.
+  diameter: Diámetro interno
+  side: Longitud del lado interno
+  length: Longitud interna
+  width: Ancho interno
+  depth: Profundidad de agua planificada
+  depthHint: 'No la altura de la pared: deja el francobordo por encima de la línea de flotación como lo requiere el modelo.'
+  placeholders:
+    diameter: p.ej. 2.9
+    side: p.ej. 2.0
+    length: p.ej. 4.0
+    width: p.ej. 2.0
+    depth: p.ej. 0,75
+  estimateTitle: Volumen de agua estimado
+  m3: metros cúbicos (m3)
+  litres: Litros
+  usGal: Galones estadounidenses
+  impGal: Galones imperiales
+  weight: Peso del agua
+  usTons: Peso del agua (toneladas estadounidenses)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Estimación teórica para agua dulce en aproximadamente 1.000 kg/m3. No incluye el desplazamiento de personas o equipos, y no es una clasificación de cumplimiento, estructural o de carga de bañistas.
+  readTitle: 'Cómo leer el resultado:'
+  readBody: este es el volumen de agua para las dimensiones que ingresaste. Un resultado de 10 m3 significa unos 10.000 litros y unas 10 toneladas de agua. Confirme el peso lleno con la capacidad de soporte de su sitio y confirme el nivel de llenado real del modelo en su documentación de usuario.
+  errors:
+    diameter: Ingrese un diámetro interno mayor que cero.
+    side: Ingrese una longitud del lado interno mayor que cero.
+    lengthWidth: Ingrese una longitud y un ancho internos mayores que cero.
+    depth: Ingrese una profundidad de agua planificada mayor que cero.
+formulas:
+  title: Las fórmulas detrás de la calculadora
+  intro: La calculadora convierte tus entradas a metros, aplica la fórmula de volumen estándar para la forma seleccionada y luego convierte el resultado a litros, galones y peso.
+  headers:
+    - Forma
+    - Fórmula
+    - Nota
+  rows:
+    - shape: Ronda
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Utilice el diámetro interior, no el diámetro exterior.
+    - shape: Cuadrado
+      formula: V = inner side x inner side x water depth
+      note: Los cuatro lados deben ser iguales. Para un rectángulo con lados desiguales, use la fórmula rectangular.
+    - shape: Rectangular
+      formula: V = inner length x inner width x water depth
+      note: Utilice dimensiones internas medidas en la línea de flotación.
+  example: 'Ejemplo resuelto: una piscina redonda con un diámetro interno de 2,9 m llena hasta 0,75 m de profundidad tiene capacidad para 3,14159 x 1,45 x 1,45 x 0,75 = aproximadamente 4,95 m3, o aproximadamente 4.950 litros.'
+measure:
+  title: Cómo medir correctamente tu piscina
+  intro: La mayoría de los errores de capacidad se deben al uso de dimensiones exteriores, la altura de la pared o un tamaño nominal de marketing. Mida el propio cuerpo de agua.
+  steps:
+    - title: Medida dentro de la piscina
+      body: Pasa la cinta a lo largo de la cara interior de la pared, no del exterior. El tamaño exterior incluye la pared inflada y los rieles o accesorios, por lo que exagera el volumen.
+    - title: Medir a la altura de la línea de flotación
+      body: La pared puede estrecharse o redondearse en la parte superior. Mida el diámetro interno o el largo y ancho interno a la altura que realmente alcanzará el agua.
+    - title: Usa la profundidad de agua planificada
+      body: La profundidad del agua es la distancia desde el fondo de la piscina hasta la superficie del agua. No es la altura de la pared. Deje el francobordo por encima de la línea de flotación según lo requiera su modelo y uso.
+    - title: Compruebe la superficie de apoyo
+      body: El agua pesa alrededor de 1.000 kg por metro cúbico. Confirme que el suelo, la plataforma o la plataforma puedan soportar el peso lleno antes de llenar la piscina.
+conversions:
+  title: Conversiones de unidades utilizadas
+  headers:
+    - Unidad
+    - Equivalente
+  rows:
+    - unit: 1 metro cúbico
+      equals: 1000 litros = 264,172 galones estadounidenses = 219,969 galones imperiales
+    - unit: 1 litro
+      equals: 0,001 metro cúbico = 0,264172 galones estadounidenses
+    - unit: 1 galón estadounidense
+      equals: 3.78541 litros
+    - unit: 1 galón imperial
+      equals: 4.54609 litros
+    - unit: 1 pie cúbico
+      equals: 28,3168 litros = 7,48052 galones estadounidenses
+    - unit: 1 metro
+      equals: 3.28084 pies
+    - unit: Densidad del agua dulce
+      equals: aproximadamente 1.000 kg por metro cúbico (1 kg por litro)
+related:
+  title: Páginas técnicas relacionadas
+  items:
+    - title: Centro tecnológico Drop-Stitch
+      description: Estructura, materiales, presión, ingeniería de forma y evidencia de prueba.
+      href: /drop-stitch-pool-technology
+    - title: Guía de materiales PVC
+      description: Qué significan 1000D y 1500D, y qué datos de material solicitar.
+      href: /drop-stitch-pool-materials
+    - title: Especificaciones de la piscina
+      description: Tamaños estándar, opciones de pared y precios indicativos FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Alcance y descargo de responsabilidad
+  body: Esta calculadora es un estimador de volumen teórico para agua dulce sin gas. No tiene en cuenta los accesorios de la piscina, el desplazamiento, las olas, las salpicaduras, los requisitos de francobordo, la temperatura del agua, los sólidos disueltos ni el nivel de llenado máximo especificado por el fabricante. No certifica carga de bañistas, capacidad estructural, soporte del suelo ni cumplimiento de ninguna norma local. Para un proyecto, utilice las dimensiones internas y el nivel de llenado del plano aprobado y haga que un ingeniero calificado confirme los requisitos de soporte.
+cta:
+  body: ¿Necesita una piscina construida con un tamaño interno o una profundidad de agua específicos? Envíe las dimensiones de destino y el caso de uso para que se puedan revisar las opciones del modelo y de la pared.
+  primary: Solicitar una cotización
+  secondary: Ver especificaciones
+faq:
+  title: Preguntas frecuentes sobre capacidad de agua
+  items:
+    - q: ¿Debo utilizar dimensiones de piscina internas o externas?
+      a: Usar dimensiones internas. El tamaño exterior incluye la pared y cualquier riel o saliente de accesorios, por lo que exagera el volumen de agua. Para una piscina redonda, utilice el diámetro interno; para una piscina cuadrada o rectangular, utilice el largo y ancho internos. Si solo tiene el tamaño exterior, solicite la dimensión interna en el dibujo aprobado en lugar de adivinar.
+    - q: ¿Por qué no puedo llenar la piscina hasta el tope?
+      a: 'Una piscina necesita francobordo: la pared por encima de la línea de flotación ayuda a contener las salpicaduras y el movimiento de las olas. El nivel de llenado seguro depende del modelo, el uso y las instrucciones del fabricante. Ingrese la profundidad del agua que realmente planea usar, no la altura total de la pared. La calculadora no agregará francobordo por usted.'
+    - q: ¿La calculadora me dice cuántas personas pueden usar la piscina?
+      a: No. El volumen de agua no es una clasificación de carga de bañistas. La capacidad de bañistas depende del diseño de la piscina, la profundidad del agua, la supervisión, las normas locales y las instrucciones del fabricante. La calculadora sólo estima el volumen y el peso del agua. No certifica seguridad estructural, carga de bañistas ni cumplimiento.
+    - q: ¿Cómo convierto el resultado a galones?
+      a: La calculadora informa metros cúbicos, litros y galones estadounidenses. Un metro cúbico equivale a 1.000 litros o aproximadamente 264,172 galones estadounidenses. Si necesita galones imperiales, multiplique los litros por 0,219969. No mezcle galones estadounidenses e imperiales en la misma comparación.
+    - q: ¿Por qué es importante el peso del agua?
+      a: El agua dulce pesa aproximadamente 1.000 kg por metro cúbico, por lo que una piscina de 10 m3 contiene aproximadamente 10 toneladas de agua antes de agregar la piscina, las personas o el equipo. El suelo o la plataforma deben poder soportar la carga llena. La calculadora sólo da una estimación; Un ingeniero estructural debe confirmar los requisitos de soporte para su sitio.
+    - q: ¿Puedo usar la calculadora para un grupo personalizado?
+      a: Sí, si conoces las dimensiones internas y la profundidad de agua planificada. Para un proyecto personalizado, utilice las dimensiones del dibujo aprobado, no el tamaño nominal de marketing. Si el dibujo aún no está disponible, solicítelo antes de comparar opciones.
+ai: 'La capacidad de agua de la piscina inflable se calcula a partir de las dimensiones internas y la profundidad real del agua: las piscinas redondas usan pi x (diámetro interno / 2)^2 x profundidad; las piscinas cuadradas utilizan el lado interno cuadrado x profundidad; Las piscinas rectangulares utilizan largo interno x ancho interno x profundidad. Un metro cúbico equivale a 1.000 litros, 264,172 galones estadounidenses o 219,969 galones imperiales. El agua dulce pesa aproximadamente 1.000 kg por metro cúbico, por lo que 10 m3 equivalen a unas 10 toneladas. Las dimensiones exteriores exageran el volumen porque incluyen la pared. La altura de la pared no es la profundidad del agua. La calculadora Inflatable Pool Factory informa únicamente una estimación teórica; no es una clasificación de carga de bañistas, estructural o de cumplimiento.'

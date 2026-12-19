@@ -1,0 +1,137 @@
+breadcrumb: Altaan vesikapasiteettilaskin
+meta:
+  title: Täytteisen uima-altaan vesitilavuuslaskin (m3, litraa, gallonaa)
+  description: Laske pyöreän, neliön tai suorakaiteen muotoisen puhallettavan altaan vesitilavuus ja paino sisämitoista ja todellisesta täyttösyvyydestä. Metrinen ja keisarillinen syöttö.
+hero:
+  eyebrow: Laskin
+  title: Puhallettavan altaan vesitilavuuslaskin
+  lead: Arvioi veden tilavuus ja paino altaan sisämittojen ja syvyyden perusteella, jonka aiot täyttää.
+  hint: 'Ei oletusarvoja: anna omat mittasi. Tulokset päivittyvät kirjoittaessasi.'
+calc:
+  shapeLegend: 1. Altaan muoto
+  shapes:
+    round: Pyöreä
+    square: Neliö
+    rectangular: Suorakulmainen
+  unitsLegend: 2. Yksiköt
+  metres: Metriä (m)
+  feet: Jalat (ft)
+  dimsLegend: 3. Sisämitat ja veden syvyys
+  diameter: Sisähalkaisija
+  side: Sisäpuolen pituus
+  length: Sisäpituus
+  width: Sisäleveys
+  depth: Suunniteltu veden syvyys
+  depthHint: 'Ei seinän korkeus: jätä varalaita vesiviivan yläpuolelle mallin edellyttämällä tavalla.'
+  placeholders:
+    diameter: esim. 2.9
+    side: esim. 2.0
+    length: esim. 4.0
+    width: esim. 2.0
+    depth: esim. 0,75
+  estimateTitle: Arvioitu vesimäärä
+  m3: kuutiometriä (m3)
+  litres: Litraa
+  usGal: Yhdysvaltain gallonaa
+  impGal: Keisarillinen gallona
+  weight: Veden paino
+  usTons: Veden paino (Yhdysvaltain tonnia)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Makean veden teoreettinen arvio noin 1 000 kg/m3. Se ei sisällä siirtymistä ihmisistä tai laitteista, eikä se ole uimareiden kuormitus, rakenne tai vaatimustenmukaisuusluokitus.
+  readTitle: 'Miten tulos luetaan:'
+  readBody: tämä on syöttämiesi mittojen vesimäärä. 10 m3:n tulos tarkoittaa noin 10 000 litraa ja noin 10 tonnia vettä. Vahvista täytetty paino sivustosi tukikapasiteetin mukaan ja vahvista mallin todellinen täyttötaso sen käyttödokumentaatiosta.
+  errors:
+    diameter: Anna sisähalkaisija, joka on suurempi kuin nolla.
+    side: Anna sisäsivun pituus, joka on suurempi kuin nolla.
+    lengthWidth: Anna sisäinen pituus ja leveys, jotka ovat suurempia kuin nolla.
+    depth: Anna suunniteltu veden syvyys, joka on suurempi kuin nolla.
+formulas:
+  title: Laskimen takana olevat kaavat
+  intro: Laskin muuntaa syöttämäsi tiedot metreiksi, käyttää vakiotilavuuskaavaa valitulle muodolle ja muuntaa sitten tuloksen litroiksi, gallonoiksi ja painoksi.
+  headers:
+    - Muoto
+    - Kaava
+    - Huom
+  rows:
+    - shape: Pyöreä
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Käytä sisähalkaisijaa, älä ulkohalkaisijaa.
+    - shape: Neliö
+      formula: V = inner side x inner side x water depth
+      note: Kaikkien neljän sivun on oltava yhtä suuret. Käytä suorakaiteen muotoista kaavaa suorakulmiolle, jolla on eri sivut.
+    - shape: Suorakulmainen
+      formula: V = inner length x inner width x water depth
+      note: Käytä vesiviivasta mitattuja sisämittoja.
+  example: 'Toimiva esimerkki: pyöreä allas, jonka sisähalkaisija on 2,9 m ja joka on täytetty 0,75 m syvyyteen, mahtuu 3,14159 x 1,45 x 1,45 x 0,75 = noin 4,95 m3 eli noin 4 950 litraa.'
+measure:
+  title: Mittaa allas oikein
+  intro: Useimmat kapasiteettivirheet johtuvat ulkomittojen, seinän korkeuden tai nimellisen markkinointikoon käytöstä. Mittaa itse vesistö.
+  steps:
+    - title: Mittaa altaan sisällä
+      body: Vedä teippi seinän sisäpintaa pitkin, älä ulkopuolta. Ulkokoko sisältää täytetyn seinän ja kaikki kiskot tai varusteet, joten se yliarvioi äänenvoimakkuuden.
+    - title: Mittaa vesiviivan korkeudelta
+      body: Seinä voi kapenee tai pyöristyä ylhäältä. Mittaa sisähalkaisija tai sisäpituus ja -leveys korkeudelta, jonka vesi todella saavuttaa.
+    - title: Käytä suunniteltua veden syvyyttä
+      body: Veden syvyys on etäisyys altaan pohjasta veden pintaan. Se ei ole seinän korkeus. Jätä varalaita vesirajan yläpuolelle mallisi ja käyttötarkoituksen mukaan.
+    - title: Tarkista tukipinta
+      body: Vesi painaa noin 1000 kg kuutiometrissä. Varmista ennen altaan täyttämistä, että maa, kansi tai taso kestää täytetyn painon.
+conversions:
+  title: Käytetty yksikkömuunnos
+  headers:
+    - Yksikkö
+    - Vastaava
+  rows:
+    - unit: 1 kuutiometri
+      equals: 1 000 litraa = 264 172 gallonaa = 219 969 gallonaa
+    - unit: 1 litra
+      equals: 0,001 kuutiometriä = 0,264172 gallonaa
+    - unit: 1 gallona
+      equals: 3,78541 litraa
+    - unit: 1 keisarillinen gallona
+      equals: 4,54609 litraa
+    - unit: 1 kuutiojalka
+      equals: 28,3168 litraa = 7,48052 US gallonaa
+    - unit: 1 metri
+      equals: 3,28084 jalkaa
+    - unit: Makean veden tiheys
+      equals: noin 1 000 kg kuutiometriä kohden (1 kg litraa kohti)
+related:
+  title: Aiheeseen liittyvät tekniset sivut
+  items:
+    - title: Drop-Stitch-teknologiakeskus
+      description: Rakenne, materiaalit, paine, muotosuunnittelu ja testitodisteet.
+      href: /drop-stitch-pool-technology
+    - title: PVC materiaaliopas
+      description: Mitä 1000D ja 1500D tarkoittavat ja mitä materiaalitietoja pyydetään.
+      href: /drop-stitch-pool-materials
+    - title: Uima-altaan tiedot
+      description: Vakiokoot, seinävaihtoehdot ja ohjeelliset FOB Qingdao-hinnat.
+      href: /products/specs
+disclaimer:
+  title: Soveltamisala ja vastuuvapauslauseke
+  body: Tämä laskin on teoreettinen tilavuusarviointi jäätymättömälle vedelle. Se ei ota huomioon uima-altaan varusteita, siirtymää, aaltoja, roiskeita, varalaidan vaatimuksia, veden lämpötilaa, liuenneita kiintoaineita tai valmistajan määrittämää enimmäistäyttötasoa. Se ei sertifioi uimareiden kuormitusta, rakenteellista kapasiteettia, maatukea tai minkään paikallisen säännön noudattamista. Käytä projektissa hyväksytyn piirustuksen sisämittoja ja täyttötasoa ja pyydä pätevää insinööriä vahvistamaan tukivaatimus.
+cta:
+  body: Tarvitsetko altaan, joka on rakennettu tiettyyn sisäiseen kokoon tai veden syvyyteen? Lähetä kohdemitat ja käyttötapaus, jotta malli- ja seinävaihtoehdot voidaan tarkistaa.
+  primary: Pyydä tarjous
+  secondary: Näytä tekniset tiedot
+faq:
+  title: Vesikapasiteetti UKK
+  items:
+    - q: Pitäisikö minun käyttää sisäisiä vai ulkoisia allasmittoja?
+      a: Käytä sisäisiä mittoja. Ulkokoko sisältää seinän ja kaikki kiskot tai liitosulokkeet, joten se yliarvioi vesimäärän. Käytä pyöreässä uima-altaassa sisähalkaisijaa; Käytä neliön tai suorakaiteen muotoista uima-allasta sisäpituutta ja leveyttä. Jos sinulla on vain ulkomitta, pyydä sisämitta hyväksytystä piirustuksesta arvaamisen sijaan.
+    - q: Miksi en voi vain täyttää allasta huipulle?
+      a: 'Uima-allas tarvitsee varalaidan: vesirajan yläpuolella oleva seinä auttaa estämään roiskeita ja aaltoja. Turvallinen täyttömäärä riippuu mallista, käytöstä ja valmistajan ohjeista. Syötä veden syvyys, jota aiot käyttää, älä koko seinän korkeutta. Laskin ei lisää varalaitaa puolestasi.'
+    - q: Sanoiko laskin minulle, kuinka moni ihminen voi käyttää uima-allasta?
+      a: Ei. Vesimäärä ei ole uimareiden kuormitusluokitus. Uima-altaan kapasiteetti riippuu altaan suunnittelusta, veden syvyydestä, valvonnasta, paikallisista säännöistä ja valmistajan ohjeista. Laskin vain arvioi veden määrän ja painon. Se ei sertifioi rakenteellista turvallisuutta, uimareiden kuormitusta tai vaatimustenmukaisuutta.
+    - q: Kuinka muunnan tuloksen gallonoiksi?
+      a: Laskin ilmoittaa kuutiometreinä, litroina ja Yhdysvaltain gallonaina. Yksi kuutiometri vastaa 1 000 litraa tai noin 264 172 US gallonaa. Jos tarvitset gallonaa, kerro litrat luvulla 0,219969. Älä sekoita Yhdysvaltain ja keisarillisen gallonoita samassa vertailussa.
+    - q: Miksi veden paino on tärkeä?
+      a: Makea vesi painaa noin 1 000 kg kuutiometriä kohden, joten 10 m3:n altaaseen mahtuu noin 10 tonnia vettä ennen altaan, ihmisten tai laitteiden lisäämistä. Maan tai kannen on kestettävä täytetty kuorma. Laskin antaa vain arvion; rakennesuunnittelijan tulee vahvistaa sivustosi tukivaatimus.
+    - q: Voinko käyttää laskinta mukautetussa poolissa?
+      a: Kyllä, jos tiedät sisämitat ja suunnitellun veden syvyyden. Räätälöidyssä projektissa käytä hyväksytyn piirustuksen mittoja, ei nimellistä markkinointikokoa. Jos piirros ei ole vielä saatavilla, kysy se ennen vaihtoehtojen vertailua.
+ai: 'Täytteisen altaan vesikapasiteetti on laskettu sisämitoista ja todellisesta veden syvyydestä: pyöreät altaat käyttävät pi x (sisähalkaisija / 2)^2 x syvyys; neliönmuotoisissa altaissa käytetään sisäpuolta neliö x syvyys; suorakaiteen muotoisissa uima-altaissa käytetään sisäpituutta x sisäleveyttä x syvyys. Yksi kuutiometri vastaa 1 000 litraa, 264 172 gallonaa tai 219 969 gallonaa. Makea vesi painaa noin 1000 kg kuutiometrissä, joten 10 m3 on noin 10 tonnia. Ulkomitat yliarvioivat äänenvoimakkuuden, koska ne sisältävät seinän. Seinän korkeus ei ole veden syvyys. Inflatable Pool Factory-laskin raportoi vain teoreettisen arvion; se ei ole uimareiden kuormitus, rakenteellinen tai vaatimustenmukaisuusluokitus.'

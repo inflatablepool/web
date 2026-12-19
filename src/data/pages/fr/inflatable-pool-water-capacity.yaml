@@ -1,0 +1,137 @@
+breadcrumb: Calculateur de capacité en eau de piscine
+meta:
+  title: Calculateur de capacité en eau pour piscine gonflable (m3, litres, gallons)
+  description: Calculez le volume d'eau et le poids d'une piscine gonflable ronde, carrée ou rectangulaire à partir des dimensions internes et de la profondeur de remplissage réelle. Entrée métrique et impériale.
+hero:
+  eyebrow: Calculatrice
+  title: Calculateur de capacité en eau pour piscine gonflable
+  lead: Estimez le volume et le poids de l'eau à partir des dimensions internes de la piscine et de la profondeur que vous prévoyez réellement de remplir.
+  hint: 'Aucune valeur par défaut : saisissez vos propres mesures. Les résultats sont mis à jour au fur et à mesure que vous tapez.'
+calc:
+  shapeLegend: 1. Forme de la piscine
+  shapes:
+    round: Rond
+    square: Carré
+    rectangular: Rectangulaire
+  unitsLegend: 2. Unités
+  metres: Mètres (m)
+  feet: Pieds (pi)
+  dimsLegend: 3. Dimensions intérieures et profondeur de l'eau
+  diameter: Diamètre interne
+  side: Longueur du côté interne
+  length: Longueur interne
+  width: Largeur interne
+  depth: Profondeur d'eau prévue
+  depthHint: 'Pas la hauteur du mur : laissez le franc-bord au-dessus de la ligne de flottaison comme requis pour le modèle.'
+  placeholders:
+    diameter: par ex. 2.9
+    side: par ex. 2.0
+    length: par ex. 4.0
+    width: par ex. 2.0
+    depth: par ex. 0,75
+  estimateTitle: Volume d'eau estimé
+  m3: mètres cubes (m3)
+  litres: Litres
+  usGal: gallons américains
+  impGal: Gallons impériaux
+  weight: Poids de l'eau
+  usTons: Poids de l'eau (tonnes américaines)
+  units:
+    l: L
+    usGal: US gal
+    impGal: imp gal
+    kg: kg
+    tons: tons
+  disclaimer: Estimation théorique pour l'eau douce à environ 1 000 kg/m3. Il n’inclut pas le déplacement des personnes ou des équipements, et il ne s’agit pas d’une évaluation du nombre de baigneurs, de la structure ou de la conformité.
+  readTitle: 'Comment lire le résultat :'
+  readBody: il s'agit du volume d'eau pour les dimensions que vous avez saisies. Un résultat de 10 m3 signifie environ 10 000 litres et environ 10 tonnes d'eau. Confirmez le poids rempli par rapport à la capacité de support de votre site et confirmez le niveau de remplissage réel du modèle dans sa documentation utilisateur.
+  errors:
+    diameter: Entrez un diamètre interne supérieur à zéro.
+    side: Entrez une longueur de côté interne supérieure à zéro.
+    lengthWidth: Entrez une longueur et une largeur internes supérieures à zéro.
+    depth: Entrez une profondeur d'eau prévue supérieure à zéro.
+formulas:
+  title: Les formules derrière la calculatrice
+  intro: La calculatrice convertit vos entrées en mètres, applique la formule de volume standard pour la forme sélectionnée, puis convertit le résultat en litres, gallons et poids.
+  headers:
+    - Forme
+    - Formule
+    - Remarque
+  rows:
+    - shape: Rond
+      formula: V = pi x (inner diameter / 2)^2 x water depth
+      note: Utilisez le diamètre interne et non le diamètre extérieur.
+    - shape: Carré
+      formula: V = inner side x inner side x water depth
+      note: Les quatre côtés doivent être égaux. Pour un rectangle aux côtés inégaux, utilisez la formule rectangulaire.
+    - shape: Rectangulaire
+      formula: V = inner length x inner width x water depth
+      note: Utilisez les dimensions internes mesurées à la ligne de flottaison.
+  example: "Exemple concret : une piscine ronde d'un diamètre intérieur de 2,9 m remplie à 0,75 m de profondeur contient 3,14159 x 1,45 x 1,45 x 0,75 = environ 4,95 m3, soit environ 4 950 litres."
+measure:
+  title: Comment mesurer correctement votre piscine
+  intro: La plupart des erreurs de capacité proviennent de l'utilisation de dimensions extérieures, de hauteur de mur ou d'une taille commerciale nominale. Mesurez le plan d’eau lui-même.
+  steps:
+    - title: Mesurer à l'intérieur de la piscine
+      body: Faites passer le ruban le long de la face intérieure du mur, pas sur l'extérieur. La taille extérieure comprend le mur gonflé et tous les rails ou raccords, elle surestime donc le volume.
+    - title: Mesurer à la hauteur de la flottaison
+      body: Le mur peut s'effiler ou s'arrondir en haut. Mesurez le diamètre interne ou la longueur et la largeur internes à la hauteur que l'eau atteindra réellement.
+    - title: Utiliser la profondeur d'eau prévue
+      body: La profondeur de l'eau est la distance entre le fond de la piscine et la surface de l'eau. Ce n'est pas la hauteur du mur. Laissez le franc-bord au-dessus de la ligne de flottaison selon les besoins de votre modèle et de votre utilisation.
+    - title: Vérifiez la surface d'appui
+      body: L'eau pèse environ 1 000 kg par mètre cube. Confirmez que le sol, la terrasse ou la plate-forme peut supporter le poids rempli avant de remplir la piscine.
+conversions:
+  title: Conversions d'unités utilisées
+  headers:
+    - Unité
+    - Équivalent
+  rows:
+    - unit: 1 mètre cube
+      equals: 1 000 litres = 264,172 gallons américains = 219,969 gallons impériaux
+    - unit: 1 litre
+      equals: 0,001 mètre cube = 0,264172 gallons américains
+    - unit: 1 gallon américain
+      equals: 3,78541 litres
+    - unit: 1 gallon impérial
+      equals: 4,54609 litres
+    - unit: 1 pied cube
+      equals: 28,3168 litres = 7,48052 gallons américains
+    - unit: 1 mètre
+      equals: 3,28084 pieds
+    - unit: Densité de l'eau douce
+      equals: environ 1 000 kg par mètre cube (1 kg par litre)
+related:
+  title: Pages techniques associées
+  items:
+    - title: Centre technologique Drop-Stitch
+      description: Structure, matériaux, pression, ingénierie de forme et preuves d'essais.
+      href: /drop-stitch-pool-technology
+    - title: Guide des matériaux PVC
+      description: Que signifient 1000D et 1500D et quelles données matérielles demander.
+      href: /drop-stitch-pool-materials
+    - title: Spécifications de la piscine
+      description: Tailles standards, options murales et prix indicatifs FOB Qingdao.
+      href: /products/specs
+disclaimer:
+  title: Portée et clause de non-responsabilité
+  body: Ce calculateur est un estimateur de volume théorique pour l'eau douce plate. Il ne tient pas compte des raccords de piscine, du déplacement, des vagues, des éclaboussures, des exigences de franc-bord, de la température de l'eau, des solides dissous ou du niveau de remplissage maximum spécifié par le fabricant. Il ne certifie pas le nombre de baigneurs, la capacité structurelle, le support au sol ou le respect d'une règle locale. Pour un projet, utilisez les dimensions internes et le niveau de remplissage du dessin approuvé et demandez à un ingénieur qualifié de confirmer les exigences de support.
+cta:
+  body: Besoin d'une piscine construite selon une taille interne ou une profondeur d'eau spécifique ? Envoyez les dimensions cibles et le cas d'utilisation afin que les options de modèle et de mur puissent être examinées.
+  primary: Demander un devis
+  secondary: Afficher les spécifications
+faq:
+  title: FAQ sur la capacité en eau
+  items:
+    - q: Dois-je utiliser les dimensions internes ou externes de la piscine ?
+      a: Utiliser les dimensions internes. La taille extérieure inclut le mur et toute saillie de rail ou de raccord, elle surestime donc le volume d'eau. Pour une piscine ronde, utilisez le diamètre intérieur ; pour une piscine carrée ou rectangulaire, utilisez la longueur et la largeur intérieures. Si vous n'avez que la dimension extérieure, demandez la dimension intérieure sur le dessin approuvé plutôt que de deviner.
+    - q: Pourquoi ne puis-je pas simplement remplir la piscine jusqu'au sommet ?
+      a: "Une piscine a besoin d'un franc-bord : le mur au-dessus de la ligne de flottaison aide à contenir les éclaboussures et le mouvement des vagues. Le niveau de remplissage sûr dépend du modèle, de l'utilisation et des instructions du fabricant. Entrez la profondeur de l'eau que vous prévoyez réellement d'utiliser, et non la hauteur totale du mur. La calculatrice n’ajoutera pas de franc-bord pour vous."
+    - q: Le calculateur m'indique-t-il combien de personnes peuvent utiliser la piscine ?
+      a: Non. Le volume d’eau n’est pas une estimation du nombre de baigneurs. La capacité des baigneurs dépend de la conception de la piscine, de la profondeur de l'eau, de la surveillance, des règles locales et des instructions du fabricant. Le calculateur estime uniquement le volume et le poids de l’eau. Il ne certifie pas la sécurité structurelle, le nombre de baigneurs ou la conformité.
+    - q: Comment convertir le résultat en gallons ?
+      a: La calculatrice indique les mètres cubes, les litres et les gallons américains. Un mètre cube équivaut à 1 000 litres ou environ 264,172 gallons américains. Si vous avez besoin de gallons impériaux, multipliez les litres par 0,219969. Ne mélangez pas les gallons américains et impériaux dans la même comparaison.
+    - q: Pourquoi le poids de l'eau est-il important ?
+      a: L'eau douce pèse environ 1 000 kg par mètre cube, donc une piscine de 10 m3 contient environ 10 tonnes d'eau avant d'y ajouter la piscine, les personnes ou les équipements. Le sol ou le pont doit pouvoir supporter la charge remplie. Le calculateur donne uniquement une estimation ; un ingénieur en structure devrait confirmer les exigences de support pour votre site.
+    - q: Puis-je utiliser la calculatrice pour un pool personnalisé ?
+      a: Oui, si vous connaissez les dimensions intérieures et la profondeur d'eau prévue. Pour un projet personnalisé, utilisez les dimensions du dessin approuvé, et non la taille marketing nominale. Si le dessin n'est pas encore disponible, demandez-le avant de comparer les options.
+ai: "La capacité d'eau des piscines gonflables est calculée à partir des dimensions internes et de la profondeur réelle de l'eau : les piscines rondes utilisent pi x (diamètre interne / 2) ^ 2 x profondeur ; les piscines carrées utilisent le côté interne au carré x la profondeur ; les piscines rectangulaires utilisent la longueur interne x la largeur interne x la profondeur. Un mètre cube équivaut à 1 000 litres, 264,172 gallons américains ou 219,969 gallons impériaux. L'eau douce pèse environ 1 000 kg par mètre cube, donc 10 m3 correspondent à environ 10 tonnes. Les dimensions extérieures surestiment le volume car elles incluent le mur. La hauteur du mur n’est pas la profondeur de l’eau. Le calculateur Inflatable Pool Factory rapporte uniquement une estimation théorique ; il ne s’agit pas d’une évaluation du nombre de baigneurs, d’une structure ou d’une conformité."
