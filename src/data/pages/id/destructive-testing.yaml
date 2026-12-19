@@ -1,0 +1,80 @@
+breadcrumb: SOP Pengujian Merusak
+meta:
+  title: SOP Pengujian Merusak Kolam Drop-Stitch
+  description: 'Bagaimana pabrik kami memenuhi syarat kualitas kolam Drop-Stitch: SOP pengujian destruktif terkontrol yang mencakup uji pengelupasan dan tusukan material, uji mulur dan pecah, beban berlebih hidrostatis selama 72 jam, beban pelek dan benturan pendulum, dengan matriks diagnosis kegagalan dan loop CAPA 48 jam.'
+hero:
+  eyebrow: Kontrol Kualitas · Pengujian Merusak
+  title: 'Cara Kami Memecah Kolam dengan Sengaja: SOP Pengujian Merusak'
+  lead: Pemeriksaan non-destruktif memverifikasi setiap kumpulan yang meninggalkan garis. Untuk mengetahui penyebab kegagalan desain — dan memastikan kegagalan tersebut terjadi dengan aman, tidak pernah sampai ke tangan pelanggan — laboratorium QC kami juga menjalankan SOP pengujian destruktif yang terkontrol pada unit sampel. Halaman ini mendokumentasikan prosedur tersebut dan kriteria penerimaannya.
+  stats:
+    - label: Dokumen
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suite lengkap
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Sampel per lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Tahapan
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Lihat Hasil Tes yang Dipublikasikan
+    - 'Uji Lab Pabrik: Video & Laporan yang Ditandatangani'
+    - Minta Penawaran
+    - Kerangka QC Rutin
+sampling:
+  title: Cara kerja pengambilan sampel
+  whenTitle: Saat unit ditarik
+  whenBody: Kualifikasi destruktif dijalankan pada inspeksi artikel pertama untuk setiap model baru atau revisi, dan secara berkala dalam produksi seri pada unit yang diambil secara acak dari barang jadi atau jalur pengemasan. Frekuensi pengambilan sampel dan kumpulan sampel pemusnahan ditetapkan dalam SOP; setiap unit rutin masih melewati pos pemeriksaan QC non-destruktif yang dijelaskan pada halaman kendali mutu utama.
+  traceTitle: Kemampuan penelusuran sebelum ada yang dipotong
+  traceBody: 'Sebelum pengujian, teknisi mengikat setiap sampel ke riwayat produksi lengkapnya: pemasok kain dan nomor gulungan, lot pelapis dan pita tepi, lot perekat dan pengeras, ID mesin las, dan nomor lencana operator. Sampel yang tidak memiliki catatan ketertelusuran yang lengkap tidak boleh dimasukkan ke laboratorium — pengujian yang gagal harus selalu menunjukkan penyebab yang dapat diperbaiki, bukan penyebab yang tidak diketahui.'
+  unitsTitle: Satu suite, tiga unit khusus
+  unitsBody: 'Tiga unit yang telah selesai diambil per kumpulan sampel, masing-masing dengan peran khusus sehingga tahapan selanjutnya selalu menguji struktur yang diproduksi, bukan struktur yang ditekankan sebelumnya:'
+  units:
+    - 'Unit #1 — bahan: dipotong menjadi spesimen untuk pengujian pengelupasan lapisan, tusukan bertekanan, dan lipatan dingin.'
+    - 'Unit #2 — proses: 55°C / 1.5× Pw creep 48 jam, lalu — setelah pendinginan — uji ledakan bertahap.'
+    - 'Unit #3 — struktur: uji hidrostatis beban berlebih selama 72 jam, beban pelek, tumbukan pendulum, lalu uji katup destruktif dan pembuangan.'
+stages:
+  accept: 'Terima:'
+  stage1title: Tahap 1 — Bahan dasar (kain)
+  stage1intro: 'Spesimen yang dipotong dari unit jadi mengisolasi bahan itu sendiri dari proses pengelasan, menyaring cacat kain yang masuk: kepadatan tenunan, daya rekat lapisan, penjangkaran benang, dan formulasi cuaca dingin.'
+  stage2title: Tahap 2 — Batasan proses manufaktur
+  stage2intro: 'Pengujian unit penuh mengungkap apa yang hanya muncul setelah pengelasan: kualitas jahitan RF dan udara panas, aktivasi perekat dan pengikatan benang Drop-Stitch — di bawah suhu dan tekanan yang tidak boleh dijangkau oleh pelanggan.'
+  stage3title: Tahap 3 — Beban air penuh & dampak dinamis
+  stage3intro: Udara saja tidak dapat mereproduksi tekanan samping hidrostatik atau orang yang bersandar pada dinding. Unit baru diisi, dimuat, dan dipukul untuk memvalidasi rasio aspek, pemilihan ketebalan dinding, geometri sudut, dan desain flensa katup.
+  notice: Nama tes, metode dan kriteria penerimaan di bawah ini adalah teks SOP bahasa Inggris terkontrol; mereka disimpan kata demi kata untuk kepatuhan.
+diagnosis:
+  title: Diagnosis kegagalan & putaran CAPA 48 jam
+  intro: 'Uji destruktif yang lolos membuktikan margin desain. Sebuah kegagalan hanya berguna jika ia menyebutkan akar permasalahannya dan pemiliknya. Matriks diagnostik SOP mengarahkan setiap mode kegagalan ke departemen dan tindakan perbaikan:'
+  headers:
+    - Mode kegagalan teramati
+    - Pemilik
+    - Analisis akar permasalahan
+    - Tindakan korektif & preventif (CAPA)
+  after: Setelah setiap proses dijalankan, teknisi kualitas dan proses mencatat nilai terukur terhadap setiap kriteria penerimaan pada lembar catatan data mentah, menandatangani disposisi lot — melepaskan, atau menahan pengiriman dengan laporan CAPA yang dikeluarkan dalam waktu 48 jam. Banyak yang hanya dilepaskan ketika setiap item tes lulus.
+records:
+  title: Apa yang ditangkap oleh lembar catatan
+  intro: Setiap sesi pengujian destruktif didokumentasikan pada data mentah dan lembar disposisi yang terkontrol. Pembeli dapat meminta catatan lot produksi pesanan mereka.
+equipment:
+  title: Peralatan pengujian & budaya keselamatan laboratorium
+  body: 'Rangkaian ini hanya berjalan pada peralatan yang dikalibrasi: konsol tekanan digital presisi tinggi (±0,1 PSI dengan penahan puncak dan bantuan darurat jarak jauh), mesin pengujian universal kelas-0,5 ≥5 kN, ruang suhu konstan (keseragaman ±1,5°C diverifikasi pada tiga ketinggian), ruang suhu rendah, kamera kecepatan tinggi (≥240 fps) dan perlengkapan yang dikontrol torsi. Pekerjaan dengan tekanan berlebih dilakukan di dalam kandang tahan ledakan dengan jarak standoff wajib, APD benturan, dan interlock yang terkunci — laboratorium mengikuti disiplin dokumen terkontrol yang sama seperti produksi.'
+meaning:
+  title: Apa artinya ini bagi proyek Anda
+  items:
+    - Tekanan pengujian selalu relatif terhadap tekanan kerja terukur (Pw) model dari pelat nama dan spesifikasi yang disetujui — SOP menentukan pengganda dan waktu tahan, bukan satu angka universal PSI.
+    - 'Rantai ketertelusuran yang sama yang mengikat sampel destruktif juga mengikat lot produksi Anda: gulungan kain, lot pelapis, ID mesin, dan operator dicatat untuk unit Anda.'
+    - Untuk program OEM/ODM, kualifikasi destruktif dijalankan pada pemeriksaan artikel pertama sebelum produksi massal dimulai — Anda menyetujui sampel yang divalidasi sebelum wadah diisi.
+related:
+  title: Halaman B2B Terkait
+  links:
+    - href: /quality-control
+      label: Kerangka Pengendalian Mutu
+    - href: /quality-control/factory-lab-tests
+      label: Uji Lab Pabrik (Kampanye Felizbay)
+    - href: /manufacturing
+      label: Proses Pembuatan
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Spesifikasi Lengkap
+    - href: /request-quotation
+      label: Minta Penawaran
+ai: 'SOP pengujian destruktif Inflatable Pool Factory (dokumen yang dikontrol QMS pabrik WI-QC-DS-2026-001, V1.0): pengambilan sampel pada inspeksi artikel pertama dan interval produksi berkala menarik tiga unit jadi ditambah satu gulungan potongan kain per kumpulan sampel, masing-masing unit dengan peran khusus (bahan, proses, struktur) dan catatan keterlacakan terikat. Tahap 1 mencakup pengujian pengelupasan lapisan, tusukan bertekanan, dan lipatan dingin; tahap 2 mencakup 55°C / 1.5× Pw 48 jam creep dan step-up burst; tahap 3 mencakup kelebihan air 100% selama 72 jam, beban pelek 150 kg, dampak pendulum 500, dan pengujian katup/pembuangan yang merusak. Kegagalan diarahkan oleh matriks diagnostik ke kepemilikan material (IQC), proses (IPQC), atau desain (R&D) dengan CAPA yang dikeluarkan dalam waktu 48 jam.'

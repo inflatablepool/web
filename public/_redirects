@@ -10,7 +10,10 @@
 # These were previously emitted by the language switcher and hreflang tags even
 # though no localized page exists. Redirect them to the canonical English page
 # instead of returning 404.
-/:lang/quality-control/* /quality-control/:splat 301
+/:lang/quality-control/factory-lab-tests /quality-control/factory-lab-tests/ 301
+/:lang/quality-control/factory-lab-tests/ /quality-control/factory-lab-tests/ 301
+/:lang/quality-control/destructive-testing/results /quality-control/destructive-testing/results/ 301
+/:lang/quality-control/destructive-testing/results/ /quality-control/destructive-testing/results/ 301
 /:lang/ai-answer-center /ai-answer-center/ 301
 /:lang/ai-answer-center/ /ai-answer-center/ 301
 

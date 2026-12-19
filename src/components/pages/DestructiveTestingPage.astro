@@ -1,0 +1,228 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+import { stage1, stage2, stage3, matrix, recordFields } from '~/data/destructive-testing-stages';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Destructive Testing SOP'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: 'Quality Control', href: L('/quality-control') },
+  { name: c.breadcrumb ?? c.meta?.title ?? 'Destructive Testing SOP' },
+];
+
+const stageSets = [
+  { title: c.stages.stage1title, intro: c.stages.stage1intro, rows: stage1 },
+  { title: c.stages.stage2title, intro: c.stages.stage2intro, rows: stage2 },
+  { title: c.stages.stage3title, intro: c.stages.stage3intro, rows: stage3 },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {c.hero.eyebrow}
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{c.hero.lead}</p>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-3">
+        {
+          c.hero.stats.map((stat: any) => (
+            <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+                {stat.label}
+              </div>
+              <div class="text-sm font-bold text-gray-900 dark:text-slate-100">{stat.value}</div>
+            </div>
+          ))
+        }
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href={L('/quality-control/destructive-testing/results')}
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+        >
+          <Icon name="tabler:file-download" class="w-4 h-4" />
+          {c.hero.links[0]}
+        </a>
+        <a
+          href={L('/quality-control/factory-lab-tests')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:flask" class="w-4 h-4" />
+          {c.hero.links[1]}
+        </a>
+        <a
+          href={L('/request-quotation')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-4 h-4" />
+          {c.hero.links[2]}
+        </a>
+        <a
+          href={L('/quality-control')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:shield-check" class="w-4 h-4" />
+          {c.hero.links[3]}
+        </a>
+      </div>
+    </header>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.sampling.title}</h2>
+      <div class="grid md:grid-cols-2 gap-4 mb-4">
+        <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-2">{c.sampling.whenTitle}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.sampling.whenBody}</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-2">{c.sampling.traceTitle}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.sampling.traceBody}</p>
+        </div>
+      </div>
+      <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+        <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-2">{c.sampling.unitsTitle}</h3>
+        <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.sampling.unitsBody}</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-gray-600 dark:text-slate-400 leading-relaxed list-disc pl-5">
+          {c.sampling.units.map((unit: string) => <li>{unit}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <div class="mb-8 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/80 dark:bg-amber-900/20 p-4">
+      <p class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">{c.stages.notice}</p>
+    </div>
+
+    {
+      stageSets.map((set, s) => (
+        <section class="mb-14">
+          <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{set.title}</h2>
+          <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{set.intro}</p>
+          <div class="space-y-4">
+            {set.rows.map((t, i) => (
+              <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+                <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-2">
+                  <span class="text-primary dark:text-sky-400 mr-1.5">{`${s + 1}.${i + 1}`}</span>
+                  {t.name}
+                </h3>
+                <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-2">{t.method}</p>
+                <p class="text-sm leading-relaxed">
+                  <strong class="text-gray-800 dark:text-slate-200">{c.stages.accept}</strong>{' '}
+                  <span class="text-gray-600 dark:text-slate-400">{t.criteria}</span>
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{c.diagnosis.title}</h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{c.diagnosis.intro}</p>
+      <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+        <table class="w-full text-sm min-w-[860px]">
+          <thead>
+            <tr
+              class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400"
+            >
+              {c.diagnosis.headers.map((header: string) => <th class="px-4 py-3">{header}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {
+              matrix.map((row, i) => (
+                <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800 align-top">
+                    {row.failure}
+                  </td>
+                  <td class="px-4 py-2.5 whitespace-nowrap text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                    {row.owner}
+                  </td>
+                  <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                    {row.rootCause}
+                  </td>
+                  <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                    {row.capa}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mt-3">{c.diagnosis.after}</p>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.records.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4 max-w-3xl">{c.records.intro}</p>
+      <div class="grid sm:grid-cols-2 gap-2">
+        {
+          recordFields.map((field: string) => (
+            <div class="flex items-start gap-2 p-3 rounded-lg bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 text-sm text-gray-700 dark:text-slate-300">
+              <Icon name="tabler:check" class="w-4 h-4 mt-0.5 text-primary dark:text-sky-400 shrink-0" />
+              <span>{field}</span>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">{c.equipment.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.equipment.body}</p>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.meaning.title}</h2>
+      <ul class="space-y-2.5 max-w-3xl text-gray-600 dark:text-slate-400 leading-relaxed">
+        {
+          c.meaning.items.map((item: string) => (
+            <li class="flex gap-2">
+              <Icon name="tabler:point-filled" class="w-5 h-5 text-primary dark:text-sky-400 shrink-0" />
+              <span class="text-sm">{item}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="mb-6">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.related.title}</h2>
+      <div class="flex flex-wrap gap-2 text-sm">
+        {
+          c.related.links.map((link: any) => (
+            <a
+              href={L(link.href)}
+              class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+            >
+              {link.label}
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="destructive-testing" aria-hidden="true">
+    <p>{c.ai}</p>
+  </section>
+</Layout>

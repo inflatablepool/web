@@ -1,0 +1,80 @@
+breadcrumb: POE de pruebas destructivas
+meta:
+  title: Drop-Stitch POE de pruebas destructivas de piscinas
+  description: 'Cómo nuestra fábrica califica la calidad de la piscina Drop-Stitch: un SOP de pruebas destructivas controladas que cubre pruebas de pelado y perforación del material, pruebas de fluencia y estallido, sobrecarga hidrostática de 72 horas, carga del borde e impacto del péndulo, con una matriz de diagnóstico de fallas y un bucle CAPA de 48 horas.'
+hero:
+  eyebrow: Control de Calidad · Ensayos Destructivos
+  title: 'Cómo rompemos grupos a propósito: el SOP de pruebas destructivas'
+  lead: Los controles no destructivos verifican cada grupo que sale de la línea. Para descubrir cómo falla el diseño (y asegurarnos de que falle de manera segura, nunca en manos del cliente), nuestro laboratorio de control de calidad también ejecuta un SOP de pruebas destructivas controladas en unidades muestreadas. Esta página documenta ese procedimiento y sus criterios de aceptación.
+  stats:
+    - label: Documento
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suite completa
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Muestra por lote
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapas
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Ver los resultados de las pruebas publicadas
+    - 'Pruebas de laboratorio de fábrica: vídeos e informes firmados'
+    - Solicitar una cotización
+    - Marco de control de calidad de rutina
+sampling:
+  title: Cómo funciona el muestreo
+  whenTitle: Cuando se retiran las unidades
+  whenBody: La calificación destructiva se ejecuta en la inspección del primer artículo para cada modelo nuevo o revisado, y periódicamente en la producción en serie de unidades extraídas al azar de productos terminados o de la línea de embalaje. La frecuencia de muestreo y el conjunto de muestras de destrucción se definen en el POE; Cada unidad de rutina aún pasa los puntos de control de calidad no destructivos descritos en la página principal de control de calidad.
+  traceTitle: Trazabilidad antes de cortar cualquier cosa
+  traceBody: 'Antes de realizar la prueba, el técnico vincula cada muestra con su historial de producción completo: proveedor de tela y número de rollo, lotes de recubrimiento y cinta para bordes, lotes de adhesivo y endurecedor, identificación de la máquina de soldar y número de placa del operador. Una muestra sin registros completos de trazabilidad no se admite en el laboratorio; una prueba fallida siempre debe apuntar a una causa corregible, no a una desconocida.'
+  unitsTitle: Una suite, tres unidades dedicadas
+  unitsBody: 'Se extraen tres unidades terminadas por conjunto de muestra, cada una con una función dedicada, por lo que las etapas posteriores siempre prueban una estructura tal como se produjo, no una previamente estresada:'
+  units:
+    - 'Unidad n.º 1: material: cortado en muestras para pruebas de despegado del recubrimiento, punción presurizada y plegado en frío.'
+    - 'Unidad n.° 2: proceso: 55°C / 1.5× Pw fluencia de 48 horas, luego, después del enfriamiento, la prueba de explosión incremental.'
+    - 'Unidad #3 — estructura: prueba hidrostática de sobrecarga de 72 horas, carga de llanta, impacto de péndulo, luego pruebas destructivas de válvulas y drenaje.'
+stages:
+  accept: 'Aceptar:'
+  stage1title: Etapa 1 — Material base (tela)
+  stage1intro: 'Las muestras cortadas de una unidad terminada aíslan el material mismo del proceso de soldadura, detectando los defectos entrantes de la tela: densidad del tejido, adherencia del recubrimiento, anclaje del hilo y formulación para clima frío.'
+  stage2title: Etapa 2 — Límites del proceso de fabricación
+  stage2intro: 'Las pruebas de unidad completa exponen lo que solo aparece después de soldar: RF y calidad de la costura de aire caliente, activación del adhesivo y anclaje del hilo Drop-Stitch, bajo temperaturas y presiones que el cliente nunca debería alcanzar.'
+  stage3title: 'Etapa 3: carga total de agua e impacto dinámico'
+  stage3intro: El aire por sí solo no puede reproducir la presión hidrostática lateral o las personas apoyadas en la pared. Se llena, carga y golpea una unidad nueva para validar la relación de aspecto, la selección del espesor de la pared, la geometría de las esquinas y el diseño de la brida de la válvula.
+  notice: Los nombres de las pruebas, los métodos y los criterios de aceptación a continuación son el texto SOP controlado en inglés; se mantienen palabra por palabra para su cumplimiento.
+diagnosis:
+  title: Diagnóstico de fallos y bucle CAPA de 48 horas
+  intro: 'Una prueba destructiva que pasa demuestra el margen de diseño. Una falla sólo es útil cuando menciona su causa raíz y su propietario. La matriz de diagnóstico del SOP dirige cada modo de falla a un departamento y una acción correctiva:'
+  headers:
+    - Modo de falla observado
+    - Propietario
+    - Análisis de causa raíz
+    - Acción correctiva y preventiva (CAPA)
+  after: Después de cada ejecución, los ingenieros de calidad y procesos registran los valores medidos según cada criterio de aceptación en una hoja de registro de datos sin procesar, firman la disposición, liberación o retención del lote con un informe CAPA emitido dentro de las 48 horas. Un lote solo se libera cuando se supera cada elemento de prueba.
+records:
+  title: Lo que captura la hoja de registro
+  intro: Cada sesión de pruebas destructivas está documentada en una hoja controlada de datos brutos y disposición. Los compradores pueden solicitar el registro del lote con el que se produce su pedido.
+equipment:
+  title: Equipo de prueba y cultura de seguridad del laboratorio
+  body: 'El conjunto funciona únicamente con equipos calibrados: una consola de presión digital de alta precisión (±0,1 PSI con retención de pico y alivio de emergencia remoto), una máquina de prueba universal ≥5 kN clase 0,5, una cámara de temperatura constante (uniformidad de ±1,5°C verificada en tres alturas), una cámara de baja temperatura, cámaras de alta velocidad (≥240 fps) y accesorios con control de torsión. El trabajo de sobrepresión se ejecuta dentro de una jaula a prueba de explosiones con distancias de separación obligatorias, PPE contra impactos y enclavamientos bloqueados; el laboratorio sigue la misma disciplina de documentos controlados que la producción.'
+meaning:
+  title: Qué significa esto para tu proyecto
+  items:
+    - Las presiones de prueba siempre son relativas a la presión de trabajo nominal (Pw) del modelo que figura en la placa de identificación y la especificación aprobada; el SOP define multiplicadores y tiempos de retención, no una cifra universal PSI.
+    - 'La misma cadena de trazabilidad que une una muestra destructiva une su lote de producción: rollos de tela, lotes de recubrimiento, ID de máquinas y operadores están registrados para sus unidades.'
+    - 'Para los programas OEM/ODM, la calificación destructiva se ejecuta en la inspección del primer artículo antes de que comience la producción en masa: usted aprueba la muestra validada antes de llenar el contenedor.'
+related:
+  title: Páginas B2B relacionadas
+  links:
+    - href: /quality-control
+      label: Marco de control de calidad
+    - href: /quality-control/factory-lab-tests
+      label: Pruebas de laboratorio de fábrica (Campaña Felizbay)
+    - href: /manufacturing
+      label: Proceso de fabricación
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Especificaciones completas
+    - href: /request-quotation
+      label: Solicitar una cotización
+ai: 'PNT de pruebas destructivas Inflatable Pool Factory (documento controlado por el SGC de fábrica WI-QC-DS-2026-001, V1.0): el muestreo en la inspección del primer artículo y en los intervalos periódicos de producción extrae tres unidades terminadas más un rollo de tela sobrante por conjunto de muestra, cada unidad con una función dedicada (material, proceso, estructura) y registros de trazabilidad vinculados. La etapa 1 cubre las pruebas de pelado del recubrimiento, punción presurizada y plegado en frío; la etapa 2 cubre 55°C / 1.5× Pw fluencia de 48 horas y ráfaga de aumento; La etapa 3 cubre sobrecarga de agua del 100% durante 72 horas, carga de llanta 150 kg, 500 impactos de péndulo y pruebas destructivas de válvula/drenaje. Las fallas se enrutan mediante una matriz de diagnóstico a la propiedad del material (IQC), proceso (IPQC) o diseño (I+D) con CAPA emitida dentro de las 48 horas.'

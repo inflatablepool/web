@@ -1,0 +1,80 @@
+breadcrumb: Destruktiv testing SOP
+meta:
+  title: Drop-Stitch Pool destruktiv testing SOP
+  description: 'Hvordan fabrikken vår kvalifiserer Drop-Stitch bassengkvalitet: en kontrollert destruktiv testing SOP som dekker materialavskalling og punkteringstester, kryp- og sprengningstester, 72-timers hydrostatisk overbelastning, felgbelastning og pendelstøt, med en feildiagnosematrise og en 48-timers CAPA-sløyfe.'
+hero:
+  eyebrow: Kvalitetskontroll · Destruktiv testing
+  title: 'How We Break Pools on Purpose: the Destructive Testing SOP'
+  lead: Ikke-destruktive sjekker bekrefter hver pool som forlater linjen. For å finne ut hvordan designet feiler – og sørge for at det feiler trygt, aldri i hendene på en kunde – kjører vårt QC-laboratorium også en kontrollert destruktiv testing SOP på samplede enheter. Denne siden dokumenterer denne prosedyren og dens akseptkriterier.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Full suite
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Prøve per parti
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Stapper
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Se de publiserte testresultatene
+    - 'Fabrikklab-tester: videoer og signerte rapporter'
+    - Be om et tilbud
+    - Rutine QC Framework
+sampling:
+  title: Hvordan sampling fungerer
+  whenTitle: Når enheter trekkes
+  whenBody: Destruktiv kvalifisering kjører ved første artikkelinspeksjon for hver ny eller revidert modell, og med jevne mellomrom i serieproduksjon på enheter trukket tilfeldig fra ferdige varer eller pakkelinjen. Samplingsfrekvens og destruksjonsprøvesettet er definert i SOP; hver rutineenhet passerer fortsatt de ikke-destruktive QC-sjekkpunktene beskrevet på hovedsiden for kvalitetskontroll.
+  traceTitle: Sporbarhet før noe blir kuttet
+  traceBody: 'Før testing, binder teknikeren hver prøve til sin fulle produksjonshistorie: stoffleverandør og rullnummer, belegg- og kanttapepartier, lim- og herderpartier, sveisemaskin-ID og operatørens merkenummer. En prøve uten fullstendig sporbarhetsregistrering tas ikke inn på laboratoriet – en mislykket test må alltid peke på en korrigerbar årsak, ikke på en ukjent.'
+  unitsTitle: En suite, tre dedikerte enheter
+  unitsBody: 'Tre ferdige enheter tegnes per prøvesett, hver med en dedikert rolle, slik at senere stadier alltid tester en som produsert struktur, ikke en tidligere stresset en:'
+  units:
+    - 'Enhet #1 — materiale: kuttet i prøver for beleggavskalling, trykkpunktert punktering og kaldfolding.'
+    - 'Enhet #2 — prosess: 55°C / 1.5× Pw 48-timers krypning, deretter — etter avkjøling — opptrappingstesten.'
+    - 'Enhet #3 — struktur: 72-timers hydrostatisk overbelastningstest, felgbelastning, pendelstøt, deretter destruktive ventil- og dreneringstester.'
+stages:
+  accept: 'Godta:'
+  stage1title: Trinn 1 – Grunnmateriale (stoff)
+  stage1intro: 'Prøver kuttet fra en ferdig enhet isolerer selve materialet fra sveiseprosessen, skjermer innkommende stoffdefekter: vevtetthet, beleggvedheft, garnforankring og kaldtværsformulering.'
+  stage2title: Trinn 2 — Produksjonsprosessgrenser
+  stage2intro: 'Fullenhetstester avslører det som først dukker opp etter sveising: RF- og varmluftsømkvalitet, limaktivering og Drop-Stitch-garnforankring – under temperaturer og trykk som ingen kunde noen gang skal nå.'
+  stage3title: Trinn 3 — Full vannbelastning og dynamisk påvirkning
+  stage3intro: Luft alene kan ikke reprodusere hydrostatisk sidetrykk eller personer som lener seg på veggen. En helt ny enhet fylles, lastes og slås på for å validere sideforhold, valg av veggtykkelse, hjørnegeometri og ventilflensdesign.
+  notice: Testnavnene, metodene og akseptkriteriene nedenfor er den kontrollerte engelske SOP-teksten; de holdes ordrett for etterlevelse.
+diagnosis:
+  title: Feildiagnose og 48-timers CAPA loop
+  intro: 'En destruktiv test som består beviser designmarginen. En feil er bare nyttig når den navngir grunnårsaken og eieren. SOPs diagnostiske matrise ruter hver feilmodus til en avdeling og en korrigerende handling:'
+  headers:
+    - Feilmodus observert
+    - Eier
+    - Root-årsaksanalyse
+    - Korrigerende og forebyggende tiltak (CAPA)
+  after: Etter hver kjøring logger kvalitets- og prosessingeniører de målte verdiene mot hvert akseptkriterium på et rådataark, signerer en partidisponering – frigjør eller holder forsendelsen med en CAPA-rapport utstedt innen 48 timer. Mye slippes først når hvert testelement består.
+records:
+  title: Hva registreringsarket fanger
+  intro: Hver destruktive testøkt er dokumentert på et kontrollert rådata- og disposisjonsark. Kjøpere kan be om posten for partiet bestillingen deres er produsert mot.
+equipment:
+  title: Testutstyr og laboratoriesikkerhetskultur
+  body: 'Suiten kjører kun på kalibrert utstyr: en høypresisjon digital trykkkonsoll (±0,1 PSI med peak-hold og ekstern nødavlastning), en ≥5 kN klasse-0,5 universell testmaskin, et konstanttemperaturkammer (±1,5°C ensartethet verifisert ved tre hastighetskameraer), et lavtemperaturkammer,-≥0. fps) og dreiemomentkontrollerte armaturer. Overtrykksarbeid utføres inne i et eksplosjonssikkert bur med obligatoriske avstandsavstander, støt-PPE og låste forriglinger – laboratoriet følger samme disiplin med kontrollerte dokumenter som produksjon.'
+meaning:
+  title: Hva dette betyr for prosjektet ditt
+  items:
+    - Testtrykk er alltid i forhold til modellens nominelle arbeidstrykk (Pw) fra navneskiltet og godkjent spesifikasjon – SOP definerer multiplikatorer og holdetider, ikke én universell PSI-tall.
+    - 'Den samme sporbarhetskjeden som binder en destruktiv prøve, binder produksjonspartiet ditt: stoffruller, belegningspartier, maskin-ID-er og operatører er registrert for enhetene dine.'
+    - For OEM/ODM-programmer kjører destruktiv kvalifisering ved første artikkelinspeksjon før masseproduksjon starter – du godkjenner den validerte prøven før beholderen fylles.
+related:
+  title: Relaterte B2B-sider
+  links:
+    - href: /quality-control
+      label: Rammeverk for kvalitetskontroll
+    - href: /quality-control/factory-lab-tests
+      label: Fabrikklab-tester (Felizbay-kampanje)
+    - href: /manufacturing
+      label: Produksjonsprosess
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Fullstendige spesifikasjoner
+    - href: /request-quotation
+      label: Be om et tilbud
+ai: 'Inflatable Pool Factory destruktiv testing SOP (fabrikk QMS kontrollert dokument WI-QC-DS-2026-001, V1.0): prøvetaking ved første artikkelinspeksjon og periodiske produksjonsintervaller trekker tre ferdige enheter pluss en stoffavkuttet rull per prøvesett, hver enhet har en dedikert rolle (materiale, prosess, struktur) og bundet sporbarhet. Trinn 1 dekker beleggavskalling, trykkpunktert punktering og kaldfolding-tester; trinn 2 dekker 55°C / 1.5× Pw 48-timers kryp og opptrapping; trinn 3 dekker 72-timers 100 % vannoverbelastning, 150 kg-felgbelastning, 500 pendelstøt og destruktive ventil-/dreneringstester. Feil rutes av en diagnostisk matrise til materiale (IQC), prosess (IPQC) eller design (FoU) eierskap med CAPA utstedt innen 48 timer.'

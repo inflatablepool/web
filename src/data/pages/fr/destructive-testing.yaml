@@ -1,0 +1,80 @@
+breadcrumb: SOP sur les tests destructifs
+meta:
+  title: SOP sur les tests destructifs en pool Drop-Stitch
+  description: "Comment notre usine qualifie la qualité de la piscine Drop-Stitch : une SOP de tests destructifs contrôlés couvrant les tests de pelage et de perforation du matériau, les tests de fluage et d'éclatement, la surcharge hydrostatique de 72 heures, la charge de jante et l'impact du pendule, avec une matrice de diagnostic de défaillance et une boucle CAPA de 48 heures."
+hero:
+  eyebrow: Contrôle qualité · Essais destructifs
+  title: 'Comment nous cassons volontairement les pools : les SOP relatives aux tests destructifs'
+  lead: Des contrôles non destructifs vérifient chaque pool qui quitte la ligne. Pour découvrir comment la conception échoue - et s'assurer qu'elle échoue en toute sécurité, jamais entre les mains d'un client - notre laboratoire de contrôle qualité effectue également une SOP de tests destructifs contrôlés sur des unités échantillonnées. Cette page documente cette procédure et ses critères d'acceptation.
+  stats:
+    - label: Document
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suite complète
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Échantillon par lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Étapes
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Voir les résultats des tests publiés
+    - 'Tests de laboratoire en usine : vidéos et rapports signés'
+    - Demander un devis
+    - Cadre de contrôle qualité de routine
+sampling:
+  title: Comment fonctionne l'échantillonnage
+  whenTitle: Lorsque les unités sont tirées
+  whenBody: La qualification destructive s'effectue au contrôle premier article pour chaque modèle nouveau ou révisé, et périodiquement en production en série sur des unités tirées aléatoirement des produits finis ou de la ligne de conditionnement. La fréquence d'échantillonnage et l'ensemble d'échantillons de destruction sont définis dans les SOP ; chaque unité de routine passe toujours les points de contrôle qualité non destructifs décrits sur la page principale de contrôle qualité.
+  traceTitle: Traçabilité avant toute découpe
+  traceBody: "Avant les tests, le technicien associe chaque échantillon à son historique complet de production : fournisseur de tissu et numéro de rouleau, lots d'enduction et de bande de chant, lots d'adhésifs et de durcisseurs, identifiant de la machine à souder et numéro de badge de l'opérateur. Un échantillon sans enregistrement complet de traçabilité n’est pas admis au laboratoire – un test échoué doit toujours indiquer une cause corrigible et non une cause inconnue."
+  unitsTitle: Une suite, trois unités dédiées
+  unitsBody: "Trois unités finies sont tirées par ensemble d'échantillons, chacune avec un rôle dédié de sorte que les étapes ultérieures testent toujours une structure telle que produite, et non une structure précédemment stressée :"
+  units:
+    - 'Unité n°1 — matériau : découpé en éprouvettes pour les tests de pelage du revêtement, de perforation sous pression et de pliage à froid.'
+    - "Unité n°2 — procédé : 55°C / 1.5× Pw fluage de 48 heures, puis — après refroidissement — le test d'éclatement intensif."
+    - 'Unité n°3 — structure : essai hydrostatique de surcharge de 72 heures, charge sur jante, impact pendulaire, puis essais destructifs de vannes et de vidange.'
+stages:
+  accept: 'Accepter :'
+  stage1title: Étape 1 — Matériau de base (tissu)
+  stage1intro: 'Les échantillons découpés dans une unité finie isolent le matériau lui-même du processus de soudage, en filtrant les défauts du tissu entrant : densité de tissage, adhérence du revêtement, ancrage du fil et formulation pour temps froid.'
+  stage2title: Étape 2 — Limites du processus de fabrication
+  stage2intro: "Les tests unitaires complets révèlent ce qui n'apparaît qu'après le soudage : la qualité des coutures RF et à air chaud, l'activation de l'adhésif et l'ancrage du fil Drop-Stitch - à des températures et des pressions qu'aucun client ne devrait jamais atteindre."
+  stage3title: Étape 3 — Pleine charge d'eau et impact dynamique
+  stage3intro: L'air seul ne peut pas reproduire la pression latérale hydrostatique ou les personnes appuyées contre le mur. Une toute nouvelle unité est remplie, chargée et frappée pour valider le rapport d'aspect, la sélection de l'épaisseur de paroi, la géométrie des coins et la conception des brides de vanne.
+  notice: Les noms des tests, les méthodes et les critères d'acceptation ci-dessous sont le texte anglais contrôlé des SOP ; ils sont conservés textuellement pour des raisons de conformité.
+diagnosis:
+  title: Diagnostic de panne & boucle CAPA 48h
+  intro: 'Un test destructif réussi prouve la marge de conception. Un échec n’est utile que s’il nomme sa cause profonde et son propriétaire. La matrice de diagnostic du SOP achemine chaque mode de défaillance vers un service et une action corrective :'
+  headers:
+    - Mode de défaillance observé
+    - Propriétaire
+    - Analyse des causes profondes
+    - Actions correctives et préventives (CAPA)
+  after: Après chaque analyse, les ingénieurs qualité et procédés enregistrent les valeurs mesurées par rapport à chaque critère d'acceptation sur une feuille d'enregistrement de données brutes, signent la disposition du lot - libération ou retiennent l'expédition avec un rapport CAPA émis dans les 48 heures. Un lot n'est publié que lorsque chaque élément de test réussit.
+records:
+  title: Ce que la feuille d'enregistrement capture
+  intro: Chaque session de tests destructifs est documentée sur une feuille de données brutes et de disposition contrôlée. Les acheteurs peuvent demander le dossier du lot pour lequel leur commande est produite.
+equipment:
+  title: Equipement de test et culture de sécurité en laboratoire
+  body: "La suite fonctionne uniquement avec des équipements calibrés : une console de pression numérique de haute précision (±0,1 PSI avec maintien de pointe et secours d'urgence à distance), une machine d'essai universelle ≥5 kN classe 0,5, une chambre à température constante (uniformité de ±1,5°C vérifiée à trois hauteurs), une chambre à basse température, des caméras à haute vitesse (≥240 ips) et des luminaires à couple contrôlé. Les travaux de surpression sont exécutés à l'intérieur d'une cage antidéflagrante avec des distances de sécurité obligatoires, des EPI anti-impact et des verrouillages verrouillés — le laboratoire suit la même discipline de documents contrôlés que la production."
+meaning:
+  title: Ce que cela signifie pour votre projet
+  items:
+    - Les pressions de test sont toujours relatives à la pression de service nominale (Pw) du modèle indiquée sur la plaque signalétique et les spécifications approuvées – le SOP définit des multiplicateurs et des temps de maintien, et non un chiffre universel PSI.
+    - 'La même chaîne de traçabilité qui lie un échantillon destructif lie votre lot de production : les rouleaux de tissu, les lots de revêtement, les identifiants de machine et les opérateurs sont enregistrés pour vos unités.'
+    - "Pour les programmes OEM/ODM, la qualification destructive s'effectue lors de l'inspection du premier article avant le début de la production de masse : vous approuvez l'échantillon validé avant que le conteneur ne soit rempli."
+related:
+  title: Pages B2B associées
+  links:
+    - href: /quality-control
+      label: Cadre de contrôle qualité
+    - href: /quality-control/factory-lab-tests
+      label: Tests de laboratoire en usine (Campagne Felizbay)
+    - href: /manufacturing
+      label: Processus de fabrication
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Spécifications complètes
+    - href: /request-quotation
+      label: Demander un devis
+ai: "SOP des tests destructifs Inflatable Pool Factory (document contrôlé par QMS d'usine WI-QC-DS-2026-001, V1.0) : l'échantillonnage lors de l'inspection du premier article et à des intervalles périodiques en production prélève trois unités finies plus un rouleau de chutes de tissu par ensemble d'échantillons, chaque unité ayant un rôle dédié (matériau, processus, structure) et des enregistrements de traçabilité reliés. L'étape 1 couvre les tests de pelage du revêtement, de perforation sous pression et de pliage à froid ; l'étape 2 couvre les 55°C / 1.5× Pw en fluage et en rafale de 48 heures ; l'étape 3 couvre 72 heures de surcharge d'eau à 100 %, la charge de jante 150 kg, 500 impacts de pendule et les tests destructifs de vannes/vidanges. Les défaillances sont acheminées par une matrice de diagnostic vers la propriété du matériau (IQC), du processus (IPQC) ou de la conception (R&D) avec un CAPA émis dans les 48 heures."

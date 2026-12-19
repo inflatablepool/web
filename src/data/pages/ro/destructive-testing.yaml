@@ -1,0 +1,80 @@
+breadcrumb: SOP de testare distructivă
+meta:
+  title: Drop-Stitch Test distructiv în grup POS
+  description: 'Cum se califică fabrica noastră calitatea piscinei Drop-Stitch: un SOP de testare distructivă controlată care acoperă teste de exfoliere și perforare a materialului, teste de fluaj și spargere, suprasarcină hidrostatică de 72 de ore, încărcare pe jantă și impact pendular, cu o matrice de diagnosticare a defecțiunilor și o buclă CAPA de 48 de ore.'
+hero:
+  eyebrow: Controlul calității · Testare distructivă
+  title: 'Cum spargem pool-urile în mod intenționat: POS-ul de testare distructivă'
+  lead: Verificările nedistructive verifică fiecare grup care părăsește linia. Pentru a afla cum eșuează designul - și pentru a vă asigura că eșuează în siguranță, niciodată în mâinile unui client - laboratorul nostru QC rulează, de asemenea, un SOP de testare distructivă controlată pe unitățile prelevate. Această pagină documentează procedura respectivă și criteriile de acceptare ale acesteia.
+  stats:
+    - label: Document
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suită completă
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Proba per lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etape
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Consultați rezultatele testelor publicate
+    - 'Teste de laborator din fabrică: videoclipuri și rapoarte semnate'
+    - Solicitați o cotație
+    - Cadru QC de rutină
+sampling:
+  title: Cum funcționează eșantionarea
+  whenTitle: Când unitățile sunt trase
+  whenBody: Calificarea distructivă are loc la inspecția primului articol pentru fiecare model nou sau revizuit și periodic în producția de serie pe unități extrase aleatoriu din produse finite sau din linia de ambalare. Frecvența de eșantionare și setul de probe de distrugere sunt definite în POS; fiecare unitate de rutină trece în continuare de punctele de control nedistructive QC descrise pe pagina principală de control al calității.
+  traceTitle: Trasabilitate înainte ca orice lucru să fie tăiat
+  traceBody: 'Înainte de testare, tehnicianul leagă fiecare eșantion de istoricul complet al producției: furnizorul de țesături și numărul rolei, loturile de acoperire și bandă de margine, loturile de adezivi și întăritori, ID-ul mașinii de sudură și numărul ecusonului operatorului. O probă fără înregistrări complete de trasabilitate nu este admisă în laborator – un test eșuat trebuie să indice întotdeauna o cauză corectabilă, nu una necunoscută.'
+  unitsTitle: O suită, trei unități dedicate
+  unitsBody: 'Se extrag trei unități finite per set de mostre, fiecare cu un rol dedicat, astfel încât etapele ulterioare testează întotdeauna o structură așa cum a fost produsă, nu una sub stres anterior:'
+  units:
+    - 'Unitatea nr. 1 — material: tăiat în eșantioane pentru testele de exfoliere, puncție sub presiune și pliere la rece.'
+    - 'Unitatea #2 — proces: 55°C / 1.5× Pw fluaj de 48 de ore, apoi — după răcire — testul de explozie.'
+    - 'Unitatea #3 — structură: test hidrostatic de suprasarcină de 72 de ore, sarcină pe jantă, impact pendul, apoi supapă distructivă și teste de scurgere.'
+stages:
+  accept: 'Accept:'
+  stage1title: Etapa 1 — Material de bază (țesătură)
+  stage1intro: 'Momentele tăiate dintr-o unitate finită izolează materialul în sine de procesul de sudare, cernind defectele țesăturii: densitatea țesăturii, aderența stratului de acoperire, ancorarea firului și formularea pe vreme rece.'
+  stage2title: Etapa 2 — Limitele procesului de fabricație
+  stage2intro: 'Testele pe unități complete expun ceea ce apare numai după sudare: calitatea cusăturii RF și cu aer cald, activarea adezivului și ancorarea firului Drop-Stitch - la temperaturi și presiuni pe care niciun client nu ar trebui să ajungă vreodată.'
+  stage3title: Etapa 3 — Încărcare completă cu apă și impact dinamic
+  stage3intro: Numai aerul nu poate reproduce presiunea laterală hidrostatică sau persoanele care se sprijină pe perete. O unitate nou-nouță este umplută, încărcată și lovită pentru a valida raportul de aspect, selecția grosimii peretelui, geometria colțului și designul flanșei supapei.
+  notice: Numele testelor, metodele și criteriile de acceptare de mai jos sunt textul SOP în limba engleză controlat; se păstrează textual pentru conformare.
+diagnosis:
+  title: Diagnoza de eșec și bucla CAPA de 48 de ore
+  intro: 'Un test distructiv care trece dovedește marja de proiectare. Un eșec este util doar atunci când își numește cauza principală și proprietarul său. Matricea de diagnosticare a SOP direcționează fiecare mod de defecțiune către un departament și o acțiune corectivă:'
+  headers:
+    - Mod eșec observat
+    - Proprietar
+    - Analiza cauzei fundamentale
+    - Acțiune corectivă și preventivă (CAPA)
+  after: După fiecare rulare, inginerii de calitate și proces înregistrează valorile măsurate în funcție de fiecare criteriu de acceptare pe o foaie de înregistrare a datelor brute, semnează o dispoziție de lot - eliberare sau rețin expedierea cu un raport CAPA emis în termen de 48 de ore. O mulțime este eliberată numai atunci când fiecare element de testare trece.
+records:
+  title: Ce surprinde foaia de înregistrare
+  intro: Fiecare sesiune de testare distructivă este documentată pe o fișă controlată de date brute și de dispoziție. Cumpărătorii pot solicita înregistrarea pentru lotul pentru care este produsă comanda lor.
+equipment:
+  title: Echipamentele de testare și cultura siguranței de laborator
+  body: 'Suita funcționează numai cu echipamente calibrate: o consolă digitală de presiune de înaltă precizie (±0,1 PSI cu menținere la vârf și ajutor de urgență de la distanță), o mașină de testare universală ≥5 kN clasa 0,5, o cameră cu temperatură constantă (uniformitate de ±1,5 °C verificată la trei înălțimi), o cameră cu temperatură joasă și 240 f. dispozitive de fixare cu cuplu controlat. Lucrările la suprapresiune sunt executate în interiorul unei cuști rezistente la explozie, cu distanțe obligatorii de separare, EIP de impact și dispozitive de blocare blocate — laboratorul urmează aceeași disciplină de documentare controlată ca și producția.'
+meaning:
+  title: Ce înseamnă asta pentru proiectul tău
+  items:
+    - Presiunile de testare sunt întotdeauna relativ la presiunea de lucru nominală (Pw) a modelului de pe plăcuța de identificare și specificația aprobată - POS definește multiplicatori și timpii de reținere, nu o cifră universală PSI.
+    - 'Același lanț de trasabilitate care leagă o probă distructivă leagă lotul dvs. de producție: rulourile de țesături, loturile de vopsire, ID-urile mașinii și operatorii sunt înregistrate pentru unitățile dvs.'
+    - Pentru programele OEM/ODM, calificarea distructivă se execută la inspecția primului articol înainte de începerea producției în masă — aprobați proba validată înainte ca recipientul să fie umplut.
+related:
+  title: Pagini B2B similare
+  links:
+    - href: /quality-control
+      label: Cadrul de control al calității
+    - href: /quality-control/factory-lab-tests
+      label: Teste de laborator din fabrică (campania Felizbay)
+    - href: /manufacturing
+      label: Procesul de fabricație
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Specificații complete
+    - href: /request-quotation
+      label: Solicitați o cotație
+ai: 'SOP de testare distructivă Inflatable Pool Factory (document controlat QMS din fabrică WI-QC-DS-2026-001, V1.0): eșantionarea la inspecția primului articol și la intervale periodice de producție extrage trei unități finite plus o rolă de țesătură per set de probă, fiecare unitate având un rol dedicat (material, proces, structură) și înregistrări legate de trasabilitate. Etapa 1 acoperă testele de exfoliere a acoperirii, puncția sub presiune și testele de pliere la rece; etapa 2 acoperă 55°C / 1.5× Pw Fluaj de 48 de ore și explozie de creștere; Etapa 3 acoperă 72 de ore 100% supraîncărcare cu apă, sarcina pe jantă 150 kg, 500 de impacturi cu pendul și teste distructive de supapă/de scurgere. Eșecurile sunt direcționate printr-o matrice de diagnosticare către proprietatea materialului (IQC), proces (IPQC) sau proiectare (R&D) cu CAPA eliberat în 48 de ore.'

@@ -1,0 +1,80 @@
+breadcrumb: Destruktiivse testimise SOP
+meta:
+  title: Drop-Stitch basseini hävitava testimise SOP
+  description: 'Kuidas meie tehas kvalifitseerib Drop-Stitch basseini kvaliteedi: kontrollitud destruktiivse testimise SOP, mis hõlmab materjali koorumise ja läbitorkamise katseid, roomamis- ja lõhkemistesti, 72-tunnist hüdrostaatilist ülekoormust, velje koormust ja pendli kokkupõrget koos rikkediagnostika maatriksi ja 48-tunnise CAPA ahelaga.'
+hero:
+  eyebrow: Kvaliteedikontroll · Destruktiivne testimine
+  title: 'Kuidas me sihipäraselt kogumeid purustame: hävitava testimise SOP'
+  lead: Mittepurustavad kontrollid kontrollivad iga reast lahkuvat kogumit. Et välja selgitada, kuidas konstruktsioon ebaõnnestub – ja veenduda, et see ebaõnnestub ohutult, mitte kunagi kliendi käes –, teostab meie kvaliteedikontrolli labor ka kontrollitud destruktiivse testimise SOP-d proovideks võetud üksustel. Sellel lehel dokumenteeritakse see protseduur ja selle aktsepteerimise kriteeriumid.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Täiskomplekt
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Proov partii kohta
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapid
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Vaadake avaldatud testitulemusi
+    - 'Tehase laboritestid: videod ja allkirjastatud aruanded'
+    - Küsi hinnapakkumist
+    - Rutiinne kvaliteedikontrolli raamistik
+sampling:
+  title: Kuidas proovivõtt töötab
+  whenTitle: Kui ühikuid tõmmatakse
+  whenBody: Destruktiivne kvalifitseerimine toimub iga uue või muudetud mudeli esmakordsel tooteülevaatusel ja perioodiliselt seeriatootmises üksustel, mis on juhuslikult valitud valmistoodetest või pakkimisliinist. Proovivõtu sagedus ja hävitamisproovide komplekt on määratletud SOP-s; iga rutiinne üksus läbib endiselt kvaliteedikontrolli põhilehel kirjeldatud mittepurustavaid kvaliteedikontrolli kontrollpunkte.
+  traceTitle: Jälgitatavus enne, kui midagi lõigatakse
+  traceBody: 'Enne testimist seob tehnik iga proovi selle täieliku tootmisajalooga: kanga tarnija ja rulli numbri, katte- ja servateibi partiid, liimi- ja kõvendipartiid, keevitusmasina ID ja operaatori märgi number. Proovi, millel puuduvad täielikud jälgitavuse andmed, laborisse ei võeta – ebaõnnestunud test peab alati viitama parandatavale, mitte teadmata põhjusele.'
+  unitsTitle: Üks sviit, kolm spetsiaalset üksust
+  unitsBody: 'Näidiskomplekti kohta joonistatakse kolm valmis ühikut, millest igaühel on spetsiaalne roll, nii et hilisemates etappides testitakse alati toodetud struktuuri, mitte varem pingestatud struktuuri:'
+  units:
+    - 'Üksus nr 1 – materjal: lõigatakse proovideks katmise koorimise, survestatud punktsiooni ja külmvoltimise katsete jaoks.'
+    - 'Ühis nr 2 – protsess: 55°C / 1.5× Pw 48-tunnine roome, seejärel – pärast jahutamist – astmeline lõhkekatse.'
+    - 'Üksus nr 3 – struktuur: 72-tunnine ülekoormuse hüdrostaatiline test, velje koormus, pendliga kokkupõrge, seejärel destruktiivse klapi ja äravoolu katsed.'
+stages:
+  accept: 'Nõustu:'
+  stage1title: 1. etapp – alusmaterjal (riie)
+  stage1intro: 'Valmisüksusest lõigatud proovid isoleerivad materjali enda keevitusprotsessist, sõeludes välja sissetulevad kangadefektid: koe tihedus, katte nakkumine, lõnga kinnitus ja külma ilmaga koostis.'
+  stage2title: 2. etapp – tootmisprotsessi piirangud
+  stage2intro: 'Täielikud testid paljastavad selle, mis ilmneb alles pärast keevitamist: RF- ja kuumaõhuõmbluse kvaliteet, liimi aktiveerimine ja Drop-Stitch lõnga kinnitus – temperatuuride ja rõhkude all, milleni ükski klient ei tohiks kunagi jõuda.'
+  stage3title: 3. etapp – täielik veekoormus ja dünaamiline mõju
+  stage3intro: Ainuüksi õhk ei suuda taastoota hüdrostaatilist külgrõhku ega inimesi, kes toetuvad seinale. Täidetakse, laaditakse ja lüüakse uhiuus seade, et kinnitada kuvasuhet, seina paksuse valikut, nurga geomeetriat ja klapiääriku disaini.
+  notice: Altoodud testinimed, meetodid ja aktsepteerimiskriteeriumid on kontrollitud ingliskeelne SOP tekst; neid säilitatakse sõna-sõnalt järgimiseks.
+diagnosis:
+  title: Rikke diagnoos ja 48-tunnine CAPA tsükkel
+  intro: 'Lõbitud hävitav test tõestab projekteerimisvaru. Rike on kasulik ainult siis, kui see nimetab selle algpõhjuse ja omaniku. SOP-i diagnostikamaatriks suunab iga tõrkerežiimi osakonda ja korrigeerib:'
+  headers:
+    - Täheldatud tõrkerežiimi
+    - Omanik
+    - Põhjuste analüüs
+    - Korrigeerivad ja ennetavad meetmed (CAPA)
+  after: Pärast iga käitamist registreerivad kvaliteedi- ja protsessiinsenerid mõõdetud väärtused iga aktsepteerimiskriteeriumi alusel algandmete salvestuslehele, allkirjastavad partii dispositimise – vabastamise või hoiavad saadetise kinni CAPA aruandega, mis väljastatakse 48 tunni jooksul. Palju vabaneb alles siis, kui iga testiüksus läbib.
+records:
+  title: Mida salvestusleht jäädvustab
+  intro: Iga destruktiivse testimise seanss dokumenteeritakse kontrollitud algandmete ja paigutuse lehel. Ostjad saavad taotleda selle partii kirjet, mille alusel nende tellimus on esitatud.
+equipment:
+  title: Katseseadmed ja labori ohutuskultuur
+  body: 'Komplekt töötab ainult kalibreeritud seadmetel: ülitäpne digitaalne rõhukonsool (±0,1 PSI tipptaseme hoidmise ja kaughädaabiga), ≥5 kN klassi 0,5 universaalne testimismasin, konstantse temperatuuri kamber (±1,5 °C ühtlus, kontrollitud madalal temperatuuril, kolmel kõrgusel), kaamera (≥240 kaadrit sekundis) ja pöördemomendiga juhitavad kinnitused. Ülerõhutööd tehakse plahvatuskindlas puuris koos kohustuslike vahekauguste, löökkaitsevahendite ja lukustatud blokeeringutega – laboris järgitakse sama kontrollitud dokumentide distsipliini nagu tootmisel.'
+meaning:
+  title: Mida see teie projekti jaoks tähendab?
+  items:
+    - Testi rõhud on alati suhtelised mudeli nimitöörõhuga (Pw) tüübisildil ja heakskiidetud spetsifikatsioonil – SOP määratleb kordajad ja hoidmisajad, mitte ühe universaalse PSI näitaja.
+    - 'Sama jälgitavusahel, mis seob hävitava proovi, seob ka teie tootmispartii: kangarullid, kattepartiid, masina ID-d ja operaatorid on teie üksuste jaoks registreeritud.'
+    - OEM/ODM programmide puhul toimub hävitav kvalifikatsioon esmase artikli kontrollimisel enne masstootmise algust – kinnitate valideeritud proovi enne konteineri täitmist.
+related:
+  title: Seotud B2B lehed
+  links:
+    - href: /quality-control
+      label: Kvaliteedikontrolli raamistik
+    - href: /quality-control/factory-lab-tests
+      label: Tehase laboritestid (Felizbay kampaania)
+    - href: /manufacturing
+      label: Tootmisprotsess
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Täielikud tehnilised andmed
+    - href: /request-quotation
+      label: Küsi hinnapakkumist
+ai: 'Inflatable Pool Factory destruktiivse testimise SOP (tehase QMS-iga kontrollitud dokument WI-QC-DS-2026-001, V1.0): proovide võtmine esimese artikli kontrollimisel ja perioodiliste tootmisperioodide järel loob iga proovikomplekti kohta kolm valmis ühikut pluss ühe kanga väljalõigatud rulli, igal üksusel on spetsiaalne roll (materjal, protsess, struktuur) ja seotud jälgitavuse kirjed. 1. etapp hõlmab kattekihi koorimise, survestatud punktsiooni ja külmvoltimise katseid; 2. etapp hõlmab 55°C / 1.5× Pw 48-tunnist roomamist ja tõusulainet; 3. etapp hõlmab 72-tunnist 100% vee ülekoormust, 150 kg veljekoormust, 500 pendlilööki ja destruktiivseid klapi/äravoolu teste. Rikked suunatakse diagnostilise maatriksi abil materjali (IQC), protsessi (IPQC) või disaini (R&D) omandisse koos CAPA-ga, mis väljastatakse 48 tunni jooksul.'

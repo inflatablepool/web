@@ -1,0 +1,80 @@
+breadcrumb: SOP für zerstörende Prüfungen
+meta:
+  title: Drop-Stitch SOP für zerstörende Pooltests
+  description: 'Wie unser Werk die Qualität von Drop-Stitch-Pools qualifiziert: eine kontrollierte SOP für zerstörende Tests, die Materialschäl- und Durchstoßtests, Kriech- und Bersttests, 72-Stunden-hydrostatische Überlastung, Randlast und Pendelschlag umfasst, mit einer Fehlerdiagnosematrix und einer 48-Stunden-CAPA-Schleife.'
+hero:
+  eyebrow: Qualitätskontrolle · Zerstörungsprüfung
+  title: 'Wie wir Pools gezielt aufbrechen: die Destructive Testing SOP'
+  lead: Zerstörungsfreie Prüfungen überprüfen jeden Pool, der die Linie verlässt. Um herauszufinden, warum das Design versagt – und um sicherzustellen, dass es sicher und niemals in den Händen eines Kunden versagt – führt unser QC-Labor außerdem eine kontrollierte, zerstörende Prüfung (SOP) an bemusterten Einheiten durch. Diese Seite dokumentiert dieses Verfahren und seine Akzeptanzkriterien.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Komplette Suite
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Probe pro Los
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Stufen
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Siehe die veröffentlichten Testergebnisse
+    - 'Werkslabortests: Videos und signierte Berichte'
+    - Fordern Sie ein Angebot an
+    - Routine-QC-Framework
+sampling:
+  title: Wie das Sampling funktioniert
+  whenTitle: Wenn Einheiten gezogen werden
+  whenBody: Die zerstörende Qualifizierung wird bei der Erstmusterprüfung für jedes neue oder überarbeitete Modell und in regelmäßigen Abständen in der Serienproduktion an Einheiten durchgeführt, die zufällig aus Fertigwaren oder der Verpackungslinie entnommen werden. Die Probenahmehäufigkeit und der Zerstörungsprobensatz werden in der SOP definiert; Jede Routineeinheit besteht weiterhin die zerstörungsfreien Qualitätskontrollkontrollpunkte, die auf der Hauptseite zur Qualitätskontrolle beschrieben sind.
+  traceTitle: Rückverfolgbarkeit, bevor etwas geschnitten wird
+  traceBody: 'Vor dem Test verknüpft der Techniker jedes Muster mit seiner vollständigen Produktionshistorie: Stofflieferant und Rollennummer, Beschichtungs- und Kantenbandchargen, Klebstoff- und Härterchargen, Schweißmaschinen-ID und die Ausweisnummer des Bedieners. Eine Probe ohne vollständige Rückverfolgbarkeitsaufzeichnungen wird nicht in das Labor zugelassen – ein fehlgeschlagener Test muss immer auf eine korrigierbare Ursache hinweisen, nicht auf eine unbekannte.'
+  unitsTitle: Eine Suite, drei dedizierte Einheiten
+  unitsBody: 'Pro Stichprobensatz werden drei fertige Einheiten gezogen, von denen jede eine eigene Rolle hat, sodass spätere Phasen immer eine fertige Struktur testen, nicht eine zuvor beanspruchte:'
+  units:
+    - 'Einheit Nr. 1 – Material: in Proben geschnitten für Beschichtungsschäl-, Druckpunktions- und Kaltfalttests.'
+    - 'Einheit Nr. 2 – Prozess: 55°C / 1.5× Pw 48-Stunden-Kriechtest, dann – nach dem Abkühlen – der Step-up-Bersttest.'
+    - 'Einheit Nr. 3 – Struktur: 72-stündiger hydrostatischer Überlasttest, Felgenlast, Pendelschlag, dann zerstörende Ventil- und Ablasstests.'
+stages:
+  accept: 'Akzeptieren:'
+  stage1title: Stufe 1 – Grundmaterial (Stoff)
+  stage1intro: 'Aus einer fertigen Einheit geschnittene Proben isolieren das Material selbst vom Schweißprozess und filtern eingehende Stofffehler: Webdichte, Beschichtungshaftung, Garnverankerung und Formulierung bei kaltem Wetter.'
+  stage2title: Stufe 2 – Grenzen des Herstellungsprozesses
+  stage2intro: 'Vollständige Tests zeigen, was sich erst nach dem Schweißen zeigt: HF- und Heißluft-Nahtqualität, Klebstoffaktivierung und Drop-Stitch-Garnverankerung – unter Temperaturen und Drücken, die kein Kunde jemals erreichen sollte.'
+  stage3title: Stufe 3 – Volle Wasserbelastung und dynamischer Aufprall
+  stage3intro: Luft allein kann den hydrostatischen Seitendruck oder das Anlehnen an die Wand nicht reproduzieren. Eine brandneue Einheit wird befüllt, geladen und geschlagen, um das Seitenverhältnis, die Wahl der Wandstärke, die Eckgeometrie und das Design des Ventilflansches zu validieren.
+  notice: Die folgenden Testnamen, Methoden und Akzeptanzkriterien sind der kontrollierte englische SOP-Text; Sie werden aus Gründen der Einhaltung wörtlich gehalten.
+diagnosis:
+  title: Fehlerdiagnose und die 48-Stunden-CAPA-Schleife
+  intro: 'Ein bestandener zerstörender Test beweist den Designspielraum. Ein Fehler ist nur dann nützlich, wenn er seine Ursache und seinen Eigentümer nennt. Die Diagnosematrix der SOP leitet jeden Fehlermodus an eine Abteilung und eine Korrekturmaßnahme weiter:'
+  headers:
+    - Fehlermodus beobachtet
+    - Besitzer
+    - Ursachenanalyse
+    - Korrektur- und Vorbeugungsmaßnahmen (CAPA)
+  after: Nach jedem Lauf protokollieren Qualitäts- und Prozessingenieure die gemessenen Werte anhand jedes Akzeptanzkriteriums auf einem Rohdaten-Datenblatt, unterzeichnen eine Chargendisposition – geben sie frei oder sperren die Lieferung mit einem CAPA-Bericht ein, der innerhalb von 48 Stunden ausgestellt wird. Ein Los wird erst dann freigegeben, wenn jeder Testgegenstand bestanden ist.
+records:
+  title: Was das Protokollblatt erfasst
+  intro: Jede zerstörende Prüfsitzung wird auf einem kontrollierten Rohdaten- und Dispositionsblatt dokumentiert. Käufer können die Aufzeichnung für das Los anfordern, für das ihre Bestellung produziert wird.
+equipment:
+  title: Testausrüstung und Laborsicherheitskultur
+  body: 'Die Suite läuft nur auf kalibrierter Ausrüstung: einer hochpräzisen digitalen Druckkonsole (±0,1 PSI mit Spitzenwertspeicher und Fernnotentlastung), einer Universalprüfmaschine der Klasse 0,5 mit ≥5 kN, einer Kammer mit konstanter Temperatur (Gleichmäßigkeit von ±1,5 °C auf drei Höhen überprüft), einer Niedertemperaturkammer, Hochgeschwindigkeitskameras (≥240 fps) und drehmomentgesteuerten Vorrichtungen. Überdruckarbeiten werden in einem explosionsgeschützten Käfig mit vorgeschriebenen Abstandsabständen, Schutzausrüstung für den Aufprall und verriegelten Verriegelungen durchgeführt – das Labor folgt der gleichen kontrollierten Dokumentendisziplin wie die Produktion.'
+meaning:
+  title: Was das für Ihr Projekt bedeutet
+  items:
+    - Prüfdrücke beziehen sich immer auf den Nennarbeitsdruck (Pw) des Modells auf dem Typenschild und der genehmigten Spezifikation – die SOP definiert Multiplikatoren und Haltezeiten, nicht eine universelle PSI-Zahl.
+    - 'Die gleiche Rückverfolgbarkeitskette, die eine zerstörerische Probe bindet, bindet auch Ihre Produktionscharge: Stoffrollen, Beschichtungschargen, Maschinen-IDs und Bediener sind für Ihre Einheiten aktenkundig.'
+    - Für OEM/ODM-Programme wird die destruktive Qualifizierung bei der Erstmusterprüfung durchgeführt, bevor die Massenproduktion beginnt – Sie genehmigen die validierte Probe, bevor der Behälter gefüllt wird.
+related:
+  title: Ähnliche B2B-Seiten
+  links:
+    - href: /quality-control
+      label: Qualitätskontrollrahmen
+    - href: /quality-control/factory-lab-tests
+      label: Werkslabortests (Felizbay-Kampagne)
+    - href: /manufacturing
+      label: Herstellungsprozess
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Vollständige Spezifikationen
+    - href: /request-quotation
+      label: Fordern Sie ein Angebot an
+ai: 'Inflatable Pool Factory SOP für zerstörende Tests (Werks-QMS-kontrolliertes Dokument WI-QC-DS-2026-001, V1.0): Bei der Probenahme bei der Erstmusterprüfung und in regelmäßigen Produktionsintervallen werden drei fertige Einheiten plus eine Stoffrestrolle pro Mustersatz entnommen, wobei jede Einheit eine bestimmte Rolle (Material, Prozess, Struktur) und gebundene Rückverfolgbarkeitsaufzeichnungen hat. Stufe 1 umfasst Beschichtungsschältests, Druckdurchstichtests und Kaltfalttests. Stufe 2 umfasst 55°C/1.5× Pw 48-Stunden-Kriech- und Step-Up-Burst; Stufe 3 umfasst 72 Stunden 100 % Wasserüberlastung, 150 kg-Felgenbelastung, 500 Pendelschläge und zerstörende Ventil-/Ablasstests. Fehler werden über eine Diagnosematrix an Material- (IQC), Prozess- (IPQC) oder Konstruktionsverantwortliche (F&E) weitergeleitet, wobei die CAPA innerhalb von 48 Stunden ausgestellt wird.'

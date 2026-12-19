@@ -1,0 +1,80 @@
+breadcrumb: Mapanirang Pagsubok na SOP
+meta:
+  title: Drop-Stitch Pool Destructive Testing SOP
+  description: 'Paano na-qualify ng aming factory ang kalidad ng Drop-Stitch pool: isang kontroladong mapanirang-pagsubok na SOP na sumasaklaw sa mga pagsubok sa pagbabalat at pagbutas ng materyal, mga creep at burst test, 72-hour hydrostatic overload, rim load at impact ng pendulum, na may failure-diagnosis matrix at 48-hour CAPA loop.'
+hero:
+  eyebrow: Pagkontrol ng Kalidad · Mapanirang Pagsubok
+  title: 'How We Break Pools on Purpose: the Destructive Testing SOP'
+  lead: Bini-verify ng mga hindi mapanirang pagsusuri ang bawat pool na umaalis sa linya. Para malaman kung paano nabigo ang disenyo — at tiyaking mabibigo ito nang ligtas, hindi kailanman nasa kamay ng isang customer — nagpapatakbo din ang aming QC laboratoryo ng isang kontroladong mapanirang-pagsubok na SOP sa mga naka-sample na unit. Ang pahinang ito ay nagdodokumento ng pamamaraang iyon at ang mga pamantayan sa pagtanggap nito.
+  stats:
+    - label: Dokumento
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Buong suite
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Sample bawat lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Mga Yugto
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Tingnan ang Na-publish na Mga Resulta ng Pagsubok
+    - 'Mga Pagsusuri sa Factory Lab: Mga Video at Nalagdaang Ulat'
+    - Humiling ng Quote
+    - Routine na QC Framework
+sampling:
+  title: Paano gumagana ang sampling
+  whenTitle: Kapag hinila ang mga unit
+  whenBody: Ang mapanirang kwalipikasyon ay tumatakbo sa unang-artikulo na inspeksyon para sa bawat bago o binagong modelo, at pana-panahon sa seryeng produksyon sa mga yunit na random na kinukuha mula sa mga natapos na produkto o sa linya ng packaging. Ang dalas ng pagsa-sample at ang set ng sample ng pagkasira ay tinukoy sa SOP; ang bawat nakagawiang yunit ay dumadaan pa rin sa hindi mapanirang mga checkpoint ng QC na inilarawan sa pangunahing pahina ng kontrol sa kalidad.
+  traceTitle: Traceability bago maputol ang anumang bagay
+  traceBody: 'Bago ang pagsubok, ibubuklod ng technician ang bawat sample sa buong kasaysayan ng produksyon nito: supplier ng tela at numero ng roll, mga coating at edge-tape lot, adhesive at hardener lot, welding machine ID at numero ng badge ng operator. Ang isang sample na walang kumpletong traceability record ay hindi pinapapasok sa laboratoryo — ang isang nabigong pagsusulit ay dapat palaging tumuturo sa isang naitatama na dahilan, hindi sa isang hindi alam.'
+  unitsTitle: Isang suite, tatlong nakalaang unit
+  unitsBody: 'Tatlong tapos na unit ang iginuhit sa bawat sample set, bawat isa ay may nakalaang tungkulin kaya ang mga susunod na yugto ay laging sumusubok sa isang istrakturang ginawa, hindi sa isang naunang binibigyang diin:'
+  units:
+    - 'Unit #1 — materyal: gupitin sa mga specimen para sa coating peel, pressurized puncture at cold-fold tests.'
+    - 'Unit #2 — proseso: 55°C / 1.5× Pw 48-hour creep, pagkatapos — pagkatapos ng paglamig — ang step-up burst test.'
+    - 'Unit #3 — istraktura: 72-oras na overload na hydrostatic test, rim load, pendulum impact, pagkatapos ay mapanirang valve at drain test.'
+stages:
+  accept: 'Tanggapin:'
+  stage1title: Yugto 1 — Batayang materyal (tela)
+  stage1intro: 'Ang mga specimen na pinutol mula sa isang tapos na unit ay naghihiwalay sa mismong materyal mula sa proseso ng welding, sinusuri ang mga papasok na depekto sa tela: density ng weave, coating adhesion, yarn anchorage at cold-weather formulation.'
+  stage2title: Yugto 2 — Mga limitasyon sa proseso ng paggawa
+  stage2intro: 'Inilalantad ng mga full-unit test kung ano lang ang lalabas pagkatapos ng welding: RF at hot-air seam quality, adhesive activation at Drop-Stitch yarn anchorage — sa ilalim ng mga temperatura at pressure na hindi dapat maabot ng customer.'
+  stage3title: Stage 3 — Full water load at dynamic na epekto
+  stage3intro: Ang hangin lamang ay hindi maaaring magparami ng hydrostatic side pressure o mga taong nakasandal sa dingding. Ang isang bagong-bagong unit ay pinupuno, ni-load at tinamaan upang mapatunayan ang aspect ratio, pagpili sa kapal ng pader, geometry ng sulok at disenyo ng valve flange.
+  notice: Ang mga pangalan ng pagsubok, pamamaraan at pamantayan sa pagtanggap sa ibaba ay ang kinokontrol na English SOP text; sila ay pinananatiling verbatim para sa pagsunod.
+diagnosis:
+  title: Failure diagnosis at ang 48-hour CAPA loop
+  intro: 'Ang isang mapanirang pagsubok na pumasa ay nagpapatunay sa margin ng disenyo. Ang isang pagkabigo ay kapaki-pakinabang lamang kapag pinangalanan nito ang ugat nito at ang may-ari nito. Ang diagnostic matrix ng SOP ay nagruruta sa bawat mode ng pagkabigo sa isang departamento at isang aksyong pagwawasto:'
+  headers:
+    - Naobserbahan ang mode ng pagkabigo
+    - May-ari
+    - Pagsusuri ng ugat na sanhi
+    - Corrective at preventive action (CAPA)
+  after: Pagkatapos ng bawat pagtakbo, itinatala ng mga inhinyero ng kalidad at proseso ang mga sinusukat na halaga laban sa bawat pamantayan sa pagtanggap sa isang raw-data record sheet, pumirma sa isang lot disposition — i-release, o i-hold ang kargamento na may ulat ng CAPA na ibinigay sa loob ng 48 oras. Marami lang ang ilalabas kapag pumasa ang bawat test item.
+records:
+  title: Ano ang kinukuha ng record sheet
+  intro: Ang bawat mapanirang-pagsubok na session ay nakadokumento sa isang kinokontrol na raw-data at disposition sheet. Maaaring humiling ang mga mamimili ng talaan para sa lote kung saan ginawa ang kanilang order.
+equipment:
+  title: Mga kagamitan sa pagsubok at kultura ng kaligtasan sa lab
+  body: 'Gumagana ang suite sa mga naka-calibrate na kagamitan lamang: isang high-precision digital pressure console (±0.1 PSI na may peak-hold at remote na emergency relief), isang ≥5 kN class-0.5 universal testing machine, isang constant-temperature chamber (±1.5°C uniformity na na-verify sa tatlong taas), isang low-temperature na chamber4 (≥2) camera, at f≥2 ps. mga fixture na kinokontrol ng torque. Ang overpressure ay ginagawa sa loob ng isang explosion-proof na hawla na may mga mandatoryong standoff na distansya, impact PPE at mga naka-lock na interlock — sinusunod ng lab ang parehong kontroladong-dokumentong disiplina gaya ng produksyon.'
+meaning:
+  title: Ano ang ibig sabihin nito para sa iyong proyekto
+  items:
+    - Ang mga pressure sa pagsubok ay palaging nauugnay sa na-rate na working pressure (Pw) ng modelo mula sa nameplate at naaprubahang detalye — tinutukoy ng SOP ang mga multiplier at mga oras ng pagpigil, hindi isang unibersal na PSI figure.
+    - 'Ang parehong traceability chain na nagbubuklod sa isang mapanirang sample ang nagbubuklod sa iyong production lot: fabric roll, coating lot, machine ID, at operator ay nakatala para sa iyong mga unit.'
+    - Para sa mga programang OEM/ODM, tumatakbo ang mapanirang kwalipikasyon sa unang-artikulo na inspeksyon bago magsimula ang mass production — inaprubahan mo ang na-validate na sample bago mapunan ang container.
+related:
+  title: Mga Kaugnay na Pahina ng B2B
+  links:
+    - href: /quality-control
+      label: Bramework ng Pagkontrol ng Kalidad
+    - href: /quality-control/factory-lab-tests
+      label: Factory Lab Tests (Felizbay Campaign)
+    - href: /manufacturing
+      label: Proseso ng Paggawa
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Buong Detalye
+    - href: /request-quotation
+      label: Humiling ng Quote
+ai: 'Inflatable Pool Factory mapanirang pagsubok SOP (factory QMS controlled document WI-QC-DS-2026-001, V1.0): sampling sa unang-article inspection at panaka-nakang in-production interval ay kumukuha ng tatlong natapos na unit kasama ang isang fabric offcut roll bawat sample set, bawat unit ay may nakalaang papel (materyal, proseso, istraktura) at bound traceability record. Sinasaklaw ng Stage 1 ang coating peel, pressurized puncture at cold-fold tests; Sinasaklaw ng stage 2 ang 55°C / 1.5× Pw 48-hour creep at step-up burst; Sinasaklaw ng stage 3 ang 72-oras na 100% na labis na karga ng tubig, 150 kg rim load, 500 na epekto ng pendulum at mapanirang mga pagsusuri sa balbula/pagpapatuyo. Ang mga pagkabigo ay niruruta ng diagnostic matrix to material (IQC), proseso (IPQC) o disenyo (R&D) na pagmamay-ari na may CAPA na ibinigay sa loob ng 48 oras.'

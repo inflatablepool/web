@@ -1,0 +1,80 @@
+breadcrumb: POP de testes destrutivos
+meta:
+  title: POP de testes destrutivos do pool Drop-Stitch
+  description: 'Como nossa fábrica qualifica a qualidade da piscina Drop-Stitch: um SOP de testes destrutivos controlados que abrange testes de descascamento e perfuração de material, testes de fluência e ruptura, sobrecarga hidrostática de 72 horas, carga no aro e impacto de pêndulo, com uma matriz de diagnóstico de falhas e um ciclo CAPA de 48 horas.'
+hero:
+  eyebrow: Controle de Qualidade · Testes Destrutivos
+  title: 'Como quebramos pools propositalmente: o POP de testes destrutivos'
+  lead: Verificações não destrutivas verificam cada piscina que sai da linha. Para descobrir como o projeto falha — e garantir que ele falhe com segurança, nunca nas mãos de um cliente — nosso laboratório de CQ também executa um POP de testes destrutivos controlados em unidades amostradas. Esta página documenta esse procedimento e seus critérios de aceitação.
+  stats:
+    - label: Documento
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suíte completa
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Amostra por lote
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapas
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Veja os resultados dos testes publicados
+    - 'Testes de laboratório de fábrica: vídeos e relatórios assinados'
+    - Solicite um orçamento
+    - Estrutura de controle de qualidade de rotina
+sampling:
+  title: Como funciona a amostragem
+  whenTitle: Quando as unidades são puxadas
+  whenBody: A qualificação destrutiva ocorre na inspeção do primeiro artigo para cada modelo novo ou revisado e periodicamente na produção em série em unidades retiradas aleatoriamente dos produtos acabados ou da linha de embalagem. A frequência de amostragem e o conjunto de amostras de destruição são definidos no POP; cada unidade de rotina ainda passa nos pontos de verificação de CQ não destrutivos descritos na página principal de controle de qualidade.
+  traceTitle: Rastreabilidade antes de qualquer coisa ser cortada
+  traceBody: 'Antes do teste, o técnico vincula cada amostra ao seu histórico completo de produção: fornecedor do tecido e número do rolo, lotes de revestimento e fita de borda, lotes de adesivos e endurecedores, identificação da máquina de solda e número do crachá do operador. Uma amostra sem registos completos de rastreabilidade não é admitida no laboratório — um teste reprovado deve sempre apontar para uma causa corrigível e não para uma causa desconhecida.'
+  unitsTitle: Uma suíte, três unidades dedicadas
+  unitsBody: 'Três unidades finalizadas são sorteadas por conjunto de amostra, cada uma com uma função dedicada, para que os estágios posteriores sempre testem uma estrutura conforme produzida, e não uma estrutura previamente estressada:'
+  units:
+    - 'Unidade #1 — material: cortado em corpos de prova para testes de descascamento de revestimento, punção pressurizada e dobra a frio.'
+    - 'Unidade nº 2 — processo: 55°C / 1.5× Pw fluência de 48 horas e, em seguida — após o resfriamento — o teste de ruptura intensificado.'
+    - 'Unidade #3 — estrutura: teste hidrostático de sobrecarga de 72 horas, carga no aro, impacto do pêndulo e, em seguida, testes destrutivos de válvula e drenagem.'
+stages:
+  accept: 'Aceitar:'
+  stage1title: Etapa 1 — Material base (tecido)
+  stage1intro: 'As amostras cortadas de uma unidade acabada isolam o próprio material do processo de soldagem, examinando os defeitos do tecido recebido: densidade da trama, adesão do revestimento, ancoragem do fio e formulação para clima frio.'
+  stage2title: Etapa 2 — Limites do processo de fabricação
+  stage2intro: 'Os testes de unidade completa expõem o que só aparece após a soldagem: qualidade da costura de RF e ar quente, ativação do adesivo e ancoragem do fio Drop-Stitch – sob temperaturas e pressões que nenhum cliente deveria alcançar.'
+  stage3title: Estágio 3 — Carga total de água e impacto dinâmico
+  stage3intro: O ar por si só não consegue reproduzir a pressão lateral hidrostática ou as pessoas apoiadas na parede. Uma unidade totalmente nova é preenchida, carregada e batida para validar a relação de aspecto, a seleção da espessura da parede, a geometria do canto e o design do flange da válvula.
+  notice: Os nomes dos testes, métodos e critérios de aceitação abaixo são o texto SOP controlado em inglês; eles são mantidos literalmente para conformidade.
+diagnosis:
+  title: Diagnóstico de falha e ciclo CAPA de 48 horas
+  intro: 'Um teste destrutivo aprovado comprova a margem do projeto. Uma falha só é útil quando nomeia sua causa raiz e seu proprietário. A matriz de diagnóstico do SOP encaminha cada modo de falha para um departamento e uma ação corretiva:'
+  headers:
+    - Modo de falha observado
+    - Proprietário
+    - Análise de causa raiz
+    - Ações corretivas e preventivas (CAPA)
+  after: Após cada execução, os engenheiros de qualidade e de processo registram os valores medidos em relação a cada critério de aceitação em uma folha de registro de dados brutos, assinam a disposição do lote - liberação ou retêm a remessa com um relatório CAPA emitido dentro de 48 horas. Um lote só é liberado quando todos os itens de teste são aprovados.
+records:
+  title: O que a folha de registro captura
+  intro: Cada sessão de teste destrutivo é documentada em uma planilha controlada de dados brutos e disposição. Os compradores podem solicitar o registro do lote em que seu pedido foi produzido.
+equipment:
+  title: Equipamento de teste e cultura de segurança de laboratório
+  body: 'A suíte funciona apenas com equipamentos calibrados: um console de pressão digital de alta precisão (±0,1 PSI com pico de retenção e alívio de emergência remoto), uma máquina de testes universal ≥5 kN classe 0,5, uma câmara de temperatura constante (uniformidade de ±1,5°C verificada em três alturas), uma câmara de baixa temperatura, câmeras de alta velocidade (≥240 fps) e acessórios controlados por torque. O trabalho de sobrepressão é executado dentro de uma gaiola à prova de explosão com distâncias obrigatórias, EPI de impacto e intertravamentos trancados – o laboratório segue a mesma disciplina de documentos controlados da produção.'
+meaning:
+  title: O que isso significa para o seu projeto
+  items:
+    - As pressões de teste são sempre relativas à pressão nominal de trabalho (Pw) do modelo indicada na placa de identificação e nas especificações aprovadas — o SOP define multiplicadores e tempos de espera, e não um valor PSI universal.
+    - 'A mesma cadeia de rastreabilidade que une uma amostra destrutiva une seu lote de produção: rolos de tecido, lotes de revestimento, IDs de máquinas e operadores estão registrados para suas unidades.'
+    - Para programas OEM/ODM, a qualificação destrutiva é executada na inspeção do primeiro artigo antes do início da produção em massa – você aprova a amostra validada antes que o contêiner seja preenchido.
+related:
+  title: Páginas B2B relacionadas
+  links:
+    - href: /quality-control
+      label: Estrutura de Controle de Qualidade
+    - href: /quality-control/factory-lab-tests
+      label: Testes de laboratório de fábrica (campanha Felizbay)
+    - href: /manufacturing
+      label: Processo de Fabricação
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Especificações completas
+    - href: /request-quotation
+      label: Solicite um orçamento
+ai: 'SOP de teste destrutivo Inflatable Pool Factory (documento controlado pelo SGQ de fábrica WI-QC-DS-2026-001, V1.0): amostragem na inspeção do primeiro artigo e intervalos periódicos na produção extrai três unidades acabadas mais um rolo de sobras de tecido por conjunto de amostra, cada unidade com uma função dedicada (material, processo, estrutura) e registros de rastreabilidade vinculados. A fase 1 abrange testes de remoção do revestimento, punção pressurizada e dobragem a frio; o estágio 2 cobre 55°C / 1.5× Pw fluência de 48 horas e explosão de aumento; o estágio 3 cobre sobrecarga de água de 100% em 72 horas, carga de aro 150 kg, 500 impactos de pêndulo e testes destrutivos de válvula/dreno. As falhas são encaminhadas por uma matriz de diagnóstico para propriedade de material (IQC), processo (IPQC) ou projeto (P&D) com CAPA emitida em 48 horas.'

@@ -1,0 +1,80 @@
+breadcrumb: SOP badań niszczących
+meta:
+  title: SOP Drop-Stitch dotyczący badań niszczących basen
+  description: 'Jak nasza fabryka kwalifikuje jakość basenu Drop-Stitch: kontrolowana procedura SOP w zakresie badań niszczących obejmująca testy odrywania i przebijania materiału, testy pełzania i rozrywania, 72-godzinne przeciążenie hydrostatyczne, obciążenie obręczy i uderzenie wahadłem, z matrycą diagnostyki awarii i 48-godzinną pętlą CAPA.'
+hero:
+  eyebrow: Kontrola jakości · Testy niszczące
+  title: 'Jak celowo niszczymy pule: standardowa procedura operacyjna dotycząca badań niszczących'
+  lead: Kontrole nieniszczące sprawdzają każdy basen opuszczający linię. Aby dowiedzieć się, w jaki sposób projekt zawodzi – i mieć pewność, że zawiedzie bezpiecznie, nigdy w rękach klienta – nasze laboratorium kontroli jakości przeprowadza również kontrolowane SOP w zakresie testów niszczących na próbkowanych jednostkach. Niniejsza strona dokumentuje tę procedurę i kryteria jej akceptacji.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Pełny pakiet
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Próbka na partię
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapy
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Zobacz opublikowane wyniki testu
+    - 'Testy laboratoryjne w fabryce: filmy i podpisane raporty'
+    - Poproś o wycenę
+    - Rutynowe ramy kontroli jakości
+sampling:
+  title: Jak działa próbkowanie
+  whenTitle: Kiedy jednostki są ciągnięte
+  whenBody: Kwalifikacja niszcząca odbywa się podczas kontroli pierwszego artykułu dla każdego nowego lub poprawionego modelu oraz okresowo w produkcji seryjnej na jednostkach losowo wybieranych z gotowych wyrobów lub linii pakującej. Częstotliwość pobierania próbek i zbiór próbek zniszczenia są określone w SOP; każda rutynowa jednostka nadal przechodzi nieniszczące punkty kontrolne kontroli jakości opisane na głównej stronie kontroli jakości.
+  traceTitle: Możliwość śledzenia zanim cokolwiek zostanie wycięte
+  traceBody: 'Przed testowaniem technik wiąże każdą próbkę z jej pełną historią produkcji: dostawca tkaniny i numer rolki, partie powłoki i taśmy krawędziowej, partie kleju i utwardzacza, identyfikator spawarki i numer identyfikacyjny operatora. Próbka bez pełnej dokumentacji identyfikowalności nie jest dopuszczana do laboratorium – nieudany test musi zawsze wskazywać na przyczynę, którą można naprawić, a nie na nieznaną.'
+  unitsTitle: Jeden apartament, trzy dedykowane jednostki
+  unitsBody: 'Na każdy zestaw próbek losowane są trzy gotowe jednostki, każda z przydzieloną rolą, więc na późniejszych etapach zawsze testowana jest konstrukcja w stanie wyprodukowanym, a nie konstrukcja wcześniej obciążona:'
+  units:
+    - 'Jednostka nr 1 — materiał: pocięty na próbki do badań odrywania powłoki, przebijania pod ciśnieniem i składania na zimno.'
+    - 'Jednostka nr 2 — proces: 55°C / 1.5× Pw 48-godzinne pełzanie, następnie — po schłodzeniu — próba rozrywająca ze stopniowanym wzrostem.'
+    - 'Jednostka nr 3 — konstrukcja: 72-godzinna próba hydrostatyczna przeciążeniowa, obciążenie obręczy, uderzenie wahadłem, następnie testy niszczące zaworów i drenażu.'
+stages:
+  accept: 'Zaakceptuj:'
+  stage1title: Etap 1 — Materiał bazowy (tkanina)
+  stage1intro: 'Próbki wycięte z gotowej jednostki izolują sam materiał od procesu spawania, sprawdzając pojawiające się defekty tkaniny: gęstość splotu, przyczepność powłoki, zakotwienie przędzy i skład w niskich temperaturach.'
+  stage2title: Etap 2 — Ograniczenia procesu produkcyjnego
+  stage2intro: 'Pełnojednostkowe testy ujawniają to, co widać dopiero po spawaniu: jakość szwów RF i gorącego powietrza, aktywacja kleju i zakotwienie przędzy Drop-Stitch — w temperaturach i ciśnieniach, których klient nigdy nie powinien osiągnąć.'
+  stage3title: Etap 3 — Pełne obciążenie wodą i uderzenie dynamiczne
+  stage3intro: Samo powietrze nie jest w stanie odtworzyć bocznego ciśnienia hydrostatycznego ani ludzi opierających się o ścianę. Całkowicie nowa jednostka jest napełniana, ładowana i uderzana w celu sprawdzenia współczynnika kształtu, doboru grubości ścianki, geometrii narożników i konstrukcji kołnierza zaworu.
+  notice: Nazwy testów, metody i kryteria akceptacji poniżej są kontrolowanym tekstem SOP w języku angielskim; są one przechowywane dosłownie w celu zapewnienia zgodności.
+diagnosis:
+  title: Diagnostyka awarii i 48-godzinna pętla CAPA
+  intro: 'Zaliczony test niszczący potwierdza margines projektu. Awaria jest użyteczna tylko wtedy, gdy wskazuje swoją pierwotną przyczynę i właściciela. Matryca diagnostyczna SOP kieruje każdy tryb awarii do działu i działania naprawczego:'
+  headers:
+    - Zaobserwowano tryb awaryjny
+    - Właściciel
+    - Analiza pierwotnej przyczyny
+    - Działanie naprawcze i zapobiegawcze (CAPA)
+  after: Po każdym cyklu inżynierowie ds. jakości i procesu rejestrują zmierzone wartości w odniesieniu do każdego kryterium akceptacji na wykresówce z nieprzetworzonymi danymi, podpisują dyspozycję partii — zwalniają lub wstrzymują wysyłkę, przedstawiając raport CAPA wydany w ciągu 48 godzin. Wiele jest uwalnianych dopiero wtedy, gdy każdy element testowy przejdzie pomyślnie.
+records:
+  title: Co wpisuje wykresówka
+  intro: Każda sesja testów niszczących jest dokumentowana na kontrolowanym arkuszu surowych danych i dyspozycji. Kupujący mogą poprosić o dokument dotyczący partii, dla której wystawiono ich zamówienie.
+equipment:
+  title: Sprzęt testowy i kultura bezpieczeństwa w laboratorium
+  body: 'Zestaw działa wyłącznie na skalibrowanym sprzęcie: precyzyjnej cyfrowej konsoli ciśnieniowej (±0,1 PSI z funkcją zatrzymania wartości szczytowej i zdalnym odciążeniu awaryjnym), uniwersalnej maszynie testującej ≥5 kN klasy 0,5, komorze o stałej temperaturze (jednorodność ±1,5°C zweryfikowana na trzech wysokościach), komorze niskotemperaturowej, szybkich kamerach (≥240 fps) i uchwytach z kontrolowanym momentem obrotowym. Prace nad nadciśnieniem są wykonywane w klatce przeciwwybuchowej z obowiązkowymi odległościami dystansowymi, środkami ochrony osobistej chroniącymi przed uderzeniami i zamkniętymi blokadami — laboratorium przestrzega tej samej dyscypliny kontrolowanej dokumentacji co produkcja.'
+meaning:
+  title: Co to oznacza dla Twojego projektu
+  items:
+    - Ciśnienia próbne zawsze odnoszą się do znamionowego ciśnienia roboczego modelu (Pw) z tabliczki znamionowej i zatwierdzonej specyfikacji — SOP definiuje mnożniki i czasy przetrzymywania, a nie jedną uniwersalną wartość PSI.
+    - 'Ten sam łańcuch identyfikowalności, który wiąże niszczącą próbkę, wiąże Twoją partię produkcyjną: rolki tkanin, partie powłok, identyfikatory maszyn i operatorów są rejestrowane dla Twoich jednostek.'
+    - W przypadku programów OEM/ODM kwalifikacja niszcząca przebiega podczas kontroli pierwszego artykułu przed rozpoczęciem produkcji masowej — zatwierdzasz zwalidowaną próbkę przed napełnieniem pojemnika.
+related:
+  title: Powiązane strony B2B
+  links:
+    - href: /quality-control
+      label: Ramy kontroli jakości
+    - href: /quality-control/factory-lab-tests
+      label: Fabryczne testy laboratoryjne (kampania Felizbay)
+    - href: /manufacturing
+      label: Proces produkcyjny
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Pełna specyfikacja
+    - href: /request-quotation
+      label: Poproś o wycenę
+ai: 'Procedura badań niszczących Inflatable Pool Factory (dokument fabrycznej kontroli QMS WI-QC-DS-2026-001, V1.0): pobieranie próbek podczas kontroli pierwszego artykułu i okresowych odstępach czasu w produkcji pozwala na wybranie trzech gotowych jednostek plus jedną rolkę ścinków tkaniny na zestaw próbek, każda jednostka ma przypisaną rolę (materiał, proces, struktura) i powiązane zapisy dotyczące identyfikowalności. Etap 1 obejmuje testy odrywania powłoki, przebijania pod ciśnieniem i składania na zimno; etap 2 obejmuje 55°C / 1.5× Pw 48-godzinne pełzanie i impuls przyspieszający; etap 3 obejmuje 72-godzinne przeciążenie 100% wody, obciążenie obręczy 150 kg, 500 uderzeń wahadłem i niszczące testy zaworów/drenów. Awarie są kierowane za pomocą matrycy diagnostycznej do własności materiału (IQC), procesu (IPQC) lub projektu (R&D), a CAPA jest wydawane w ciągu 48 godzin.'

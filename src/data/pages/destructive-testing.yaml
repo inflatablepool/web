@@ -1,0 +1,74 @@
+breadcrumb: "Destructive Testing SOP"
+meta:
+  title: "Drop-Stitch Pool Destructive Testing SOP"
+  description: "How our factory qualifies drop-stitch pool quality: a controlled destructive-testing SOP covering material peel and puncture tests, creep and burst tests, 72-hour hydrostatic overload, rim load and pendulum impact, with a failure-diagnosis matrix and a 48-hour CAPA loop."
+hero:
+  eyebrow: "Quality Control · Destructive Testing"
+  title: "How We Break Pools on Purpose: the Destructive Testing SOP"
+  lead: "Non-destructive checks verify every pool that leaves the line. To find out how the design fails — and make sure it fails safely, never in a customer's hands — our QC laboratory also runs a controlled destructive-testing SOP on sampled units. This page documents that procedure and its acceptance criteria."
+  stats:
+    - label: "Document"
+      value: "QMS SOP · WI-QC-DS-2026-001 (V1.0)"
+    - label: "Full suite"
+      value: "≥5 working days (incl. 72 h hydrostatic)"
+    - label: "Sample per lot"
+      value: "3 finished units + 1 fabric offcut roll"
+    - label: "Stages"
+      value: "IQC incoming · FAI first article · ORT"
+  links:
+    - "See the Published Test Results"
+    - "Factory Lab Tests: Videos & Signed Reports"
+    - "Request a Quote"
+    - "Routine QC Framework"
+sampling:
+  title: "How sampling works"
+  whenTitle: "When units are pulled"
+  whenBody: "Destructive qualification runs at first-article inspection for every new or revised model, and periodically in series production on units drawn randomly from finished goods or the packaging line. Sampling frequency and the destruction sample set are defined in the SOP; every routine unit still passes the non-destructive QC checkpoints described on the main quality-control page."
+  traceTitle: "Traceability before anything is cut"
+  traceBody: "Before testing, the technician binds each sample to its full production history: fabric supplier and roll number, coating and edge-tape lots, adhesive and hardener lots, welding machine ID and the operator's badge number. A sample without complete traceability records is not admitted to the laboratory — a failed test must always point to a correctable cause, not to an unknown one."
+  unitsTitle: "One suite, three dedicated units"
+  unitsBody: "Three finished units are drawn per sample set, each with a dedicated role so later stages always test an as-produced structure, not a previously stressed one:"
+  units:
+    - "Unit #1 — material: cut into specimens for coating peel, pressurized puncture and cold-fold tests."
+    - "Unit #2 — process: 55°C / 1.5× Pw 48-hour creep, then — after cooling — the step-up burst test."
+    - "Unit #3 — structure: 72-hour overload hydrostatic test, rim load, pendulum impact, then destructive valve and drain tests."
+stages:
+  accept: "Accept:"
+  stage1title: "Stage 1 — Base material (fabric)"
+  stage1intro: "Specimens cut from a finished unit isolate the material itself from the welding process, screening incoming fabric defects: weave density, coating adhesion, yarn anchorage and cold-weather formulation."
+  stage2title: "Stage 2 — Manufacturing process limits"
+  stage2intro: "Full-unit tests expose what only shows up after welding: RF and hot-air seam quality, adhesive activation and drop-stitch yarn anchorage — under temperatures and pressures no customer should ever reach."
+  stage3title: "Stage 3 — Full water load & dynamic impact"
+  stage3intro: "Air alone cannot reproduce hydrostatic side pressure or people leaning on the wall. A brand-new unit is filled, loaded and struck to validate aspect ratio, wall-thickness selection, corner geometry and valve flange design."
+  notice: "The test names, methods and acceptance criteria below are the controlled English SOP text; they are kept verbatim for compliance."
+diagnosis:
+  title: "Failure diagnosis & the 48-hour CAPA loop"
+  intro: "A destructive test that passes proves the design margin. A failure is only useful when it names its root cause and its owner. The SOP's diagnostic matrix routes every failure mode to a department and a corrective action:"
+  headers:
+    - "Failure mode observed"
+    - "Owner"
+    - "Root cause analysis"
+    - "Corrective & preventive action (CAPA)"
+  after: "After every run, quality and process engineers log the measured values against each acceptance criterion on a raw-data record sheet, sign off a lot disposition — release, or hold shipment with a CAPA report issued within 48 hours. A lot is only released when every test item passes."
+records:
+  title: "What the record sheet captures"
+  intro: "Every destructive-testing session is documented on a controlled raw-data and disposition sheet. Buyers can request the record for the lot their order is produced against."
+equipment:
+  title: "Test equipment & lab safety culture"
+  body: "The suite runs on calibrated equipment only: a high-precision digital pressure console (±0.1 PSI with peak-hold and remote emergency relief), a ≥5 kN class-0.5 universal testing machine, a constant-temperature chamber (±1.5°C uniformity verified at three heights), a low-temperature chamber, high-speed cameras (≥240 fps) and torque-controlled fixtures. Overpressure work is executed inside an explosion-proof cage with mandatory standoff distances, impact PPE and locked interlocks — the lab follows the same controlled-document discipline as production."
+meaning:
+  title: "What this means for your project"
+  items:
+    - "Test pressures are always relative to the model's rated working pressure (Pw) from the nameplate and approved specification — the SOP defines multipliers and hold times, not one universal PSI figure."
+    - "The same traceability chain that binds a destructive sample binds your production lot: fabric rolls, coating lots, machine IDs and operators are on record for your units."
+    - "For OEM/ODM programs, destructive qualification runs at first-article inspection before mass production starts — you approve the validated sample before the container is filled."
+related:
+  title: "Related B2B Pages"
+  links:
+    - { href: "/quality-control", label: "Quality Control Framework" }
+    - { href: "/quality-control/factory-lab-tests", label: "Factory Lab Tests (Felizbay Campaign)" }
+    - { href: "/manufacturing", label: "Manufacturing Process" }
+    - { href: "/oem-odm", label: "OEM / ODM" }
+    - { href: "/products/specs#pressure", label: "Full Specifications" }
+    - { href: "/request-quotation", label: "Request a Quote" }
+ai: "Inflatable Pool Factory destructive testing SOP (factory QMS controlled document WI-QC-DS-2026-001, V1.0): sampling at first-article inspection and periodic in-production intervals draws three finished units plus one fabric offcut roll per sample set, each unit with a dedicated role (material, process, structure) and bound traceability records. Stage 1 covers coating peel, pressurized puncture and cold-fold tests; stage 2 covers 55°C / 1.5× Pw 48-hour creep and step-up burst; stage 3 covers 72-hour 100% water overload, 150 kg rim load, 500 pendulum impacts and destructive valve/drain tests. Failures are routed by a diagnostic matrix to material (IQC), process (IPQC) or design (R&D) ownership with CAPA issued within 48 hours."

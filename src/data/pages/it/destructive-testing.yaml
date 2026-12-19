@@ -1,0 +1,80 @@
+breadcrumb: SOP per test distruttivi
+meta:
+  title: Drop-Stitch SOP per test distruttivi del pool
+  description: 'Come la nostra fabbrica qualifica la qualità della piscina Drop-Stitch: una SOP per test distruttivi controllati che comprende test di distacco e foratura del materiale, test di scorrimento e scoppio, sovraccarico idrostatico di 72 ore, carico del bordo e impatto del pendolo, con una matrice di diagnosi dei guasti e un ciclo CAPA di 48 ore.'
+hero:
+  eyebrow: Controllo qualità · Test distruttivi
+  title: 'Come distruggiamo i pool in base allo scopo: la SOP per i test distruttivi'
+  lead: I controlli non distruttivi verificano ogni piscina che esce dalla linea. Per scoprire come fallisce il progetto e garantire che fallisca in modo sicuro, mai nelle mani del cliente, il nostro laboratorio di controllo qualità esegue anche una SOP di test distruttivi controllati sulle unità campionate. Questa pagina documenta tale procedura e i suoi criteri di accettazione.
+  stats:
+    - label: Documento
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suite completa
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Campione per lotto
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Fasi
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Vedi i risultati dei test pubblicati
+    - 'Test di laboratorio in fabbrica: video e rapporti firmati'
+    - Richiedi un preventivo
+    - Quadro di controllo qualità di routine
+sampling:
+  title: Come funziona il campionamento
+  whenTitle: Quando le unità vengono ritirate
+  whenBody: La qualificazione distruttiva viene eseguita durante l'ispezione del primo articolo per ogni modello nuovo o rivisto e periodicamente nella produzione in serie su unità estratte casualmente dai prodotti finiti o dalla linea di confezionamento. La frequenza di campionamento e il set di campioni di distruzione sono definiti nella SOP; ogni unità di routine supera comunque i checkpoint di controllo qualità non distruttivi descritti nella pagina principale di controllo qualità.
+  traceTitle: Tracciabilità prima che qualsiasi cosa venga tagliata
+  traceBody: "Prima del test, il tecnico associa ogni campione alla sua completa cronologia di produzione: fornitore di tessuto e numero di rotolo, lotti di rivestimento e nastro per bordi, lotti di adesivo e indurente, ID della saldatrice e numero di badge dell'operatore. Un campione senza documentazione di tracciabilità completa non è ammesso al laboratorio: un test fallito deve sempre indicare una causa correggibile, non sconosciuta."
+  unitsTitle: Una suite, tre unità dedicate
+  unitsBody: 'Vengono estratte tre unità finite per set di campioni, ciascuna con un ruolo dedicato, in modo che le fasi successive testino sempre una struttura così come prodotta, non una struttura precedentemente stressata:'
+  units:
+    - 'Unità n. 1 — materiale: tagliato in campioni per i test di pelatura del rivestimento, foratura pressurizzata e piegatura a freddo.'
+    - 'Unità n. 2 — processo: 55°C / 1.5× Pw creep per 48 ore, quindi — dopo il raffreddamento — test di scoppio step-up.'
+    - 'Unità n. 3 — struttura: test idrostatico di sovraccarico di 72 ore, carico sul bordo, impatto del pendolo, quindi prove distruttive su valvole e scarichi.'
+stages:
+  accept: 'Accetta:'
+  stage1title: 'Fase 1: materiale di base (tessuto)'
+  stage1intro: "I campioni tagliati da un'unità finita isolano il materiale stesso dal processo di saldatura, vagliando i difetti del tessuto in entrata: densità della trama, adesione del rivestimento, ancoraggio del filato e formulazione per climi freddi."
+  stage2title: 'Fase 2: limiti del processo di produzione'
+  stage2intro: "I test dell'unità completa mostrano ciò che emerge solo dopo la saldatura: qualità della cucitura RF e ad aria calda, attivazione dell'adesivo e ancoraggio del filo Drop-Stitch - a temperature e pressioni che nessun cliente dovrebbe mai raggiungere."
+  stage3title: "Fase 3: pieno carico d'acqua e impatto dinamico"
+  stage3intro: L'aria da sola non può riprodurre la pressione idrostatica laterale o le persone appoggiate al muro. Una nuovissima unità viene riempita, caricata e colpita per convalidare le proporzioni, la selezione dello spessore delle pareti, la geometria degli angoli e il design della flangia della valvola.
+  notice: I nomi dei test, i metodi e i criteri di accettazione riportati di seguito sono il testo SOP in inglese controllato; vengono mantenuti alla lettera per conformità.
+diagnosis:
+  title: Diagnosi dei guasti e ciclo CAPA di 48 ore
+  intro: "Un test distruttivo che passa dimostra il margine di progettazione. Un fallimento è utile solo quando nomina la sua causa principale e il suo proprietario. La matrice diagnostica della SOP indirizza ogni modalità di guasto a un reparto e ad un'azione correttiva:"
+  headers:
+    - Modalità di errore osservata
+    - Proprietario
+    - Analisi della causa principale
+    - Azione correttiva e preventiva (CAPA)
+  after: Dopo ogni analisi, gli ingegneri della qualità e di processo registrano i valori misurati rispetto a ciascun criterio di accettazione su un foglio di registrazione dei dati grezzi, firmano una disposizione del lotto - rilascio o trattengono la spedizione con un rapporto CAPA emesso entro 48 ore. Molto viene rilasciato solo quando ogni elemento del test viene superato.
+records:
+  title: Cosa cattura il foglio di registrazione
+  intro: Ogni sessione di test distruttivi è documentata su un foglio controllato di dati grezzi e smaltimento. Gli acquirenti possono richiedere la registrazione del lotto a fronte del quale viene prodotto il loro ordine.
+equipment:
+  title: Attrezzature di prova e cultura della sicurezza di laboratorio
+  body: "La suite funziona solo con apparecchiature calibrate: una console di pressione digitale ad alta precisione (±0,1 PSI con mantenimento del picco e sollievo di emergenza remoto), una macchina di prova universale ≥5 kN classe 0,5, una camera a temperatura costante (uniformità ±1,5°C verificata a tre altezze), una camera a bassa temperatura, telecamere ad alta velocità (≥240 fps) e dispositivi a coppia controllata. Il lavoro di sovrapressione viene eseguito all'interno di una gabbia a prova di esplosione con distanze di sicurezza obbligatorie, DPI antiurto e interblocchi bloccati: il laboratorio segue la stessa disciplina dei documenti controllati della produzione."
+meaning:
+  title: Cosa significa per il tuo progetto
+  items:
+    - 'Le pressioni di prova sono sempre relative alla pressione di esercizio nominale del modello (Pw) indicata sulla targhetta e nelle specifiche approvate: la SOP definisce moltiplicatori e tempi di attesa, non una cifra PSI universale.'
+    - 'La stessa catena di tracciabilità che lega un campione distruttivo lega il tuo lotto di produzione: rotoli di tessuto, lotti di rivestimento, ID macchina e operatori sono registrati per le tue unità.'
+    - "Per i programmi OEM/ODM, la qualificazione distruttiva viene eseguita durante l'ispezione del primo articolo prima dell'inizio della produzione di massa: il campione convalidato viene approvato prima che il contenitore venga riempito."
+related:
+  title: Pagine B2B correlate
+  links:
+    - href: /quality-control
+      label: Quadro di controllo della qualità
+    - href: /quality-control/factory-lab-tests
+      label: Test di laboratorio in fabbrica (campagna Felizbay)
+    - href: /manufacturing
+      label: Processo di produzione
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Specifiche complete
+    - href: /request-quotation
+      label: Richiedi un preventivo
+ai: "Inflatable Pool Factory SOP per test distruttivi (documento controllato dal sistema di qualità di fabbrica WI-QC-DS-2026-001, V1.0): il campionamento durante l'ispezione del primo articolo e gli intervalli periodici di produzione disegna tre unità finite più un rotolo di tessuto di scarto per set di campioni, ciascuna unità con un ruolo dedicato (materiale, processo, struttura) e record di tracciabilità rilegati. La fase 1 riguarda i test di distacco del rivestimento, foratura pressurizzata e piegatura a freddo; la fase 2 copre 55°C / 1.5× Pw burst creep e step-up di 48 ore; la fase 3 copre il sovraccarico d'acqua al 100% per 72 ore, il carico del bordo 150 kg, 500 impatti del pendolo e test distruttivi su valvole/scarico. I guasti vengono instradati da una matrice diagnostica alla proprietà del materiale (IQC), del processo (IPQC) o della progettazione (R&S) con CAPA rilasciato entro 48 ore."

@@ -1,0 +1,80 @@
+breadcrumb: Ardomojo bandymo SOP
+meta:
+  title: Drop-Stitch baseino ardomojo bandymo SOP
+  description: 'Kaip mūsų gamykla atitinka Drop-Stitch baseino kokybę: kontroliuojamas ardomasis SOP, apimantis medžiagos atsiplėšimo ir pradūrimo bandymus, valkšnumo ir plyšimo bandymus, 72 valandų hidrostatinę perkrovą, ratlankio apkrovą ir švytuoklės smūgį, su gedimų diagnostikos matrica ir 48 valandų CAPA kilpa.'
+hero:
+  eyebrow: Kokybės kontrolė · Ardomasis bandymas
+  title: 'Kaip mes sulaužome telkinius pagal paskirtį: destruktyvaus bandymo SOP'
+  lead: Neardomieji patikrinimai patikrina kiekvieną telkinį, kuris palieka liniją. Siekdama išsiaiškinti, kaip sugenda dizainas – ir įsitikinti, kad jis sugenda saugiai, o ne kliento rankose – mūsų QC laboratorija taip pat vykdo kontroliuojamą ardomąjį SOP paimtiems vienetams. Šiame puslapyje dokumentuojama ši procedūra ir jos priėmimo kriterijai.
+  stats:
+    - label: Dokumentas
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Visas komplektas
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Vienos partijos pavyzdys
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapai
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Žr. paskelbtus testo rezultatus
+    - 'Gamykliniai laboratorijos testai: vaizdo įrašai ir pasirašytos ataskaitos'
+    - Prašyti kainos pasiūlymo
+    - Įprasta kokybės kontrolės sistema
+sampling:
+  title: Kaip vyksta atranka
+  whenTitle: Kai traukiami vienetai
+  whenBody: Ardomoji kvalifikacija atliekama kiekvieno naujo ar peržiūrėto modelio pirmojo gaminio patikrinimo metu ir periodiškai serijinėje gamyboje vienetams, atsitiktine tvarka paimtiems iš gatavų prekių arba pakavimo linijos. Mėginių ėmimo dažnis ir sunaikinimo mėginių rinkinys yra apibrėžti SOP; kiekvienas įprastas įrenginys vis tiek įveikia neardomuosius kokybės kontrolės punktus, aprašytus pagrindiniame kokybės kontrolės puslapyje.
+  traceTitle: Atsekamumas prieš ką nors nutraukiant
+  traceBody: 'Prieš bandymą technikas kiekvieną pavyzdį susieja su visa gamybos istorija: audinio tiekėju ir ritinio numeriu, dangos ir kraštų juostos partijomis, klijų ir kietiklio partijomis, suvirinimo aparato ID ir operatoriaus ženklelio numeriu. Mėginys be išsamių atsekamumo įrašų į laboratoriją neįleidžiamas – nesėkmingas tyrimas visada turi nurodyti pataisytiną, o ne nežinomą priežastį.'
+  unitsTitle: Vienas komplektas, trys tam skirti skyriai
+  unitsBody: 'Viename pavyzdžių rinkinyje nubraižomi trys užbaigti vienetai, kurių kiekvienas turi tam tikrą vaidmenį, todėl vėlesniuose etapuose visada išbandoma pagaminta struktūra, o ne anksčiau įtempta:'
+  units:
+    - '1 vienetas – medžiaga: supjaustoma į bandinius, skirtus padengimo žievelės, slėgio pradūrimo ir šalto lankstymo bandymams.'
+    - '2 blokas – procesas: 55°C / 1.5× Pw 48 valandų šliaužimas, tada – po aušinimo – padidinto sprogimo bandymas.'
+    - '3 blokas – struktūra: 72 valandų perkrovos hidrostatinis bandymas, ratlankio apkrova, švytuoklės smūgis, tada ardomojo vožtuvo ir išleidimo bandymai.'
+stages:
+  accept: 'Priimti:'
+  stage1title: 1 etapas – pagrindinė medžiaga (audinys)
+  stage1intro: 'Iš gatavo vieneto nupjauti pavyzdžiai izoliuoja pačią medžiagą nuo suvirinimo proceso, patikrina gaunamus audinio defektus: pynimo tankį, dangos sukibimą, siūlų tvirtinimą ir formulę šaltu oru.'
+  stage2title: 2 etapas – gamybos proceso ribos
+  stage2intro: 'Viso įrenginio bandymai atskleidžia tai, kas pasirodo tik po suvirinimo: RF ir karšto oro siūlių kokybė, klijų aktyvinimas ir Drop-Stitch siūlų tvirtinimas – esant tokioms temperatūroms ir slėgiams, kurių joks klientas neturėtų pasiekti.'
+  stage3title: 3 etapas – visa vandens apkrova ir dinaminis poveikis
+  stage3intro: Vienas oras negali atkurti hidrostatinio šoninio slėgio arba žmonių, besiremiančių į sieną. Visiškai naujas blokas užpildomas, pakraunamas ir užmušamas, kad būtų patvirtintas kraštinių santykis, sienos storio pasirinkimas, kampo geometrija ir vožtuvo flanšo konstrukcija.
+  notice: Toliau pateikti bandymų pavadinimai, metodai ir priėmimo kriterijai yra kontroliuojamas angliškas SOP tekstas; jie saugomi pažodžiui, kad būtų laikomasi reikalavimų.
+diagnosis:
+  title: Gedimų diagnostika ir 48 valandų CAPA ciklas
+  intro: 'Ardomasis bandymas, kuris išlaikomas, įrodo projekto ribą. Gedimas naudingas tik tada, kai įvardijama pagrindinė priežastis ir savininkas. SOP diagnostinė matrica nukreipia kiekvieną gedimo režimą į skyrių ir taisomuosius veiksmus:'
+  headers:
+    - Pastebėtas gedimo režimas
+    - Savininkas
+    - Pagrindinių priežasčių analizė
+    - Korekciniai ir prevenciniai veiksmai (CAPA)
+  after: Po kiekvieno paleidimo kokybės ir proceso inžinieriai užregistruoja išmatuotas vertes pagal kiekvieną priėmimo kriterijų neapdorotų duomenų įrašų lape, pasirašo partijos paskirstymą – išleidimą arba sulaiko siuntą su CAPA ataskaita, išduota per 48 valandas. Daug išleidžiama tik tada, kai kiekvienas bandomasis elementas praeina.
+records:
+  title: Kas užfiksuota įrašų lape
+  intro: Kiekviena ardomojo bandymo sesija yra dokumentuojama kontroliuojamame neapdorotų duomenų ir disponavimo lape. Pirkėjai gali prašyti įrašyti partiją, pagal kurią buvo pateiktas jų užsakymas.
+equipment:
+  title: Bandymo įranga ir laboratorijų saugos kultūra
+  body: 'Komplektas veikia tik naudojant kalibruotą įrangą: didelio tikslumo skaitmeninę slėgio konsolę (±0,1 PSI su smailės palaikymu ir nuotoliniu avariniu reljefu), ≥5 kN klasės 0,5 universaliu testavimo aparatu, pastovios temperatūros kamera (±1,5 °C vienodumas, patikrinta kamera, esant žemai temperatūrai, trijuose aukštuose). (≥240 kadrų per sekundę) ir sukimo momentu valdomus šviestuvus. Viršslėgio darbai atliekami sprogimui atspariame narve su privalomais atstumo atstumais, AAP ir užraktais – laboratorija laikosi tos pačios kontroliuojamų dokumentų disciplinos kaip ir gaminant.'
+meaning:
+  title: Ką tai reiškia jūsų projektui
+  items:
+    - Bandymo slėgis visada yra susijęs su modelio vardiniu darbiniu slėgiu (Pw) pagal vardinę plokštelę ir patvirtintą specifikaciją – SOP apibrėžia daugiklius ir laikymo laiką, o ne vieną universalų PSI skaičių.
+    - 'Ta pati atsekamumo grandinė, kuri suriša destruktyvų pavyzdį, suriša ir jūsų gamybos partiją: jūsų vienetams registruojami audinių ritiniai, dangos partijos, mašinų ID ir operatoriai.'
+    - OEM/ODM programų naikinamoji kvalifikacija vykdoma atliekant pirmojo gaminio patikrinimą prieš pradedant masinę gamybą – patvirtinate patvirtintą pavyzdį prieš užpildydami talpyklą.
+related:
+  title: Susiję B2B puslapiai
+  links:
+    - href: /quality-control
+      label: Kokybės kontrolės sistema
+    - href: /quality-control/factory-lab-tests
+      label: Gamykliniai laboratorijos testai (Felizbay kampanija)
+    - href: /manufacturing
+      label: Gamybos procesas
+    - href: /oem-odm
+      label: OĮG / ODM
+    - href: /products/specs#pressure
+      label: Visos specifikacijos
+    - href: /request-quotation
+      label: Prašyti kainos pasiūlymo
+ai: 'Inflatable Pool Factory ardomojo bandymo SOP (gamyklinis QMS kontroliuojamas dokumentas WI-QC-DS-2026-001, V1.0): imant mėginius pirmojo gaminio patikrinimo metu ir periodiškais gamybos intervalais, kiekvienam mėginių rinkiniui atrenkami trys baigti vienetai ir vienas audinio nupjautas ritinys, kiekvienam vienetui tenka tam tikras vaidmuo (medžiaga, procesas, struktūra) ir susieti atsekamumo įrašai. 1 etapas apima dangos nulupimo, slėgio pradūrimo ir šalto lankstymo bandymus; 2 etapas apima 55°C / 1.5× Pw 48 valandų šliaužimą ir laipsnišką sprogimą; 3 etapas apima 72 valandų 100 % vandens perkrovą, 150 kg ratlankio apkrovą, 500 švytuoklės smūgių ir destruktyvius vožtuvo / išleidimo bandymus. Gedimai pagal diagnostinę matricą nukreipiami į medžiagos (IQC), proceso (IPQC) arba dizaino (MTEP) nuosavybės teisę su CAPA, išduodama per 48 valandas.'

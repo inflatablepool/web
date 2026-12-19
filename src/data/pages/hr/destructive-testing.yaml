@@ -1,0 +1,80 @@
+breadcrumb: Destruktivno testiranje SOP
+meta:
+  title: Drop-Stitch Pool SOP za destruktivno ispitivanje
+  description: 'Kako naša tvornica kvalificira kvalitetu bazena Drop-Stitch: kontrolirani SOP za ispitivanje razaranja koji pokriva testove ljuštenja i probijanja materijala, testove puzanja i pucanja, 72-satno hidrostatsko preopterećenje, opterećenje ruba i udar njihala, s matricom za dijagnozu kvara i 48-satnom CAPA petljom.'
+hero:
+  eyebrow: Kontrola kvalitete · Destruktivno ispitivanje
+  title: 'Kako namjerno razbijamo bazene: SOP za destruktivno testiranje'
+  lead: Provjere bez razaranja provjeravaju svaki skup koji napusti liniju. Kako bismo otkrili kako dizajn ne uspijeva - i osigurali da kvari sigurno, nikad u rukama kupca - naš QC laboratorij također provodi SOP kontroliranog razornog ispitivanja na uzorkovanim jedinicama. Ova stranica dokumentira taj postupak i njegove kriterije prihvaćanja.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Cijeli paket
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Uzorak po seriji
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Faze
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Pogledajte objavljene rezultate testa
+    - 'Tvornički laboratorijski testovi: Video zapisi i potpisana izvješća'
+    - Zatražite ponudu
+    - Okvir rutinske kontrole kvalitete
+sampling:
+  title: Kako funkcionira uzorkovanje
+  whenTitle: Kada su jedinice izvučene
+  whenBody: Destruktivna kvalifikacija provodi se pri prvom pregledu artikla za svaki novi ili revidirani model, a periodički u serijskoj proizvodnji na jedinicama izvučenim nasumično iz gotovih proizvoda ili pakirne linije. Učestalost uzorkovanja i skup uzoraka za uništavanje definirani su u SOP-u; svaka rutinska jedinica i dalje prolazi nedestruktivne QC kontrolne točke opisane na glavnoj stranici kontrole kvalitete.
+  traceTitle: Sljedivost prije nego što se bilo što izreže
+  traceBody: 'Prije testiranja, tehničar povezuje svaki uzorak s njegovom punom poviješću proizvodnje: dobavljač tkanine i broj role, serije premaza i rubnih traka, serije ljepila i učvršćivača, ID stroja za zavarivanje i broj operaterove značke. Uzorak bez potpune evidencije o sljedivosti ne prima se u laboratorij — neuspjeli test mora uvijek upućivati ​​na ispravljivi uzrok, a ne na nepoznati.'
+  unitsTitle: Jedan apartman, tri namjenske jedinice
+  unitsBody: 'Tri gotove jedinice izvlače se po skupu uzoraka, svaka s namjenskom ulogom tako da kasnije faze uvijek testiraju proizvedenu strukturu, a ne onu koja je prethodno bila pod stresom:'
+  units:
+    - 'Jedinica #1 — materijal: izrezan na uzorke za ispitivanje ljuštenja premaza, probijanje pod pritiskom i hladno savijanje.'
+    - 'Jedinica #2 — proces: 55°C / 1.5× Pw 48-satno puzanje, zatim — nakon hlađenja — pojačani test pucanja.'
+    - 'Jedinica #3 — struktura: 72-satno hidrostatsko ispitivanje preopterećenja, opterećenje naplatka, udar njihala, zatim destruktivni testovi ventila i odvoda.'
+stages:
+  accept: 'Prihvaćam:'
+  stage1title: Faza 1 — Osnovni materijal (tkanina)
+  stage1intro: 'Uzorci izrezani iz gotove jedinice izoliraju sam materijal od procesa zavarivanja, skrećući ulazne nedostatke tkanine: gustoću tkanja, adheziju premaza, učvršćenje pređe i formulaciju za hladno vrijeme.'
+  stage2title: Faza 2 — Ograničenja proizvodnog procesa
+  stage2intro: 'Testovi cijele jedinice otkrivaju ono što se vidi tek nakon zavarivanja: RF i kvalitetu spoja vrućim zrakom, aktivaciju ljepila i Drop-Stitch usidrenje pređe — pod temperaturama i pritiscima koje kupac ne bi smio doseći.'
+  stage3title: Faza 3 — Puno opterećenje vodom i dinamički udar
+  stage3intro: Sam zrak ne može reproducirati hidrostatski bočni tlak ili ljude naslonjene na zid. Potpuno nova jedinica se puni, puni i udara kako bi se potvrdio omjer širine i visine, odabir debljine stijenke, geometrija ugla i dizajn prirubnice ventila.
+  notice: Nazivi testova, metode i kriteriji prihvaćanja u nastavku su kontrolirani engleski SOP tekst; čuvaju se doslovno radi usklađenosti.
+diagnosis:
+  title: Dijagnostika kvara i 48-satna CAPA petlja
+  intro: 'Destruktivni test koji je prošao dokazuje marginu dizajna. Neuspjeh je koristan samo kada imenuje svoj temeljni uzrok i svog vlasnika. SOP-ova dijagnostička matrica usmjerava svaki način kvara do odjela i korektivne akcije:'
+  headers:
+    - Primijećen način kvara
+    - Vlasnik
+    - Analiza temeljnog uzroka
+    - Korektivne i preventivne radnje (CAPA)
+  after: Nakon svakog izvođenja, inženjeri za kvalitetu i proces bilježe izmjerene vrijednosti prema svakom kriteriju prihvatljivosti na listu s neobrađenim podacima, potpisuju dispoziciju serije — puštanje ili zadržavanje pošiljke s CAPA izvješćem izdanim unutar 48 sati. Puno se oslobađa tek kada prođe svaka ispitna stavka.
+records:
+  title: Što zapisnik bilježi
+  intro: Svaka sesija destruktivnog testiranja dokumentirana je na listu s kontroliranim sirovim podacima i rasporedom. Kupci mogu zatražiti evidenciju za lot prema kojem je njihova narudžba proizvedena.
+equipment:
+  title: Oprema za testiranje i kultura sigurnosti u laboratoriju
+  body: 'Paket radi samo na kalibriranoj opremi: visokoprecizna digitalna tlačna konzola (±0,1 PSI s zadržavanjem vrha i daljinskim rasterećenjem u slučaju nužde), univerzalni stroj za testiranje ≥5 kN klase-0,5, komora s konstantnom temperaturom (jednolikost ±1,5°C provjerena na tri visine), niskotemperaturna komora, kamere velike brzine (≥240 fps) i učvršćenja s kontrolom zakretnog momenta. Rad s nadtlakom izvodi se unutar kaveza otpornog na eksploziju s obveznim razmacima odstupanja, udarnom osobnom zaštitom i zaključanim blokadama — laboratorij slijedi istu disciplinu kontroliranih dokumenata kao i proizvodnja.'
+meaning:
+  title: Što to znači za vaš projekt
+  items:
+    - Test pressures are always relative to the model's rated working pressure (Pw) from the nameplate and approved specification — the SOP defines multipliers and hold times, not one universal PSI figure.
+    - 'The same traceability chain that binds a destructive sample binds your production lot: fabric rolls, coating lots, machine IDs and operators are on record for your units.'
+    - For OEM/ODM programs, destructive qualification runs at first-article inspection before mass production starts — you approve the validated sample before the container is filled.
+related:
+  title: Srodne B2B stranice
+  links:
+    - href: /quality-control
+      label: Okvir kontrole kvalitete
+    - href: /quality-control/factory-lab-tests
+      label: Tvornički laboratorijski testovi (Felizbay kampanja)
+    - href: /manufacturing
+      label: Proizvodni proces
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Potpune specifikacije
+    - href: /request-quotation
+      label: Zatražite ponudu
+ai: 'Inflatable Pool Factory destructive testing SOP (factory QMS controlled document WI-QC-DS-2026-001, V1.0): sampling at first-article inspection and periodic in-production intervals draws three finished units plus one fabric offcut roll per sample set, each unit with a dedicated role (material, process, structure) and bound traceability records. Faza 1 obuhvaća testove ljuštenja premaza, bušenja pod pritiskom i hladnog savijanja; stupanj 2 pokriva 55°C / 1.5× Pw 48-satno puzanje i pojačani prasak; stupanj 3 pokriva 72-satno 100% preopterećenje vodom, 150 kg opterećenje ruba, 500 udaraca klatna i destruktivna ispitivanja ventila/odvoda. Kvarovi se usmjeravaju dijagnostičkom matricom na vlasništvo nad materijalom (IQC), procesom (IPQC) ili dizajnom (R&D) s CAPA izdanim unutar 48 sati.'

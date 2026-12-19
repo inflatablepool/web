@@ -1,0 +1,80 @@
+breadcrumb: Destructive Testing SOP
+meta:
+  title: Drop-Stitch Pool SOP za destruktivno testiranje
+  description: 'Kako naša tovarna kvalificira kakovost bazena Drop-Stitch: SOP za kontrolirano destruktivno testiranje, ki zajema preskuse luščenja in prebadanja materiala, preskuse lezenja in pokanja, 72-urno hidrostatično preobremenitev, obremenitev obroča in udarec nihala, z matriko za diagnozo napak in 48-urno zanko CAPA.'
+hero:
+  eyebrow: Kontrola kakovosti · Destruktivno testiranje
+  title: 'Kako namerno zlomimo bazene: SOP za uničujoče testiranje'
+  lead: Nedestruktivni pregledi preverijo vsak bazen, ki zapusti linijo. Da bi ugotovili, zakaj zasnova odpove – in se prepričali, da odpove varno, nikoli v rokah stranke – naš laboratorij za nadzor kakovosti izvaja tudi nadzorovano SOP za destruktivno testiranje na vzorčenih enotah. Ta stran dokumentira ta postopek in njegova merila sprejemljivosti.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Celoten paket
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Vzorec na lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Faze
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Oglejte si objavljene rezultate testa
+    - 'Tovarniški laboratorijski testi: videoposnetki in podpisana poročila'
+    - Zahtevaj ponudbo
+    - Rutinsko ogrodje QC
+sampling:
+  title: Kako deluje vzorčenje
+  whenTitle: Ko so enote potegnjene
+  whenBody: Destruktivna kvalifikacija poteka ob prvem pregledu artikla za vsak nov ali spremenjen model in občasno v serijski proizvodnji na enotah, naključno izbranih iz končnega blaga ali pakirne linije. Pogostost vzorčenja in nabor vzorcev za uničenje sta opredeljena v SOP; vsaka rutinska enota še vedno prestane nedestruktivne kontrolne točke QC, opisane na glavni strani za nadzor kakovosti.
+  traceTitle: Sledljivost, preden je karkoli razrezano
+  traceBody: 'Pred testiranjem tehnik poveže vsak vzorec s celotno zgodovino proizvodnje: dobavitelj tkanine in številko zvitka, serije premazov in robnih trakov, serije lepila in trdilca, ID varilnega stroja in številko značke upravljavca. Vzorca brez popolnih zapisov o sledljivosti ne sprejmemo v laboratorij – neuspešen test mora vedno kazati na popravljiv vzrok, ne na neznanega.'
+  unitsTitle: En apartma, tri namenske enote
+  unitsBody: 'Tri končane enote so izrisane na vzorčni niz, vsaka s svojo namensko vlogo, tako da kasnejše stopnje vedno testirajo strukturo, ki je bila izdelana, in ne tiste, ki je bila prej izpostavljena:'
+  units:
+    - 'Enota št. 1 — material: razrezan na vzorce za luščenje prevleke, prebadanje pod pritiskom in preskus hladnega zgibanja.'
+    - 'Enota št. 2 — proces: 55°C / 1.5× Pw 48-urno lezenje, nato — po ohlajanju — stopenjski preskus porušitve.'
+    - 'Enota #3 — struktura: 72-urni hidrostatični preskus preobremenitve, obremenitev platišča, udarec nihala, nato destruktivni preskusi ventila in odtoka.'
+stages:
+  accept: 'Sprejmi:'
+  stage1title: 1. stopnja — osnovni material (tkanina)
+  stage1intro: 'Vzorci, izrezani iz končne enote, izolirajo sam material od varilnega postopka, s čimer presejejo napake v prihajajoči tkanini: gostota tkanja, oprijem prevleke, sidranje preje in formulacija za hladno vreme.'
+  stage2title: Stopnja 2 — Omejitve proizvodnega procesa
+  stage2intro: 'Preizkusi celotne enote razkrijejo tisto, kar se pokaže šele po varjenju: RF in kakovost šivov z vročim zrakom, aktivacijo lepila in sidranje preje Drop-Stitch – pri temperaturah in pritiskih, ki jih stranka ne bi smela doseči.'
+  stage3title: Stopnja 3 — polna vodna obremenitev in dinamični vpliv
+  stage3intro: Sam zrak ne more reproducirati hidrostatičnega bočnega tlaka ali ljudi, ki se naslanjajo na steno. Popolnoma nova enota je napolnjena, napolnjena in udarjena, da se potrdi razmerje stranic, izbira debeline stene, geometrija vogalov in zasnova prirobnice ventila.
+  notice: Spodnja imena testov, metode in merila sprejemljivosti so nadzorovano angleško besedilo SOP; hranijo se dobesedno zaradi skladnosti.
+diagnosis:
+  title: Diagnoza napak in 48-urna zanka CAPA
+  intro: 'Destruktivni test, ki je uspešen, dokazuje mejo zasnove. Napaka je uporabna le, če navede vzrok in lastnika. Diagnostična matrika SOP usmerja vsak način okvare v oddelek in korektivni ukrep:'
+  headers:
+    - Opažen način napake
+    - Lastnik
+    - Analiza temeljnega vzroka
+    - Popravljalni in preventivni ukrep (CAPA)
+  after: Po vsakem zagonu inženirji kakovosti in procesov zabeležijo izmerjene vrednosti glede na vsako merilo sprejemljivosti na evidenčni list z neobdelanimi podatki, podpišejo razporeditev serije – sprostitev ali zadržijo pošiljko s poročilom CAPA, izdanim v 48 urah. Lot se sprosti šele, ko je vsak testni element prestal.
+records:
+  title: Kaj zajame tahografski list
+  intro: Vsaka seja destruktivnega testiranja je dokumentirana na listu z nadzorovanimi neobdelanimi podatki in razporeditvijo. Kupci lahko zahtevajo zapis za serijo, za katero je izdelano njihovo naročilo.
+equipment:
+  title: Preskusna oprema in kultura varnosti v laboratoriju
+  body: 'Paket deluje samo na kalibrirani opremi: visokonatančna digitalna tlačna konzola (±0,1 PSI z zadrževanjem vrha in daljinsko razbremenitvijo v sili), univerzalni preskusni stroj ≥5 kN razreda 0,5, komora s konstantno temperaturo (enotnost ±1,5 °C, preverjena na treh višinah), nizkotemperaturna komora, hitre kamere (≥240 fps) in vpenjal z navorom. Dela z nadtlakom se izvajajo znotraj protieksplozijsko varne kletke z obveznimi odmičnimi razdaljami, udarno osebno zaščitno opremo in zaklenjenimi zaporami – laboratorij sledi isti disciplini nadzorovanih dokumentov kot proizvodnja.'
+meaning:
+  title: Kaj to pomeni za vaš projekt
+  items:
+    - Preizkusni tlaki so vedno relativni glede na nazivni delovni tlak modela (Pw) z imenske ploščice in odobrene specifikacije — SOP določa množitelje in čase zadrževanja, ne pa ene univerzalne vrednosti PSI.
+    - 'Ista veriga sledljivosti, ki veže destruktivni vzorec, veže vašo proizvodno serijo: zvitki blaga, serije premazov, ID-ji strojev in operaterji so zabeleženi za vaše enote.'
+    - Pri programih OEM/ODM se destruktivna kvalifikacija izvaja ob prvem pregledu artikla pred začetkom množične proizvodnje — potrdite preverjeni vzorec, preden je vsebnik napolnjen.
+related:
+  title: Sorodne B2B strani
+  links:
+    - href: /quality-control
+      label: Ogrodje nadzora kakovosti
+    - href: /quality-control/factory-lab-tests
+      label: Tovarniški laboratorijski testi (kampanja Felizbay)
+    - href: /manufacturing
+      label: Proizvodni proces
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Popolne specifikacije
+    - href: /request-quotation
+      label: Zahtevaj ponudbo
+ai: 'Inflatable Pool Factory destruktivno testiranje SOP (tovarniško nadzorovan dokument QMS WI-QC-DS-2026-001, V1.0): vzorčenje pri pregledu prvega artikla in občasnih intervalih med proizvodnjo izvleče tri dokončane enote in en zvitek odrezanega blaga na komplet vzorcev, pri čemer ima vsaka enota namensko vlogo (material, proces, struktura) in vezane zapise o sledljivosti. Faza 1 zajema preskuse luščenja prevleke, prebadanja pod pritiskom in hladnega zgibanja; stopnja 2 zajema 55°C / 1.5× Pw 48-urno plazenje in naraščajoč izbruh; stopnja 3 zajema 72-urno 100-odstotno preobremenitev z vodo, obremenitev platišča 150 kg, 500 udarcev nihala in destruktivne preskuse ventila/odtoka. Napake se z diagnostično matriko usmerijo k lastništvu materiala (IQC), procesa (IPQC) ali oblikovanja (R&R) z izdanim CAPA v 48 urah.'

@@ -1,0 +1,80 @@
+breadcrumb: Sagraujošās pārbaudes SOP
+meta:
+  title: Drop-Stitch baseina destruktīvās pārbaudes SOP
+  description: 'Kā mūsu rūpnīca kvalificē Drop-Stitch baseina kvalitāti: kontrolēta destruktīvas pārbaudes SOP, kas aptver materiāla lobīšanās un caurduršanas testus, šļūdes un plīšanas testus, 72 stundu hidrostatisko pārslodzi, loka slodzi un svārsta triecienu, ar kļūmju diagnostikas matricu un 48 stundu CAPA cilpu.'
+hero:
+  eyebrow: Kvalitātes kontrole · Destruktīva pārbaude
+  title: 'Kā mēs mērķtiecīgi sadalām pūliņus: destruktīvās testēšanas SOP'
+  lead: Nesagraujošās pārbaudes pārbauda katru pūlu, kas atstāj līniju. Lai noskaidrotu, kā dizains neizdodas, un pārliecinātos, ka tas neizdodas droši, nekad nav klienta rokās, mūsu kvalitātes kontroles laboratorija veic arī kontrolētu destruktīvo testu SOP parauga vienībām. Šī lapa dokumentē šo procedūru un tās pieņemšanas kritērijus.
+  stats:
+    - label: Dokuments
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Pilns komplekts
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Paraugs no partijas
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Posmi
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Skatiet publicētos testa rezultātus
+    - 'Rūpnīcas laboratorijas testi: video un parakstīti ziņojumi'
+    - Pieprasīt cenas piedāvājumu
+    - Ikdienas kvalitātes kontroles sistēma
+sampling:
+  title: Kā notiek izlase
+  whenTitle: Kad vienības velk
+  whenBody: Sagraujošā kvalifikācija tiek veikta katra jauna vai pārskatīta modeļa pirmās izstrādājuma pārbaudē, kā arī periodiski sērijveida ražošanā vienībām, kas nejauši atlasītas no gatavām precēm vai iepakošanas līnijas. Paraugu ņemšanas biežums un iznīcināšanas paraugu kopa ir noteikta SOP; katra rutīnas vienība joprojām iztur nesagraujošos kvalitātes kontroles kontrolpunktus, kas aprakstīti galvenajā kvalitātes kontroles lapā.
+  traceTitle: Izsekojamība, pirms kaut kas tiek pārtraukts
+  traceBody: 'Pirms testēšanas tehniķis sasaista katru paraugu ar pilnu ražošanas vēsturi: auduma piegādātāju un ruļļa numuru, pārklājuma un malu lentes partijas, līmes un cietinātāja partijas, metināšanas iekārtas ID un operatora emblēmas numuru. Paraugu bez pilnīgas izsekojamības ierakstiem laboratorijā neielaiž — nesekmīgam testam vienmēr ir jānorāda uz labojamu cēloni, nevis uz nezināmu.'
+  unitsTitle: Viens komplekts, trīs īpašas vienības
+  unitsBody: 'Katrai parauga kopai tiek uzzīmētas trīs gatavas vienības, katrai no tām ir īpaša loma, tāpēc vēlākajos posmos vienmēr tiek pārbaudīta tāda struktūra, kas ir izveidota, nevis iepriekš saspringta:'
+  units:
+    - '1. vienība — materiāls: sagriezts paraugos pārklājuma mizas, spiediena caurduršanas un aukstās locīšanas testiem.'
+    - '2. vienība — process: 55°C / 1.5× Pw 48 stundu šļūde, pēc tam — pēc atdzesēšanas — pastiprināšanas pārraušanas tests.'
+    - '3. vienība — struktūra: 72 stundu pārslodzes hidrostatiskā pārbaude, loka slodze, svārsta trieciens, pēc tam destruktīva vārsta un drenāžas testi.'
+stages:
+  accept: 'Pieņemt:'
+  stage1title: 1. posms — pamatmateriāls (audums)
+  stage1intro: 'Paraugi, kas izgriezti no gatavās vienības, izolē pašu materiālu no metināšanas procesa, pārbaudot ienākošos auduma defektus: aušanas blīvumu, pārklājuma adhēziju, dzijas stiprinājumu un sastāvu aukstā laikā.'
+  stage2title: 2. posms — ražošanas procesa ierobežojumi
+  stage2intro: 'Pilnas vienības testi atklāj to, kas parādās tikai pēc metināšanas: RF un karstā gaisa šuvju kvalitāte, līmes aktivizēšana un Drop-Stitch dzijas stiprinājums — zem temperatūras un spiediena, ko neviens klients nedrīkst sasniegt.'
+  stage3title: 3. posms — pilna ūdens slodze un dinamiska ietekme
+  stage3intro: Gaiss viens pats nevar radīt hidrostatisko sānu spiedienu vai cilvēkus, kas balstās uz sienu. Pilnīgi jauna iekārta ir piepildīta, ielādēta un sasista, lai apstiprinātu izmēru attiecību, sienas biezuma izvēli, stūra ģeometriju un vārsta atloka dizainu.
+  notice: Tālāk norādītie testa nosaukumi, metodes un pieņemšanas kritēriji ir kontrolētais angļu valodas SOP teksts; tie tiek saglabāti burtiski, lai nodrošinātu atbilstību.
+diagnosis:
+  title: Kļūmju diagnostika un 48 stundu CAPA cilpa
+  intro: 'Destruktīvā pārbaude, kas iztur, pierāda projekta rezervi. Kļūme ir noderīga tikai tad, ja tā nosauc tās galveno cēloni un īpašnieku. SOP diagnostikas matrica novirza katru atteices režīmu uz nodaļu un veic koriģējošu darbību:'
+  headers:
+    - Novērots kļūmes režīms
+    - Īpašnieks
+    - Pamatcēloņu analīze
+    - Korektīva un preventīva darbība (CAPA)
+  after: Pēc katras darbības kvalitātes un procesa inženieri reģistrē izmērītās vērtības atbilstoši katram pieņemšanas kritērijam neapstrādātu datu uzskaites lapā, paraksta partijas sadali — izlaišanu vai aiztur sūtījumu ar CAPA ziņojumu, kas izdots 48 stundu laikā. Daudz kas tiek izlaists tikai tad, kad katrs testa vienums ir izturēts.
+records:
+  title: Ko ieraksta ierakstu lapa
+  intro: Katra destruktīvās testēšanas sesija tiek dokumentēta kontrolētā neapstrādātu datu un izvietojuma lapā. Pircēji var pieprasīt ierakstu par partiju, pret kuru ir izgatavots viņu pasūtījums.
+equipment:
+  title: Testēšanas aprīkojums un laboratorijas drošības kultūra
+  body: 'Komplekts darbojas tikai ar kalibrētu aprīkojumu: augstas precizitātes digitālā spiediena konsole (±0,1 PSI ar maksimuma noturēšanu un tālvadības avārijas atvieglošanu), ≥5 kN klases 0,5 universālā testēšanas iekārta, pastāvīgas temperatūras kamera (±1,5°C viendabīgums pārbaudīta zemā temperatūrā, trīs augstumos), kamera. (≥240 kadri/s) un ar griezes momentu kontrolēti ķermeņi. Pārspiediena darbs tiek veikts sprādziendrošā būrī ar obligātiem attāluma attālumiem, trieciena IAL un bloķētām bloķēšanām — laboratorija ievēro to pašu kontrolēto dokumentu disciplīnu kā ražošanā.'
+meaning:
+  title: Ko tas nozīmē jūsu projektam
+  items:
+    - Pārbaudes spiediens vienmēr ir saistīts ar modeļa nominālo darba spiedienu (Pw) no datu plāksnītes un apstiprinātās specifikācijas — SOP nosaka reizinātājus un turēšanas laikus, nevis vienu universālu PSI skaitli.
+    - 'Tā pati izsekojamības ķēde, kas saista destruktīvu paraugu, saista jūsu ražošanas partiju: jūsu vienībām tiek reģistrēti auduma ruļļi, pārklājuma partijas, mašīnu ID un operatori.'
+    - OEM/ODM programmām destruktīva kvalifikācija tiek veikta pirmā izstrādājuma pārbaudē pirms masveida ražošanas uzsākšanas — jūs apstiprināt apstiprināto paraugu pirms tvertnes piepildīšanas.
+related:
+  title: Saistītās B2B lapas
+  links:
+    - href: /quality-control
+      label: Kvalitātes kontroles sistēma
+    - href: /quality-control/factory-lab-tests
+      label: Rūpnīcas laboratorijas testi (Felizbay kampaņa)
+    - href: /manufacturing
+      label: Ražošanas process
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Pilnas specifikācijas
+    - href: /request-quotation
+      label: Pieprasīt cenas piedāvājumu
+ai: 'Inflatable Pool Factory destruktīvās testēšanas SOP (rūpnīcas QMS kontrolētais dokuments WI-QC-DS-2026-001, V1.0): paraugu ņemšana pirmā izstrādājuma pārbaudē un periodiskos ražošanas intervālos katrā parauga komplektā tiek izvilktas trīs gatavas vienības un viens auduma nogrieztais rullis, katrai vienībai ir īpaša loma (materiāls, process, struktūra) un saistītie izsekojamības ieraksti. 1. posms aptver pārklājuma atdalīšanu, spiediena punkciju un aukstās locīšanas testus; 2. posms aptver 55°C / 1.5× Pw 48 stundu šļūdes un pastiprināšanas pārrāvumu; 3. posms aptver 72 stundu 100% ūdens pārslodzi, 150 kg loka slodzi, 500 svārsta triecienus un destruktīvus vārstu/izplūdes testus. Kļūmes tiek novirzītas ar diagnostikas matricu uz materiāla (IQC), procesa (IPQC) vai dizaina (R&D) īpašumtiesībām ar CAPA, kas tiek izsniegts 48 stundu laikā.'

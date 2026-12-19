@@ -1,0 +1,80 @@
+breadcrumb: Tuhoavan testauksen SOP
+meta:
+  title: Drop-Stitch Pool Destructive Testing SOP
+  description: 'Miten tehtaamme täyttää Drop-Stitch-altaan laadun: valvottu destruktiivinen testaus SOP, joka kattaa materiaalin kuoriutumis- ja puhkaisutestit, virumis- ja murtumistestit, 72 tunnin hydrostaattisen ylikuormituksen, vanteen kuormituksen ja heiluriiskun, vikadiagnoosimatriisin ja 48 tunnin CAPA-silmukan.'
+hero:
+  eyebrow: Laadunvalvonta · Tuhoava testaus
+  title: 'How We Break Pools on Purpose: Destructive Testing SOP'
+  lead: Tuhoamattomat tarkistukset varmistavat jokaisen linjalta lähtevän poolin. Selvittääkseen, kuinka suunnittelu epäonnistuu – ja varmistaakseen, että se epäonnistuu turvallisesti, ei koskaan asiakkaan käsissä – QC-laboratoriomme suorittaa myös kontrolloidun destruktiivisen testauksen SOP-näytteenottoyksiköissä. Tällä sivulla dokumentoidaan tämä menettely ja sen hyväksymiskriteerit.
+  stats:
+    - label: Asiakirja
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Täysi sviitti
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Näyte erää kohden
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Vaiheet
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Katso julkaistut testitulokset
+    - 'Tehdaslaboratoriotestit: videot ja allekirjoitetut raportit'
+    - Pyydä tarjous
+    - Rutine QC Framework
+sampling:
+  title: Kuinka näytteenotto toimii
+  whenTitle: Kun yksiköitä vedetään
+  whenBody: Tuhoava pätevyys suoritetaan jokaisen uuden tai tarkistetun mallin ensikatsastuksessa ja määräajoin sarjatuotannossa valmiista tuotteista tai pakkauslinjalta satunnaisesti poimituilla yksiköillä. Näytteenottotaajuus ja hävitysnäytejoukko määritellään SOP:ssa; jokainen rutiiniyksikkö läpäisee edelleen laadunvalvonnan pääsivulla kuvatut ainetta rikkomattomat laadunvalvontatarkastukset.
+  traceTitle: Jäljitettävyys ennen kuin mitään leikataan
+  traceBody: 'Ennen testausta teknikko sitoo jokaisen näytteen sen koko tuotantohistoriaan: kankaan toimittajan ja rullan numeron, pinnoite- ja reunateippierät, liima- ja koveteerät, hitsauskoneen tunnuksen ja käyttäjätunnuksen. Näytettä, jolla ei ole täydellisiä jäljitettävyystietoja, ei oteta laboratorioon – epäonnistuneen testin on aina osoitettava korjattavissa oleva syy, ei tuntematon.'
+  unitsTitle: Yksi sviitti, kolme omistettua yksikköä
+  unitsBody: 'Näytesarjaa kohden piirretään kolme valmiita yksikköä, joista jokaisella on oma rooli, joten myöhemmissä vaiheissa testataan aina sellaisenaan valmistettua rakennetta, ei aiemmin rasitettua:'
+  units:
+    - 'Yksikkö #1 – materiaali: leikattu näytteiksi pinnoituskuoritusta, paineistettua puhkaisua ja kylmätaittotestejä varten.'
+    - 'Yksikkö #2 — prosessi: 55°C / 1.5× Pw 48 tunnin ryömintä, sitten — jäähdytyksen jälkeen — porrastustesti.'
+    - 'Yksikkö #3 — rakenne: 72 tunnin hydrostaattinen ylikuormitustesti, vanteen kuormitus, heilurin isku, sitten tuhoava venttiili ja tyhjennystestit.'
+stages:
+  accept: 'Hyväksy:'
+  stage1title: Vaihe 1 – Pohjamateriaali (kangas)
+  stage1intro: 'Valmiista yksiköstä leikatut näytteet eristävät materiaalin itse hitsausprosessista ja seulovat sisään tulevat kangasvirheet: kudostiheyden, pinnoitteen tarttuvuuden, langan kiinnityksen ja kylmän sään koostumuksen.'
+  stage2title: Vaihe 2 – Valmistusprosessin rajoitukset
+  stage2intro: 'Koko yksikkötestit paljastavat sen, mikä näkyy vasta hitsauksen jälkeen: RF- ja kuumailmasauman laatu, liiman aktivointi ja Drop-Stitch-langan kiinnitys – lämpötiloissa ja paineissa, joihin asiakkaan ei pitäisi koskaan päästä.'
+  stage3title: Vaihe 3 – Täysi vesikuorma ja dynaaminen vaikutus
+  stage3intro: Ilma ei yksin voi tuottaa hydrostaattista sivupainetta tai seinään nojaavia ihmisiä. Upouusi yksikkö on täytetty, ladattu ja lyöty vahvistamaan muotosuhde, seinäpaksuusvalinta, kulmageometria ja venttiililaipan rakenne.
+  notice: Alla olevat testien nimet, menetelmät ja hyväksymiskriteerit ovat valvottua englanninkielistä SOP-tekstiä; ne säilytetään sanatarkasti noudattamisen varmistamiseksi.
+diagnosis:
+  title: Vikadiagnoosi ja 48 tunnin CAPA-silmukka
+  intro: 'Tuhoava testi, joka läpäisee, todistaa suunnittelumarginaalin. Vika on hyödyllinen vain, kun se nimeää perimmäisen syynsä ja omistajansa. SOP:n diagnostiikkamatriisi reitittää jokaisen vikatilan osastolle ja korjaavaan toimenpiteeseen:'
+  headers:
+    - Vikatila havaittu
+    - Omistaja
+    - Perussyyanalyysi
+    - Korjaavat ja ehkäisevät toimet (CAPA)
+  after: Jokaisen ajon jälkeen laatu- ja prosessiinsinöörit kirjaavat mitatut arvot kutakin hyväksymiskriteeriä vasten raakadata-arkille, allekirjoittavat erän luovutuksen – luovutuksen tai pidättävät lähetyksen CAPA-raportilla, joka annetaan 48 tunnin kuluessa. Paljon vapautuu vasta, kun jokainen testikohde läpäisee.
+records:
+  title: Mitä piirturilevy tallentaa
+  intro: Jokainen destruktiivinen testausistunto dokumentoidaan valvotulle raakadata- ja sijoitusarkille. Ostajat voivat pyytää tietuetta siitä erästä, jota vastaan ​​heidän tilauksensa on valmistettu.
+equipment:
+  title: Testilaitteet ja laboratorion turvallisuuskulttuuri
+  body: 'Sviitti toimii vain kalibroiduilla laitteilla: erittäin tarkka digitaalinen painekonsoli (±0,1 PSI huippupitolla ja kaukohätäapu), ≥5 kN luokan 0,5 yleistestauskone, vakiolämpötilakammio (±1,5 °C tasaisuus todennettu kolmella korkeudella), kamera matalalla ja korkealla lämpötilalla. (≥240 fps) ja vääntömomenttiohjatut valaisimet. Ylipainetyöt suoritetaan räjähdyssuojatussa häkissä, jossa on pakolliset erotusetäisyydet, iskusuojaimet ja lukitut lukitukset – laboratorio noudattaa samaa valvottua dokumentaatiota kuin tuotannossa.'
+meaning:
+  title: Mitä tämä tarkoittaa projektillesi
+  items:
+    - Testipaineet ovat aina suhteessa mallin nimelliseen työpaineeseen (Pw) tyyppikilvestä ja hyväksytyistä teknisistä tiedoista – SOP määrittelee kertoimet ja pitoajat, ei yksi yleinen PSI-luku.
+    - 'Sama jäljitettävyysketju, joka sitoo tuhoavan näytteen, sitoo tuotantoeräsi: kangasrullat, päällystyserät, koneen tunnukset ja käyttäjät tallennetaan yksiköillesi.'
+    - OEM/ODM-ohjelmissa tuhoava pätevyys suoritetaan ensimmäisen artikkelin tarkastuksessa ennen massatuotannon alkamista – hyväksyt validoidun näytteen ennen kuin säiliö täytetään.
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  links:
+    - href: /quality-control
+      label: Laadunvalvontakehys
+    - href: /quality-control/factory-lab-tests
+      label: Tehdaslaboratoriotestit (Felizbay-kampanja)
+    - href: /manufacturing
+      label: Valmistusprosessi
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Täydelliset tekniset tiedot
+    - href: /request-quotation
+      label: Pyydä tarjous
+ai: 'Inflatable Pool Factory destruktiivinen testaus SOP (tehtaan QMS-ohjattu asiakirja WI-QC-DS-2026-001, V1.0): näytteenotto ensimmäisen artikkelin tarkastuksessa ja määräajoin tuotannon aikaväleillä ottaa kolme valmiista yksikköä ja yhden kankaan leikkausrullan näytesarjaa kohden, jokaisella yksiköllä on oma rooli (materiaali, prosessi, rakenne) ja sidotut jäljitettävyystietueet. Vaihe 1 kattaa pinnoitteen kuorimisen, paineistetun puhkaisun ja kylmätaittotestit; vaihe 2 kattaa 55°C / 1.5× Pw 48 tunnin ryömintä- ja nostopurskeen; Vaihe 3 kattaa 72 tunnin 100 % vesiylikuormituksen, 150 kg vanteen kuormituksen, 500 heiluriiskua ja tuhoavat venttiili/tyhjennystestit. Viat reititetään diagnostisen matriisin avulla materiaalin (IQC), prosessin (IPQC) tai suunnittelun (R&D) omistajuuteen CAPA:lla 48 tunnin kuluessa.'

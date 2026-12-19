@@ -1,0 +1,80 @@
+breadcrumb: SOP deštruktívneho testovania
+meta:
+  title: Drop-Stitch SOP deštruktívneho testovania bazénov
+  description: 'Ako naša továreň kvalifikuje kvalitu bazéna Drop-Stitch: kontrolované deštruktívne testovanie SOP zahŕňajúce testy odlupovania a prepichnutia materiálu, testy tečenia a roztrhnutia, 72-hodinové hydrostatické preťaženie, zaťaženie okraja a náraz kyvadla s maticou diagnostiky porúch a 48-hodinovou slučkou CAPA.'
+hero:
+  eyebrow: Kontrola kvality · Deštruktívne testovanie
+  title: 'Ako účelovo rozbíjame bazény: SOP pre deštruktívne testovanie'
+  lead: Nedeštruktívne kontroly overia každú oblasť, ktorá opustí linku. Aby sme zistili, ako dizajn zlyhá – a ubezpečili sa, že zlyhá bezpečne, nikdy nie v rukách zákazníka – naše laboratórium kontroly kvality tiež vykonáva kontrolované deštruktívne testovanie SOP na vzorkách jednotiek. Táto stránka dokumentuje tento postup a jeho akceptačné kritériá.
+  stats:
+    - label: Dokument
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Kompletný balík
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Vzorka na šaržu
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Etapy
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Pozrite si zverejnené výsledky testov
+    - 'Továrenské laboratórne testy: Videá a podpísané správy'
+    - Požiadajte o cenovú ponuku
+    - Rutinný rámec kontroly kvality
+sampling:
+  title: Ako funguje vzorkovanie
+  whenTitle: Keď sú jednotky vytiahnuté
+  whenBody: Deštruktívna kvalifikácia prebieha pri prvej kontrole výrobku pre každý nový alebo revidovaný model a pravidelne v sériovej výrobe na jednotkách náhodne vybraných z hotových výrobkov alebo baliacej linky. Frekvencia odberu vzoriek a súbor vzoriek ničenia sú definované v SOP; každá rutinná jednotka stále prechádza nedeštruktívnymi kontrolnými bodmi kontroly kvality popísanými na hlavnej stránke kontroly kvality.
+  traceTitle: Vysledovateľnosť predtým, ako sa čokoľvek vyreže
+  traceBody: 'Pred testovaním technik spojí každú vzorku s jej úplnou históriou výroby: dodávateľom tkaniny a číslom kotúča, šaržou náteru a okrajovej pásky, šaržou lepidla a tvrdidla, ID zváracieho stroja a číslom odznaku operátora. Vzorka bez úplných záznamov o sledovateľnosti nie je prijatá do laboratória – neúspešný test musí vždy poukazovať na opraviteľnú príčinu, nie na neznámu.'
+  unitsTitle: Jeden apartmán, tri vyhradené jednotky
+  unitsBody: 'Na každý súbor vzoriek sa nakreslia tri hotové jednotky, pričom každá z nich má vyhradenú úlohu, takže v neskorších fázach sa vždy testuje vytvorená konštrukcia, nie predtým namáhaná:'
+  units:
+    - 'Jednotka č. 1 – materiál: narezaný na vzorky na test odlupovania povlaku, tlakového prepichnutia a ohýbania za studena.'
+    - 'Jednotka č. 2 — proces: 55°C / 1.5× Pw 48-hodinové tečenie, potom — po ochladení — postupný nárazový test.'
+    - 'Jednotka č. 3 – štruktúra: 72-hodinový hydrostatický test preťaženia, zaťaženie ráfika, náraz kyvadla, potom deštruktívne testy ventilu a vypúšťania.'
+stages:
+  accept: 'Prijať:'
+  stage1title: Fáza 1 – Základný materiál (látka)
+  stage1intro: 'Vzorky vyrezané z hotového celku izolujú samotný materiál od procesu zvárania, preverujú chyby prichádzajúcej tkaniny: hustotu väzby, priľnavosť povlaku, ukotvenie priadze a formuláciu do chladného počasia.'
+  stage2title: 2. etapa – limity výrobného procesu
+  stage2intro: 'Testy celej jednotky odhaľujú to, čo sa ukáže až po zváraní: kvalita RF a teplovzdušného švu, aktivácia lepidla a ukotvenie priadze Drop-Stitch – pri teplotách a tlakoch, ktoré by žiadny zákazník nikdy nemal dosiahnuť.'
+  stage3title: Fáza 3 – Úplné zaťaženie vodou a dynamický vplyv
+  stage3intro: Samotný vzduch nedokáže reprodukovať hydrostatický bočný tlak alebo ľudí opierajúcich sa o stenu. Úplne nová jednotka je naplnená, nabitá a vyrazená, aby sa overil pomer strán, výber hrúbky steny, geometria rohov a dizajn príruby ventilu.
+  notice: Názvy testov, metódy a akceptačné kritériá uvedené nižšie sú riadený anglický text SOP; sú uchovávané doslovne kvôli dodržiavaniu.
+diagnosis:
+  title: Diagnostika zlyhania a 48-hodinová slučka CAPA
+  intro: 'Deštruktívna skúška, ktorá prebehne úspešne, dokazuje konštrukčnú rezervu. Zlyhanie je užitočné len vtedy, keď pomenuje svoju hlavnú príčinu a vlastníka. Diagnostická matica SOP nasmeruje každý chybový režim na oddelenie a vykoná nápravné opatrenie:'
+  headers:
+    - Pozorovaný režim zlyhania
+    - Vlastník
+    - Analýza hlavných príčin
+    - Nápravné a preventívne opatrenia (CAPA)
+  after: Po každom spustení zaznamenajú inžinieri kvality a procesov namerané hodnoty podľa každého akceptačného kritéria na záznamový list s nespracovanými údajmi, odpíšu dispozíciu šarže – uvoľnenie alebo zadržia zásielku so správou CAPA vydanou do 48 hodín. Veľa sa uvoľní až vtedy, keď prejde každá testovaná položka.
+records:
+  title: Čo zachytáva záznamový hárok
+  intro: Každá relácia deštruktívneho testovania je zdokumentovaná na riadenom hárku nespracovaných údajov a dispozičného listu. Kupujúci si môžu vyžiadať záznam o šarži, podľa ktorej sa ich objednávka vyrába.
+equipment:
+  title: Testovacie vybavenie a kultúra bezpečnosti v laboratóriu
+  body: 'Súprava funguje iba na kalibrovanom zariadení: vysoko presná digitálna tlaková konzola (±0,1 PSI s funkciou špičkovej ochrany a diaľkovým núdzovým odľahčením), univerzálny testovací stroj ≥5 kN triedy 0,5, komora s konštantnou teplotou (rovnomernosť ±1,5°C overená v troch výškach), komora s nízkou teplotou a 2 úrovňami krútiaceho momentu f ≥ s vysokým stupňom za sekundu zariadenia. Pretlaková práca sa vykonáva v klietke odolnej voči výbuchu s povinnými odstupovými vzdialenosťami, nárazovým OOP a uzamknutým blokovaním – laboratórium dodržiava rovnakú disciplínu riadených dokumentov ako výroba.'
+meaning:
+  title: Čo to znamená pre váš projekt?
+  items:
+    - Skúšobné tlaky sú vždy relatívne k menovitému pracovnému tlaku modelu (Pw) z typového štítku a schválenej špecifikácie – SOP definuje multiplikátory a časy výdrže, nie jednu univerzálnu hodnotu PSI.
+    - 'Rovnaký reťazec vysledovateľnosti, ktorý viaže deštruktívnu vzorku, viaže vašu výrobnú šaržu: rolky látok, šarže náterov, ID strojov a operátorov sú zaznamenané pre vaše jednotky.'
+    - Pre programy OEM/ODM prebieha deštruktívna kvalifikácia pri kontrole prvého výrobku pred začatím sériovej výroby – overenú vzorku schválite pred naplnením nádoby.
+related:
+  title: Súvisiace stránky B2B
+  links:
+    - href: /quality-control
+      label: Rámec kontroly kvality
+    - href: /quality-control/factory-lab-tests
+      label: Továrenské laboratórne testy (Kampaň Felizbay)
+    - href: /manufacturing
+      label: Výrobný proces
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Úplné špecifikácie
+    - href: /request-quotation
+      label: Požiadajte o cenovú ponuku
+ai: 'SOP deštruktívneho testovania Inflatable Pool Factory (riadený dokument QMS z výroby WI-QC-DS-2026-001, V1.0): odber vzoriek pri kontrole prvého výrobku a periodických intervaloch vo výrobe vytiahne tri hotové jednotky plus jednu rolku odrezanej látky na sadu vzoriek, pričom každá jednotka má vyhradenú úlohu (materiál, proces, štruktúra) a zviazané záznamy o sledovateľnosti. Fáza 1 zahŕňa skúšky odlupovania náteru, tlakové prepichnutie a skúšky ohybu za studena; stupeň 2 kryty 55°C / 1.5× Pw 48-hodinové dotvarovanie a stupňovanie; Stupeň 3 zahŕňa 72-hodinové 100% preťaženie vodou, zaťaženie ráfika 150 kg, 500 nárazov kyvadla a deštruktívne testy ventilov/vypúšťania. Poruchy sú smerované diagnostickou maticou do vlastníctva materiálu (IQC), procesu (IPQC) alebo dizajnu (R&D) s CAPA vydaným do 48 hodín.'

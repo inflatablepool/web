@@ -1,0 +1,80 @@
+breadcrumb: SOP voor destructief testen
+meta:
+  title: Drop-Stitch Pool Destructief testen SOP
+  description: 'Hoe onze fabriek de kwaliteit van het Drop-Stitch-zwembad kwalificeert: een gecontroleerde destructieve test-SOP voor afpel- en doorpriktests voor bekledingsmateriaal, kruip- en barsttests, 72 uur durende hydrostatische overbelasting, randbelasting en slingerimpact, met een storingsdiagnosematrix en een 48 uur durende CAPA-lus.'
+hero:
+  eyebrow: Kwaliteitscontrole · Destructief testen
+  title: 'Hoe we pools doelbewust kapot maken: de destructieve test-SOP'
+  lead: Niet-destructieve controles verifiëren elke pool die de lijn verlaat. Om erachter te komen hoe het ontwerp faalt – en ervoor te zorgen dat het veilig faalt, en nooit in de handen van de klant – voert ons QC-laboratorium ook gecontroleerde destructieve tests uit op bemonsterde eenheden. Deze pagina documenteert die procedure en de acceptatiecriteria ervan.
+  stats:
+    - label: Document
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Volledige suite
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Monster per partij
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Fases
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Zie de gepubliceerde testresultaten
+    - "Fabriekslaboratoriumtests: video's en ondertekende rapporten"
+    - Vraag een offerte aan
+    - Routine QC-framework
+sampling:
+  title: Hoe sampling werkt
+  whenTitle: Wanneer eenheden worden getrokken
+  whenBody: Destructieve kwalificatie wordt uitgevoerd bij de eerste artikelinspectie voor elk nieuw of herzien model, en periodiek in serieproductie op willekeurig getrokken eenheden uit eindproducten of de verpakkingslijn. De bemonsteringsfrequentie en de vernietigingsmonsterset worden gedefinieerd in de SOP; elke routine-eenheid passeert nog steeds de niet-destructieve QC-controlepunten die worden beschreven op de hoofdpagina voor kwaliteitscontrole.
+  traceTitle: Traceerbaarheid voordat er iets wordt gesneden
+  traceBody: 'Vóór het testen koppelt de technicus elk monster aan de volledige productiegeschiedenis: stofleverancier en rolnummer, partijen coating en randtape, partijen lijm en verharder, lasmachine-ID en het badgenummer van de operator. Een monster zonder volledige traceerbaarheidsgegevens wordt niet toegelaten tot het laboratorium; een mislukte test moet altijd wijzen op een corrigeerbare oorzaak, niet op een onbekende.'
+  unitsTitle: Eén suite, drie speciale units
+  unitsBody: 'Per voorbeeldset worden drie voltooide eenheden getekend, elk met een specifieke rol, zodat latere stadia altijd een structuur testen zoals deze is geproduceerd, en niet een eerder benadrukte structuur:'
+  units:
+    - 'Unit nr. 1 — materiaal: in monsters gesneden voor testen van het afpellen van de coating, doorprikken onder druk en koudvouwen.'
+    - 'Unit #2 — proces: 55°C / 1.5× Pw kruip van 48 uur, daarna — na afkoelen — de step-up burst-test.'
+    - 'Unit #3 — structuur: 72 uur durende hydrostatische overbelastingstest, velgbelasting, slingerimpact, vervolgens destructieve klep- en afvoertests.'
+stages:
+  accept: 'Accepteren:'
+  stage1title: Fase 1 — Basismateriaal (stof)
+  stage1intro: 'Examples gesneden uit een voltooide eenheid isoleren het materiaal zelf van het lasproces, waardoor binnenkomende weefseldefecten worden gescreend: weefdichtheid, coatinghechting, garenverankering en formulering voor koud weer.'
+  stage2title: Fase 2 — Grenzen van het productieproces
+  stage2intro: 'Tests met volledige eenheden laten zien wat pas zichtbaar wordt na het lassen: RF- en heteluchtnaadkwaliteit, lijmactivering en Drop-Stitch-garenverankering - onder temperaturen en drukken die geen enkele klant ooit zou mogen bereiken.'
+  stage3title: Fase 3 — Volledige waterbelasting en dynamische impact
+  stage3intro: Lucht alleen kan geen hydrostatische zijdruk of mensen die tegen de muur leunen reproduceren. Een gloednieuwe unit wordt gevuld, geladen en geslagen om de aspectverhouding, de selectie van de wanddikte, de hoekgeometrie en het ontwerp van de klepflens te valideren.
+  notice: De onderstaande testnamen, methoden en acceptatiecriteria zijn de gecontroleerde Engelse SOP-tekst; ze worden woordelijk weergegeven voor naleving.
+diagnosis:
+  title: Foutdiagnose en de 48-uurs CAPA-lus
+  intro: 'Een destructieve test die slaagt, bewijst de ontwerpmarge. Een storing is alleen nuttig als de hoofdoorzaak en de eigenaar ervan worden vermeld. De diagnostische matrix van de SOP stuurt elke storingsmodus naar een afdeling en een corrigerende actie:'
+  headers:
+    - Foutmodus waargenomen
+    - Eigenaar
+    - Analyse van de hoofdoorzaken
+    - Corrigerende en preventieve maatregelen (CAPA)
+  after: Na elke run registreren kwaliteits- en procesingenieurs de gemeten waarden ten opzichte van elk acceptatiecriterium op een registratieblad met onbewerkte gegevens, tekenen ze een partijdispositie af - geven ze vrij of houden ze de verzending vast met een CAPA-rapport dat binnen 48 uur wordt uitgegeven. Veel komt pas vrij als elk testitem slaagt.
+records:
+  title: Wat het registratieblad vastlegt
+  intro: Elke destructieve testsessie wordt gedocumenteerd op een gecontroleerde ruwe data en dispositieblad. Kopers kunnen de gegevens opvragen voor de partij waarvoor hun bestelling is geproduceerd.
+equipment:
+  title: Testapparatuur en laboratoriumveiligheidscultuur
+  body: "De suite draait uitsluitend op gekalibreerde apparatuur: een zeer nauwkeurige digitale drukconsole (±0,1 PSI met piek-hold en noodverlichting op afstand), een universele testmachine van ≥5 kN klasse 0,5, een kamer met constante temperatuur (±1,5°C uniformiteit geverifieerd op drie hoogtes), een lage temperatuur kamer, hogesnelheidscamera's (≥240 fps) en koppelgestuurde armaturen. Overdrukwerk wordt uitgevoerd in een explosieveilige kooi met verplichte afstanden, impact-PBM's en vergrendelde vergrendelingen. Het laboratorium volgt dezelfde discipline met gecontroleerde documenten als de productie."
+meaning:
+  title: Wat dit betekent voor uw project
+  items:
+    - Testdrukken zijn altijd gerelateerd aan de nominale werkdruk (Pw) van het model op het typeplaatje en de goedgekeurde specificatie - de SOP definieert vermenigvuldigers en houdtijden, niet één universeel PSI-cijfer.
+    - "Dezelfde traceerbaarheidsketen die een destructief monster bindt, is ook bindend voor uw productiepartij: stofrollen, coatingpartijen, machine-ID's en operators zijn geregistreerd voor uw eenheden."
+    - Voor OEM/ODM-programma's wordt de destructieve kwalificatie uitgevoerd bij de inspectie van het eerste artikel voordat de massaproductie begint. U keurt het gevalideerde monster goed voordat de container wordt gevuld.
+related:
+  title: Gerelateerde B2B-pagina's
+  links:
+    - href: /quality-control
+      label: Kwaliteitsbeheersingskader
+    - href: /quality-control/factory-lab-tests
+      label: Fabriekslaboratoriumtests (Felizbay-campagne)
+    - href: /manufacturing
+      label: Productieproces
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /products/specs#pressure
+      label: Volledige specificaties
+    - href: /request-quotation
+      label: Vraag een offerte aan
+ai: 'Inflatable Pool Factory destructief testen SOP (door de fabriek QMS gecontroleerd document WI-QC-DS-2026-001, V1.0): bemonstering bij inspectie van het eerste artikel en periodieke in-productie-intervallen trekt drie voltooide eenheden plus één afgesneden stofrol per monsterset, elke eenheid met een specifieke rol (materiaal, proces, structuur) en gebonden traceerbaarheidsrecords. Fase 1 omvat het afpellen van coatings, doorprikken onder druk en koudvouwtests; fase 2 omvat 55°C / 1.5× Pw 48 uur durende kruip en step-up burst; Fase 3 omvat 72 uur 100% wateroverbelasting, 150 kg velgbelasting, 500 slingerstoten en destructieve klep-/afvoertests. Storingen worden via een diagnostische matrix doorgestuurd naar materiaal- (IQC), proces- (IPQC) of ontwerp- (R&D) eigendom, waarbij CAPA binnen 48 uur wordt uitgegeven.'

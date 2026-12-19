@@ -1,0 +1,80 @@
+breadcrumb: SOP Ujian Merosakkan
+meta:
+  title: SOP Ujian Memusnah Kolam Drop-Stitch
+  description: 'Cara kilang kami melayakkan kualiti kolam Drop-Stitch: SOP ujian pemusnah terkawal meliputi ujian pengelupasan dan tusukan bahan, ujian rayapan dan pecah, beban hidrostatik 72 jam, beban rim dan kesan bandul, dengan matriks diagnosis kegagalan dan gelung CAPA 48 jam.'
+hero:
+  eyebrow: Kawalan Kualiti · Ujian Memusnahkan
+  title: 'Cara Kami Memecah Kumpulan Atas Tujuan: SOP Ujian Merosakkan'
+  lead: Pemeriksaan tidak merosakkan mengesahkan setiap kumpulan yang meninggalkan baris. Untuk mengetahui cara reka bentuk gagal — dan memastikan ia gagal dengan selamat, tidak pernah di tangan pelanggan — makmal QC kami juga menjalankan SOP ujian merosakkan terkawal pada unit sampel. Halaman ini mendokumenkan prosedur itu dan kriteria penerimaannya.
+  stats:
+    - label: Dokumen
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Suite penuh
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Sampel setiap lot
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Peringkat
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Lihat Keputusan Ujian yang Diterbitkan
+    - 'Ujian Makmal Kilang: Video & Laporan Ditandatangani'
+    - Minta Sebut Harga
+    - Rangka Kerja QC Rutin
+sampling:
+  title: Cara pensampelan berfungsi
+  whenTitle: Apabila unit ditarik
+  whenBody: Kelayakan yang merosakkan dijalankan pada pemeriksaan artikel pertama untuk setiap model baharu atau yang disemak, dan secara berkala dalam pengeluaran bersiri pada unit yang diambil secara rawak daripada barangan siap atau barisan pembungkusan. Kekerapan pensampelan dan set sampel pemusnahan ditakrifkan dalam SOP; setiap unit rutin masih melepasi pusat pemeriksaan QC yang tidak merosakkan yang diterangkan pada halaman kawalan kualiti utama.
+  traceTitle: Kebolehkesanan sebelum apa-apa dipotong
+  traceBody: 'Sebelum ujian, juruteknik mengikat setiap sampel kepada sejarah pengeluaran penuhnya: pembekal fabrik dan nombor gulungan, lot salutan dan pita tepi, lot pelekat dan pengeras, ID mesin kimpalan dan nombor lencana operator. Sampel tanpa rekod kebolehkesanan yang lengkap tidak dimasukkan ke makmal — ujian yang gagal mesti sentiasa menunjukkan sebab yang boleh diperbetulkan, bukan kepada yang tidak diketahui.'
+  unitsTitle: Satu suite, tiga unit khusus
+  unitsBody: 'Tiga unit siap dilukis bagi setiap set sampel, setiap satu dengan peranan khusus supaya peringkat kemudian sentiasa menguji struktur yang dihasilkan, bukan yang ditekankan sebelum ini:'
+  units:
+    - 'Unit #1 — bahan: dipotong menjadi spesimen untuk kulit salutan, tusukan bertekanan dan ujian lipatan sejuk.'
+    - 'Unit #2 — proses: 55°C / 1.5× Pw rayapan 48 jam, kemudian — selepas menyejukkan — ujian pecah langkah naik.'
+    - 'Unit #3 — struktur: Ujian hidrostatik beban lampau 72 jam, beban rim, hentaman bandul, kemudian ujian injap dan longkang yang merosakkan.'
+stages:
+  accept: 'Terima:'
+  stage1title: Tahap 1 — Bahan asas (kain)
+  stage1intro: 'Spesimen yang dipotong daripada unit siap mengasingkan bahan itu sendiri daripada proses kimpalan, menapis kecacatan fabrik yang masuk: ketumpatan tenunan, lekatan salutan, penambat benang dan formulasi cuaca sejuk.'
+  stage2title: Tahap 2 — Had proses pembuatan
+  stage2intro: 'Ujian unit penuh mendedahkan perkara yang hanya muncul selepas kimpalan: Kualiti jahitan RF dan udara panas, pengaktifan pelekat dan penambat benang Drop-Stitch — di bawah suhu dan tekanan yang tidak boleh dicapai oleh pelanggan.'
+  stage3title: Tahap 3 — Beban air penuh & kesan dinamik
+  stage3intro: Udara sahaja tidak boleh menghasilkan semula tekanan sisi hidrostatik atau orang yang bersandar pada dinding. Unit serba baharu diisi, dimuatkan dan dipukul untuk mengesahkan nisbah aspek, pemilihan ketebalan dinding, geometri sudut dan reka bentuk bebibir injap.
+  notice: Nama ujian, kaedah dan kriteria penerimaan di bawah ialah teks SOP Bahasa Inggeris terkawal; mereka disimpan secara verbatim untuk pematuhan.
+diagnosis:
+  title: Diagnosis kegagalan & gelung CAPA 48 jam
+  intro: 'Ujian merosakkan yang lulus membuktikan margin reka bentuk. Kegagalan hanya berguna apabila ia menamakan punca dan pemiliknya. Matriks diagnostik SOP mengarahkan setiap mod kegagalan ke jabatan dan tindakan pembetulan:'
+  headers:
+    - Mod kegagalan diperhatikan
+    - Pemilik
+    - Analisis punca punca
+    - Tindakan pembetulan & pencegahan (CAPA)
+  after: Selepas setiap larian, jurutera kualiti dan proses mencatatkan nilai yang diukur terhadap setiap kriteria penerimaan pada helaian rekod data mentah, tandatangan pelupusan lot — keluarkan atau tahan penghantaran dengan laporan CAPA yang dikeluarkan dalam masa 48 jam. Banyak hanya dikeluarkan apabila setiap item ujian lulus.
+records:
+  title: Apa yang ditangkap oleh helaian rekod
+  intro: Setiap sesi ujian yang merosakkan didokumenkan pada lembaran data mentah dan pelupusan terkawal. Pembeli boleh meminta rekod untuk lot yang digunakan untuk pesanan mereka.
+equipment:
+  title: Peralatan ujian & budaya keselamatan makmal
+  body: 'Suit ini berjalan pada peralatan yang ditentukur sahaja: konsol tekanan digital berketepatan tinggi (±0.1 PSI dengan pegangan puncak dan pelepasan kecemasan jauh), mesin ujian universal kelas-0.5 ≥5 kN kelas-0.5, ruang suhu malar (keseragaman ±1.5°C disahkan pada tiga ketinggian), ruang suhu rendah 40 (≥2) dan kamera bersuhu rendah (≥2 ps) lekapan terkawal tork. Kerja tekanan berlebihan dilaksanakan di dalam sangkar kalis letupan dengan jarak kebuntuan wajib, PPE impak dan interlock berkunci — makmal mengikut disiplin dokumen terkawal yang sama seperti pengeluaran.'
+meaning:
+  title: Apakah maksud ini untuk projek anda
+  items:
+    - Tekanan ujian sentiasa relatif kepada tekanan kerja berkadar model (Pw) daripada papan nama dan spesifikasi yang diluluskan — SOP mentakrifkan pengganda dan masa penahanan, bukan satu angka PSI universal.
+    - 'Rantai kebolehkesanan yang sama yang mengikat sampel yang merosakkan mengikat lot pengeluaran anda: gulungan fabrik, lot salutan, ID mesin dan operator berada dalam rekod untuk unit anda.'
+    - Untuk program OEM/ODM, kelayakan yang merosakkan dijalankan pada pemeriksaan artikel pertama sebelum pengeluaran besar-besaran bermula — anda meluluskan sampel yang disahkan sebelum bekas diisi.
+related:
+  title: Halaman B2B Berkaitan
+  links:
+    - href: /quality-control
+      label: Rangka Kerja Kawalan Kualiti
+    - href: /quality-control/factory-lab-tests
+      label: Ujian Makmal Kilang (Kempen Felizbay)
+    - href: /manufacturing
+      label: Proses Pengilangan
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Spesifikasi Penuh
+    - href: /request-quotation
+      label: Minta Sebut Harga
+ai: 'SOP ujian merosakkan Inflatable Pool Factory (dokumen terkawal QMS kilang WI-QC-DS-2026-001, V1.0): pensampelan pada pemeriksaan artikel pertama dan selang dalam pengeluaran berkala menarik tiga unit siap ditambah satu gulungan potong fabrik bagi setiap set sampel, setiap unit dengan peranan khusus (bahan, proses, struktur) dan rekod kebolehkesanan terikat. Peringkat 1 meliputi kulit salutan, tusukan bertekanan dan ujian lipatan sejuk; peringkat 2 meliputi 55°C / 1.5× Pw Rayapan 48 jam dan letusan langkah naik; peringkat 3 meliputi 72 jam 100% lebihan air, beban rim 150 kg, 500 hentaman bandul dan ujian injap/saliran yang merosakkan. Kegagalan dihalakan oleh matriks diagnostik kepada bahan (IQC), proses (IPQC) atau pemilikan reka bentuk (R&D) dengan CAPA dikeluarkan dalam masa 48 jam.'

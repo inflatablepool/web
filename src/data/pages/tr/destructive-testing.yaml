@@ -1,0 +1,80 @@
+breadcrumb: Tahribatlı Test SOP'si
+meta:
+  title: Drop-Stitch Havuz Yıkıcı Test SOP'si
+  description: "Fabrikamız Drop-Stitch havuz kalitesini nasıl değerlendiriyor: malzeme soyma ve delme testlerini, sürünme ve patlama testlerini, 72 saatlik hidrostatik aşırı yükü, jant yükünü ve sarkaç etkisini kapsayan, arıza teşhis matrisi ve 48 saatlik CAPA döngüsü içeren kontrollü bir tahribat testi SOP'si."
+hero:
+  eyebrow: Kalite Kontrol · Tahribatlı Test
+  title: "Havuzları Kasıtlı Olarak Nasıl Kırıyoruz: Yıkıcı Test SOP'si"
+  lead: Tahribatsız kontroller, hattan ayrılan her havuzu doğrular. Tasarımın nasıl başarısız olduğunu bulmak ve asla müşterinin elinde olmadan güvenli bir şekilde başarısız olmasını sağlamak için, Kalite Kontrol laboratuvarımız ayrıca numune alınan birimler üzerinde kontrollü bir tahribatlı test SOP'si yürütür. Bu sayfa bu prosedürü ve kabul kriterlerini belgelemektedir.
+  stats:
+    - label: Belge
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Tam süit
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Lot başına örnek
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Aşamalar
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Yayınlanan Test Sonuçlarına Bakın
+    - 'Fabrika Laboratuvar Testleri: Videolar ve İmzalı Raporlar'
+    - Teklif İste
+    - Rutin Kalite Kontrol Çerçevesi
+sampling:
+  title: Örnekleme nasıl çalışır?
+  whenTitle: Birimler çekildiğinde
+  whenBody: Yıkıcı yeterlilik, her yeni veya revize edilmiş model için ilk ürün muayenesinde ve bitmiş ürünlerden veya paketleme hattından rastgele çekilen birimler üzerinde periyodik olarak seri üretimde gerçekleştirilir. Örnekleme sıklığı ve imha örnek seti SOP'ta tanımlanmıştır; her rutin ünite yine de ana kalite kontrol sayfasında açıklanan tahribatsız kalite kontrol kontrol noktalarından geçmektedir.
+  traceTitle: Herhangi bir şey kesilmeden önce izlenebilirlik
+  traceBody: 'Test etmeden önce, teknisyen her numuneyi tam üretim geçmişine bağlar: kumaş tedarikçisi ve rulo numarası, kaplama ve kenar bandı partileri, yapıştırıcı ve sertleştirici partileri, kaynak makinesi kimliği ve operatörün yaka kartı numarası. Tam izlenebilirlik kayıtları olmayan bir numune laboratuvara kabul edilmez; başarısız bir test, bilinmeyen bir nedene değil, her zaman düzeltilebilir bir nedene işaret etmelidir.'
+  unitsTitle: Bir süit, üç özel birim
+  unitsBody: 'Numune seti başına üç bitmiş birim çizilir, her birinin özel bir rolü vardır, böylece daha sonraki aşamalar her zaman önceden vurgulanan bir yapıyı değil, üretilmiş bir yapıyı test eder:'
+  units:
+    - 'Ünite #1 — malzeme: kaplama soyulması, basınçlı delme ve soğuk katlama testleri için numuneler halinde kesilir.'
+    - 'Ünite #2 — süreç: 55°C / 1.5× Pw 48 saatlik sürünme, ardından - soğuduktan sonra - kademeli patlama testi.'
+    - 'Ünite #3 — yapı: 72 saatlik aşırı yük hidrostatik testi, jant yükü, sarkaç darbesi, ardından yıkıcı valf ve drenaj testleri.'
+stages:
+  accept: 'Kabul et:'
+  stage1title: Aşama 1 — Temel malzeme (kumaş)
+  stage1intro: 'Bitmiş bir üniteden kesilen numuneler, malzemenin kendisini kaynak işleminden izole ederek gelen kumaş kusurlarını tarar: dokuma yoğunluğu, kaplama yapışması, iplik sabitlemesi ve soğuk hava formülasyonu.'
+  stage2title: Aşama 2 — Üretim süreci sınırları
+  stage2intro: 'Tam ünite testleri yalnızca kaynak sonrasında ortaya çıkan şeyleri ortaya koyuyor: RF ve sıcak hava dikiş kalitesi, yapışkan aktivasyonu ve Drop-Stitch iplik ankrajı — hiçbir müşterinin asla ulaşamayacağı sıcaklıklar ve basınçlar altında.'
+  stage3title: Aşama 3 — Tam su yükü ve dinamik etki
+  stage3intro: Hava tek başına hidrostatik yan basıncı veya duvara yaslanan insanları üretemez. En boy oranını, duvar kalınlığı seçimini, köşe geometrisini ve valf flanşı tasarımını doğrulamak için yepyeni bir ünite doldurulur, yüklenir ve vurulur.
+  notice: Aşağıdaki test adları, yöntemleri ve kabul kriterleri kontrollü İngilizce SOP metnidir; uyum için kelimesi kelimesine tutulurlar.
+diagnosis:
+  title: Arıza teşhisi ve 48 saatlik CAPA döngüsü
+  intro: "Geçen yıkıcı bir test, tasarım marjını kanıtlar. Bir başarısızlık yalnızca kök nedenini ve sahibini adlandırdığında faydalıdır. SOP'nin teşhis matrisi, her arıza modunu bir departmana ve düzeltici eyleme yönlendirir:"
+  headers:
+    - Arıza modu gözlemlendi
+    - Sahip
+    - Kök neden analizi
+    - Düzeltici ve önleyici faaliyet (CAPA)
+  after: Her çalıştırmanın ardından, kalite ve süreç mühendisleri, her bir kabul kriterine göre ölçülen değerleri bir ham veri kayıt sayfasına kaydeder, parti dağıtımını imzalar - serbest bırakır veya 48 saat içinde yayınlanan bir CAPA raporuyla sevkiyatı durdurur. Pek çok şey ancak her test öğesi başarılı olduğunda yayınlanır.
+records:
+  title: Kayıt sayfasının kaydettiği şey
+  intro: Her tahribatlı test oturumu kontrollü bir ham veri ve değerlendirme sayfasında belgelenir. Alıcılar siparişlerinin üretildiği partinin kaydını talep edebilirler.
+equipment:
+  title: Test ekipmanı ve laboratuvar güvenliği kültürü
+  body: 'Site yalnızca kalibre edilmiş ekipmanla çalışır: yüksek hassasiyetli bir dijital basınç konsolu (tepe tutma ve uzaktan acil durum tahliyesi ile ±0,1 PSI), bir ≥5 kN sınıf-0,5 evrensel test makinesi, bir sabit sıcaklık odası (üç yükseklikte ±1,5°C tekdüzelik doğrulanmıştır), bir düşük sıcaklık odası, yüksek hızlı kameralar (≥240 fps) ve tork kontrollü donanımlar. Aşırı basınç çalışmaları, zorunlu uzak mesafeler, darbeye karşı koruma donanımları ve kilitli kilitler içeren, patlamaya dayanıklı bir kafes içinde gerçekleştirilir; laboratuvar, üretimle aynı kontrollü belge disiplinini izler.'
+meaning:
+  title: Bunun projeniz açısından anlamı nedir?
+  items:
+    - Test basınçları her zaman modelin isim plakasındaki ve onaylı spesifikasyondaki nominal çalışma basıncına (Pw) bağlıdır — SOP, çarpanları ve bekleme sürelerini tanımlar, tek bir evrensel PSI rakamı değil.
+    - 'Yıkıcı bir numuneyi bağlayan aynı izlenebilirlik zinciri, üretim partinizi de bağlar: kumaş ruloları, kaplama partileri, makine kimlikleri ve operatörler birimleriniz için kayıt altındadır.'
+    - OEM/ODM programları için, yıkıcı yeterlilik, seri üretim başlamadan önce ilk ürün muayenesinde gerçekleştirilir; doğrulanmış numuneyi kap doldurulmadan önce onaylarsınız.
+related:
+  title: İlgili B2B Sayfaları
+  links:
+    - href: /quality-control
+      label: Kalite Kontrol Çerçevesi
+    - href: /quality-control/factory-lab-tests
+      label: Fabrika Laboratuvar Testleri (Felizbay Kampanyası)
+    - href: /manufacturing
+      label: Üretim Süreci
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Tüm Özellikler
+    - href: /request-quotation
+      label: Teklif İste
+ai: 'Inflatable Pool Factory tahribatlı test SOP (fabrika QMS kontrollü belge WI-QC-DS-2026-001, V1.0): ilk ürün muayenesinde ve periyodik üretim aralıklarında numune alma, numune seti başına üç bitmiş ünite artı bir kumaş kesim rulosu çeker; her ünitenin özel bir rolü (malzeme, süreç, yapı) ve bağlı izlenebilirlik kayıtları vardır. Aşama 1, kaplama soyulma, basınçlı delme ve soğuk katlama testlerini kapsar; aşama 2, 55°C / 1.5× Pw 48 saatlik kayma ve artan patlamayı kapsar; 3. aşama, 72 saatlik %100 su aşırı yükünü, 150 kg jant yükünü, 500 sarkaç darbesini ve yıkıcı valf/tahliye testlerini kapsar. Arızalar, bir teşhis matrisi aracılığıyla malzeme (IQC), süreç (IPQC) veya tasarım (Ar-Ge) sahipliğine yönlendirilir ve CAPA 48 saat içinde verilir.'

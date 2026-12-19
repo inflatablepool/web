@@ -1,0 +1,80 @@
+breadcrumb: A roncsolásos tesztelés SOP
+meta:
+  title: Drop-Stitch Pool Destructive Testing SOP
+  description: 'Hogyan minősíti gyárunk a Drop-Stitch medenceminőséget: ellenőrzött, roncsolásos tesztelésű SOP, amely lefedi az anyagleválasztási és szúrási teszteket, a kúszási és repedési teszteket, a 72 órás hidrosztatikus túlterhelést, a peremterhelést és az ingaütést, hibadiagnosztikai mátrixszal és 48 órás CAPA hurokkal.'
+hero:
+  eyebrow: Minőségellenőrzés · Romboló tesztelés
+  title: 'How We Break Pools on Purpose: a destruktív tesztelés SOP'
+  lead: A roncsolásmentes ellenőrzések ellenőriznek minden készletet, amely elhagyja a vonalat. Annak érdekében, hogy megtudja, hogyan hibásodik meg a tervezés – és megbizonyosodjon arról, hogy biztonságosan tönkremegy, soha nem az ügyfelek kezében van –, minőségellenőrzési laboratóriumunk ellenőrzött roncsolásos vizsgálati SOP-t is futtat a mintavételezett egységeken. Ez az oldal ezt az eljárást és annak elfogadási feltételeit dokumentálja.
+  stats:
+    - label: Dokumentum
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Teljes lakosztály
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Minta tételenként
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Stádiumok
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Lásd a közzétett teszteredményeket
+    - 'Gyári laboratóriumi tesztek: Videók és aláírt jelentések'
+    - Kérjen árajánlatot
+    - Rutin minőségbiztosítási keretrendszer
+sampling:
+  title: A mintavétel működése
+  whenTitle: Amikor egységeket húznak
+  whenBody: A roncsolásos minősítés minden új vagy átdolgozott modellnél az első cikkvizsgálatkor, sorozatgyártásban pedig időszakonként a késztermékekből vagy a csomagolósorból véletlenszerűen kiválasztott egységeken zajlik. A mintavételi gyakoriság és a megsemmisítési mintakészlet az SOP-ban van meghatározva; minden rutinegység továbbra is átmegy a fő minőség-ellenőrzési oldalon leírt roncsolásmentes minőségellenőrzési pontokon.
+  traceTitle: Nyomon követhetőség, mielőtt bármit megszakítanának
+  traceBody: 'A tesztelés előtt a technikus minden mintát a teljes gyártási előzményhez köt: szövetszállító és tekercsszám, bevonat- és élszalag tételek, ragasztó- és keményítő tételek, hegesztőgép azonosítója és a kezelői jelvény száma. A teljes nyomon követhetőségi feljegyzések nélküli mintát nem engedik be a laboratóriumba – a sikertelen vizsgálatnak mindig javítható okra kell mutatnia, nem pedig ismeretlenre.'
+  unitsTitle: Egy lakosztály, három dedikált egység
+  unitsBody: 'Mintakészletenként három kész egységet rajzolunk ki, mindegyiknek külön szerepe van, így a későbbi szakaszok mindig a gyártott szerkezetet tesztelik, nem pedig egy korábban hangsúlyozottat:'
+  units:
+    - '1. egység – anyag: mintákra vágva a bevonat lehúzásához, nyomás alatti szúráshoz és hideg hajtogatáshoz.'
+    - '2. egység – folyamat: 55°C / 1.5× Pw 48 órás kúszás, majd – lehűlés után – a fokozatos felrobbanási teszt.'
+    - '3. blokk – szerkezet: 72 órás túlterhelési hidrosztatikai vizsgálat, felniterhelés, ingaütés, majd roncsolásos szelep és leeresztő teszt.'
+stages:
+  accept: 'Elfogadás:'
+  stage1title: 1. szakasz – Alapanyag (szövet)
+  stage1intro: 'A kész egységből kivágott minták magát az anyagot izolálják a hegesztési folyamattól, kiszűrik a bejövő szövethibákat: szövés sűrűségét, bevonat tapadását, fonalrögzítést és hideg időjárási összetételt.'
+  stage2title: 2. szakasz – A gyártási folyamat határai
+  stage2intro: 'A teljes egységre vonatkozó tesztek felfedik azt, ami csak hegesztés után látszik: RF és forrólevegős varratminőség, ragasztóaktiválás és Drop-Stitch fonalrögzítés – olyan hőmérsékletek és nyomások alatt, amelyeket az ügyfelek soha nem érhetnek el.'
+  stage3title: 3. szakasz – Teljes vízterhelés és dinamikus hatás
+  stage3intro: A levegő önmagában nem képes reprodukálni a hidrosztatikus oldalnyomást vagy a falnak támaszkodó embereket. A méretarány, a falvastagság kiválasztása, a sarokgeometria és a szelepkarima kialakítása érdekében egy vadonatúj egységet töltenek fel, töltenek be és ütnek.
+  notice: Az alábbi tesztnevek, módszerek és elfogadási kritériumok az ellenőrzött angol SOP szöveg; a megfelelés érdekében szó szerint megőrzik.
+diagnosis:
+  title: Hibadiagnosztika és a 48 órás CAPA hurok
+  intro: 'Egy sikeres roncsolási teszt bizonyítja a tervezési határt. A hiba csak akkor hasznos, ha megnevezi kiváltó okát és tulajdonosát. Az SOP diagnosztikai mátrixa minden meghibásodási módot egy osztályhoz irányít, és egy korrekciós intézkedést hajt végre:'
+  headers:
+    - Hibamód észlelhető
+    - Tulajdonos
+    - A kiváltó ok elemzése
+    - Javító és megelőző intézkedés (CAPA)
+  after: Minden futtatás után a minőség- és folyamatmérnökök a mért értékeket az egyes elfogadási kritériumokhoz képest egy nyers adatrögzítő lapon rögzítik, aláírják a tétel elhelyezését – kiadását, vagy visszatartják a szállítmányt egy 48 órán belül kiadott CAPA-jelentéssel. Sok csak akkor szabadul fel, ha minden tesztelem sikeres.
+records:
+  title: Amit az adatrögzítő lap rögzít
+  intro: Minden roncsolásos tesztelési munkamenetet egy ellenőrzött nyersadat- és elhelyezési lapon dokumentálnak. A vevő kérheti a nyilvántartást arra a tételre vonatkozóan, amelyre a megrendelést előállították.
+equipment:
+  title: Vizsgálóberendezések és laboratóriumi biztonsági kultúra
+  body: 'A programcsomag csak kalibrált berendezésekkel működik: nagy pontosságú digitális nyomáskonzol (±0,1 PSI csúcstartással és távoli vészmentesítéssel), ≥5 kN-os 0,5 osztályú univerzális vizsgálógép, állandó hőmérsékletű kamra (±1,5 °C-os egyenletesség ellenőrzött kamera, három magas hőmérsékleten), alacsony hőmérsékleten és magas hőmérsékleten. (≥240 fps) és nyomatékvezérelt lámpatestek. A túlnyomásos munkákat egy robbanásbiztos ketrecben végzik, kötelező kiállási távolságokkal, ütközési PPE-vel és reteszelt reteszeléssel – a labor ugyanazt az ellenőrzött dokumentációs fegyelmet követi, mint a gyártás.'
+meaning:
+  title: Mit jelent ez az Ön projektje szempontjából?
+  items:
+    - A tesztnyomások mindig a modell névleges üzemi nyomásához (Pw) vonatkoznak az adattáblán és a jóváhagyott specifikációban – az SOP határozza meg a szorzókat és a tartási időket, nem pedig egyetlen univerzális PSI adatot.
+    - 'Ugyanaz a nyomon követhetőségi lánc, amely egy roncsoló mintát köt össze az Ön gyártási tételével: szövettekercsek, bevonattételek, gépazonosítók és kezelők vannak nyilvántartva az egységeknél.'
+    - A OEM/ODM programok esetében a roncsoló minősítés az első cikk-ellenőrzéskor fut le a tömeggyártás megkezdése előtt – Ön jóváhagyja az érvényesített mintát a tartály megtöltése előtt.
+related:
+  title: Kapcsolódó B2B oldalak
+  links:
+    - href: /quality-control
+      label: Minőségellenőrzési keretrendszer
+    - href: /quality-control/factory-lab-tests
+      label: Gyári laboratóriumi tesztek (Felizbay-kampány)
+    - href: /manufacturing
+      label: Gyártási folyamat
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Teljes műszaki adatok
+    - href: /request-quotation
+      label: Kérjen árajánlatot
+ai: 'Inflatable Pool Factory roncsolásos tesztelés SOP (gyári QMS által vezérelt WI-QC-DS-2026-001, V1.0 dokumentum): mintavétel az első árucikk-ellenőrzéskor és az időszakos gyártási időközönként, mintakészletenként három kész egységet plusz egy levágott szövettekercset húz, mindegyik egységnek külön szerepe van (anyag, folyamat, szerkezet) és kötött nyomon követhetőségi rekordok. Az 1. szakasz kiterjed a bevonat leválasztására, a nyomás alatti szúrásra és a hideg hajtogatásra; a 2. szakasz lefedi a 55°C / 1.5× Pw 48 órás kúszást és fokozó sorozatot; A 3. szakasz 72 órás 100%-os víztúlterhelést, 150 kg felniterhelést, 500 ingaütést és roncsoló szelep/leeresztő teszteket foglal magában. A meghibásodásokat egy diagnosztikai mátrix irányítja át az anyag (IQC), folyamat (IPQC) vagy tervezési (K+F) tulajdonjoghoz, a CAPA-val 48 órán belül.'

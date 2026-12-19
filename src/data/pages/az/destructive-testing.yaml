@@ -1,0 +1,80 @@
+breadcrumb: Dağıdıcı Sınaq SOP
+meta:
+  title: Drop-Stitch Hovuz Dağıdıcı Sınaq SOP
+  description: 'Fabrikimiz Drop-Stitch hovuz keyfiyyətinə necə uyğun gəlir: materialın soyulması və deşilməsi testlərini, sürünmə və partlama testlərini, 72 saatlıq hidrostatik həddən artıq yüklənməni, kənar yükü və sarkacın təsirini əhatə edən nəzarət edilən dağıdıcı sınaq SOP, nasazlıq diaqnostikası matrisi və CA 48-ho.'
+hero:
+  eyebrow: Keyfiyyətə Nəzarət · Dağıdıcı Sınaq
+  title: 'Hovuzları Məqsədlə Necə Qırırıq: Dağıdıcı Test SOP'
+  lead: Qeyri-dağıdıcı yoxlamalar xəttdən çıxan hər bir hovuzu yoxlayır. Dizaynın necə uğursuz olduğunu öyrənmək üçün – və onun heç vaxt müştərinin əlində olmadığına əmin olmaq üçün – bizim QC laboratoriyamız həmçinin nümunə götürülmüş vahidlərdə nəzarət edilən dağıdıcı sınaq SOP həyata keçirir. Bu səhifə həmin proseduru və onun qəbul meyarlarını sənədləşdirir.
+  stats:
+    - label: Sənəd
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Tam dəst
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Hər lot üzrə nümunə
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Mərhələlər
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - Dərc edilmiş Test Nəticələrinə baxın
+    - 'Zavod Laboratoriyası Testləri: Videolar və İmzalanmış Hesabatlar'
+    - Sitat tələb edin
+    - Rutin QC Çərçivəsi
+sampling:
+  title: Nümunə alma necə işləyir
+  whenTitle: Vahidlər çəkildikdə
+  whenBody: Dağıdıcı kvalifikasiya hər bir yeni və ya yenidən işlənmiş model üçün birinci maddənin yoxlanışında və vaxtaşırı olaraq hazır məhsuldan və ya qablaşdırma xəttindən təsadüfi seçilmiş vahidlər üzrə seriyalı istehsalda həyata keçirilir. Nümunə alma tezliyi və məhv edilmiş nümunə dəsti SOP-da müəyyən edilir; hər bir rutin bölmə hələ də əsas keyfiyyətə nəzarət səhifəsində təsvir olunan dağıdıcı olmayan QC yoxlama məntəqələrindən keçir.
+  traceTitle: Hər şey kəsilməzdən əvvəl izlənilmə
+  traceBody: 'Sınaqdan əvvəl texniki hər bir nümunəni tam istehsal tarixinə bağlayır: parça təchizatçısının və rulonun nömrəsi, örtük və kənar lent partiyaları, yapışqan və sərtləşdirici partiyalar, qaynaq maşını ID və operatorun nişan nömrəsi. Tam izlənmə qeydləri olmayan nümunə laboratoriyaya qəbul edilmir - uğursuz sınaq həmişə naməlum bir səbəbə deyil, düzəldilə bilən bir səbəbə işarə etməlidir.'
+  unitsTitle: Bir suite, üç xüsusi bölmə
+  unitsBody: 'Nümunə dəsti başına üç hazır vahid çəkilir, hər biri xüsusi rola malikdir, ona görə də sonrakı mərhələlər həmişə əvvəllər vurğulanmış strukturu deyil, istehsal edilmiş strukturu sınaqdan keçirir:'
+  units:
+    - 'Bölmə №1 — material: örtük qabığı, təzyiqli ponksiyon və soyuq qatlama sınaqları üçün nümunələrə kəsilmişdir.'
+    - 'Bölmə #2 — proses: 55°C / 1.5× Pw 48 saatlıq sürünmə, sonra — soyuduqdan sonra — gücləndirici partlama testi.'
+    - 'Bölmə №3 — struktur: 72 saatlıq həddindən artıq yüklənmə hidrostatik sınaq, kənar yük, sarkaç zərbəsi, sonra dağıdıcı klapan və drenaj sınaqları.'
+stages:
+  accept: 'Qəbul edin:'
+  stage1title: Mərhələ 1 — Əsas material (parça)
+  stage1intro: 'Hazırlanmış vahiddən kəsilmiş nümunələr materialın özünü qaynaq prosesindən təcrid edir, daxil olan parça qüsurlarını yoxlayır: toxuculuq sıxlığı, örtük yapışması, iplik ankrajı və soyuq hava forması.'
+  stage2title: Mərhələ 2 — İstehsal prosesinin məhdudiyyətləri
+  stage2intro: 'Tam vahid sınaqları yalnız qaynaqdan sonra ortaya çıxanları üzə çıxarır: RF və isti hava tikişinin keyfiyyəti, yapışan aktivləşdirmə və Drop-Stitch iplik ankrajı — heç bir müştərinin heç vaxt çata bilməyəcəyi temperatur və təzyiqlər altında.'
+  stage3title: Mərhələ 3 — Tam su yükü və dinamik təsir
+  stage3intro: Təkcə hava hidrostatik yan təzyiqi və ya divara söykənən insanları bərpa edə bilməz. Aspekt nisbətini, divar qalınlığının seçimini, künc həndəsəsini və klapan flanşının dizaynını təsdiqləmək üçün tamamilə yeni qurğu doldurulur, yüklənir və vurulur.
+  notice: Aşağıdakı test adları, metodları və qəbul meyarları nəzarət edilən ingilis dili SOP mətnidir; uyğunluq üçün hərfi saxlanılır.
+diagnosis:
+  title: Uğursuzluğun diaqnozu və 48 saatlıq CAPA dövrəsi
+  intro: 'Keçmiş dağıdıcı sınaq dizayn marjasını sübut edir. Uğursuzluq yalnız əsas səbəbini və sahibini adlandırdıqda faydalıdır. SOP-un diaqnostik matrisi hər bir uğursuzluq rejimini şöbəyə və düzəldici fəaliyyətə istiqamətləndirir:'
+  headers:
+    - Uğursuzluq rejimi müşahidə edildi
+    - Sahibi
+    - Kök səbəb təhlili
+    - Düzəldici və qabaqlayıcı fəaliyyət (CAPA)
+  after: Hər qaçışdan sonra keyfiyyət və proses mühəndisləri ölçülmüş dəyərləri hər bir qəbul meyarına uyğun olaraq xam məlumatların qeyd vərəqinə daxil edir, lotun dispozisiyasını imzalayır - buraxın və ya 48 saat ərzində verilmiş CAPA hesabatı ilə göndərişi saxlayın. Çox şey yalnız hər test elementi keçdikdə buraxılır.
+records:
+  title: Rekord vərəqi nəyi çəkir
+  intro: Hər bir dağıdıcı sınaq sessiyası idarə olunan xammal məlumat və sərəncam vərəqində sənədləşdirilir. Alıcılar sifariş etdikləri lot üçün qeyd tələb edə bilərlər.
+equipment:
+  title: Test avadanlığı və laboratoriya təhlükəsizliyi mədəniyyəti
+  body: 'Süt yalnız kalibrlənmiş avadanlıqda işləyir: yüksək dəqiqlikli rəqəmsal təzyiq konsolu (pik-tutma və uzaqdan fövqəladə relyef ilə ±0,1 PSI), ≥5 kN sinfi-0,5 universal sınaq maşını, sabit temperatur kamerası (±1,5°C vahidlik üç yüksəklikdə yoxlanılıb, aşağı kameralı kamera), a (≥240 fps) və fırlanma momenti ilə idarə olunan qurğular. Həddindən artıq təzyiq işi, məcburi dayanma məsafələri, təsirli PPE və kilidlənmiş kilidləri olan partlayışa davamlı qəfəs daxilində yerinə yetirilir - laboratoriya istehsalla eyni idarə olunan sənəd intizamına əməl edir.'
+meaning:
+  title: Bu, layihəniz üçün nə deməkdir
+  items:
+    - Sınaq təzyiqləri həmişə ad lövhəsində və təsdiq edilmiş spesifikasiyada göstərilən modelin nominal iş təzyiqinə (Pw) nisbidir — SOP bir universal PSI rəqəmi deyil, çarpanları və saxlama vaxtlarını müəyyən edir.
+    - 'Dağıdıcı nümunəni birləşdirən eyni izləmə zənciri istehsal partiyanızı birləşdirir: parça rulonları, örtük partiyaları, maşın identifikatorları və operatorlar bölmələriniz üçün qeyd olunur.'
+    - OEM/ODM proqramları üçün dağıdıcı kvalifikasiya kütləvi istehsala başlamazdan əvvəl birinci məqalə yoxlamasında həyata keçirilir — konteyner doldurulmazdan əvvəl təsdiqlənmiş nümunəni təsdiq edirsiniz.
+related:
+  title: Əlaqədar B2B Səhifələr
+  links:
+    - href: /quality-control
+      label: Keyfiyyətə Nəzarət Çərçivəsi
+    - href: /quality-control/factory-lab-tests
+      label: Zavod Laboratoriyası Testləri (Felizbay Kampaniyası)
+    - href: /manufacturing
+      label: İstehsal Prosesi
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Tam Spesifikasiyalar
+    - href: /request-quotation
+      label: Sitat tələb edin
+ai: 'Inflatable Pool Factory dağıdıcı sınaq SOP (zavodun QMS nəzarətli sənədi WI-QC-DS-2026-001, V1.0): birinci məqalənin yoxlanışında və dövri istehsaldaxili intervallarda nümunə götürmə üç bitmiş vahid üstəgəl bir nümunə dəsti üçün bir parça kəsmə rulonu çəkir, hər bir vahid xüsusi rolu (material, proses, quruluş) və qeydlər. Mərhələ 1 örtük qabığını, təzyiqli ponksiyonu və soyuq qatlama testlərini əhatə edir; 2-ci mərhələ 55°C / 1.5× Pw 48 saatlıq sürünmə və yüksəlmə partlamasını əhatə edir; 3-cü mərhələ 72 saatlıq 100% su yüklənməsini, 150 kg halqa yükünü, 500 sarkaç təsirini və dağıdıcı klapan/drenaj testlərini əhatə edir. Uğursuzluqlar 48 saat ərzində verilmiş CAPA ilə material (IQC), proses (IPQC) və ya dizayn (R&D) mülkiyyətinə diaqnostik matris tərəfindən yönləndirilir.'

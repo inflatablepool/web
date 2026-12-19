@@ -1,0 +1,80 @@
+breadcrumb: Buzg'unchi sinov SOP
+meta:
+  title: Drop-Stitch Hovuzni buzuvchi sinov SOP
+  description: 'Fabrikamiz Drop-Stitch hovuz sifatiga qanday javob beradi: materialni tozalash va teshilish sinovlari, oʻrmalash va yorilish sinovlari, 72 soatlik gidrostatik haddan tashqari yuk, jant yuki va mayatnik taʼsirini oʻz ichiga olgan nazorat ostida vayron qiluvchi SOP.'
+hero:
+  eyebrow: Sifat nazorati · Destruktiv sinov
+  title: 'Biz qanday maqsadda hovuzlarni buzamiz: halokatli sinov SOP'
+  lead: Buzilmaydigan tekshiruvlar qatorni tark etgan har bir hovuzni tasdiqlaydi. Dizayn qanday qilib muvaffaqiyatsizlikka uchraganini aniqlash uchun - va u hech qachon mijozning qo'lida emas, xavfsiz tarzda ishlamay qolishiga ishonch hosil qilish uchun - bizning QC laboratoriyamiz, shuningdek, namunaviy birliklarda boshqariladigan vayron qiluvchi sinov SOPni amalga oshiradi. Ushbu sahifa ushbu protsedura va uni qabul qilish mezonlarini hujjatlashtiradi.
+  stats:
+    - label: Hujjat
+      value: QMS SOP · WI-QC-DS-2026-001 (V1.0)
+    - label: Toʻliq toʻplam
+      value: ≥5 working days (incl. 72 h hydrostatic)
+    - label: Har bir lot uchun namuna
+      value: 3 finished units + 1 fabric offcut roll
+    - label: Bosqichlar
+      value: IQC incoming · FAI first article · ORT
+  links:
+    - E'lon qilingan test natijalarini ko'ring
+    - 'Zavod laboratoriyasi sinovlari: Videolar va imzolangan hisobotlar'
+    - Iqtibos so'rash
+    - Rutin QC Framework
+sampling:
+  title: namuna olish qanday ishlaydi
+  whenTitle: Birliklar tortilganda
+  whenBody: Buzg'unchi kvalifikatsiya har bir yangi yoki qayta ko'rib chiqilgan model uchun birinchi maqola tekshiruvida va vaqti-vaqti bilan tayyor mahsulot yoki qadoqlash liniyasidan tasodifiy olingan birliklar bo'yicha ketma-ket ishlab chiqarishda amalga oshiriladi. Namuna olish chastotasi va yo'q qilish namunalari to'plami SOPda aniqlanadi; har bir muntazam birlik asosiy sifat nazorati sahifasida tasvirlangan buzilmaydigan QC nazorat punktlaridan o'tadi.
+  traceTitle: Har narsa kesilmasdan oldin kuzatuv
+  traceBody: "Sinovdan oldin texnik har bir namunani toʻliq ishlab chiqarish tarixi bilan bogʻlaydi: mato yetkazib beruvchi va rulon raqami, qoplama va chekka lenta partiyalari, yopishtiruvchi va qattiqlashtiruvchi partiyalar, payvandlash mashinasi identifikatori va operator nishoni raqami. To'liq kuzatuv yozuvlari bo'lmagan namuna laboratoriyaga kiritilmaydi - muvaffaqiyatsiz sinov har doim noma'lum sababni emas, balki tuzatilishi mumkin bo'lgan sababni ko'rsatishi kerak."
+  unitsTitle: Bir to'plam, uchta ajratilgan birlik
+  unitsBody: 'Har bir namunaviy toʻplamda uchta tayyor birlik chiziladi, ularning har biri alohida rolga ega, shuning uchun keyingi bosqichlarda avval taʼkidlangan emas, balki ishlab chiqarilgan strukturani sinab koʻradi:'
+  units:
+    - '1-birlik — material: qoplamali qobiq, bosim ostida ponksiyon va sovuq buklama sinovlari uchun namunalarga kesilgan.'
+    - "2-qism - jarayon: 55°C / 1.5× Pw 48 soatlik o'tish, so'ngra - sovutgandan keyin - bosqichma-bosqich portlash sinovi."
+    - "3-qism — tuzilma: 72 soatlik ortiqcha yuk gidrostatik sinov, jant yuki, mayatnik zarbasi, so'ngra vayron qiluvchi valf va drenaj sinovlari."
+stages:
+  accept: 'Qabul qilaman:'
+  stage1title: 1-bosqich — Asosiy material (mato)
+  stage1intro: "Tayyor birlikdan kesilgan namunalar materialning o'zini payvandlash jarayonidan ajratib turadi, kiruvchi mato nuqsonlarini tekshiradi: to'quv zichligi, qoplamaning yopishishi, ipning biriktirilishi va sovuq havoda formulasi."
+  stage2title: 2-bosqich — Ishlab chiqarish jarayoni chegaralari
+  stage2intro: 'Toʻliq birlik sinovlari payvandlashdan keyingina koʻrinadigan narsalarni koʻrsatadi: RF va issiq havo tikuv sifati, yopishtiruvchi faollashuv va Drop-Stitch ipni biriktirish — hech bir mijoz erisha olmaydigan harorat va bosim ostida.'
+  stage3title: 3-bosqich - To'liq suv yuki va dinamik ta'sir
+  stage3intro: Havoning o'zi gidrostatik yon bosimni yoki devorga suyanib turgan odamlarni ko'paytira olmaydi. Tom-yangi birlik toʻldiriladi, yuklanadi va urib tushiriladi, tomonlar nisbati, devor qalinligi tanlovi, burchak geometriyasi va klapan gardish dizaynini tasdiqlash.
+  notice: Quyidagi test nomlari, usullari va qabul qilish mezonlari nazorat ostidagi inglizcha SOP matnidir; ular rioya qilish uchun so'zma-so'z saqlanadi.
+diagnosis:
+  title: Muvaffaqiyatsizlik diagnostikasi va 48 soatlik CAPA tsikli
+  intro: "Destruktiv sinovdan oʻtgan dizayn chegarasini tasdiqlaydi. Muvaffaqiyatsizlik faqat uning asosiy sababini va egasining nomini aytsa foydali bo'ladi. SOP diagnostik matritsasi har bir nosozlik rejimini bo'limga va tuzatish harakatiga yo'naltiradi:"
+  headers:
+    - Muvaffaqiyatsizlik rejimi kuzatildi
+    - Egasi
+    - Ildiz sabablarini tahlil qilish
+    - Tuzatuvchi va profilaktika harakati (CAPA)
+  after: Har bir ishga tushirish, sifat va jarayon muhandislari oʻlchangan qiymatlarni har bir qabul qilish mezoniga muvofiq xom-maʼlumotlarni qayd qilish varaqasiga kiritadilar, lotning joylashuvini imzolaydilar — chiqaradilar yoki 48 soat ichida chiqarilgan CAPA hisoboti bilan joʻnatishni toʻxtatadilar. Ko'p narsa faqat har bir test elementi o'tganda chiqariladi.
+records:
+  title: Rekordlar varaqasi nimani yozib oladi
+  intro: Har bir halokatli sinov seansi boshqariladigan xom-ma'lumotlar va joylashtirish varaqasida hujjatlashtirilgan. Xaridorlar buyurtma qilingan lot uchun rekordni so'rashlari mumkin.
+equipment:
+  title: Sinov uskunalari va laboratoriya xavfsizligi madaniyati
+  body: "To'plam faqat kalibrlangan uskunada ishlaydi: yuqori aniqlikdagi raqamli bosim konsoli (pak ushlab turish va masofadan favqulodda yordam bilan ± 0,1 PSI), ≥5 kN sinf-0,5 universal sinov mashinasi, doimiy harorat kamerasi (±1,5 ° C bir xilligi uchta balandlikda tasdiqlangan, past kamerali kamera), a (≥240 fps) va moment bilan boshqariladigan moslamalar. Haddan tashqari bosim bilan ishlash portlashdan himoyalangan qafas ichida majburiy to'xtash masofalari, zarbali PPE va qulflangan blokirovkalar bilan amalga oshiriladi - laboratoriya ishlab chiqarish kabi boshqariladigan hujjatlar intizomiga amal qiladi."
+meaning:
+  title: Bu sizning loyihangiz uchun nimani anglatadi
+  items:
+    - Sinov bosimlari har doim modelning nominal ish bosimiga (Pw) nom plastinkasi va tasdiqlangan spetsifikatsiyaga nisbatan bo‘ladi — SOP bir universal PSI ko‘rsatkichini emas, ko‘paytiruvchilar va ushlab turish vaqtlarini belgilaydi.
+    - "Buzg'unchi namunani bog'laydigan bir xil kuzatuv zanjiri ishlab chiqarish partiyangizni bog'laydi: mato rulolari, qoplama partiyalari, mashina identifikatorlari va operatorlar birliklaringiz uchun qayd etilgan."
+    - OEM/ODM dasturlari uchun halokatli malaka ommaviy ishlab chiqarish boshlanishidan oldin birinchi maqola tekshiruvida amalga oshiriladi - konteyner to'ldirilishidan oldin siz tasdiqlangan namunani tasdiqlaysiz.
+related:
+  title: Tegishli B2B sahifalar
+  links:
+    - href: /quality-control
+      label: Sifatni boshqarish tizimi
+    - href: /quality-control/factory-lab-tests
+      label: Zavod laboratoriya sinovlari (Felizbay kampaniyasi)
+    - href: /manufacturing
+      label: Ishlab chiqarish jarayoni
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /products/specs#pressure
+      label: Toʻliq texnik xususiyatlar
+    - href: /request-quotation
+      label: Iqtibos so'rash
+ai: "Inflatable Pool Factory vayron qiluvchi sinov SOP (zavod QMS nazorati ostida WI-QC-DS-2026-001, V1.0 hujjati): birinchi maqolani tekshirishda va davriy ishlab chiqarish oralig'ida namuna olish uchta tayyor birlik va har bir namuna to'plamiga bitta mato kesilgan rulonni tortadi, har bir birlik alohida rolga ega (material, jarayon, tuzilish) va yozuvlar. 1-bosqich qoplama qobig'i, bosimli ponksiyon va sovuq katlama sinovlarini o'z ichiga oladi; 2-bosqich 55°C / 1.5× Pw 48 soatlik o'rmalash va bosqichma-bosqich portlashni qamrab oladi; 3-bosqich 72 soatlik 100% suvni haddan tashqari yuklash, 150 kg jant yuki, 500 mayatnik ta'siri va halokatli vana/drenaj sinovlarini o'z ichiga oladi. Nosozliklar diagnostik matritsa orqali material (IQC), jarayon (IPQC) yoki dizayn (R&D) egaligiga CAPA bilan 48 soat ichida beriladi."
