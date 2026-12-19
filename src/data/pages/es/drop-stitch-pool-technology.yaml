@@ -1,0 +1,287 @@
+breadcrumb: Tecnología Drop-Stitch
+meta:
+  title: 'Drop-Stitch Tecnología de piscinas: estructura, materiales y pruebas'
+  description: 'Cómo funciona la construcción de piscinas Drop-Stitch: roscas internas, laminados PVC, espesor de pared, definiciones de presión, ingeniería de formas, fabricación y evidencia de pruebas publicadas.'
+hero:
+  eyebrow: Centro Tecnológico
+  title: Drop-Stitch Tecnología de piscinas, explicada para los compradores
+  lead: Cómo las roscas internas, los laminados PVC, la geometría de las paredes y el control de presión convierten una piscina inflable en una piscina rígida y empacable, y qué verificar antes de realizar un pedido.
+  quote: Solicitar una cotización
+  capacity: Calcular capacidad de agua
+  specs: Ver especificaciones
+quickFacts:
+  - label: Presión de funcionamiento estándar
+    value: 4-5 PSI
+  - label: Opciones de pared inflada
+    value: 10 / 15 / 20 / 50 cm
+  - label: Pruebas destructivas publicadas
+    value: 8 / 8 PASS
+  - label: Rango de tamaño estándar
+    value: Ø 2-10 m / up to 6 x 5 m
+toc:
+  - href: '#what-is-drop-stitch'
+    label: Qué es
+  - href: '#how-it-works'
+    label: Cómo funciona
+  - href: '#materials'
+    label: Materiales
+  - href: '#pressure'
+    label: Presión
+  - href: '#shapes'
+    label: Formas
+  - href: '#manufacturing'
+    label: Fabricación
+  - href: '#testing'
+    label: Prueba
+  - href: '#buyer-checklist'
+    label: Lista de verificación del comprador
+  - href: '#faq'
+    label: Preguntas frecuentes
+short:
+  eyebrow: La respuesta corta
+  title: ¿Qué es un grupo Drop-Stitch?
+  p1: La tela Drop-Stitch conecta dos superficies recubiertas con PVC con miles de hilos internos. Cuando se infla la pared, esos hilos mantienen las superficies a una distancia fija en lugar de dejar que la cámara se infle en un tubo redondo. El resultado es una pared plana y rígida que mantiene la forma de la piscina y aún se pliega cuando se desinfla.
+  p2: La estructura es sólo una parte de la historia de la actuación. El laminado acabado, el patrón de la pared, las uniones soldadas, las bandas de riel reforzadas, el sistema de válvulas, la presión de inflado y las pruebas determinan cómo se comporta la piscina en uso. "Drop-Stitch" es un tipo de construcción, no una especificación de calidad completa.
+  takeawayTitle: 'Conclusión del comprador:'
+  takeaway: solicite el tipo de construcción, la hoja de datos del laminado, la clasificación de presión del modelo y la evidencia de prueba. No compare grupos basándose únicamente en las palabras "Drop-Stitch" o un número de denier.
+  schematicLabel: 'Esquema: pared Drop-Stitch'
+  schematicPvc: Superficie PVC
+  schematicThreads: Hilos internos
+  schematicNote: Ilustración esquemática, no foto de fábrica. El espesor de capa y la distancia entre hilos no están a escala.
+how:
+  eyebrow: Principio de funcionamiento
+  title: Cómo la inflación crea un muro rígido
+  intro: La pared no se vuelve rígida porque la tela es gruesa. Se vuelve rígido porque las roscas internas se tensan y mantienen separadas las dos superficies a una distancia controlada.
+  steps:
+    - number: '01'
+      title: Tela plana
+      body: Antes de inflar, las dos superficies están muy juntas y las roscas internas están flojas. El panel es flexible y se puede plegar.
+    - number: '02'
+      title: La presión del aire aumenta
+      body: A medida que el aire ingresa a la cámara, las superficies se separan. Los hilos se enderezan y comienzan a resistir una mayor separación.
+    - number: '03'
+      title: Presión nominal
+      body: A la presión aprobada, el conjunto de hilos está tenso y el panel se siente firme. La pared es rígida, pero sigue siendo parte de una estructura desinflable.
+  warningTitle: Más presión no es mejor.
+  warning: Infle solo a la presión indicada para el modelo. El inflado excesivo aumenta las cargas en las costuras y válvulas y puede acortar la vida útil de la piscina.
+materials:
+  eyebrow: Materiales
+  title: Lo que te dice y lo que no te dice el número denier
+  intro: La tela Drop-Stitch a menudo se describe como 1000D o 1500D. Ese número importa, pero no es el espesor de la pared terminada ni una clasificación de rendimiento completa.
+  tellsTitle: Lo que te dice la etiqueta
+  tells:
+    - El denier describe el hilo de refuerzo, no la lámina PVC.
+    - Un denier más alto significa un hilo más pesado con el mismo título de hilo.
+    - Puede afectar el peso de la tela, la sensación al tacto, el costo y algunas propiedades de resistencia.
+  notTellsTitle: Lo que no te dice
+  notTells:
+    - El espesor del laminado terminado o el peso del recubrimiento.
+    - Adhesión al pelado, resistencia al desgarro o rendimiento UV.
+    - Si la pared de la piscina terminada funcionará mejor en su aplicación.
+  p1: Nuestra especificación de producto publicada identifica el material de la pared como tela PVC Drop-Stitch de doble capa. El denier detallado de la tela, el peso del recubrimiento, el espesor del laminado y los valores de prueba se confirman en la especificación de material aprobada para el modelo y proyecto. Lea el
+  link: guía completa de materiales PVC
+  p2: para las preguntas que hacerle a cualquier proveedor.
+pressure:
+  eyebrow: Presión
+  title: La presión, el espesor de la pared y la altura de la pared son cosas diferentes
+  intro: Un catálogo de "pared de 15 cm" es el espesor de la cámara inflada, no el espesor de la lámina PVC. La clasificación de presión es un valor independiente y específico del modelo. Compare los tres correctamente antes de especificar un grupo.
+  headers:
+    - Término
+    - Línea base publicada
+    - Qué significa
+  rows:
+    - term: Presión de funcionamiento recomendada
+      value: 4-5 PSI
+      meaning: El objetivo de inflación normal para nuestros modelos de pool estándar. Confirme la placa de identificación de su modelo específico.
+    - term: Presión máxima de inflación
+      value: 6 PSI
+      meaning: 'El práctico tapón de inflado para los modelos estándar: la válvula de alivio se libera automáticamente por encima de este umbral. Es un límite, no un objetivo operativo.'
+    - term: Válvula de alivio de presión
+      value: Releases above 6 PSI
+      meaning: Protege los modelos estándar contra el sobreinflado y la expansión por calor. No confíe en la válvula como indicador de llenado.
+    - term: Presión nominal de trabajo (Pw)
+      value: Model-specific
+      meaning: La presión de referencia utilizada en los informes de pruebas destructivas. La campaña FB-DSP-400 utilizó Pw = 8,0 PSI.
+  card1Title: No compare un número PSI entre diseños
+  card1Body: Las presiones publicadas difieren porque el espesor de la cámara, la geometría de la pared, el laminado, la clasificación de la válvula y los criterios de prueba difieren. Un PSI más alto no es automáticamente un conjunto más fuerte, y un PSI más bajo no es automáticamente más débil. Compare las definiciones de la placa de identificación y los resultados de las pruebas medidas para el modelo que está comprando.
+  card2Title: Dónde confirmar la calificación
+  card2Body: La placa de identificación y las especificaciones aprobadas son los documentos de control. Los modelos de catálogo estándar utilizan la línea base publicada 4-5 PSI; Los diseños personalizados, SPA y específicos del proyecto se confirman por separado.
+  card2Link: Lea la guía de prueba de presión
+shapes:
+  eyebrow: Ingeniería de formas
+  title: Redondo vs cuadrado vs rectangular
+  intro: La forma cambia la forma en que se transmite la presión del agua y cómo la piscina se adapta al sitio. Ninguna forma es universalmente más fuerte; Los materiales, el diseño de las paredes, la soldadura, el refuerzo, el control de presión y las pruebas determinan el rendimiento.
+  headers:
+    - Consideración
+    - Ronda
+    - Cuadrado
+    - Rectangular
+  rows:
+    - feature: Huella
+      round: Circulares; necesita un área cuadrada que contenga el círculo.
+      square: Cuadrado; eficiente en patios y patios cuadrados.
+      rectangular: Rectangulares; Se adapta a plataformas largas y diseños estilo regazo.
+    - feature: Geometría de la pared
+      round: Una pared circular continua.
+      square: Cuatro paredes rectas de igual longitud.
+      rectangular: Cuatro paredes rectas; dos largos y dos cortos.
+    - feature: Esquinas
+      round: Sin esquinas de 90 grados.
+      square: Cuatro esquinas de 90 grados.
+      rectangular: Cuatro esquinas de 90 grados.
+    - feature: Uso del espacio
+      round: Radio de nado uniforme; Espacio libre curvo alrededor de la piscina.
+      square: Buena área utilizable para un espacio compacto.
+      rectangular: Más eficiente para un área de juego o natación larga y definida.
+    - feature: Uso típico
+      round: Ocio familiar, resorts, eventos, propiedades en alquiler.
+      square: Patios, espacios comerciales compactos, piscinas pequeñas.
+      rectangular: Hoteles, alquileres vacacionales, familias numerosas, proyectos comerciales.
+    - feature: Enfoque de ingeniería
+      round: Ruta de carga de pared circular y unión de piso a pared.
+      square: Refuerzo de esquina, rigidez de pared recta, cargas de costura.
+      rectangular: Cargas en esquinas y juntas, flexión de paredes largas, conexión de fondo a pared.
+    - feature: Personalización
+      round: Diámetro, altura, pared, color, marca.
+      square: Longitud lateral, altura, pared, color, marca.
+      rectangular: Largo, ancho, alto, pared, color, marca.
+  links:
+    - href: /products/round-blue-drop-stitch-pool
+      label: Gama de piscinas redondas
+    - href: /products/rectangular-drop-stitch-pool
+      label: Gama de piscinas rectangulares
+    - href: /inflatable-pool-water-capacity
+      label: Calcular capacidad de agua
+      icon: tabler:calculator
+manufacturing:
+  eyebrow: Fabricación
+  title: De la tela a la piscina terminada
+  intro: Nuestra fábrica de Qingdao sigue cinco pasos de producción controlados. Los requisitos de presión y prueba de fugas se acuerdan en las especificaciones de producción aprobadas para cada modelo y proyecto.
+  steps:
+    - title: Preparación de materiales y corte CNC
+      description: El tejido Drop-Stitch de doble capa de alta densidad, la misma construcción Drop-Stitch utilizada en toda nuestra gama de piscinas, se introduce en las máquinas cortadoras CNC que cortan con precisión los pisos de las piscinas, las paredes laterales y los parches de refuerzo según los planos de ingeniería.
+    - title: Instalación de válvulas y accesorios
+      description: Se perforan puertos precisos en los paneles de pared designados, luego los puertos de la bomba de filtro estándar 38 mm, las válvulas de cierre de agua, las válvulas de seguridad contra inflado excesivo y las válvulas de drenaje se sellan térmicamente en su lugar contra la presión interna del aire y del agua.
+    - title: Ensamblaje de paneles y unión de rieles
+      description: El piso principal y las paredes perimetrales se unen en una sola cámara de aire con equipo especializado de soldadura por calor, y todos los bordes y uniones reciben bandas de riel PVC reforzadas de doble o triple capa para soportar alta presión interna sin deformación.
+    - title: Integración y acabado de accesorios
+      description: Se instalan manijas, componentes del kit de reparación y cubiertas opcionales (por ejemplo, tapas de tela Oxford), seguido de una inspección visual de las costuras, sellos de válvulas y dimensiones según las especificaciones aprobadas.
+    - title: Pruebas de presión y fugas
+      description: Las piscinas terminadas se inflan a la presión operativa nominal y se verifican con el método de prueba de presión y fugas y los criterios de aceptación en la especificación de producción aprobada antes del desinflado, limpieza y embalaje final.
+  link1: Ver el proceso de fabricación
+  link2: Ver el marco de control de calidad.
+testing:
+  eyebrow: Evidencia de prueba
+  title: Ocho pruebas destructivas, resultados publicados
+  intro: Una reciente campaña de prueba de tipo en el FB-DSP-400 (artículo de catálogo SR341220, 4 x 3 x 1,2 m, pared Drop-Stitch de 20 cm) pasó los ocho elementos destructivos. La campaña utilizó tres unidades terminadas del lote LOT-202611-A08; los valores medidos se publican a continuación y los cuatro informes firmados se pueden descargar.
+  stat1: Campaña
+  stat2: Resultado
+  stat3: Referencia de prueba de tipo del modelo probado
+  headers:
+    - Etapa
+    - Prueba
+    - Resultado medido
+  disclaimer: Estos resultados se aplican al modelo, lote y campaña probados. No son una afirmación general de que cada SKU, tamaño personalizado o producción futura tenga los mismos valores medidos. Solicite el informe correspondiente cuando especifique un modelo.
+  link: Ver los resultados completos y descargar los informes
+checklist:
+  eyebrow: Para compradores B2B
+  title: Qué confirmar antes de aprobar una especificación de grupo
+  intro: Una especificación completa evita la mayoría de las disputas sobre muestreo e inspección. Utilice estas dos listas como punto de partida para su solicitud de cotización o acuerdo técnico.
+  confirmTitle: Confirmar en la especificación
+  confirm:
+    - Número de modelo y serie de producto
+    - Forma y dimensiones exteriores nominales
+    - Dimensiones internas en el plano aprobado (si está disponible)
+    - Altura total de la pared y profundidad de agua planificada
+    - Espesor de pared/cámara inflada
+    - Especificaciones del laminado o referencia de la hoja de datos del material
+    - Presión de operación, máxima y de alivio recomendada
+    - Disposición de válvulas y puertos (filtro, drenaje, seguridad)
+    - Inclusiones estándar y lista de accesorios
+    - Dimensiones de la caja, peso empaquetado y plan de carga (cuando se confirme)
+  docsTitle: Solicitar como documentos
+  docs:
+    - Ficha técnica del material del laminado aprobado
+    - Método de prueba de presión y fuga, tiempo de retención y criterios de aceptación
+    - Informes de pruebas específicos del modelo con valores medidos
+    - Dibujo acotado que muestra las dimensiones internas y externas.
+    - Dibujo de embalaje y diseño de marcado de cajas.
+    - Documentos de cumplimiento o declaración requeridos por el mercado objetivo
+documents:
+  title: Documentos técnicos y próximos pasos
+  intro: Datos de catálogo publicados, informes de prueba y herramientas de adquisición en un solo lugar.
+  items:
+    - label: Especificaciones de la piscina y lista de precios FOB
+      href: /products/specs
+      description: Tamaños, opciones de pared, pesos empaquetados y precios orientativos FOB Qingdao para el catálogo estándar.
+    - label: Tabla comparativa de productos (PDF)
+      href: /spec-sheets/product-comparison.pdf
+      description: Una hoja lado a lado lista para imprimir generada a partir de los datos del producto publicados.
+    - label: Resultados e informes de pruebas destructivas
+      href: /quality-control/destructive-testing/results
+      description: La campaña 8/8 en el FB-DSP-400, con valores medidos y cuatro informes en PDF firmados.
+    - label: Proceso de fabricación
+      href: /manufacturing
+      description: Los cinco pasos de producción, desde la preparación de la tela hasta las pruebas de presión y fugas.
+    - label: Marco de control de calidad
+      href: /quality-control
+      description: Puntos de control de inspección, criterios de prueba y POE de pruebas destructivas.
+    - label: Calculadora de capacidad de agua
+      href: /inflatable-pool-water-capacity
+      description: Estime el volumen y el peso del agua a partir de las dimensiones internas y la profundidad de llenado planificada.
+faq:
+  title: Preguntas frecuentes sobre la tecnología Drop-Stitch
+  intro: Respuestas directas a las preguntas técnicas que hacen los compradores antes de solicitar una muestra o aprobar una especificación.
+  items:
+    - q: ¿Qué es una piscina inflable Drop-Stitch?
+      a: Una piscina inflable Drop-Stitch utiliza un tejido recubierto en el que miles de hilos internos conectan las dos superficies. Cuando se infla la pared, los hilos mantienen las superficies a una distancia controlada en lugar de dejar que la cámara se infle en un tubo redondo. El resultado es una pared más plana y rígida que puede soportar la forma de la piscina mientras se desinfla y se pliega para su almacenamiento. El rendimiento depende del laminado, el diseño de la pared, la soldadura, el sistema de válvulas y la presión confirmada para el modelo específico.
+    - q: ¿La tela Drop-Stitch es la misma que la PVC?
+      a: 'No. Drop-Stitch describe la estructura de hilo interno que espacia dos superficies de tela. Las superficies suelen estar revestidas con PVC y la pared terminada es un laminado: tela base, capas de revestimiento y conjunto de hilos. "PVC" por sí solo no indica si un producto es Drop-Stitch, qué tan grueso es el laminado o cómo está soldada la pared. Solicite tanto el tipo de construcción como la ficha técnica del material.'
+    - q: ¿Un denier más alto significa una pared de piscina más gruesa?
+      a: No. El denier describe el hilo de refuerzo, no el espesor del laminado acabado. Un hilo 1500D es más pesado que un hilo 1000D con el mismo número de hilo, pero el espesor de la pared final también depende del peso del recubrimiento, la tela base, la laminación y el núcleo Drop-Stitch. Un denier más alto no es automáticamente mejor para todas las aplicaciones. Compare las especificaciones completas del laminado y los resultados de las pruebas del modelo.
+    - q: ¿La "pared de 15 cm" es el espesor de la lámina PVC?
+      a: 'No. En nuestro catálogo 10, 15, 20 y 50 cm se refieren al espesor de la pared o cámara Drop-Stitch inflado, no al espesor de la lámina PVC. El espesor de la lámina o del laminado es una especificación del material independiente. La altura de la pared también es diferente: es la altura total de la pared de la piscina, mientras que la profundidad del agua es el nivel hasta el que realmente se llena.'
+    - q: ¿Qué presión de inflación debo utilizar?
+      a: Utilice la presión indicada en la placa de identificación del modelo o en la especificación aprobada. Para nuestros modelos de piscina estándar, la línea de base publicada es la presión de funcionamiento recomendada de 4-5 PSI, con una válvula de alivio de presión que se libera por encima de 6 PSI; nunca fuerce la inflación más allá de este umbral. Los modelos personalizados, las bañeras de SPA y los diseños específicos del proyecto pueden diferir. Infle gradualmente, verifique con un manómetro y no use una presión más alta para endurecer la pared.
+    - q: ¿Por qué los diferentes grupos de Drop-Stitch enumeran diferentes presiones?
+      a: La presión es un resultado de diseño, no una insignia universal de calidad. El espesor de la cámara, la geometría de la pared, el laminado, la construcción de las uniones, la clasificación de la válvula y la base de la prueba afectan la presión aprobada. Un producto clasificado a una presión diferente puede utilizar una construcción diferente o una definición diferente de presión operativa y máxima. Compare las definiciones de la placa de identificación y los informes de prueba, ni un solo número PSI de otro sitio web.
+    - q: ¿Es una piscina redonda más fuerte que una piscina rectangular?
+      a: Las formas transportan la presión del agua de manera diferente. Una piscina redonda utiliza una pared circular continua; una piscina rectangular tiene paredes rectas y esquinas de 90 grados donde se concentran las cargas de flexión y costura. Ninguna forma es universalmente más fuerte. Los materiales, el diseño de las paredes, la soldadura, el refuerzo, el control de presión, las condiciones del terreno y las pruebas determinan el rendimiento real. Elija la forma para el espacio y el caso de uso, luego verifique la ingeniería.
+    - q: ¿Cuánta agua cabe en una piscina inflable?
+      a: Depende de las dimensiones internas y de la profundidad real del agua, no del tamaño exterior nominal. Utilice el diámetro interno o el largo y ancho internos, luego multiplique por la profundidad de relleno. Nuestra calculadora de capacidad de agua aplica las fórmulas estándar e informa metros cúbicos, litros y galones estadounidenses. El resultado es una estimación teórica del volumen, no una carga segura de bañistas ni una clasificación estructural.
+    - q: ¿Se pueden personalizar los pools Drop-Stitch?
+      a: Sí, dentro de las capacidades confirmadas para el proyecto. Los programas estándar cubren múltiples formas, tamaños y opciones de paredes; Los proyectos OEM/ODM pueden revisar dimensiones, colores, marcas, ubicación de válvulas, cubiertas, accesorios y empaques personalizados. La cantidad mínima de pedido, las herramientas, el momento de la muestra, el tiempo de entrega y la especificación del material aplicable se confirman en la cotización. El trabajo personalizado se revisa con el dibujo y el plan de prueba aprobados.
+    - q: ¿Qué pruebas de prueba debo solicitar?
+      a: Pregunte por el método de prueba, el modelo y lote probado, los valores medidos, los criterios de aceptación y el informe firmado. Un paquete útil incluye comprobaciones de pelado y perforación del material, comprobaciones de costuras y válvulas, pruebas de presión y fugas, y pruebas estructurales como sobrecarga o rotura, cuando corresponda. Nuestra campaña publicada en el FB-DSP-400 probó ocho elementos destructivos y pasó 8/8; Los cuatro informes firmados se pueden descargar. No asuma que los resultados de un modelo se aplican a cada SKU.
+related:
+  title: Páginas técnicas relacionadas
+  items:
+    - title: Guía de materiales PVC
+      description: Qué significan realmente 1000D y 1500D, y las preguntas materiales que se deben hacer antes de realizar el pedido.
+      href: /drop-stitch-pool-materials
+      icon: tabler:layers-intersect
+    - title: Calculadora de capacidad de agua
+      description: Estime el volumen y el peso del agua a partir de las dimensiones internas y la profundidad de llenado planificada.
+      href: /inflatable-pool-water-capacity
+      icon: tabler:calculator
+    - title: Especificaciones y precios de piscinas
+      description: Tamaños estándar, opciones de pared, pesos empaquetados y precios indicativos FOB Qingdao.
+      href: /products/specs
+      icon: tabler:table
+    - title: Resultados de pruebas publicados
+      description: La campaña destructiva 8/8 en el FB-DSP-400 con cuatro informes en PDF firmados.
+      href: /quality-control/destructive-testing/results
+      icon: tabler:report-analytics
+    - title: Proceso de fabricación
+      description: Cinco pasos de producción, desde el corte del CNC hasta las pruebas de presión y fugas.
+      href: /manufacturing
+      icon: tabler:building-factory-2
+    - title: Proyectos OEM/ODM
+      description: Tamaños, colores, marcas, válvulas, cubiertas y empaques personalizados revisados por proyecto.
+      href: /oem-odm
+      icon: tabler:settings
+cta:
+  body: ¿Tiene una especificación objetivo, un producto de referencia o un dibujo? Envíelo con su mercado objetivo y volumen para que se puedan revisar los requisitos de prueba, materiales y construcción aplicables.
+  primary: Solicitar Cotización Técnica
+  secondary: Solicitar una muestra
+ai: La construcción de piscinas Drop-Stitch conecta dos superficies recubiertas con PVC con miles de roscas internas. Inflados a la presión aprobada, los hilos mantienen las superficies separadas y crean una pared plana y rígida que aún se desinfla para el almacenamiento. En el catálogo de Inflatable Pool Factory, 10/15/20/50 cm se refiere al espesor de la pared o cámara del Drop-Stitch inflado, no al espesor de la lámina del PVC. Los modelos de piscina estándar publican una presión de funcionamiento recomendada de 4 a 5 PSI y una válvula de alivio que libera por encima de 6 PSI. Denier (1000D o 1500D) describe el hilo de refuerzo, no el espesor del laminado terminado. La campaña de prueba de tipo FB-DSP-400 RPT-FB-QC-20261113 pasó 8/8 elementos destructivos, incluido un despegue de 136,5-149,4 N/5 cm, una explosión de 25,4 PSI a una presión nominal de 3,18x, una sobrecarga de agua de 110% de 72 horas y 500 impactos de péndulo sin fugas. Los resultados se aplican al modelo, lote y campaña probados, no a todos los SKU.

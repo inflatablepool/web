@@ -1,0 +1,287 @@
+breadcrumb: Tehnologija Drop-Stitch
+meta:
+  title: 'Drop-Stitch Pool Technology: Struktura, materiali in testiranje'
+  description: 'Kako deluje konstrukcija bazena Drop-Stitch: notranji navoji, laminati PVC, debelina sten, definicije tlaka, načrtovanje oblik, proizvodnja in objavljeni dokazi o preskusih.'
+hero:
+  eyebrow: Tehnološki center
+  title: Drop-Stitch Pool Technology, razloženo za kupce
+  lead: Kako notranji navoji, laminati PVC, geometrija sten in nadzor tlaka spremenijo napihljiv bazen v tog bazen, ki ga je mogoče pakirati — in kaj morate preveriti, preden oddate naročilo.
+  quote: Zahtevaj ponudbo
+  capacity: Izračunaj kapaciteto vode
+  specs: Oglejte si specifikacije
+quickFacts:
+  - label: Standardni delovni tlak
+    value: 4-5 PSI
+  - label: Možnosti napihnjene stene
+    value: 10 / 15 / 20 / 50 cm
+  - label: Objavljeni destruktivni testi
+    value: 8 / 8 PASS
+  - label: Razpon standardnih velikosti
+    value: Ø 2-10 m / up to 6 x 5 m
+toc:
+  - href: '#what-is-drop-stitch'
+    label: Kaj je
+  - href: '#how-it-works'
+    label: Kako deluje
+  - href: '#materials'
+    label: Materiali
+  - href: '#pressure'
+    label: Tlak
+  - href: '#shapes'
+    label: Oblike
+  - href: '#manufacturing'
+    label: Proizvodnja
+  - href: '#testing'
+    label: Testiranje
+  - href: '#buyer-checklist'
+    label: Kontrolni seznam kupcev
+  - href: '#faq'
+    label: Pogosta vprašanja
+short:
+  eyebrow: Kratek odgovor
+  title: Kaj je bazen Drop-Stitch?
+  p1: Tkanina Drop-Stitch povezuje dve površini, prevlečeni s PVC, s tisočimi notranjimi nitmi. Ko je stena napihnjena, te niti držijo površine na določeni razdalji, namesto da bi balon komore prepustili v okroglo cev. Rezultat je ravna, toga stena, ki ohranja obliko bazena in se še vedno zloži, ko je izpraznjen.
+  p2: Struktura je le en del zgodbe o performansu. Končni laminat, stenski vzorec, varjeni šivi, ojačani tračni trakovi, sistem ventilov, polnilni tlak in testiranje določajo, kako se bazen obnaša pri uporabi. "Drop-Stitch" je tip konstrukcije in ni popolna specifikacija kakovosti.
+  takeawayTitle: 'Povzetek kupca:'
+  takeaway: vprašajte za vrsto konstrukcije, podatkovni list o laminatu, stopnjo tlaka modela in dokaze o preskusu. Ne primerjajte skupin samo z besedami "Drop-Stitch" ali številom denier.
+  schematicLabel: 'Shematski prikaz: stena Drop-Stitch'
+  schematicPvc: PVC površina
+  schematicThreads: Notranje niti
+  schematicNote: Shematski prikaz, ne tovarniška fotografija. Debelina plasti in razmik niti nista v merilu.
+how:
+  eyebrow: Princip delovanja
+  title: Kako inflacija ustvarja tog zid
+  intro: Stena ne postane toga, ker je blago debelo. Togo postane, ker se notranje niti napnejo in držijo obe površini narazen na nadzorovani razdalji.
+  steps:
+    - number: '01'
+      title: Ravno blago
+      body: Pred napihovanjem obe površini sedita tesno skupaj in notranji navoji so ohlapni. Panel je fleksibilen in se lahko zloži.
+    - number: '02'
+      title: Zračni tlak narašča
+      body: Ko zrak vstopi v komoro, se površine razmaknejo. Niti se poravnajo in začnejo upirati nadaljnjemu ločevanju.
+    - number: '03'
+      title: Nazivni tlak
+      body: Pri odobrenem tlaku je niz navojev napet in plošča je na otip čvrsta. Stena je toga, vendar še vedno del napihljive strukture.
+  warningTitle: Večji pritisk ni boljši.
+  warning: Napihnite samo do tlaka, navedenega za model. Prekomerno napihovanje poveča obremenitev šivov in ventilov ter lahko skrajša življenjsko dobo bazena.
+materials:
+  eyebrow: Materiali
+  title: Kaj vam številka denier pove in kaj ne pove
+  intro: Tkanina Drop-Stitch je pogosto opisana kot 1000D ali 1500D. Ta številka je pomembna, vendar ni končna debelina stene in ni popolna ocena učinkovitosti.
+  tellsTitle: Kaj vam pove oznaka
+  tells:
+    - Denier opisuje ojačitveno prejo, ne lista PVC.
+    - Višji denier pomeni težjo prejo pri enakem številu preje.
+    - Lahko vpliva na težo tkanine, otip roke, ceno in nekatere lastnosti trdnosti.
+  notTellsTitle: Česa vam ne pove
+  notTells:
+    - Debelina končnega laminata ali teža prevleke.
+    - Oprijem na lupljenje, trdnost na trganje ali UV učinkovitost.
+    - Ali se bo dokončana stena bazena bolje obnesla v vaši aplikaciji.
+  p1: Naša objavljena specifikacija izdelka opredeljuje material stene kot dvoslojno blago PVC Drop-Stitch. Podrobni denier tkanine, teža prevleke, debelina laminata in testne vrednosti so potrjene v odobreni specifikaciji materiala za model in projekt. Preberite
+  link: celoten vodnik po materialu PVC
+  p2: za vprašanja, ki jih lahko postavite kateremu koli dobavitelju.
+pressure:
+  eyebrow: Tlak
+  title: Tlak, debelina stene in višina stene so različne stvari
+  intro: Katalog "15 cm stene" je debelina napihnjene komore in ne debelina plošče PVC. Nazivni tlak je ločena vrednost, specifična za model. Pravilno primerjajte vse tri, preden določite skupino.
+  headers:
+    - Termin
+    - Objavljeno izhodišče
+    - Kaj to pomeni
+  rows:
+    - term: Priporočen delovni tlak
+      value: 4-5 PSI
+      meaning: Običajna ciljna inflacija za naše standardne skupne modele. Potrdite imensko tablico za vaš model.
+    - term: Največji inflacijski tlak
+      value: 6 PSI
+      meaning: 'Praktična omejitev napihnjenosti za standardne modele: razbremenilni ventil se samodejno sprosti nad tem pragom. To je meja, ne operativni cilj.'
+    - term: Ventil za razbremenitev tlaka
+      value: Releases above 6 PSI
+      meaning: Ščiti standardne modele pred prekomernim napihovanjem in toplotnim širjenjem. Ne zanašajte se na ventil kot na merilnik polnjenja.
+    - term: Nazivni delovni tlak (Pw)
+      value: Model-specific
+      meaning: Referenčni tlak, uporabljen v poročilih o porušnih preskusih. Kampanja FB-DSP-400 je uporabila Pw = 8,0 PSI.
+  card1Title: Ne primerjajte ene številke PSI med modeli
+  card1Body: Objavljeni tlaki se razlikujejo, ker se razlikujejo debelina komore, geometrija stene, laminat, ocena ventila in preskusna merila. Višji PSI ni samodejno močnejši bazen in nižji PSI ni samodejno šibkejši. Primerjajte definicije na imenski tablici in rezultate izmerjenih testov za model, ki ga kupujete.
+  card2Title: Kje potrditi oceno
+  card2Body: Imenska tablica in odobrena specifikacija sta kontrolni dokumenti. Standardni kataloški modeli uporabljajo objavljeno osnovno linijo 4-5 PSI; načrti po meri, SPA in specifični projekti se potrdijo ločeno.
+  card2Link: Preberite navodila za testiranje tlaka
+shapes:
+  eyebrow: Inženiring oblik
+  title: Okroglo ali kvadratno ali pravokotno
+  intro: Oblika spremeni način prenašanja vodnega pritiska in kako se bazen prilega mestu. Nobena oblika ni univerzalno močnejša; materiali, oblikovanje sten, varjenje, ojačitev, nadzor tlaka in testiranje določajo zmogljivost.
+  headers:
+    - Premislek
+    - Okrogla
+    - Kvadrat
+    - Pravokoten
+  rows:
+    - feature: Odtis
+      round: Krožna; potrebuje kvadratno območje, ki vsebuje krog.
+      square: Kvadrat; učinkovit na kvadratnih dvoriščih in terasah.
+      rectangular: Pravokoten; ustreza dolgim ​​krovom in postavitvam v naročju.
+    - feature: Geometrija sten
+      round: Ena neprekinjena krožna stena.
+      square: Štiri ravne stene enake dolžine.
+      rectangular: Štiri ravne stene; dva dolga in dva kratka.
+    - feature: Koti
+      round: Brez 90-stopinjskih kotov.
+      square: Štirje 90-stopinjski koti.
+      rectangular: Štirje 90-stopinjski koti.
+    - feature: Raba vesolja
+      round: Enomeren plavalni radij; ukrivljen prostor okoli bazena.
+      square: Dobra uporabna površina za kompakten odtis.
+      rectangular: Najbolj učinkovito za dolgo, definirano plavalno ali igralno površino.
+    - feature: Tipična uporaba
+      round: Družinski prosti čas, letovišča, dogodki, nepremičnine za najem.
+      square: Terase, kompaktni poslovni prostori, bazeni.
+      rectangular: Hoteli, počitniški najemi, večje družine, poslovni projekti.
+    - feature: Osredotočenost na inženirstvo
+      round: Krožna pot obremenitve stene in spoj od tal do stene.
+      square: Vogalna ojačitev, togost ravne stene, obremenitve šivov.
+      rectangular: Obremenitve vogalov in šivov, upogibanje dolge stene, spoj dna na steno.
+    - feature: Prilagajanje
+      round: Premer, višina, stena, barva, blagovna znamka.
+      square: Stranska dolžina, višina, stena, barva, blagovna znamka.
+      rectangular: Dolžina, širina, višina, stena, barva, blagovna znamka.
+  links:
+    - href: /products/round-blue-drop-stitch-pool
+      label: Razpon okroglih bazenov
+    - href: /products/rectangular-drop-stitch-pool
+      label: Razpon pravokotnih bazenov
+    - href: /inflatable-pool-water-capacity
+      label: Izračunajte kapaciteto vode
+      icon: tabler:calculator
+manufacturing:
+  eyebrow: Proizvodnja
+  title: Od blaga do končnega bazena
+  intro: Naša tovarna Qingdao sledi petim nadzorovanim proizvodnim korakom. Zahteve glede tlaka in preskusa tesnjenja so dogovorjene v odobreni proizvodni specifikaciji za vsak model in projekt.
+  steps:
+    - title: Priprava materiala in rezanje CNC
+      description: Dvoslojna tkanina Drop-Stitch visoke gostote — enaka konstrukcija Drop-Stitch, ki se uporablja v naši ponudbi bazenov — se dovaja v stroje za rezanje CNC, ki natančno režejo tla bazena, stranske stene in ojačitvene zaplate po inženirskih načrtih.
+    - title: Vgradnja ventilov in fitingov
+      description: Natančne odprtine so preluknjane v določenih stenskih ploščah, nato so standardne odprtine za filtrirne črpalke 38 mm, zaporni ventili za vodo, varnostni ventili za prenapihovanje in odtočni ventili toplotno zatesnjeni proti notranjemu zračnemu in vodnemu tlaku.
+    - title: Sestavljanje plošč in lepljenje tirnic
+      description: Glavna tla in obodne stene so združene v eno samo zračno komoro s specializirano opremo za toplotno varjenje, vsi robovi in šivi pa so opremljeni z dvo- ali troslojnimi ojačanimi tračnimi trakovi PVC, da prenesejo visok notranji tlak brez deformacij.
+    - title: Integracija in dodelava dodatne opreme
+      description: Namestijo se ročaji, komponente kompleta za popravilo in dodatni pokrovi (npr. pokrovi iz blaga Oxford), čemur sledi vizualni pregled šivov, tesnil ventilov in mer glede na odobreno specifikacijo.
+    - title: Preizkušanje tlaka in tesnjenja
+      description: Dokončani bazeni se napihnejo na nazivni delovni tlak in preverijo glede na tlačno in preskusno metodo ter merila sprejemljivosti v odobreni proizvodni specifikaciji pred končnim izpraznitvijo, čiščenjem in pakiranjem.
+  link1: Oglejte si postopek izdelave
+  link2: Oglejte si okvir za nadzor kakovosti
+testing:
+  eyebrow: Dokazi testa
+  title: Osem uničujočih testov, objavljeni rezultati
+  intro: Nedavna kampanja tipskega testiranja na FB-DSP-400 (kataloška postavka SR341220, 4 x 3 x 1,2 m, 20 cm stene Drop-Stitch) je prestala vseh osem destruktivnih postavk. V akciji so bile uporabljene tri dokončane enote iz serije LOT-202611-A08; spodaj so objavljene izmerjene vrednosti, štiri podpisana poročila pa si lahko naložite.
+  stat1: Kampanja
+  stat2: Rezultat
+  stat3: Referenca tipskega preskusa testiranega modela
+  headers:
+    - Oder
+    - Test
+    - Izmerjen rezultat
+  disclaimer: Ti rezultati veljajo za testirani model, serijo in kampanjo. Niso splošne trditve, da ima vsak SKU, velikost po meri ali prihodnja proizvodna serija enake izmerjene vrednosti. Ko navedete model, zahtevajte ustrezno poročilo.
+  link: Oglejte si celotne rezultate in prenesite poročila
+checklist:
+  eyebrow: Za kupce B2B
+  title: Kaj potrditi, preden odobrite specifikacijo bazena
+  intro: Popolna specifikacija preprečuje večino sporov pri vzorčenju in pregledih. Uporabite ta dva seznama kot izhodišče za svoj RFQ ali tehnični dogovor.
+  confirmTitle: Potrdite v specifikaciji
+  confirm:
+    - Številka modela in serija izdelka
+    - Oblika in nazivne zunanje mere
+    - Notranje mere na potrjeni risbi (če je na voljo)
+    - Skupna višina stene in načrtovana globina vode
+    - Napihnjena debelina stene / komore
+    - Specifikacija laminata ali sklic na podatkovni list materiala
+    - Priporočen delovni, najvišji tlak in tlak varnostnega ventila
+    - Postavitev ventila in vrat (filter, odtok, varnost)
+    - Standardni dodatki in seznam dodatne opreme
+    - Mere škatle, pakirana teža in nakladalni načrt (ko je potrjen)
+  docsTitle: Zahteva kot dokumenti
+  docs:
+    - Podatkovni list o materialu za odobren laminat
+    - Tlačna in preskusna metoda tesnjenja, čas zadrževanja in merila sprejemljivosti
+    - Poročila o preskusih z izmerjenimi vrednostmi, specifična za model
+    - Dimenzijska risba, ki prikazuje notranje in zunanje mere
+    - Risba embalaže in označevanje kartona
+    - Dokumenti o skladnosti ali izjavi, ki jih zahteva ciljni trg
+documents:
+  title: Tehnični dokumenti in naslednji koraki
+  intro: Objavljeni kataloški podatki, poročila o testiranju in orodja za nabavo na enem mestu.
+  items:
+    - label: Specifikacija bazena in cenik FOB
+      href: /products/specs
+      description: Velikosti, možnosti sten, pakirane teže in okvirne cene FOB Qingdao za standardni katalog.
+    - label: Primerjalna tabela izdelkov (PDF)
+      href: /spec-sheets/product-comparison.pdf
+      description: Vzporedni list, pripravljen za tiskanje, ustvarjen iz objavljenih podatkov o izdelku.
+    - label: Destruktivni rezultati testov in poročila
+      href: /quality-control/destructive-testing/results
+      description: Kampanja 8/8 na FB-DSP-400 z izmerjenimi vrednostmi in štirimi podpisanimi poročili PDF.
+    - label: Proizvodni proces
+      href: /manufacturing
+      description: Pet proizvodnih korakov od priprave blaga do testiranja tlaka in tesnjenja.
+    - label: Okvir nadzora kakovosti
+      href: /quality-control
+      description: Kontrolne točke inšpekcijskih pregledov, preskusna merila in SOP za rušilno testiranje.
+    - label: Kalkulator količine vode
+      href: /inflatable-pool-water-capacity
+      description: Ocenite prostornino in težo vode iz notranjih dimenzij in načrtovane globine polnjenja.
+faq:
+  title: Pogosta vprašanja o tehnologiji Drop-Stitch
+  intro: Neposredni odgovori na tehnična vprašanja, ki jih kupci zastavijo, preden zahtevajo vzorec ali odobrijo specifikacijo.
+  items:
+    - q: Kaj je napihljiv bazen Drop-Stitch?
+      a: Napihljiv bazen Drop-Stitch uporablja prevlečeno tkanino, v kateri na tisoče notranjih niti povezuje obe površini. Ko je stena napihnjena, niti držijo površine na nadzorovani razdalji, namesto da bi prepustili komorni balon v okroglo cev. Rezultat je bolj ravna, bolj toga stena, ki lahko podpira obliko bazena, medtem ko se še vedno izprazni in zloži za shranjevanje. Učinkovitost je odvisna od laminata, oblike stene, varjenja, sistema ventilov in tlaka, potrjenega za določen model.
+    - q: Ali je tkanina Drop-Stitch enaka tkanini PVC?
+      a: 'Ne. Drop-Stitch opisuje notranjo strukturo niti, ki razmakne dve površini blaga. Površine so običajno prevlečene s PVC, končna stena pa je laminat: osnovna tkanina, prevlečne plasti in niz niti. Samo »PVC« vam ne pove, ali je izdelek Drop-Stitch, kako debel je laminat ali kako je stena varjena. Zahtevajte vrsto konstrukcije in podatkovni list materiala.'
+    - q: Ali višji denier pomeni debelejšo steno bazena?
+      a: Ne. Denier opisuje ojačitveno prejo, ne končne debeline laminata. Preja 1500D je težja od preje 1000D pri enakem številu preje, vendar je končna debelina stene odvisna tudi od teže prevleke, osnovne tkanine, laminacije in jedra Drop-Stitch. Višji denier ni samodejno boljši za vsako aplikacijo. Primerjajte celotno specifikacijo laminata in rezultate testa za model.
+    - q: Ali je "15 cm stene" debelina pločevine PVC?
+      a: 'Ne. V našem katalogu se 10, 15, 20 in 50 cm nanašajo na napihnjeno debelino stene ali komore Drop-Stitch, ne pa na debelino pločevine PVC. Debelina pločevine ali laminata je posebna specifikacija materiala. Tudi višina stene je različna: to je skupna višina stene bazena, globina vode pa raven, do katere dejansko napolnite.'
+    - q: Kakšen inflacijski tlak naj uporabim?
+      a: Uporabite tlak, naveden na tablici z imenom modela ali odobreni specifikaciji. Za naše standardne modele bazenov je objavljena osnovna vrednost 4-5 PSI priporočenega delovnega tlaka, z razbremenilnim ventilom, ki sprosti nad 6 PSI – nikoli ne silite napihovanja čez ta prag. Modeli po meri, SPA kadi in dizajni, specifični za projekt, se lahko razlikujejo. Napihujte postopoma, preverite z merilcem in ne uporabljajte višjega pritiska, da bi stena postala "trša".
+    - q: Zakaj različni bazeni Drop-Stitch navajajo različne pritiske?
+      a: Pritisk je rezultat oblikovanja in ne univerzalna značka kakovosti. Debelina komore, geometrija stene, laminat, konstrukcija šiva, nazivna vrednost ventila in preskusna osnova vplivajo na odobreni tlak. Izdelek, ocenjen na drugačen tlak, lahko uporablja drugačno konstrukcijo ali drugačno definicijo delovnega in najvišjega tlaka. Primerjajte definicije na tablici z imenom in poročila o preskusih, ne pa ene številke PSI z drugega spletnega mesta.
+    - q: Ali je okrogel bazen močnejši od pravokotnega?
+      a: Oblike različno prenašajo pritisk vode. Okrogel bazen uporablja neprekinjeno krožno steno; pravokotni bazen ima ravne stene in 90-stopinjske vogale, kjer se koncentrirajo upogibne in šivne obremenitve. Nobena oblika ni univerzalno močnejša. Materiali, zasnova sten, varjenje, ojačitev, nadzor tlaka, pogoji tal in testiranje določajo dejansko zmogljivost. Izberite obliko za prostor in primer uporabe, nato preverite inženiring.
+    - q: Koliko vode sprejme napihljiv bazen?
+      a: Odvisno je od notranjih dimenzij in dejanske globine vode, ne od nazivne zunanje velikosti. Uporabite notranji premer ali notranjo dolžino in širino, nato pomnožite z globino polnila. Naš kalkulator kapacitete vode uporablja standardne formule in poroča o kubičnih metrih, litrih in ameriških galonah. Rezultat je teoretična ocena prostornine, ne varna obremenitev kopalca ali strukturna ocena.
+    - q: Ali je mogoče bazene Drop-Stitch prilagoditi?
+      a: Da, v okviru zmogljivosti, potrjenih za projekt. Standardni programi pokrivajo več oblik, velikosti in možnosti sten; Projekti OEM/ODM lahko pregledajo mere po meri, barve, blagovne znamke, namestitev ventilov, pokrove, dodatke in embalažo. MOQ, orodje, čas vzorčenja, dobavni rok in ustrezna specifikacija materiala so potrjeni v ponudbi. Delo po meri se pregleda glede na odobreno risbo in preskusni načrt.
+    - q: Katere testne dokaze naj zahtevam?
+      a: Vprašajte za preskusno metodo, testirani model in serijo, izmerjene vrednosti, merila sprejemljivosti in podpisano poročilo. Uporaben paket vključuje preglede luščenja in predrtja materiala, preglede šivov in ventilov, preskuse tlaka in tesnjenja ter strukturne preskuse, kot je preobremenitev ali razpok, kjer je primerno. Naša objavljena kampanja na FB-DSP-400 je testirala osem uničujočih elementov in opravila 8/8; štiri podpisana poročila je mogoče prenesti. Ne domnevajte, da rezultati enega modela veljajo za vsako SKU.
+related:
+  title: Sorodne tehnične strani
+  items:
+    - title: Vodnik po materialu PVC
+      description: Kaj 1000D in 1500D dejansko pomenita in pomembna vprašanja, ki si jih morate zastaviti pred naročilom.
+      href: /drop-stitch-pool-materials
+      icon: tabler:layers-intersect
+    - title: Kalkulator količine vode
+      description: Ocenite prostornino in težo vode iz notranjih dimenzij in načrtovane globine polnjenja.
+      href: /inflatable-pool-water-capacity
+      icon: tabler:calculator
+    - title: Specifikacije bazena in cene
+      description: Standardne velikosti, možnosti stene, pakirane teže in okvirne cene FOB Qingdao.
+      href: /products/specs
+      icon: tabler:table
+    - title: Objavljeni rezultati testiranja
+      description: Destruktivna akcija 8/8 na FB-DSP-400 s štirimi podpisanimi poročili PDF.
+      href: /quality-control/destructive-testing/results
+      icon: tabler:report-analytics
+    - title: Proizvodni proces
+      description: Pet proizvodnih korakov od rezanja CNC do testiranja tlaka in tesnjenja.
+      href: /manufacturing
+      icon: tabler:building-factory-2
+    - title: OEM / ODM projekti
+      description: Velikosti po meri, barve, blagovne znamke, ventili, pokrovi in embalaža, pregledani za vsak projekt.
+      href: /oem-odm
+      icon: tabler:settings
+cta:
+  body: Imate ciljno specifikacijo, referenčni izdelek ali risbo? Pošljite ga s svojim ciljnim trgom in obsegom, da bo mogoče pregledati veljavne konstrukcijske, materialne in preskusne zahteve.
+  primary: Zahtevajte tehnično ponudbo
+  secondary: Zahtevajte vzorec
+ai: Konstrukcija bazena Drop-Stitch povezuje dve površini, prevlečeni s PVC, s tisočimi notranjimi niti. Niti, napihnjene do odobrenega tlaka, držijo površine narazen in ustvarjajo ravno, togo steno, ki se še vedno izprazni za shranjevanje. V katalogu Inflatable Pool Factory se 10/15/20/50 cm nanaša na napihnjeno debelino stene ali komore Drop-Stitch, ne pa na debelino plošče PVC. Standardni modeli bazenov objavljajo priporočeni delovni tlak 4-5 PSI in razbremenilni ventil, ki sprosti nad 6 PSI. Denier (1000D ali 1500D) opisuje ojačitveno prejo, ne končne debeline laminata. Kampanja tipskega testiranja FB-DSP-400 RPT-FB-QC-20261113 je prestala 8/8 destruktivnih elementov, vključno z luščenjem 136,5–149,4 N/5 cm, razpokom 25,4 PSI pri 3,18-kratnem nazivnem tlaku, 72-urno preobremenitvijo z vodo 110% in 500 udarci nihala z ničlo puščanje. Rezultati veljajo za testirani model, serijo in kampanjo, ne za vsako SKU.

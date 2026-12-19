@@ -1,0 +1,287 @@
+breadcrumb: Drop-Stitch-teknik
+meta:
+  title: 'Drop-Stitch Poolteknik: struktur, material och testning'
+  description: 'Hur fungerar Drop-Stitch poolkonstruktion: invändiga gängor, PVC-laminat, väggtjocklek, tryckdefinitioner, formkonstruktion, tillverkning och publicerade testbevis.'
+hero:
+  eyebrow: Technology Center
+  title: Drop-Stitch Pool-teknik, förklarad för köpare
+  lead: Hur invändiga gängor, PVC-laminat, vägggeometri och tryckkontroll förvandlar en uppblåsbar pool till en styv, packbar pool – och vad du ska verifiera innan du gör en beställning.
+  quote: Begär en offert
+  capacity: Beräkna vattenkapacitet
+  specs: Visa specifikationer
+quickFacts:
+  - label: Standarddriftstryck
+    value: 4-5 PSI
+  - label: Möjlighet för uppblåsta väggar
+    value: 10 / 15 / 20 / 50 cm
+  - label: Publicerade destruktiva tester
+    value: 8 / 8 PASS
+  - label: Standardstorleksintervall
+    value: Ø 2-10 m / up to 6 x 5 m
+toc:
+  - href: '#what-is-drop-stitch'
+    label: Vad det är
+  - href: '#how-it-works'
+    label: Hur det fungerar
+  - href: '#materials'
+    label: Material
+  - href: '#pressure'
+    label: Tryck
+  - href: '#shapes'
+    label: Former
+  - href: '#manufacturing'
+    label: Tillverkning
+  - href: '#testing'
+    label: Tester
+  - href: '#buyer-checklist'
+    label: Checklista för köpare
+  - href: '#faq'
+    label: Vanliga frågor
+short:
+  eyebrow: Det korta svaret
+  title: Vad är en Drop-Stitch-pool?
+  p1: Drop-Stitch-tyg förbinder två PVC-belagda ytor med tusentals invändiga trådar. När väggen är uppblåst håller dessa trådar ytorna på ett fast avstånd istället för att släppa in kammarballongen i ett runt rör. Resultatet är en platt, styv vägg som håller poolens form och fortfarande fälls bort när den töms.
+  p2: Strukturen är bara en del av föreställningsberättelsen. Det färdiga laminatet, väggmönstret, svetsade sömmar, förstärkta rälsband, ventilsystem, uppblåsningstryck och testning avgör hur poolen beter sig vid användning. "Drop-Stitch" är en konstruktionstyp, inte en fullständig kvalitetsspecifikation.
+  takeawayTitle: 'Köparen takeaway:'
+  takeaway: fråga efter konstruktionstyp, laminatdatablad, modelltryckklassificering och testbevis. Jämför inte pooler på orden "Drop-Stitch" eller enbart ett deniernummer.
+  schematicLabel: 'Schematisk: Drop-Stitch vägg'
+  schematicPvc: PVC yta
+  schematicThreads: Interna trådar
+  schematicNote: Schematisk illustration, inte ett fabriksfoto. Skikttjocklek och trådavstånd är inte skalenliga.
+how:
+  eyebrow: Arbetsprincip
+  title: Hur inflation skapar en styv vägg
+  intro: Väggen blir inte stel eftersom tyget är tjockt. Den blir styv eftersom de inre gängorna blir spända och håller isär de två ytorna på ett kontrollerat avstånd.
+  steps:
+    - number: '01'
+      title: Platt tyg
+      body: Före uppblåsning sitter de två ytorna tätt ihop och de inre gängorna är slaka. Panelen är flexibel och kan vikas.
+    - number: '02'
+      title: Lufttrycket ökar
+      body: När luft kommer in i kammaren, flyttas ytorna isär. Trådarna rätas ut och börjar motstå ytterligare separation.
+    - number: '03'
+      title: Nominellt tryck
+      body: Vid det godkända trycket är gängarrayen spänd och panelen känns stadig. Väggen är stel, men fortfarande en del av en tömbar struktur.
+  warningTitle: Mer tryck är inte bättre.
+  warning: Blas upp endast till det tryck som anges för modellen. Överuppblåsning ökar söm- och ventilbelastningen och kan förkorta poolens livslängd.
+materials:
+  eyebrow: Material
+  title: Vad deniernumret gör och inte berättar för dig
+  intro: Drop-Stitch-tyg beskrivs ofta som 1000D eller 1500D. Den siffran spelar roll, men det är inte en färdig väggtjocklek och det är inte ett komplett prestandabetyg.
+  tellsTitle: Vad etiketten säger dig
+  tells:
+    - Denier beskriver förstärkningsgarnet, inte PVC-arket.
+    - En högre denier betyder ett tyngre garn vid samma garnantal.
+    - Det kan påverka tygets vikt, handkänsla, kostnad och vissa styrka.
+  notTellsTitle: Vad den inte säger dig
+  notTells:
+    - Den färdiga laminattjockleken eller beläggningsvikten.
+    - Peelvidhäftning, rivstyrka eller UV-prestanda.
+    - Om den färdiga poolväggen kommer att prestera bättre i din applikation.
+  p1: Vår publicerade produktspecifikation identifierar väggmaterialet som dubbelskiktigt PVC Drop-Stitch-tyg. Den detaljerade tygdenier, beläggningsvikt, laminattjocklek och testvärden bekräftas i den godkända materialspecifikationen för modellen och projektet. Läs
+  link: fullständig PVC materialguide
+  p2: för frågorna att ställa till någon leverantör.
+pressure:
+  eyebrow: Tryck
+  title: Tryck, väggtjocklek och vägghöjd är olika saker
+  intro: En katalog "15 cm vägg" är den uppblåsta kammarens tjocklek, inte tjockleken på PVC-plåten. Tryckklassificeringen är ett separat modellspecifikt värde. Jämför alla tre korrekt innan du anger en pool.
+  headers:
+    - Villtid
+    - Publicerad baslinje
+    - Vad det betyder
+  rows:
+    - term: Rekommenderat drifttryck
+      value: 4-5 PSI
+      meaning: Det normala inflationsmålet för våra standardpoolmodeller. Bekräfta namnskylten för din specifika modell.
+    - term: Maximalt uppblåsningstryck
+      value: 6 PSI
+      meaning: 'Det praktiska uppblåsningslocket för standardmodeller: övertrycksventilen släpper automatiskt över denna tröskel. Det är en gräns, inte ett operativt mål.'
+    - term: Övertrycksventil
+      value: Releases above 6 PSI
+      meaning: Skyddar standardmodeller mot överuppblåsning och värmeexpansion. Lita inte på ventilen som påfyllningsmätare.
+    - term: Nominellt arbetstryck (Pw)
+      value: Model-specific
+      meaning: Referenstrycket som används i destruktiva testrapporter. Kampanjen FB-DSP-400 använde Pw = 8,0 PSI.
+  card1Title: Jämför inte ett PSI-nummer mellan olika mönster
+  card1Body: Publicerade tryck skiljer sig eftersom kammartjocklek, vägggeometri, laminat, ventilklassificering och testkriterier skiljer sig åt. En högre PSI är inte automatiskt en starkare pool, och en lägre PSI är inte automatiskt svagare. Jämför namnskyltens definitioner och de uppmätta testresultaten för den modell du köper.
+  card2Title: Var du ska bekräfta betyget
+  card2Body: Märktskylten och den godkända specifikationen är de styrande dokumenten. Standardkatalogmodeller använder den publicerade 4-5 PSI baslinjen; anpassade, SPA och projektspecifika konstruktioner bekräftas separat.
+  card2Link: Läs guiden för trycktestning
+shapes:
+  eyebrow: Formteknik
+  title: Rund vs kvadratisk vs rektangulär
+  intro: Form förändrar hur vattentrycket bärs och hur poolen passar platsen. Ingendera formen är universellt starkare; material, väggdesign, svetsning, armering, tryckkontroll och provning avgör prestanda.
+  headers:
+    - Övervägande
+    - Runda
+    - Kvadrat
+    - Rektangulär
+  rows:
+    - feature: Fotavtryck
+      round: Cirkulär; behöver en kvadratisk area som innehåller cirkeln.
+      square: Kvadrat; effektiv på fyrkantiga gårdar och uteplatser.
+      rectangular: Rektangulär; passar långa däck och layouter i varvstil.
+    - feature: Vägggeometri
+      round: En kontinuerlig cirkulär vägg.
+      square: Fyra raka väggar av lika längd.
+      rectangular: Fyra raka väggar; två långa och två korta.
+    - feature: Hörn
+      round: Inga 90-graders hörn.
+      square: Fyra 90-graders hörn.
+      rectangular: Fyra 90-graders hörn.
+    - feature: Utrymmesanvändning
+      round: Jämn simradie; böjt spel runt poolen.
+      square: Bra användbar yta för ett kompakt fotavtryck.
+      rectangular: Mest effektiv för en lång, definierad sim- eller lekplats.
+    - feature: Typisk användning
+      round: Familjens fritid, resorter, evenemang, hyresfastigheter.
+      square: Utplatser, kompakta kommersiella utrymmen, avsvalkningspooler.
+      rectangular: Hotell, semesterbostäder, större familjer, kommersiella projekt.
+    - feature: Inriktning på teknik
+      round: Cirkulär vägglastbana och golv-till-vägg-söm.
+      square: Hörnförstärkning, styvhet i rak vägg, sömbelastningar.
+      rectangular: Hörn- och sömbelastningar, långväggsböjning, botten-till-vägg-anslutning.
+    - feature: Anpassning
+      round: Diameter, höjd, vägg, färg, varumärke.
+      square: Sidolängd, höjd, vägg, färg, varumärke.
+      rectangular: Längd, bredd, höjd, vägg, färg, varumärke.
+  links:
+    - href: /products/round-blue-drop-stitch-pool
+      label: Rund poolområde
+    - href: /products/rectangular-drop-stitch-pool
+      label: Rektangulär poolområde
+    - href: /inflatable-pool-water-capacity
+      label: Beräkna vattenkapacitet
+      icon: tabler:calculator
+manufacturing:
+  eyebrow: Tillverkning
+  title: Från tyg till färdig pool
+  intro: Vår Qingdao-fabrik följer fem kontrollerade produktionssteg. Krav på tryck och läckagetest är överenskomna i den godkända produktionsspecifikationen för varje modell och projekt.
+  steps:
+    - title: Materialförberedelse & CNC skärning
+      description: Högdensitet dubbelskikts Drop-Stitch-tyg – samma Drop-Stitch-konstruktion som används i vårt poolsortiment – matas in i CNC-skärmaskiner som exakt skär poolgolv, sidoväggar och förstärkningslappar enligt tekniska ritningar.
+    - title: Ventil & kopplingsinstallation
+      description: Exakta portar stansas i de avsedda väggpanelerna, sedan är 38 mm standardfilter-pumpportar, vattenavstängningsventiler, säkerhetsventiler för överuppblåsning och dräneringsventiler värmeförseglade mot inre luft- och vattentryck.
+    - title: Panelmontering och rälslimning
+      description: Huvudgolvet och omkretsväggarna är sammanfogade till en enda luftkammare med specialiserad värmesvetsutrustning, och alla kanter och sömmar får dubbel- eller treskiktsförstärkta PVC-skenaband för att motstå högt inre tryck utan deformation.
+    - title: Integration och efterbehandling av tillbehör
+      description: Handtag, reparationssatskomponenter och valfria överdrag (t.ex. Oxford-tyglock) monteras, följt av visuell inspektion av sömmar, ventiltätningar och dimensioner mot den godkända specifikationen.
+    - title: Tryck- och läckagetestning
+      description: Färdigställda pooler blåses upp till det nominella driftstrycket och kontrolleras mot tryck- och läckagetestmetoden och acceptanskriterier i den godkända produktionsspecifikationen innan slutlig tömning, rengöring och förpackning.
+  link1: Se tillverkningsprocessen
+  link2: Se ramverket för kvalitetskontroll
+testing:
+  eyebrow: Testa bevis
+  title: Åtta destruktiva tester, publicerade resultat
+  intro: En ny typtestkampanj på FB-DSP-400 (katalogartikel SR341220, 4 x 3 x 1,2 m, 20 cm Drop-Stitch vägg) klarade alla åtta destruktiva föremålen. Kampanjen använde tre färdiga enheter från batch LOT-202611-A08; mätvärdena publiceras nedan och de fyra signerade rapporterna är nedladdningsbara.
+  stat1: Kampanj
+  stat2: Resultat
+  stat3: Typtestreferens för testad modell
+  headers:
+    - Scen
+    - Test
+    - Mätt resultat
+  disclaimer: Dessa resultat gäller den testade modellen, batchen och kampanjen. De är inte ett generellt påstående att varje SKU, anpassad storlek eller framtida produktionskörning har samma uppmätta värden. Be om tillämplig rapport när du anger en modell.
+  link: Se de fullständiga resultaten och ladda ner rapporterna
+checklist:
+  eyebrow: För B2B-köpare
+  title: Vad du ska bekräfta innan du godkänner en poolspecifikation
+  intro: En fullständig specifikation förhindrar de flesta provtagnings- och inspektionstvister. Använd dessa två listor som utgångspunkt för din offertförfrågan eller tekniska avtal.
+  confirmTitle: Bekräfta i specifikationen
+  confirm:
+    - Modellnummer och produktserie
+    - Form och nominella yttermått
+    - Invändiga mått på den godkända ritningen (om tillgänglig)
+    - Total vägghöjd och planerat vattendjup
+    - Uppblåst vägg/kammare tjocklek
+    - Laminatspecifikation eller materialdatabladsreferens
+    - Rekommenderat drift-, max- och övertrycksventiltryck
+    - Ventil- och portlayout (filter, dränering, säkerhet)
+    - Standardinneslutningar och tillbehörslista
+    - Kartongmått, packad vikt och lastplan (när bekräftad)
+  docsTitle: Begäran som dokument
+  docs:
+    - Materialdatablad för det godkända laminatet
+    - Tryck- och läckagetestmetod, hålltid och acceptanskriterier
+    - Modellspecifika testrapporter med uppmätta värden
+    - Måttritning som visar inre och yttre mått
+    - Förpackningsritning och kartongmärkning
+    - Dokument för efterlevnad eller deklaration som krävs av målmarknaden
+documents:
+  title: Tekniska dokument och nästa steg
+  intro: Publicerade katalogdata, testrapporter och inköpsverktyg på ett ställe.
+  items:
+    - label: Poolspecifikation och FOB-prislista
+      href: /products/specs
+      description: Storleker, väggalternativ, packade vikter och vägledande FOB Qingdao-priser för standardkatalogen.
+    - label: Produktjämförelsediagram (PDF)
+      href: /spec-sheets/product-comparison.pdf
+      description: Ett utskriftsklart sida-vid-sida-ark genererat från publicerad produktdata.
+    - label: Destruktiva testresultat och rapporter
+      href: /quality-control/destructive-testing/results
+      description: Kampanjen 8/8 på FB-DSP-400, med uppmätta värden och fyra signerade PDF-rapporter.
+    - label: Tillverkningsprocess
+      href: /manufacturing
+      description: De fem produktionsstegen från tygförberedelse till tryck- och läckagetestning.
+    - label: Ramverk för kvalitetskontroll
+      href: /quality-control
+      description: Inspektionskontrollpunkter, testkriterier och SOP för destruktiv testning.
+    - label: Kalkylator för vattenkapacitet
+      href: /inflatable-pool-water-capacity
+      description: Uppskatta volym och vattenvikt från innermått och planerat fylldjup.
+faq:
+  title: Vanliga frågor om Drop-Stitch-teknik
+  intro: Direkta svar på de tekniska frågor som köpare ställer innan de begär ett prov eller godkänner en specifikation.
+  items:
+    - q: Vad är en Drop-Stitch uppblåsbar pool?
+      a: En Drop-Stitch uppblåsbar pool använder ett belagt tyg där tusentals invändiga trådar förbinder de två ytorna. När väggen är uppblåst håller trådarna ytorna på ett kontrollerat avstånd istället för att släppa in kammarballongen i ett runt rör. Resultatet är en plattare, styvare vägg som kan stödja poolformen samtidigt som den töms och vikas ihop för förvaring. Prestanda beror på laminat, väggdesign, svetsning, ventilsystem och trycket som bekräftas för den specifika modellen.
+    - q: Är Drop-Stitch-tyget samma som PVC?
+      a: 'Nej. Drop-Stitch beskriver den inre trådstrukturen som skiljer två tygytor åt. Ytorna är vanligtvis PVC-belagda och den färdiga väggen är ett laminat: basväv, beläggningsskikt och trådarrayen. "PVC" ensam berättar inte om en produkt är Drop-Stitch, hur tjockt laminatet är eller hur väggen är svetsad. Fråga efter både konstruktionstyp och materialdatablad.'
+    - q: Betyder en högre denier en tjockare poolvägg?
+      a: Nej. Denier beskriver förstärkningsgarnet, inte den färdiga laminattjockleken. Ett 1500D-garn är tyngre än ett 1000D-garn vid samma garnantal, men den färdiga väggtjockleken beror också på beläggningsvikt, bastyg, laminering och Drop-Stitch-kärnan. En högre denier är inte automatiskt bättre för varje applikation. Jämför hela laminatspecifikationen och testresultaten för modellen.
+    - q: Är "15 cm väggen" tjockleken på PVC-arket?
+      a: 'Nej. I vår katalog avser 10, 15, 20 och 50 cm den uppblåsta Drop-Stitch-väggen eller kammartjockleken, inte tjockleken på PVC-plåten. Skivans eller laminatets tjocklek är en separat materialspecifikation. Vägghöjden är också annorlunda: det är poolväggens totala höjd, medan vattendjupet är den nivå du faktiskt fyller till.'
+    - q: Vilket uppblåsningstryck ska jag använda?
+      a: Använd det tryck som anges på modellens märkskylt eller godkända specifikationer. För våra standardpoolmodeller är den publicerade baslinjen 4-5 PSI rekommenderat drifttryck, med en övertrycksventil som släpper över 6 PSI — tvinga aldrig uppblåsningen förbi denna tröskel. Anpassade modeller, SPA-badkar och projektspecifika konstruktioner kan skilja sig åt. Blås upp gradvis, kontrollera med en mätare och använd inte ett högre tryck för att göra väggen "hårdare".
+    - q: Varför listar olika Drop-Stitch-pooler olika tryck?
+      a: Tryck är ett designresultat, inte ett universellt kvalitetsmärke. Kammartjocklek, vägggeometri, laminat, sömkonstruktion, ventilklassificering och testbas påverkar alla det godkända trycket. En produkt som är klassad för ett annat tryck kan ha en annan konstruktion eller en annan definition av drift- och maximalt tryck. Jämför namnskyltens definitioner och testrapporterna, inte ett enda PSI-nummer från en annan webbplats.
+    - q: Är en rund pool starkare än en rektangulär pool?
+      a: Formerna bär vattentrycket olika. En rund pool använder en kontinuerlig cirkulär vägg; en rektangulär pool har raka väggar och 90-graders hörn där böj- och sömbelastningar koncentreras. Ingen av formerna är universellt starkare. Materialen, väggdesign, svetsning, förstärkning, tryckkontroll, markförhållanden och testning avgör verklig prestanda. Välj formen för utrymmet och användningsfallet och verifiera sedan tekniken.
+    - q: Hur mycket vatten rymmer en uppblåsbar pool?
+      a: Det beror på de inre måtten och det faktiska vattendjupet, inte den nominella ytterstorleken. Använd innerdiameter eller inre längd och bredd, multiplicera sedan med fyllningsdjupet. Vår vattenkapacitetskalkylator tillämpar standardformlerna och rapporterar kubikmeter, liter och US gallon. Resultatet är en teoretisk volymuppskattning, inte en säker badlast eller ett strukturellt betyg.
+    - q: Kan Drop-Stitch-pooler anpassas?
+      a: Ja, inom de möjligheter som bekräftats för projektet. Standardprogram täcker flera former, storlekar och väggalternativ; OEM/ODM-projekt kan granska anpassade mått, färger, varumärke, ventilplacering, lock, tillbehör och förpackningar. MOQ, verktyg, provtiming, ledtid och tillämplig materialspecifikation bekräftas i offerten. Beställningsarbeten granskas mot godkänd ritning och provplan.
+    - q: Vilka testbevis ska jag be om?
+      a: Be om testmetoden, modellen och satsen som testats, de uppmätta värdena, acceptanskriterierna och den undertecknade rapporten. Ett användbart paket inkluderar materialavdragnings- och punkteringskontroller, söm- och ventilkontroller, tryck- och läckagetestning och strukturella tester som överbelastning eller sprängning där så är tillämpligt. Vår publicerade kampanj på FB-DSP-400 testade åtta destruktiva föremål och klarade 8/8; de fyra signerade rapporterna är nedladdningsbara. Anta inte att en modells resultat gäller för varje SKU.
+related:
+  title: Relaterade tekniska sidor
+  items:
+    - title: PVC materialguide
+      description: Vad 1000D och 1500D egentligen betyder, och de materiella frågorna att ställa innan du beställer.
+      href: /drop-stitch-pool-materials
+      icon: tabler:layers-intersect
+    - title: Kalkylator för vattenkapacitet
+      description: Uppskatta volym och vattenvikt från innermått och planerat fylldjup.
+      href: /inflatable-pool-water-capacity
+      icon: tabler:calculator
+    - title: Poolspecifikationer och priser
+      description: Standardstorlekar, väggalternativ, packade vikter och vägledande FOB Qingdao-priser.
+      href: /products/specs
+      icon: tabler:table
+    - title: Publicerade testresultat
+      description: Den 8/8 destruktiva kampanjen på FB-DSP-400 med fyra signerade PDF-rapporter.
+      href: /quality-control/destructive-testing/results
+      icon: tabler:report-analytics
+    - title: Tillverkningsprocess
+      description: Fem produktionssteg från CNC-kapning till tryck- och läckagetestning.
+      href: /manufacturing
+      icon: tabler:building-factory-2
+    - title: OEM/ODM-projekt
+      description: Anpassade storlekar, färger, varumärke, ventiler, lock och förpackningar granskas per projekt.
+      href: /oem-odm
+      icon: tabler:settings
+cta:
+  body: Har du en målspecifikation, en referensprodukt eller en ritning? Skicka den med din målmarknad och volym så att tillämpliga konstruktions-, material- och testkrav kan ses över.
+  primary: Begär en teknisk offert
+  secondary: Begär ett prov
+ai: Drop-Stitch poolkonstruktion förbinder två PVC-belagda ytor med tusentals invändiga gängor. Uppblåst till det godkända trycket håller gängorna isär ytorna och skapar en platt, styv vägg som fortfarande töms för förvaring. I Inflatable Pool Factorys katalog avser 10/15/20/50 cm den uppblåsta Drop-Stitch-väggen eller kammartjockleken, inte PVC-plåttjockleken. Standardpoolmodeller publicerar 4-5 PSI rekommenderat drifttryck och en övertrycksventil som släpper över 6 PSI. Denier (1000D eller 1500D) beskriver förstärkningsgarnet, inte den färdiga laminattjockleken. FB-DSP-400-typtestkampanjen RPT-FB-QC-20261113 klarade 8/8 destruktiva föremål, inklusive 136,5-149,4 N/5 cm skal, en 25,4 PSI sprängning vid 3,18x nominellt tryck, en 72-timmars anslag över 110%5, en 72-timmars anslag 0 och 0,000. Resultaten gäller den testade modellen, batchen och kampanjen, inte varje SKU.

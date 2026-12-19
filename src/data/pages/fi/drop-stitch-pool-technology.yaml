@@ -1,0 +1,287 @@
+breadcrumb: Drop-Stitch-tekniikka
+meta:
+  title: 'Drop-Stitch-allastekniikka: rakenne, materiaalit ja testaus'
+  description: 'Kuinka Drop-Stitch-altaan rakentaminen toimii: sisäkierteet, PVC-laminaatit, seinämän paksuus, paineen määritelmät, muotosuunnittelu, valmistus ja julkaistut testitodisteet.'
+hero:
+  eyebrow: Teknologiakeskus
+  title: Drop-Stitch Pool Technology, selitetty ostajille
+  lead: Kuinka sisäkierteet, PVC-laminaatit, seinän geometria ja paineensäätö tekevät puhallettavasta uima-altaan jäykän, pakattavan altaan – ja mitä on tarkistettava ennen tilauksen tekemistä.
+  quote: Pyydä tarjous
+  capacity: Laske vesikapasiteetti
+  specs: Näytä tekniset tiedot
+quickFacts:
+  - label: Vakiokäyttöpaine
+    value: 4-5 PSI
+  - label: Täytteiset seinävaihtoehdot
+    value: 10 / 15 / 20 / 50 cm
+  - label: Julkaistu tuhoavia testejä
+    value: 8 / 8 PASS
+  - label: Vakiokokoalue
+    value: Ø 2-10 m / up to 6 x 5 m
+toc:
+  - href: '#what-is-drop-stitch'
+    label: Mikä se on
+  - href: '#how-it-works'
+    label: Kuinka se toimii
+  - href: '#materials'
+    label: Materiaalit
+  - href: '#pressure'
+    label: Paine
+  - href: '#shapes'
+    label: Muodot
+  - href: '#manufacturing'
+    label: Valmistus
+  - href: '#testing'
+    label: Testaus
+  - href: '#buyer-checklist'
+    label: Ostajan tarkistuslista
+  - href: '#faq'
+    label: UKK
+short:
+  eyebrow: Lyhyt vastaus
+  title: Mikä on Drop-Stitch-pooli?
+  p1: Drop-Stitch-kangas yhdistää kaksi PVC-pinnoitettua pintaa tuhansilla sisäkierteillä. Kun seinä on ilmalla, nämä langat pitävät pintoja kiinteällä etäisyydellä sen sijaan, että päästäisivät kammiopallon pyöreään putkeen. Tuloksena on tasainen, jäykkä seinä, joka säilyttää altaan muodon ja taittuu edelleen pois, kun se tyhjennetään.
+  p2: Rakenne on vain yksi osa esityksen tarinaa. Valmis laminaatti, seinäkuvio, hitsatut saumat, vahvistetut kiskonauhat, venttiilijärjestelmä, täyttöpaine ja testaus määrittävät altaan käyttäytymisen käytössä. "Drop-Stitch" on rakennustyyppi, ei täydellinen laatuspesifikaatio.
+  takeawayTitle: 'Ostajan takeaway:'
+  takeaway: pyydä rakennustyyppi, laminaatin tietolomake, mallin paineluokitus ja testitodisteet. Älä vertaa pooleja pelkällä sanalla "Drop-Stitch" tai denier-luvulla.
+  schematicLabel: 'Kaavakuva: Drop-Stitch seinä'
+  schematicPvc: PVC pinta
+  schematicThreads: Sisäiset säikeet
+  schematicNote: Kaavakuva, ei tehdasvalokuva. Kerroksen paksuus ja kierteiden etäisyys eivät ole mittakaavassa.
+how:
+  eyebrow: Toimintaperiaate
+  title: Kuinka inflaatio luo jäykän muurin
+  intro: Seinä ei jäykkää, koska kangas on paksu. Siitä tulee jäykkä, koska sisäkierteet kiristyvät ja pitävät kaksi pintaa erillään kontrolloidulla etäisyydellä.
+  steps:
+    - number: '01'
+      title: Litteä kangas
+      body: Ennen täyttämistä nämä kaksi pintaa ovat lähellä toisiaan ja sisäkierteet ovat löysät. Paneeli on joustava ja voidaan taittaa.
+    - number: '02'
+      title: Ilmanpaine nousee
+      body: Kun ilma tulee kammioon, pinnat irtoavat toisistaan. Langat suoristuvat ja alkavat vastustaa irtoamista.
+    - number: '03'
+      title: Nimellispaine
+      body: Hyväksytyllä paineella kierreryhmä on kireällä ja paneeli tuntuu kiinteältä. Seinä on jäykkä, mutta silti osa puhallettavaa rakennetta.
+  warningTitle: Ei suurempi paine ole parempi.
+  warning: Täytä vain mallille ilmoitettuun paineeseen. Ylitäyttö lisää sauman ja venttiilien kuormitusta ja voi lyhentää altaan käyttöikää.
+materials:
+  eyebrow: Materiaalit
+  title: Mitä denier-luku kertoo ja mitä ei
+  intro: Drop-Stitch-kangasta kuvataan usein nimellä 1000D tai 1500D. Tällä numerolla on merkitystä, mutta se ei ole valmis seinämän paksuus, eikä se ole täydellinen suorituskykyluokitus.
+  tellsTitle: Mitä etiketti kertoo
+  tells:
+    - Denier kuvaa vahvistuslankaa, ei PVC-arkkia.
+    - Suurempi denier tarkoittaa raskaampaa lankaa samalla lankamäärällä.
+    - Se voi vaikuttaa kankaan painoon, käsituntoon, hintaan ja joihinkin lujuusominaisuuksiin.
+  notTellsTitle: Mitä se ei kerro sinulle
+  notTells:
+    - Valmiin laminaatin paksuus tai pinnoitteen paino.
+    - Kuorinnan tarttuvuus, repäisylujuus tai UV-suorituskyky.
+    - Toimiiko valmis uima-altaan seinä paremmin sovelluksessasi.
+  p1: Julkaistu tuotespesifikaatiomme tunnistaa seinämateriaalin kaksikerroksiseksi PVC Drop-Stitch -kankaaksi. Yksityiskohtainen kankaan denier, pinnoitteen paino, laminaatin paksuus ja testiarvot vahvistetaan mallin ja projektin hyväksytyssä materiaalispesifikaatiossa. Lue
+  link: täydellinen PVC materiaaliopas
+  p2: kysymyksiin, joita voi kysyä kaikilta toimittajalta.
+pressure:
+  eyebrow: Paine
+  title: Paine, seinämän paksuus ja seinämän korkeus ovat eri asioita
+  intro: Katalogi "15 cm seinä" on täytetyn kammion paksuus, ei PVC-levyn paksuus. Paineluokitus on erillinen mallikohtainen arvo. Vertaa kaikkia kolmea oikein ennen kuin määrität poolin.
+  headers:
+    - kausi
+    - Julkaistu lähtötaso
+    - Mitä se tarkoittaa
+  rows:
+    - term: Suositeltu käyttöpaine
+      value: 4-5 PSI
+      meaning: Tavallisten poolimalleidemme normaali inflaatiotavoite. Vahvista mallisi nimikilpi.
+    - term: Inflaatiopaineen enimmäismäärä
+      value: 6 PSI
+      meaning: 'Käytännöllinen täyttöraja vakiomalleille: varoventtiili vapautuu automaattisesti tämän kynnyksen yläpuolella. Se on raja, ei toimintatavoite.'
+    - term: Paineenalennusventtiili
+      value: Releases above 6 PSI
+      meaning: Suojaa vakiomalleja ylitäyttymiseltä ja lämpölaajenemiselta. Älä luota venttiiliin täyttömittarina.
+    - term: Nimellinen työpaine (Pw)
+      value: Model-specific
+      meaning: Tuhotestien raporteissa käytetty vertailupaine. FB-DSP-400-kampanjassa käytettiin Pw = 8,0 PSI.
+  card1Title: Älä vertaa yhtä PSI-numeroa eri mallien välillä
+  card1Body: Julkaistut paineet vaihtelevat, koska kammion paksuus, seinän geometria, laminaatti, venttiilin arvo ja testikriteerit vaihtelevat. Korkeampi PSI ei ole automaattisesti vahvempi pooli, eikä pienempi PSI ole automaattisesti heikompi. Vertaa ostamasi mallin tyyppikilven määritelmiä ja mitattuja testituloksia.
+  card2Title: Mistä luokitus vahvistetaan
+  card2Body: Tyyppikilpi ja hyväksytty spesifikaatio ovat valvontaasiakirjoja. Vakioluettelomallit käyttävät julkaistua 4-5 PSI-perusviivaa; tilaus-, SPA- ja projektikohtaiset suunnittelut vahvistetaan erikseen.
+  card2Link: Lue painetestausopas
+shapes:
+  eyebrow: Muotoilu
+  title: Pyöreä vs neliö vs suorakaiteen muotoinen
+  intro: Muoto muuttaa vedenpaineen kantamista ja sitä, kuinka allas sopii paikalle. Kumpikaan muoto ei ole yleisesti vahvempi; materiaalit, seinäsuunnittelu, hitsaus, raudoitus, paineenhallinta ja testaus määrittävät suorituskyvyn.
+  headers:
+    - Harviointi
+    - Pyöreä
+    - Neliö
+    - Suorakulmainen
+  rows:
+    - feature: Jalanjälki
+      round: Pyöreäkirje; tarvitsee neliön alueen, joka sisältää ympyrän.
+      square: Neliö; tehokas neliömäisillä sisäpihoilla ja patioilla.
+      rectangular: Suorakulmainen; sopii pitkille kansille ja sylityyliselle asettelulle.
+    - feature: Seinän geometria
+      round: Yksi jatkuva pyöreä seinä.
+      square: Neljä yhtä pitkää suoraa seinää.
+      rectangular: Neljä suoraa seinää; kaksi pitkää ja kaksi lyhyttä.
+    - feature: Kulmat
+      round: Ei 90 asteen kulmia.
+      square: Neljä 90 asteen kulmaa.
+      rectangular: Neljä 90 asteen kulmaa.
+    - feature: Avaruuden käyttö
+      round: Tasainen uimasäde; kaareva välys altaan ympärillä.
+      square: Hyvä käyttöalue pieneen tilaan.
+      rectangular: Tehokkain pitkälle, määrätylle uinti- tai leikkialueelle.
+    - feature: Tyypillinen käyttö
+      round: Perheen vapaa-aika, lomakohteet, tapahtumat, vuokra-asunnot.
+      square: Pationit, kompaktit liiketilat, pulahdusaltaat.
+      rectangular: Hotellit, loma-asunnot, suuremmat perheet, kaupalliset projektit.
+    - feature: Insinöörityö
+      round: Pyöreä seinän kuormitusrata ja lattiasta seinään ulottuva sauma.
+      square: Kulman vahvistus, suoran seinämän jäykkyys, saumakuormitukset.
+      rectangular: Kulma- ja saumakuormitukset, pitkän seinän taivutus, pohjasta seinään liitäntä.
+    - feature: Räätälöinti
+      round: Halkaisija, korkeus, seinä, väri, merkki.
+      square: Sivun pituus, korkeus, seinä, väri, merkki.
+      rectangular: Pituus, leveys, korkeus, seinä, väri, merkki.
+  links:
+    - href: /products/round-blue-drop-stitch-pool
+      label: Pyöreä allasvalikoima
+    - href: /products/rectangular-drop-stitch-pool
+      label: Suorakulmainen allasalue
+    - href: /inflatable-pool-water-capacity
+      label: Laske vesikapasiteetti
+      icon: tabler:calculator
+manufacturing:
+  eyebrow: Valmistus
+  title: kankaasta valmiiksi uima-altaaksi
+  intro: Qingdaon tehtaamme noudattaa viittä kontrolloitua tuotantovaihetta. Paine- ja vuototestivaatimukset sovitaan kunkin mallin ja projektin hyväksytyssä tuotantospesifikaatiossa.
+  steps:
+    - title: Materiaalin valmistelu ja CNC-leikkaus
+      description: Tiheys kaksikerroksinen Drop-Stitch-kangas – sama Drop-Stitch-rakenne, jota käytetään koko allasvalikoimassamme – syötetään CNC-leikkauskoneisiin, jotka leikkaavat tarkasti altaan lattiat, sivuseinät ja vahvistuspaikat suunnittelusuunnitelmien mukaan.
+    - title: Venttiili- ja liitosasennus
+      description: Tarkat portit lävistetään nimettyihin seinäpaneeleihin, sitten 38 mm-standardin suodatinpumppuportit, veden sulkuventtiilit, ylitäyttövaroventtiilit ja tyhjennysventtiilit lämpösaumataan paikoilleen sisäistä ilman- ja vedenpainetta vastaan.
+    - title: Paneelikokoonpano ja kiskojen liimaus
+      description: Päälattia ja kehäseinät on liitetty yhdeksi ilmakammioksi erityisillä lämpöhitsauslaitteilla, ja kaikki reunat ja saumat saavat kaksi- tai kolmikerroksiset vahvistetut PVC-kiskonauhat kestämään korkeaa sisäistä painetta ilman muodonmuutoksia.
+    - title: Lisävarusteiden integrointi ja viimeistely
+      description: Kahvat, korjaussarjan osat ja valinnaiset suojukset (esim. Oxford-kankaiset kannet) asennetaan, minkä jälkeen saumat, venttiilitiivisteet ja mitat tarkistetaan silmämääräisesti hyväksyttyjen spesifikaatioiden mukaisesti.
+    - title: Paine- ja vuototestaus
+      description: Valmiit altaat täytetään nimelliskäyttöpaineeseen ja tarkistetaan paine- ja vuototestimenetelmän ja hyväksymiskriteerien perusteella hyväksytyissä tuotantospesifikaatioissa ennen lopullista tyhjennystä, puhdistusta ja pakkaamista.
+  link1: Katso valmistusprosessi
+  link2: Katso laadunvalvontakehys
+testing:
+  eyebrow: Testitodisteet
+  title: Kahdeksan tuhoavaa testiä, julkaistut tulokset
+  intro: Äskettäinen tyyppitestikampanja FB-DSP-400:lla (luettelotuote SR341220, 4 x 3 x 1,2 m, 20 cm Drop-Stitch seinä) läpäisi kaikki kahdeksan tuhoisaa kohdetta. Kampanjassa käytettiin kolmea valmista yksikköä erästä LOT-202611-A08; mitatut arvot on julkaistu alla ja neljä allekirjoitettua raporttia ovat ladattavissa.
+  stat1: Kampanja
+  stat2: Tulos
+  stat3: Testatun mallin tyyppitestiviite
+  headers:
+    - Vaihe
+    - Koe
+    - Mitattu tulos
+  disclaimer: Nämä tulokset koskevat testattua mallia, erää ja kampanjaa. Ne eivät ole yleisväite, että jokaisella SKU:lla, mukautetulla koolla tai tulevalla tuotantokierroksella on samat mitatut arvot. Pyydä soveltuvaa raporttia, kun määrität mallin.
+  link: Katso täydelliset tulokset ja lataa raportit
+checklist:
+  eyebrow: B2B-ostajille
+  title: Mitä tulee varmistaa, ennen kuin hyväksyt poolin eritelmän
+  intro: Täydellinen erittely estää useimmat näytteenotto- ja tarkastuskiistat. Käytä näitä kahta luetteloa tarjouspyyntösi tai teknisen sopimuksen lähtökohtana.
+  confirmTitle: Vahvista tiedoissa
+  confirm:
+    - Mallinumero ja tuotesarja
+    - Muoto ja nimellisulkomitat
+    - Sisämitat hyväksytyssä piirustuksessa (jos saatavilla)
+    - Seinän kokonaiskorkeus ja suunniteltu veden syvyys
+    - Paisuneen seinämän/kammion paksuus
+    - Laminaatin tekniset tiedot tai materiaalitiedot
+    - Suositeltu käyttö-, maksimi- ja ylipaineventtiilin paine
+    - Venttiili- ja aukkoasetelma (suodatin, tyhjennys, turva)
+    - Vakiovarusteet ja lisävarusteluettelo
+    - Pakkauksen mitat, pakatun paino ja lastaussuunnitelma (kun vahvistetaan)
+  docsTitle: Pyyntö asiakirjoina
+  docs:
+    - Hyväksytyn laminaatin materiaalitiedot
+    - Paine- ja vuototestimenetelmä, pitoaika ja hyväksymiskriteerit
+    - Mallikohtaiset testiraportit mittausarvoineen
+    - Mittapiirros, jossa näkyy sisä- ja ulkomitat
+    - Pakkauksen piirustus ja kartonkimerkinnät
+    - Kohdemarkkinoiden vaatimat vaatimustenmukaisuus- tai vakuutusasiakirjat
+documents:
+  title: Tekniset asiakirjat ja seuraavat vaiheet
+  intro: Julkaisi luettelotiedot, testiraportit ja hankintatyökalut yhdessä paikassa.
+  items:
+    - label: Uima-altaan tiedot ja FOB-hinnasto
+      href: /products/specs
+      description: Koot, seinävaihtoehdot, pakkauspainot ja ohjeelliset FOB Qingdao-hinnat vakioluettelossa.
+    - label: Tuotteiden vertailutaulukko (PDF)
+      href: /spec-sheets/product-comparison.pdf
+      description: Painovalmis vierekkäinen arkki, joka on luotu julkaistuista tuotetiedoista.
+    - label: Tuhoavat testitulokset ja raportit
+      href: /quality-control/destructive-testing/results
+      description: 8/8 kampanja FB-DSP-400:lla, mitatut arvot ja neljä allekirjoitettua PDF-raporttia.
+    - label: Valmistusprosessi
+      href: /manufacturing
+      description: Viisi tuotantovaihetta kankaan valmistelusta paine- ja vuototestaukseen.
+    - label: Laadunvalvontakehys
+      href: /quality-control
+      description: Tarkastuspisteet, testauskriteerit ja destruktiivisen testauksen SOP.
+    - label: Vesitilavuuslaskin
+      href: /inflatable-pool-water-capacity
+      description: Arvioi veden tilavuus ja paino sisämitoista ja suunnitellusta täyttösyvyydestä.
+faq:
+  title: Drop-Stitch-teknologian UKK
+  intro: Suorat vastaukset teknisiin kysymyksiin, joita ostajat kysyvät ennen näytteen pyytämistä tai eritelmän hyväksymistä.
+  items:
+    - q: Mikä on puhallettava Drop-Stitch-allas?
+      a: Drop-Stitch puhallettavassa uima-altaassa käytetään päällystettyä kangasta, jossa tuhansia sisäkierteitä yhdistävät kaksi pintaa. Kun seinä on ilmalla, kierteet pitävät pintoja kontrolloidulla etäisyydellä sen sijaan, että päästäisivät kammiopallon pyöreään putkeen. Tuloksena on litteämpi, jäykempi seinä, joka tukee altaan muotoa samalla, kun se tyhjennetään ja taitetaan säilytystä varten. Suorituskyky riippuu laminaatista, seinäsuunnittelusta, hitsauksesta, venttiilijärjestelmästä ja tietylle mallille vahvistetusta paineesta.
+    - q: Onko Drop-Stitch-kangas sama kuin PVC?
+      a: 'Ei. Drop-Stitch kuvaa sisäkierrerakennetta, joka erottaa kaksi kangaspintaa. Pinnat ovat yleensä PVC-pinnoitettuja ja valmiina seinänä on laminaattia: pohjakangas, pinnoitekerrokset ja lanka. Pelkkä "PVC" ei kerro, onko tuote Drop-Stitch, kuinka paksu laminaatti on tai kuinka seinä hitsataan. Pyydä sekä rakennetyyppi että materiaalitiedot.'
+    - q: Tarkoittaako suurempi denier paksumpaa altaan seinää?
+      a: Ei. Denier kuvaa vahvistuslankaa, ei valmiin laminaatin paksuutta. 1500D-lanka on raskaampaa kuin 1000D-lanka samalla lankamäärällä, mutta valmiin seinämän paksuus riippuu myös pinnoitteen painosta, pohjakankaasta, laminoinnista ja Drop-Stitch-ytimestä. Korkeampi denier ei ole automaattisesti parempi jokaisessa sovelluksessa. Vertaa koko laminaattispesifikaatiota ja mallin testituloksia.
+    - q: Onko "15 cm:n seinämä" PVC-levyn paksuus?
+      a: 'Ei. Luettelossamme 10, 15, 20 ja 50 cm viittaavat täytetyn Drop-Stitch seinän tai kammion paksuuteen, eivät PVC-levyn paksuuteen. Arkin tai laminaatin paksuus on erillinen materiaalispesifikaatio. Seinien korkeus on myös erilainen: se on altaan seinän kokonaiskorkeus, kun taas veden syvyys on taso, johon täytät.'
+    - q: Mitä inflaatiopainetta minun pitäisi käyttää?
+      a: Käytä mallin tyyppikilvessä tai hyväksytyissä tiedoissa ilmoitettua painetta. Vakiomalleillemme julkaistu perusviiva on 4–5 PSI:n suositeltu käyttöpaine ja paineenalennusventtiili, joka vapautuu yli 6 PSI – älä koskaan pakota täyttöä tämän kynnyksen yli. Räätälöidyt mallit, SPA-altaat ja projektikohtaiset mallit voivat vaihdella. Täytä asteittain, tarkista mittarilla, äläkä käytä suurempaa painetta seinän "kovempaan" tekemiseen.
+    - q: Miksi eri Drop-Stitch-poolit sisältävät erilaisia ​​paineita?
+      a: Paine on suunnittelutulos, ei yleinen laatumerkki. Kammion paksuus, seinän geometria, laminaatti, sauman rakenne, venttiilin arvo ja testipohja vaikuttavat kaikki hyväksyttyyn paineeseen. Eri paineella mitoitettu tuote voi käyttää erilaista rakennetta tai erilaista käyttö- ja maksimipaineen määritelmää. Vertaa tyyppikilven määritelmiä ja testiraportteja, älä yhtään PSI-numeroa toiselta verkkosivustolta.
+    - q: Onko pyöreä allas vahvempi kuin suorakaiteen muotoinen allas?
+      a: Muotot kantavat vedenpainetta eri tavalla. Pyöreä allas käyttää jatkuvaa pyöreää seinää; suorakaiteen muotoisessa altaassa on suorat seinät ja 90 asteen kulmat, joihin taivutus- ja saumakuormat keskittyvät. Kumpikaan muoto ei ole yleisesti vahvempi. Materiaalit, seinäsuunnittelu, hitsaus, raudoitus, paineenhallinta, pohjaolosuhteet ja testaus määräävät todellisen suorituskyvyn. Valitse tilan muoto ja käyttötapa ja tarkista sitten suunnittelu.
+    - q: Kuinka paljon vettä puhallettavaan uima-altaaseen mahtuu?
+      a: Se riippuu sisämitoista ja todellisesta veden syvyydestä, ei nimellisestä ulkokoosta. Käytä sisähalkaisijaa tai sisäpituutta ja leveyttä ja kerro sitten täyttösyvyydellä. Vesitilavuuslaskurimme käyttää vakiokaavoja ja ilmoittaa kuutiometrit, litrat ja gallonat. Tuloksena on teoreettinen tilavuusarvio, ei turvallinen uimareiden kuorma tai rakenneluokitus.
+    - q: Voidaanko Drop-Stitch-pooleja muokata?
+      a: Kyllä, hankkeelle vahvistettujen kykyjen rajoissa. Vakioohjelmat kattavat useita muotoja, kokoja ja seinävaihtoehtoja; OEM/ODM-projektit voivat tarkastella mukautettuja mittoja, värejä, brändejä, venttiilien sijoittelua, kansia, lisävarusteita ja pakkauksia. MOQ, työkalut, näytteen ajoitus, läpimenoaika ja sovellettava materiaalispesifikaatio vahvistetaan tarjouksessa. Tilaustyöt tarkistetaan hyväksyttyyn piirustus- ja testisuunnitelmaan nähden.
+    - q: Mitä testitodisteita minun pitäisi pyytää?
+      a: Pyydä testimenetelmä, malli ja testattu erä, mitatut arvot, hyväksymiskriteerit ja allekirjoitettu raportti. Hyödyllinen paketti sisältää materiaalin kuoriutumis- ja puhkaisutarkastukset, saumojen ja venttiilien tarkastukset, paine- ja vuototestit sekä rakennetestit, kuten ylikuormitus- tai murtumistestit tarvittaessa. FB-DSP-400:lla julkaistu kampanjamme testasi kahdeksan tuhoavaa kohdetta ja läpäisi 8/8; neljä allekirjoitettua raporttia ovat ladattavissa. Älä oleta, että yhden mallin tulokset koskevat jokaista SKU:ta.
+related:
+  title: Aiheeseen liittyvät tekniset sivut
+  items:
+    - title: PVC materiaaliopas
+      description: Mitä 1000D ja 1500D todellisuudessa tarkoittavat, ja materiaalikysymykset ennen tilaamista.
+      href: /drop-stitch-pool-materials
+      icon: tabler:layers-intersect
+    - title: Vesitilavuuslaskin
+      description: Arvioi veden tilavuus ja paino sisämitoista ja suunnitellusta täyttösyvyydestä.
+      href: /inflatable-pool-water-capacity
+      icon: tabler:calculator
+    - title: Uima-altaan tekniset tiedot ja hinnat
+      description: Vakiokoot, seinävaihtoehdot, pakkauspainot ja ohjeelliset FOB Qingdao-hinnat.
+      href: /products/specs
+      icon: tabler:table
+    - title: Julkaistu testitulokset
+      description: 8/8 tuhoisa kampanja FB-DSP-400:lla neljällä allekirjoitetulla PDF-raportilla.
+      href: /quality-control/destructive-testing/results
+      icon: tabler:report-analytics
+    - title: Valmistusprosessi
+      description: Viisi tuotantovaihetta CNC-leikkauksesta paine- ja vuototestaukseen.
+      href: /manufacturing
+      icon: tabler:building-factory-2
+    - title: OEM-/ODM-projektit
+      description: Mukautetut koot, värit, tuotemerkit, venttiilit, kannet ja pakkaukset tarkistetaan projektikohtaisesti.
+      href: /oem-odm
+      icon: tabler:settings
+cta:
+  body: Onko sinulla tavoitespesifikaatio, vertailutuote tai piirros? Lähetä se kohdemarkkinasi ja volyymiesi kanssa, jotta soveltuvat rakenne-, materiaali- ja testivaatimukset voidaan tarkistaa.
+  primary: Pyydä tekninen tarjous
+  secondary: Pyydä näyte
+ai: Drop-Stitch-allasrakenne yhdistää kaksi PVC-pinnoitettua pintaa tuhansilla sisäkierteillä. Hyväksyttyyn paineeseen täytetyt kierteet pitävät pinnat erillään ja muodostavat tasaisen, jäykän seinän, joka tyhjenee edelleen säilytystä varten. Inflatable Pool Factory:n luettelossa 10/15/20/50 cm viittaa täytetyn Drop-Stitch seinämän tai kammion paksuuteen, ei PVC levyn paksuuteen. Vakiomalleissa on 4-5 PSI suositeltua käyttöpainetta ja ylipaineventtiili, joka vapauttaa yli 6 PSI. Denier (1000D tai 1500D) kuvaa vahvistuslankaa, ei valmiin laminaatin paksuutta. FB-DSP-400-tyyppitestikampanja RPT-FB-QC-20261113 läpäisi 8/8 tuhoisaa kohdetta, mukaan lukien 136,5-149,4 N/5 cm:n kuori, 25,4 PSI-purske 3,18-kertaisella nimellispaineella, 72 tunnin mittainen 110%5-iskuvesiylikuormitus, 110%5-isku. vuotoja. Tulokset koskevat testattua mallia, erää ja kampanjaa, eivät jokaista SKU:ta.

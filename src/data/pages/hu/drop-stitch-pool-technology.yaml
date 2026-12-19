@@ -1,0 +1,287 @@
+breadcrumb: Drop-Stitch technológia
+meta:
+  title: 'Drop-Stitch medencetechnológia: szerkezet, anyagok és tesztelés'
+  description: 'Hogyan működik a Drop-Stitch medenceépítés: belső menetek, PVC laminátumok, falvastagság, nyomásmeghatározások, alaktervezés, gyártás és publikált vizsgálati bizonyítékok.'
+hero:
+  eyebrow: Technológiai Központ
+  title: Drop-Stitch medence technológia, magyarázat a vásárlóknak
+  lead: A belső menetek, a PVC laminátumok, a falgeometria és a nyomásszabályozás hogyan varázsol egy felfújható medencét merev, csomagolható medencévé – és mit érdemes ellenőrizni a rendelés leadása előtt.
+  quote: Kérjen árajánlatot
+  capacity: Számítsa ki a vízkapacitást
+  specs: Műszaki adatok megtekintése
+quickFacts:
+  - label: Szabvány üzemi nyomás
+    value: 4-5 PSI
+  - label: Felfújt fal opciók
+    value: 10 / 15 / 20 / 50 cm
+  - label: Megjelent romboló tesztek
+    value: 8 / 8 PASS
+  - label: Szabvány mérettartomány
+    value: Ø 2-10 m / up to 6 x 5 m
+toc:
+  - href: '#what-is-drop-stitch'
+    label: Mi az
+  - href: '#how-it-works'
+    label: Hogyan működik
+  - href: '#materials'
+    label: Anyagok
+  - href: '#pressure'
+    label: Nyomás
+  - href: '#shapes'
+    label: Alakzatok
+  - href: '#manufacturing'
+    label: Gyártás
+  - href: '#testing'
+    label: Tesztelés
+  - href: '#buyer-checklist'
+    label: Vásárlói ellenőrző lista
+  - href: '#faq'
+    label: GYIK
+short:
+  eyebrow: A rövid válasz
+  title: Mi az a Drop-Stitch pool?
+  p1: A Drop-Stitch szövet két PVC bevonatú felületet köt össze több ezer belső menettel. Amikor a fal felfújódik, ezek a szálak meghatározott távolságban tartják a felületeket, ahelyett, hogy a kamraballont egy kerek csőbe engednék. Az eredmény egy lapos, merev fal, amely megtartja a medence formáját, és leeresztéskor is összehajt.
+  p2: A szerkezet csak egy része az előadástörténetnek. A kész laminátum, a falminta, a hegesztett varratok, a megerősített sínszalagok, a szeleprendszer, a felfújási nyomás és a tesztelés határozza meg a medence használati viselkedését. A "Drop-Stitch" egy konstrukciós típus, nem pedig teljes minőségi specifikáció.
+  takeawayTitle: 'Vásárlói elvitel:'
+  takeaway: kérje el a konstrukció típusát, a laminált anyag adatlapot, a modell nyomásértékét és a vizsgálati bizonyítékokat. Ne hasonlítsa össze a poolokat a "Drop-Stitch" szavakkal vagy egy denier számmal.
+  schematicLabel: 'Séma: Drop-Stitch fal'
+  schematicPvc: PVC felület
+  schematicThreads: Belső szálak
+  schematicNote: Semmatikus illusztráció, nem gyári fotó. A rétegvastagság és a menettávolság nem méretarányos.
+how:
+  eyebrow: Működési elv
+  title: Hogyan hoz létre az infláció merev falat
+  intro: A fal nem merev, mert az anyag vastag. Merev lesz, mert a belső menetek megfeszülnek, és szabályozott távolságban tartják egymástól a két felületet.
+  steps:
+    - number: '01'
+      title: Sík szövet
+      body: A felfújás előtt a két felület szorosan egymás mellett helyezkedik el, és a belső menetek meglazulnak. A panel rugalmas és összecsukható.
+    - number: '02'
+      title: A légnyomás emelkedik
+      body: Ahogy a levegő belép a kamrába, a felületek eltávolodnak egymástól. A szálak kiegyenesednek, és elkezdenek ellenállni a további szétválásnak.
+    - number: '03'
+      title: Névleges nyomás
+      body: A jóváhagyott nyomás mellett a menetsor megfeszül, és a panel szilárdnak érzi magát. A fal merev, de mégis egy leereszthető szerkezet része.
+  warningTitle: A nagyobb nyomás nem jobb.
+  warning: Csak a modellnél megadott nyomásig fújja fel. A túlfújás növeli a varrat- és szelepterhelést, és lerövidítheti a medence élettartamát.
+materials:
+  eyebrow: Anyagok
+  title: Mit mond el és mit nem mond a tagadó szám
+  intro: A Drop-Stitch szövetet gyakran 1000D vagy 1500D néven írják le. Ez a szám számít, de ez nem egy kész falvastagság, és nem egy teljes teljesítményértékelés.
+  tellsTitle: Amit a címke mond
+  tells:
+    - A Denier az erősítő fonalat írja le, nem a PVC lapot.
+    - A nagyobb denier nehezebb fonalat jelent azonos fonalszám mellett.
+    - Befolyásolhatja a szövet súlyát, a kézérzetet, a költségeket és bizonyos szilárdsági tulajdonságokat.
+  notTellsTitle: Amit nem árul el
+  notTells:
+    - A kész laminátum vastagsága vagy a bevonat tömege.
+    - Lehúzási tapadás, szakítószilárdság vagy UV-teljesítmény.
+    - A kész medencefal jobban teljesít-e az Ön alkalmazásában.
+  p1: Közzé tett termékleírásunk a falanyagot kétrétegű PVC Drop-Stitch szövetként azonosítja. A részletes szövetdeniert, a bevonat tömegét, a laminátum vastagságát és a vizsgálati értékeket a modellre és projektre vonatkozó jóváhagyott anyagspecifikáció erősíti meg. Olvassa el a
+  link: teljes PVC anyagútmutató
+  p2: a bármely szállítónak feltehető kérdésekért.
+pressure:
+  eyebrow: Nyomás
+  title: A nyomás, a falvastagság és a falmagasság különböző dolgok
+  intro: A "15 cm-es fal" katalógus a felfújt kamra vastagságát jelenti, nem a PVC lap vastagságát. A nyomásérték egy külön modell-specifikus érték. Hasonlítsa össze mind a hármat helyesen, mielőtt megad egy készletet.
+  headers:
+    - Időtartam
+    - Közzétéve alaphelyzet
+    - Mit jelent
+  rows:
+    - term: Ajánlott üzemi nyomás
+      value: 4-5 PSI
+      meaning: A normál inflációs cél standard poolmodelljeinkhez. Erősítse meg az adott modell adattábláját.
+    - term: Maximális inflációs nyomás
+      value: 6 PSI
+      meaning: 'A praktikus felfújósapka a standard modellekhez: a biztonsági szelep automatikusan kiold e küszöb felett. Ez egy határ, nem pedig működési cél.'
+    - term: Nyomáscsökkentő szelep
+      value: Releases above 6 PSI
+      meaning: Megvédi a szabványos modelleket a túlfújás és a hőtágulás ellen. Ne hagyatkozzon a szelepre mint töltésmérőre.
+    - term: Névleges üzemi nyomás (Pw)
+      value: Model-specific
+      meaning: A roncsolásos vizsgálati jelentésekben használt referencianyomás. Az FB-DSP-400 kampány Pw = 8,0 PSI-t használt.
+  card1Title: Ne hasonlítson össze egyetlen PSI számot a tervek között
+  card1Body: A közzétett nyomások különböznek, mert a kamra vastagsága, a fal geometriája, a laminátum, a szelep besorolása és a vizsgálati kritériumok eltérőek. A magasabb PSI nem automatikusan erősebb, az alacsonyabb PSI pedig nem automatikusan gyengébb. Hasonlítsa össze az adattábla definícióit és a mért teszteredményeket a vásárolt modellhez.
+  card2Title: Hol erősítheti meg az értékelést
+  card2Body: Az adattábla és a jóváhagyott specifikáció az ellenőrző dokumentumok. A szabványos katalógusmodellek a közzétett 4-5 PSI alapvonalat használják; egyedi, SPA és projektspecifikus terveket külön visszaigazolunk.
+  card2Link: Olvassa el a nyomástesztelési útmutatót
+shapes:
+  eyebrow: Alaktervezés
+  title: Kerek vs négyzet vs téglalap
+  intro: Az alak megváltoztatja a víznyomás átvitelét, és azt, hogy a medence hogyan illeszkedik a helyhez. Egyik forma sem univerzálisan erősebb; anyagok, faltervezés, hegesztés, megerősítés, nyomásszabályozás és tesztelés határozza meg a teljesítményt.
+  headers:
+    - Figyelem
+    - Kör
+    - Tér
+    - Téglalap alakú
+  rows:
+    - feature: Lábnyom
+      round: Körlevél; négyzet alakú területre van szüksége, amely tartalmazza a kört.
+      square: Tér; hatékony négyzet alakú udvarokon és teraszokon.
+      rectangular: Téglalap alakú; illeszkedik a hosszú fedélzetekhez és az öleb stílusú elrendezésekhez.
+    - feature: Falgeometria
+      round: Egy folytonos körfal.
+      square: Négy egyenlő hosszúságú egyenes fal.
+      rectangular: Négy egyenes fal; kettő hosszú és kettő rövid.
+    - feature: Sarkok
+      round: Nincsenek 90 fokos sarkok.
+      square: Négy 90 fokos sarok.
+      rectangular: Négy 90 fokos sarok.
+    - feature: Térhasználat
+      round: Egyenletes úszási sugár; ívelt távolság a medence körül.
+      square: Jól használható terület kis helyigényhez.
+      rectangular: A leghatékonyabb egy hosszú, meghatározott úszó- vagy játszótéren.
+    - feature: Tipikus felhasználás
+      round: Családi szabadidő, üdülőhelyek, rendezvények, bérelhető ingatlanok.
+      square: Terasterek, kompakt kereskedelmi terek, merülőmedencék.
+      rectangular: Szállodák, nyaralók, nagyobb családok, kereskedelmi projektek.
+    - feature: Mérnöki fókusz
+      round: Kör alakú falterhelési út és a padlótól a falig érő varrat.
+      square: Sarokerősítés, egyenes fal merevsége, varratterhelések.
+      rectangular: Sarok- és varratterhelések, hosszú falhajlítás, alulról falra való csatlakozás.
+    - feature: Testreszabás
+      round: Átmérő, magasság, fal, szín, márkajelzés.
+      square: Oldalhossz, magasság, fal, szín, márkajelzés.
+      rectangular: Hossz, szélesség, magasság, fal, szín, márkajelzés.
+  links:
+    - href: /products/round-blue-drop-stitch-pool
+      label: Kerek medence
+    - href: /products/rectangular-drop-stitch-pool
+      label: Téglalap alakú medencetartomány
+    - href: /inflatable-pool-water-capacity
+      label: Számítsa ki a vízkapacitást
+      icon: tabler:calculator
+manufacturing:
+  eyebrow: Gyártás
+  title: A szövettől a kész medencéig
+  intro: Qingdaói gyárunk öt ellenőrzött gyártási lépést követ. A nyomás és a szivárgásvizsgálat követelményeit minden modellre és projektre a jóváhagyott gyártási specifikációban határozzák meg.
+  steps:
+    - title: Anyag előkészítés és CNC vágás
+      description: A nagy sűrűségű, kétrétegű Drop-Stitch szövetet – ugyanazt a Drop-Stitch konstrukciót, amelyet medencekínálatunkban használunk – a CNC vágógépekbe táplálják, amelyek mérnöki terv szerint pontosan vágják a medencepadlót, az oldalfalakat és a megerősített foltokat.
+    - title: Szelep- és szerelvényszerelés
+      description: A kijelölt falpanelekbe lyukasztják be a precíz nyílásokat, majd a 38 mm szabványos szűrőszivattyú-csatlakozókat, a vízelzáró szelepeket, a túlfújásos biztonsági szelepeket és a leeresztő szelepeket a helyükön hővel lezárják a belső levegő- és víznyomás ellen.
+    - title: Panel összeszerelés és sínragasztás
+      description: A födém és a kerületi falak egyetlen légkamrává egyesülnek speciális hőhegesztő berendezéssel, és minden él és varrat két- vagy háromrétegű megerősített PVC sínszalagot kap, hogy deformáció nélkül ellenálljon a nagy belső nyomásnak.
+    - title: Kiegészítők integrációja és befejezése
+      description: Felszerelték a fogantyúkat, a javítókészlet alkatrészeit és az opcionális burkolatokat (pl. Oxford szövet fedeleket), majd a varratok, szeleptömítések és a méretek szemrevételezése a jóváhagyott specifikáció szerint.
+    - title: Nyomás- és szivárgásteszt
+      description: Az elkészült medencéket felfújják a névleges üzemi nyomásra, és a végső leeresztés, tisztítás és csomagolás előtt ellenőrzik a nyomás- és szivárgásvizsgálati módszerrel, valamint a jóváhagyott gyártási specifikációban szereplő elfogadási kritériumokkal.
+  link1: Lásd a gyártási folyamatot
+  link2: Lásd a minőség-ellenőrzési keretrendszert
+testing:
+  eyebrow: Teszt bizonyíték
+  title: Nyolc roncsoló teszt, publikált eredmények
+  intro: Az FB-DSP-400 (katalóguscikk SR341220, 4 x 3 x 1,2 m, 20 cm Drop-Stitch fal) nemrégiben végrehajtott típusteszt-kampánya mind a nyolc roncsoló elemen átment. A kampány három kész egységet használt a LOT-202611-A08 tételből; a mért értékeket az alábbiakban közöljük, és a négy aláírt jelentés letölthető.
+  stat1: Kampány
+  stat2: Eredmény
+  stat3: A tesztelt modell típusvizsgálati hivatkozása
+  headers:
+    - Színpad
+    - Teszt
+    - Mért eredmény
+  disclaimer: Ezek az eredmények a tesztelt modellre, kötegre és kampányra vonatkoznak. Ezek nem egy általános állítás, miszerint minden cikkszám, egyedi méret vagy jövőbeli gyártási sorozat ugyanazokkal a mért értékekkel rendelkezik. Kérje a vonatkozó jelentést a modell megadásakor.
+  link: Nézze meg a teljes eredményeket, és töltse le a jelentéseket
+checklist:
+  eyebrow: B2B vásárlóknak
+  title: Mit érdemes megerősíteni a készletspecifikáció jóváhagyása előtt?
+  intro: A teljes specifikáció megakadályozza a legtöbb mintavételi és ellenőrzési vitát. Használja ezt a két listát ajánlatkérésének vagy műszaki megállapodásának kiindulópontjaként.
+  confirmTitle: Erősítse meg a specifikációban
+  confirm:
+    - Modellszám és terméksorozat
+    - Alak és névleges külső méretek
+    - Belső méretek a jóváhagyott rajzon (ha van)
+    - A teljes falmagasság és a tervezett vízmélység
+    - Felfújt fal/kamra vastagsága
+    - Laminált specifikáció vagy anyag adatlap hivatkozás
+    - Ajánlott üzemi, maximális és nyomásmentesítő szelepnyomás
+    - Szelep- és nyíláselrendezés (szűrő, leeresztő, biztonsági)
+    - Szabványos zárványok és tartozékok listája
+    - A kartondoboz méretei, a csomagolt tömeg és a rakodási terv (visszaigazoláskor)
+  docsTitle: Kérés dokumentumként
+  docs:
+    - A jóváhagyott laminátum anyagadatlapja
+    - Nyomás- és szivárgásvizsgálati módszer, tartási idő és elfogadási kritériumok
+    - Modell-specifikus tesztjelentések mért értékekkel
+    - Belső és külső méreteket bemutató méretrajz
+    - Csomagolási rajz és karton jelölési műalkotás
+    - A célpiac által megkövetelt megfelelőségi vagy nyilatkozati dokumentumok
+documents:
+  title: Műszaki dokumentumok és a következő lépések
+  intro: Katalógusadatok, tesztjelentések és beszerzési eszközök közzététele egy helyen.
+  items:
+    - label: Medence specifikáció és FOB árlista
+      href: /products/specs
+      description: Méretek, fal opciók, csomagolt súlyok és irányadó FOB Qingdao árak a standard katalógushoz.
+    - label: Termék-összehasonlító táblázat (PDF)
+      href: /spec-sheets/product-comparison.pdf
+      description: Nyomtatásra kész, egymás melletti lap a közzétett termékadatokból.
+    - label: Romboló vizsgálati eredmények és jelentések
+      href: /quality-control/destructive-testing/results
+      description: A 8/8 kampány az FB-DSP-400-on, mért értékekkel és négy aláírt PDF jelentéssel.
+    - label: Gyártási folyamat
+      href: /manufacturing
+      description: Az öt gyártási lépés a szövet előkészítésétől a nyomás- és szivárgásvizsgálatig.
+    - label: Minőségellenőrzési keretrendszer
+      href: /quality-control
+      description: Ellenőrzési pontok, vizsgálati kritériumok és a roncsolásos vizsgálati SOP.
+    - label: Vízkapacitás-kalkulátor
+      href: /inflatable-pool-water-capacity
+      description: A térfogat és a víz tömegének becslése a belső méretek és a tervezett feltöltési mélység alapján.
+faq:
+  title: Drop-Stitch technológia GYIK
+  intro: Közvetlen válaszok a vásárlók által feltett műszaki kérdésekre, mielőtt mintát kérnének vagy jóváhagynának egy specifikációt.
+  items:
+    - q: Mi az a Drop-Stitch felfújható medence?
+      a: A Drop-Stitch felfújható medencék bevonatos szövetet használnak, amelyben több ezer belső menet köti össze a két felületet. Amikor a fal fel van fújva, a menetek szabályozott távolságban tartják a felületeket, ahelyett, hogy a kamraballont egy kerek csőbe engednék. Az eredmény egy laposabb, merevebb fal, amely megtartja a medence alakját, miközben leereszti és összecsukható tároláshoz. A teljesítmény függ a laminátumtól, a fal kialakításától, a hegesztéstől, a szeleprendszertől és az adott modellhez jóváhagyott nyomástól.
+    - q: A Drop-Stitch szövet ugyanaz, mint a PVC?
+      a: 'Nem. A Drop-Stitch azt a belső menetszerkezetet írja le, amely két szövetfelület között tér el. A felületeket általában PVC bevonattal látják el, a kész fal pedig laminált: alapszövet, bevonatrétegek és menetsor. A „PVC” önmagában nem árulja el, hogy egy termék Drop-Stitch-e, milyen vastag a laminátum, vagy hogyan hegesztik a falat. Kérje a kiviteli típust és az anyag adatlapot is.'
+    - q: A nagyobb denier vastagabb medencefalat jelent?
+      a: Nem. A Denier az erősítő fonalat írja le, nem a kész laminátum vastagságát. Egy 1500D-s fonal nehezebb, mint egy 1000D-s fonal azonos fonalszám mellett, de a kész falvastagság a bevonat tömegétől, az alapszövettől, a lamináltságtól és a Drop-Stitch magtól is függ. A nagyobb denier nem minden alkalmazásnál automatikusan jobb. Hasonlítsa össze a teljes laminátum specifikációt és a modell vizsgálati eredményeit.
+    - q: A "15 cm-es fal" a PVC lap vastagsága?
+      a: 'Nem. Katalógusunkban a 10, 15, 20 és 50 cm a felfújt Drop-Stitch fal- vagy kamravastagságra vonatkozik, nem a PVC lap vastagságára. A lemez vagy laminátum vastagsága külön anyagspecifikáció. A fal magassága is eltérő: ez a medence falának teljes magassága, míg a vízmélység a tényleges feltöltési szint.'
+    - q: Milyen inflációs nyomást használjak?
+      a: Használja a modell adattábláján vagy jóváhagyott specifikációjában megadott nyomást. Szabványos medencemodelljeink esetében a közzétett alapérték 4-5 PSI ajánlott üzemi nyomás, 6 PSI feletti nyomáscsökkentő szeleppel – soha ne erőltesse a felfújást e küszöbérték fölé. Egyedi modellek, SPA kádak és projektspecifikus kialakítások eltérőek lehetnek. Fokozatosan fújja fel, ellenőrizze műszerrel, és ne használjon nagyobb nyomást a fal "keményítésére".
+    - q: Miért mutatnak különböző nyomásokat a különböző Drop-Stitch-készletek?
+      a: A nyomás egy tervezési eredmény, nem pedig a minőség egyetemes jelvénye. A kamra vastagsága, a fal geometriája, a laminátum, a varrat felépítése, a szelep besorolása és a vizsgálati alap mind befolyásolja a jóváhagyott nyomást. Az eltérő nyomásra névleges termék eltérő konstrukciót vagy eltérő üzemi és maximális nyomás meghatározását használhatja. Hasonlítsa össze az adattábla definícióit és a tesztjelentéseket, ne egy másik webhelyről származó PSI-számot.
+    - q: Egy kerek medence erősebb, mint egy négyszögletes medence?
+      a: Az alakzatok eltérően hordozzák a víznyomást. A kerek medence folytonos körfalat használ; egy téglalap alakú medence egyenes falakkal és 90 fokos sarkokkal rendelkezik, ahol a hajlítási és varratterhelés koncentrálódik. Egyik forma sem univerzálisan erősebb. Az anyagok, a falkialakítás, a hegesztés, a megerősítés, a nyomásszabályozás, a talajviszonyok és a tesztelés határozzák meg a valós teljesítményt. Válassza ki az alakzatot a helyhez és a használati esethez, majd ellenőrizze a tervezést.
+    - q: Mennyi víz fér el egy felfújható medencében?
+      a: Ez a belső méretektől és a tényleges vízmélységtől függ, nem a névleges külső mérettől. Használja a belső átmérőt vagy a belső hosszúságot és szélességet, majd szorozza meg a kitöltési mélységgel. Vízkapacitás-kalkulátorunk a szabványos képleteket alkalmazza, és köbmétert, litert és amerikai gallont jelent. Az eredmény elméleti térfogatbecslés, nem pedig biztonságos fürdőterhelés vagy szerkezeti minősítés.
+    - q: Testreszabhatók a Drop-Stitch poolok?
+      a: Igen, a projekthez megerősített képességeken belül. A szabványos programok többféle formát, méretet és falopciót fednek le; A OEM/ODM projektek áttekinthetik az egyedi méreteket, színeket, márkát, szelepelhelyezést, burkolatokat, tartozékokat és csomagolást. A MOQ, a szerszámok, a minta időzítése, az átfutási idő és a vonatkozó anyagspecifikáció megerősített az árajánlatban. Az egyedi munkákat a jóváhagyott rajz- és vizsgálati terv alapján felülvizsgálják.
+    - q: Milyen vizsgálati bizonyítékot kérjek?
+      a: Kérje el a vizsgálati módszert, a tesztelt modellt és tételt, a mért értékeket, az elfogadási kritériumokat és az aláírt jegyzőkönyvet. A hasznos csomag tartalmazza az anyagleválasztási és defektellenőrzést, a varrat- és szelepellenőrzést, a nyomás- és szivárgásvizsgálatot, valamint a szerkezeti teszteket, például a túlterhelést vagy a repedést, ahol lehetséges. Az FB-DSP-400-on közzétett kampányunk nyolc romboló elemet tesztelt, és 8/8-at teljesített; a négy aláírt jelentés letölthető. Ne feltételezze, hogy egy modell eredményei minden SKU-ra vonatkoznak.
+related:
+  title: Kapcsolódó műszaki oldalak
+  items:
+    - title: PVC anyagútmutató
+      description: Mit jelent valójában az 1000D és az 1500D, és milyen lényeges kérdéseket kell feltenni a rendelés előtt.
+      href: /drop-stitch-pool-materials
+      icon: tabler:layers-intersect
+    - title: Vízkapacitás-kalkulátor
+      description: A térfogat és a víz tömegének becslése a belső méretek és a tervezett feltöltési mélység alapján.
+      href: /inflatable-pool-water-capacity
+      icon: tabler:calculator
+    - title: A medence műszaki adatai és árak
+      description: Szabvány méretek, fal opciók, csomagolt súlyok és tájékoztató jellegű FOB Qingdao árak.
+      href: /products/specs
+      icon: tabler:table
+    - title: Közzétett vizsgálati eredmények
+      description: A 8/8 pusztító kampány az FB-DSP-400-on négy aláírt PDF jelentéssel.
+      href: /quality-control/destructive-testing/results
+      icon: tabler:report-analytics
+    - title: Gyártási folyamat
+      description: Öt gyártási lépés a CNC vágástól a nyomás- és szivárgásvizsgálatig.
+      href: /manufacturing
+      icon: tabler:building-factory-2
+    - title: OEM/ODM projektek
+      description: Egyedi méretek, színek, márkajelzések, szelepek, burkolatok és csomagolások projektenként felülvizsgálva.
+      href: /oem-odm
+      icon: tabler:settings
+cta:
+  body: Van célspecifikáció, referenciatermék vagy rajz? Küldje el célpiacával és mennyiségével, hogy áttekinthesse a vonatkozó konstrukciós, anyag- és vizsgálati követelményeket.
+  primary: Kérjen műszaki árajánlatot
+  secondary: Kérjen mintát
+ai: A Drop-Stitch medencekonstrukció két PVC-bevonatú felületet köt össze több ezer belső menettel. A jóváhagyott nyomásra felfújva a menetek széttartják a felületeket, és lapos, merev falat hoznak létre, amely még mindig leereszti a tároláshoz. A Inflatable Pool Factory katalógusában a 10/15/20/50 cm a felfújt Drop-Stitch fal- vagy kamravastagságra vonatkozik, nem a PVC lapvastagságra. A szabványos medencemodellek 4-5 PSI ajánlott üzemi nyomást és 6 PSI feletti nyomáscsökkentő szelepet tesznek közzé. A Denier (1000D vagy 1500D) az erősítőfonalat írja le, nem a kész laminátum vastagságát. Az FB-DSP-400 típusteszt kampány RPT-FB-QC-20261113 8/8 roncsoló elemen ment át, beleértve a 136,5-149,4 N/5 cm-es héjat, egy 25,4 PSI robbanást 3,18-szoros névleges nyomáson, egy 72 órás 110%5 víztúlterhelésű pengőt és ütést. szivárog. Az eredmények a tesztelt modellre, kötegre és kampányra vonatkoznak, nem minden cikkszámra.
