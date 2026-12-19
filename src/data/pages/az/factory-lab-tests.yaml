@@ -1,0 +1,61 @@
+breadcrumb: Zavod Laboratoriya Testləri
+meta:
+  title: 'Zavod Laboratoriyasının Test Sübutları: Soyma, Partlama, Dartma və Tam Su Yükü'
+  description: 'Felizbay Drop-Stitch hovuz kampaniyasından (batch FL-RS50301T15) zavoddaxili QC laboratoriya sübutları: imzalanmış dartılma və yırtılma, tikişlərin soyulması və partlama hesabatları, üstəlik tam su statik yükü və dinamik təsir videosu — bütün elementlər KEÇİR.'
+hero:
+  eyebrow: Keyfiyyətə Nəzarət · Zavod Laboratoriyası Testləri
+  title: 'Zavod Laboratoriyasının Test Dəlili: Felizbay Kampaniyası, Videoda və Qeyddə'
+  leadPrefix: The
+  leadLink: dağıdıcı sınaq SOP
+  leadSuffix: hovuzları qəsdən necə sındırdığımızı müəyyən edir. Bu səhifə müştəri brendi Felizbay üçün özəl etiketli istehsal kampaniyasından zavodun QC laboratoriyasının daxili sübutlarını dərc edir - üç imzalanmış laboratoriya hesabatı, xammal laboratoriyada sınaq videoları və partiyalar üzrə tam su struktur qeydləri.
+  stats:
+    - label: Müştəri brendi / partiyası
+      value: Felizbay · PO FL-RS50301T15
+    - label: Sınaqdan keçmiş məhsul
+      value: 5 × 3 × 1 m drop-stitch pool · 15 cm wall · 2700 g/m²
+    - label: Sınaq müddəti
+      value: 2026-10-20 → 2026-10-26
+    - label: Əmlak
+      value: All items PASS — lot released
+  buttons:
+    - 3 Hesabatı endirin
+    - DSP-400 Tip Test Nəticələri
+    - Sitat tələb edin
+tests:
+  notice: Aşağıdakı test adları, ölçülmüş dəyərlər, video başlıqlar və imzalanmış hesabat başlıqları laboratoriyanın nəzarət edilən ingilis dilində sübutudur; sözlə saxlanılırlar.
+  headers:
+    - Test elementi
+    - Tələb
+    - Ölçüldü
+    - Nəticə
+  signedReport: İmzalanmış hesabat (PDF)
+qc:
+  title: Bu laboratoriya testləri QC sisteminə necə uyğun gəlir
+  bodyPrefix: Kampaniya üç mərhələdən ibarətdir
+  bodyLink: dağıdıcı sınaq SOP
+  bodySuffix: 'bir istehsal partiyasında: daxil olan materialın yoxlanılması (dartılma və qopma, FL-TRT01), prosesdaxili tikiş kvalifikasiyası (soyulma, FL-PST01) və hazır bölmənin təhlükəsizlik ehtiyatı (burst, FL-BPT01), tam su struktur qeydi ilə bağlandı. Yuxarıdakı hər bir ölçülmüş dəyər birbaşa imzalanmış hesabatlardan sitat gətirilir; Videolarda testlərin laboratoriyada aparıldığı göstərilir. Eyni sübut paketi - hesabatlar, videolar və xam məlumatların qeyd vərəqi - OEM/ODM müştəriləri üçün öz istehsal lotları üçün mövcuddur.'
+reports:
+  title: İmzalanmış laboratoriya hesabatlarını endirin (PDF)
+  intro: Inflatable Pool Factory QC laboratoriyası tərəfindən Felizbay müştəri brendi üçün buraxılmış FL-RS50301T15 toplusu — hər bir hesabat nümunənin sınaq jurnalını, istifadə olunan avadanlığın kalibrləmə statusunu və sınaq/nəzarət/təsdiq imzalarını ehtiva edir.
+  testedPrefix: Sınaqdan keçirildi
+  pagesSuffix: səhifələr
+related:
+  title: Əlaqədar B2B Səhifələr
+  links:
+    - href: /quality-control
+      label: Keyfiyyətə Nəzarət Çərçivəsi
+    - href: /quality-control/destructive-testing
+      label: Dağıdıcı Sınaq SOP
+    - href: /quality-control/destructive-testing/results
+      label: DSP-400 Tip Test Nəticələri
+    - href: /manufacturing
+      label: İstehsal Prosesi
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /request-quotation
+      label: Sitat tələb edin
+cta:
+  prefix: Öz istehsal lotunuz üçün eyni sübut paketinə ehtiyacınız varmı?
+  link: Təklif tələb edin
+  suffix: hədəf spesifikasiyanız və bazarınızla.
+ai: 'Felizbay Drop-Stitch hovuz kampaniyasından olan zavod QC laboratoriya sübutu (batch FL-RS50301T15, 5 × 3 × 1 m hovuz, 15 sm divar, 2700 q/m² parça). Üç imzalanmış hesabat: dartılma və qopma (FL-TRT01, əyilmə 3212.9 N, arğac 2917.8 N, Drop-Stitch iplik 930.6 N), tikiş qabığı (FL-PST01, HF qaynağı 319.1 N, substratın nasazlığı və sıfır tikişin ayrılması) və QFL-1 PT1 = partlama (FL-1Q1, partlama) 3.70 × iş təzyiqi). Tam sulu statik yük və dinamik təsirli video hazır qurğunu sənədləşdirir. Bütün əşyalar PASS və lot buraxıldı.'

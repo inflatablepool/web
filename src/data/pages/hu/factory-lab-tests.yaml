@@ -1,0 +1,61 @@
+breadcrumb: Gyári laboratóriumi tesztek
+meta:
+  title: 'Gyári laboratóriumi vizsgálati bizonyítékok: hámlás, repedés, húzás és teljes vízterhelés'
+  description: 'Gyári belső minőségellenőrzési laboratóriumi bizonyíték a Felizbay Drop-Stitch medencekampányból (FL-RS50301T15 köteg): aláírt húzási és szakadási, varratleválasztási és repedési jelentések, valamint a teljes víz statikus terheléséről és dinamikus ütközéséről készült videó – minden tétel ELMEGADVA.'
+hero:
+  eyebrow: Minőségellenőrzés · Gyári laboratóriumi tesztek
+  title: 'Gyári laboratóriumi teszt bizonyítékai: a Felizbay-kampány, videón és felvételen'
+  leadPrefix: Az
+  leadLink: roncsoló-tesztelési SOP
+  leadSuffix: meghatározza, hogyan törjük fel szándékosan a készleteket. Ez az oldal a gyári minőségellenőrzési laboratórium belső bizonyítékait teszi közzé a Felizbay ügyfélmárka saját márkás gyártási kampányából – a három aláírt laboratóriumi jelentést, a nyers laboratóriumi tesztvideókat és a teljes vizes szerkezeti rekordot, tételenként.
+  stats:
+    - label: Ügyfél márka / tétel
+      value: Felizbay · PO FL-RS50301T15
+    - label: Tesztelt termék
+      value: 5 × 3 × 1 m drop-stitch pool · 15 cm wall · 2700 g/m²
+    - label: Tesztidőszak
+      value: 2026-10-20 → 2026-10-26
+    - label: Rendelés
+      value: All items PASS — lot released
+  buttons:
+    - Töltse le a 3 jelentést
+    - DSP-400 típusteszt eredményei
+    - Kérjen árajánlatot
+tests:
+  notice: Az alábbi tesztek nevei, mért értékek, videófeliratok és aláírt jelentések címei a laboratórium által ellenőrzött angol nyelvű bizonyítékok; szó szerint megtartják.
+  headers:
+    - Tesztelem
+    - Követelmény
+    - Mért
+    - Eredmény
+  signedReport: Aláírt jelentés (PDF)
+qc:
+  title: Hogyan illeszkednek ezek a laboratóriumi vizsgálatok a minőségellenőrzési rendszerhez
+  bodyPrefix: A kampány a mi három szakaszból fut
+  bodyLink: roncsoló-tesztelési SOP
+  bodySuffix: 'egyetlen gyártási tételen: bejövő anyagellenőrzés (szakító és szakadás, FL-TRT01), a folyamat közbeni varratminősítés (lehúzás, FL-PST01) és a kész egység biztonsági redundanciája (burst, FL-BPT01), amelyet a teljes vízszerkezeti nyilvántartás zár le. Minden fenti mért érték közvetlenül az aláírt jelentésekből származik; a videók a laboratóriumi teszteket mutatják be. Ugyanez a bizonyítékcsomag – jelentések, videók és nyers adatrögzítő lap – áll a OEM/ODM ügyfelei rendelkezésére saját gyártási tételeikhez.'
+reports:
+  title: Az aláírt laborjelentések letöltése (PDF)
+  intro: A Inflatable Pool Factory minőségellenőrzési laboratórium a Felizbay ügyfélmárka számára, FL-RS50301T15 tétel – minden jelentés tartalmazza a minta vizsgálati naplóját, a használt berendezés kalibrálási állapotát és a vizsgálati / felülvizsgálati / jóváhagyási aláírásokat.
+  testedPrefix: Tesztelve
+  pagesSuffix: oldal
+related:
+  title: Kapcsolódó B2B oldalak
+  links:
+    - href: /quality-control
+      label: Minőségellenőrzési keretrendszer
+    - href: /quality-control/destructive-testing
+      label: A roncsolásos tesztelés SOP
+    - href: /quality-control/destructive-testing/results
+      label: DSP-400 típusteszt eredményei
+    - href: /manufacturing
+      label: Gyártási folyamat
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /request-quotation
+      label: Kérjen árajánlatot
+cta:
+  prefix: Ugyanerre a bizonyítékcsomagra van szüksége a saját gyártási tételéhez?
+  link: Kérjen árajánlatot
+  suffix: a célspecifikációjával és a piaccal.
+ai: 'Gyári minőségellenőrzési laboratóriumi bizonyíték a Felizbay Drop-Stitch medencekampányból (FL-RS50301T15 tétel, 5 × 3 × 1 m medence, 15 cm-es fal, 2700 g/m² szövet). Három aláírt jelentés: húzás és szakadás (FL-TRT01, lánc 3212,9 N, vetülék 2917,8 N, Drop-Stitch fonal 930,6 N), varrat leválasztás (FL-PST01, HF hegesztés 319,1 N szubsztráthibával és nulla QPT1.75 varratszétválasztás) és QPT1.75 = 3,70× üzemi nyomás). Teljes vizes statikus terhelés és dinamikus hatásvideó dokumentálja a kész egységet. Minden tétel MEGADÁSA, és a tételt felszabadították.'

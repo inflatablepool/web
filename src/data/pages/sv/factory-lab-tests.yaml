@@ -1,0 +1,61 @@
+breadcrumb: Fabrikslaboratorietester
+meta:
+  title: 'Factory Lab Test Bevis: Peel, Burst, Drag & Full-Water Load'
+  description: 'Fabriksinterna QC-labbbevis från Felizbay Drop-Stitch-poolkampanjen (batch FL-RS50301T15): signerade drag- och rivningsrapporter, sömavdragnings- och sprängningsrapporter, plus statisk belastning i fullt vatten och dynamisk effektvideo – alla föremål PASS.'
+hero:
+  eyebrow: Kvalitetskontroll · Fabrikslabbtest
+  title: 'Factory Lab Test Bevis: Felizbay-kampanjen, på video och på skiva'
+  leadPrefix: Den
+  leadLink: SOP för destruktiv testning
+  leadSuffix: definierar hur vi bryter pooler med avsikt. Den här sidan publicerar fabrikens QC-laboratoriets interna bevis från en egentillverkad produktionskampanj för kundmärket Felizbay - de tre undertecknade labbrapporterna, de obearbetade testvideorna i laboratoriet och strukturrekordet för fullt vatten, parti för parti.
+  stats:
+    - label: Kundmärke/batch
+      value: Felizbay · PO FL-RS50301T15
+    - label: Testad produkt
+      value: 5 × 3 × 1 m drop-stitch pool · 15 cm wall · 2700 g/m²
+    - label: Testperiod
+      value: 2026-10-20 → 2026-10-26
+    - label: Disposition
+      value: All items PASS — lot released
+  buttons:
+    - Ladda ner de 3 rapporterna
+    - DSP-400 typtestresultat
+    - Begär en offert
+tests:
+  notice: Testnamnen, uppmätta värden, videotexter och undertecknade rapporttitlar nedan är laboratoriets kontrollerade engelska bevis; de hålls ordagrant.
+  headers:
+    - Testobjekt
+    - Krav
+    - Mätt
+    - Resultat
+  signedReport: Undertecknad rapport (PDF)
+qc:
+  title: Hur dessa labbtester passar QC-systemet
+  bodyPrefix: Kampanjen körs i de tre stadierna av vår
+  bodyLink: SOP för destruktiv testning
+  bodySuffix: 'på en enda produktionssats: verifiering av inkommande material (drag och rivning, FL-TRT01), sömkvalificering under process (avdragning, FL-PST01) och säkerhetsredundans för färdiga enheter (sprängning, FL-BPT01), stängd av strukturregistret för fullt vatten. Varje uppmätt värde ovan citeras direkt från de signerade rapporterna; videorna visar testerna när de kördes i laboratoriet. Samma bevispaket – rapporter, videor och rådatablad – är tillgängligt för OEM/ODM-kunder för deras egna produktionspartier.'
+reports:
+  title: Ladda ner de signerade labbrapporterna (PDF)
+  intro: Utfärdad av Inflatable Pool Factory QC-laboratoriet för kundmärket Felizbay, batch FL-RS50301T15 — varje rapport innehåller provets testlogg, kalibreringsstatus för den använda utrustningen och signaturerna för test/granskning/godkännande.
+  testedPrefix: Testat
+  pagesSuffix: sidor
+related:
+  title: Relaterade B2B-sidor
+  links:
+    - href: /quality-control
+      label: Quality Control Framework
+    - href: /quality-control/destructive-testing
+      label: Destruktiv testning SOP
+    - href: /quality-control/destructive-testing/results
+      label: DSP-400 typtestresultat
+    - href: /manufacturing
+      label: Tillverkningsprocess
+    - href: /oem-odm
+      label: OEM/ODM
+    - href: /request-quotation
+      label: Begär en offert
+cta:
+  prefix: Behöver du samma bevispaket för din egen produktionslot?
+  link: Begär en offert
+  suffix: med din målspecifikation och marknad.
+ai: 'Factory QC laboratoriebevis från Felizbay Drop-Stitch poolkampanj (batch FL-RS50301T15, 5 × 3 × 1 m pool, 15 cm vägg, 2700 g/m² tyg). Tre signerade rapporter: drag och riv (FL-TRT01, varp 3212,9 N, väft 2917,8 N, Drop-Stitch garn 930,6 N), sömavskalning (FL-PST01, HF-svets 319,1 N med substratbrott och noll sömseparation, Q1B801) och Q1B801 = burst 1B801 3,70× arbetstryck). En statisk fullvattenbelastning och dynamisk effektvideo dokumenterar den färdiga enheten. Alla föremål PASS och partiet släpptes.'

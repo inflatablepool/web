@@ -1,0 +1,260 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { assetUrl } from '~/lib/assets';
+import { SITE } from 'site:config';
+import { tests } from '~/data/factory-lab-tests';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Factory Lab Tests'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: 'Quality Control', href: L('/quality-control') },
+  { name: c.breadcrumb ?? c.meta?.title ?? 'Factory Lab Tests' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {c.hero.eyebrow}
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">
+        {c.hero.leadPrefix}
+        <a
+          href={L('/quality-control/destructive-testing')}
+          class="underline decoration-primary/40 hover:decoration-primary">{c.hero.leadLink}</a
+        >
+        {c.hero.leadSuffix}
+      </p>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-3">
+        {
+          c.hero.stats.map((stat: any) => (
+            <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-1">
+                {stat.label}
+              </div>
+              <div class="text-sm font-bold text-gray-900 dark:text-slate-100">{stat.value}</div>
+            </div>
+          ))
+        }
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href="#reports"
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+        >
+          <Icon name="tabler:file-download" class="w-4 h-4" />
+          {c.hero.buttons[0]}
+        </a>
+        <a
+          href={L('/quality-control/destructive-testing/results')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:flask" class="w-4 h-4" />
+          {c.hero.buttons[1]}
+        </a>
+        <a
+          href={L('/request-quotation')}
+          class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          <Icon name="tabler:file-invoice" class="w-4 h-4" />
+          {c.hero.buttons[2]}
+        </a>
+      </div>
+    </header>
+
+    <div class="mb-8 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/80 dark:bg-amber-900/20 p-4">
+      <p class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">{c.tests.notice}</p>
+    </div>
+
+    {
+      tests.map((t, ti) => (
+        <section id={t.id} class="mb-16 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1">
+            <span class="text-sm font-bold text-primary dark:text-sky-400">{`${ti + 1}. ${t.title}`}</span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+              {t.tag}
+            </span>
+          </div>
+          <p class="text-sm text-gray-500 dark:text-slate-400 mb-4">
+            {`${t.reportNo} · ${t.date}`}
+            {t.pdf ? (
+              <>
+                {' · '}
+                <a
+                  href={assetUrl(t.pdf.href)}
+                  class="underline decoration-primary/40 hover:decoration-primary font-medium"
+                  download
+                >
+                  {c.tests.signedReport}
+                </a>
+              </>
+            ) : null}
+          </p>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-5 max-w-4xl">{t.intro}</p>
+
+          <div class="grid lg:grid-cols-2 gap-6 items-start">
+            <div>
+              <figure>
+                <video
+                  controls
+                  preload="metadata"
+                  poster={t.video.poster ? assetUrl(t.video.poster) : undefined}
+                  class="w-full aspect-video rounded-2xl bg-black border border-gray-200 dark:border-slate-700"
+                  aria-label={t.video.label}
+                >
+                  <source src={t.video.src} type="video/mp4" />
+                </video>
+                <figcaption class="px-1 pt-2 text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                  {t.video.caption}
+                </figcaption>
+              </figure>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+              <table class="w-full text-sm min-w-[420px]">
+                <thead>
+                  <tr class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
+                    {c.tests.headers.map((header: string) => (
+                      <th class="px-3 py-2.5">{header}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.matrix.map((row, i) => (
+                    <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                      <td class="px-3 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.item}
+                      </td>
+                      <td class="px-3 py-2.5 whitespace-nowrap text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.spec}
+                      </td>
+                      <td class="px-3 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                        {row.measured}
+                      </td>
+                      <td class="px-3 py-2.5 whitespace-nowrap border-b border-gray-100 dark:border-slate-800 align-top">
+                        <span class="inline-flex px-2 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300">
+                          {row.result}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {t.photos.length > 0 && (
+            <div class="grid sm:grid-cols-2 gap-4 mt-6">
+              {t.photos.map((p) => (
+                <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+                  <img
+                    src={assetUrl(p.src)}
+                    alt={p.alt}
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-full h-auto"
+                  />
+                  <figcaption class="px-4 py-3 text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                    {p.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+        </section>
+      ))
+    }
+
+    <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{c.qc.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+        {c.qc.bodyPrefix}
+        <a
+          href={L('/quality-control/destructive-testing')}
+          class="underline decoration-primary/40 hover:decoration-primary">{c.qc.bodyLink}</a
+        >
+        {c.qc.bodySuffix}
+      </p>
+    </section>
+
+    <section class="mb-14" id="reports">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{c.reports.title}</h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{c.reports.intro}</p>
+      <div class="space-y-3">
+        {
+          tests
+            .filter((t) => t.pdf)
+            .map((t) => (
+              <a
+                href={assetUrl(t.pdf!.href)}
+                class="flex flex-wrap items-center gap-3 p-4 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors"
+                download
+              >
+                <span class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700">
+                  <Icon name="tabler:file-type-pdf" class="w-5 h-5 text-red-600 dark:text-red-400" />
+                </span>
+                <span class="flex-1 min-w-[240px]">
+                  <span class="block text-sm font-bold text-gray-900 dark:text-slate-100">
+                    {t.pdf!.name} · {t.reportNo}
+                  </span>
+                  <span class="block text-xs text-gray-500 dark:text-slate-400 mt-0.5">
+                    {`${c.reports.testedPrefix} ${t.date} · ${t.pdf!.pages}`}
+                  </span>
+                </span>
+                <span class="text-xs font-semibold text-gray-500 dark:text-slate-400 whitespace-nowrap">
+                  PDF · {t.pdf!.size}
+                </span>
+                <Icon name="tabler:download" class="w-4 h-4 text-gray-400 shrink-0" />
+              </a>
+            ))
+        }
+      </div>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mt-4">
+        {c.cta.prefix}
+        <a href={L('/request-quotation')} class="underline decoration-primary/40 hover:decoration-primary"
+          >{c.cta.link}</a
+        >
+        {c.cta.suffix}
+      </p>
+    </section>
+
+    <section class="mb-6">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.related.title}</h2>
+      <div class="flex flex-wrap gap-2 text-sm">
+        {
+          c.related.links.map((link: any) => (
+            <a
+              href={L(link.href)}
+              class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+            >
+              {link.label}
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="factory-lab-tests" aria-hidden="true">
+    <p>{c.ai}</p>
+  </section>
+</Layout>

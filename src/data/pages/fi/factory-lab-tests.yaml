@@ -1,0 +1,61 @@
+breadcrumb: Factory Lab Tests
+meta:
+  title: 'Factory Lab Test Evidence: Peel, Burst, Tensile & Full-Water Load'
+  description: 'Factory internal QC lab evidence from the Felizbay drop-stitch pool campaign (batch FL-RS50301T15): signed tensile and tear, seam peel and burst reports, plus full-water static load and dynamic impact video — all items PASS.'
+hero:
+  eyebrow: Quality Control · Factory Lab Tests
+  title: 'Factory Lab Test Evidence: the Felizbay Campaign, on Video and on Record'
+  leadPrefix: The
+  leadLink: destructive-testing SOP
+  leadSuffix: defines how we break pools on purpose. This page publishes the factory QC laboratory's internal evidence from a private-label production campaign for client brand Felizbay — the three signed lab reports, the raw in-lab test videos, and the full-water structural record, batch by batch.
+  stats:
+    - label: Client brand / batch
+      value: Felizbay · PO FL-RS50301T15
+    - label: Tested product
+      value: 5 × 3 × 1 m drop-stitch pool · 15 cm wall · 2700 g/m²
+    - label: Test period
+      value: 2026-10-20 → 2026-10-26
+    - label: Disposition
+      value: All items PASS — lot released
+  buttons:
+    - Download the 3 Reports
+    - DSP-400 Type-Test Results
+    - Request a Quote
+tests:
+  notice: The test names, measured values, video captions and signed report titles below are the laboratory's controlled English evidence; they are kept verbatim.
+  headers:
+    - Test item
+    - Requirement
+    - Measured
+    - Outcome
+  signedReport: Allekirjoitettu raportti (PDF)
+qc:
+  title: Miten nämä laboratoriotestit sopivat laadunvalvontajärjestelmään
+  bodyPrefix: Kampanjassa on kolme vaihetta
+  bodyLink: destructive-testing SOP
+  bodySuffix: 'yhdellä tuotantoerällä: saapuvan materiaalin tarkastus (veto- ja repeytys, FL-TRT01), prosessinaikainen sauman pätevyys (kuorinta, FL-PST01) ja valmiin yksikön turvallisuusredundanssi (purske, FL-BPT01), jonka sulkee koko veden rakennetietue. Jokainen yllä oleva mitattu arvo lainataan suoraan allekirjoitetuista raporteista; videot näyttävät testit sellaisina kuin ne suoritettiin laboratoriossa. Sama todistuspaketti – raportit, videot ja raakadatalevy – on OEM/ODM-asiakkaiden saatavilla omiin tuotantoeriinsä.'
+reports:
+  title: Lataa allekirjoitetut laboratorioraportit (PDF)
+  intro: Myöntäjä Inflatable Pool Factory QC -laboratorio asiakasbrändille Felizbay, erä FL-RS50301T15 – jokainen raportti sisältää näytetestilokin, käytetyn laitteen kalibroinnin tilan ja testi-/tarkistus-/hyväksyntäallekirjoitukset.
+  testedPrefix: Testattu
+  pagesSuffix: sivua
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  links:
+    - href: /quality-control
+      label: Laadunvalvontakehys
+    - href: /quality-control/destructive-testing
+      label: Tuhoavan testauksen SOP
+    - href: /quality-control/destructive-testing/results
+      label: DSP-400 Type-Test Results
+    - href: /manufacturing
+      label: Valmistusprosessi
+    - href: /oem-odm
+      label: OEM / ODM
+    - href: /request-quotation
+      label: Request a Quote
+cta:
+  prefix: Tarvitsetko saman todistepaketin omalle tuotantoerällesi?
+  link: Pyydä tarjous
+  suffix: kohdemääritteelläsi ja markkinoillasi.
+ai: 'Tehtaan QC-laboratoriotodistus Felizbay Drop-Stitch -allaskampanjasta (erä FL-RS50301T15, 5 × 3 × 1 m allas, 15 cm seinä, 2700 g/m² kangas). Kolme allekirjoitettua raporttia: veto- ja repeytys (FL-TRT01, loimi 3212,9 N, kude 2917,8 N, Drop-Stitch lanka 930,6 N), sauman kuoriutuminen (FL-PST01, HF-hitsaus 319,1 N, substraattivika ja nollasauman erotus FL-B.85 saumaerotus) ja QPT1-17. = 3,70 × työpaine). Täysveden staattinen kuorma ja dynaaminen iskuvideo dokumentoivat valmiin yksikön. Kaikki tavarat PÄÄSTYVÄT ja erä vapautettiin.'
