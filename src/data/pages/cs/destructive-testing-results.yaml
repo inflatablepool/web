@@ -1,0 +1,69 @@
+breadcrumb: Publikované výsledky
+meta:
+  title: 'Výsledky destruktivních testů: Kampaň typových testů FB-DSP-400'
+  description: 'Publikované výsledky naší tovární kampaně destruktivního testování na fondu FB-DSP-400 Drop-Stitch (šarže LOT-202611-A08): 8 z 8 destruktivních položek prošlo, přičemž čtyři podepsané zkušební zprávy jsou k dispozici ke stažení ve formátu PDF.'
+hero:
+  eyebrow: Kontrola kvality · Destruktivní testování · Výsledky
+  title: 'Výsledky destruktivního testu: 8 za 8 PASS na typovém testu FB-DSP-400'
+  leadPrefix: Postupy na našem
+  leadLink: stránka destruktivního testování SOP
+  leadSuffix: jsou pouze nároky, dokud nevytvoří záznamy. Tato stránka publikuje výsledky nedávné úplné kampaně – tři hotové jednotky, pět testovacích dnů, osm destruktivních položek – spolu se čtyřmi podepsanými testovacími zprávami ve formátu PDF ke stažení.
+  stats:
+    - label: Kampaň
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Šarže / vzorky
+      value: LOT-202611-A08 · 3 finished units
+    - label: Zkušební období
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispozice
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Stáhněte si 4 zprávy
+    - SOP za těmito testy
+pressureNote:
+  title: Jak číst tlaky v těchto zprávách
+  body: Zkušební tlaky jsou vždy vztaženy ke jmenovitému pracovnímu tlaku (Pw) testovaného modelu z jeho typového štítku — SOP definuje násobiče, nikoli jeden univerzální údaj. Níže uvedená kampaň probíhala na FB-DSP-400 (katalogová položka SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch stěna), jehož referenční tlak pro typové zkoušce je Pw = 8,0 PSI (0,55 baru) – pouze referenční test destruktivního typu, nikoli provozní rozsah 4-7 a tlak na huštění Q1 pro každý den. autorreleases nad 6 PSI. Takže test tečení „1.5× Pw“ proběhl při 12,0 PSI a jednotka praskla při 25,4 PSI – 3,18násobek svého jmenovitého tlaku a více než trojnásobek všeho, na co by zákazník kdy nafoukl.
+matrix:
+  title: Matrika konsolidovaných výsledků
+  intro: Všechny naměřené hodnoty níže jsou citovány přímo z podepsaných zpráv; každá dílčí zpráva za sebou nese nezpracovaná data pro každý vzorek.
+  notice: Názvy testů, akceptační specifikace a naměřené hodnoty jsou kontrolovaným anglickým důkazem laboratoře; jsou vedeny doslovně.
+  headers:
+    - Test
+    - Jednotka
+    - Specifikace pro přijetí
+    - Výsledek měření
+    - Výsledek
+meanings:
+  title: Co znamenají čísla
+  cards:
+    - title: Materiálová marže (1. fáze)
+      body: Každý z 20 odlupovacích vzorků selhal soudržně – polyesterová vlákna se roztrhla, než povlak povolil – se skupinovými prostředky 136,5–149,4 N/5 cm proti přejímací podlaze 120 N/5 cm. Špičková síla vpichu přesáhla specifikaci 350 N o 16–21 % a žádný vzorek nepraskl ani nerozšířil trhlinu nad 18,2 mm.
+    - title: Rozpětí procesu (2. fáze)
+      body: 'Po 48 hodinách při teplotě 55 °C a 1.5× Pw narostla stěna na tloušťku nejvýše 5,2 % a viditelná linie sklouzla nejvýše o 0,42 mm – polovina přídavku. Při průtržném žebříku samotná panelová tkanina praskla při 25,4 PSI (3.18× Pw), přičemž každý svařovaný a lepený šev zůstal nedotčený: spoje přežily základní materiál.'
+    - title: Strukturální okraj (3. fáze)
+      body: Deset tun vody při přetížení 110% po dobu 72 hodin způsobilo naklonění 5.6° směrem ven proti limitu 10°, bez vyboulení střední části stěny, přetečení nebo vybělení vnitřních švů. Příruby ventilu nakonec selhaly při 31,9–36,4 N·m a vypouštěcí otvor při 1 185 N – obojí daleko nad specifikací – a vždy v armatuře, nikdy ne ve svaru.
+gallery:
+  title: Laboratorní fotografie
+  intro: Fotografie z kampaně, reprodukované z dílčích zpráv (každý popis obrázku níže odpovídá číslování obrázků v PDF).
+reports:
+  title: Stáhněte si podepsané zkušební zprávy (PDF)
+  intro: Toto jsou podepsané dílčí zprávy a závěrečná zpráva o vydání vydané naší laboratoří kontroly kvality pro kampaň RPT-FB-QC-20261113, která se řídí SOP WI-QC-DS-2026-001 (V1.0). Podepsáno H. Chenem (technik QC Lab), zkontrolováno M. Linem (Inženýrství kvality) a schváleno k vydání W. Zhou (ředitel kvality).
+  footerPrefix: Potřebujete záznamový list nezpracovaných dat pro vaši výrobní šarži nebo destruktivní kvalifikaci ve fázi prvního článku pro program OEM/ODM?
+  footerLink: Vyžádejte si cenovou nabídku
+  footerSuffix: a požádejte o záznamy o zkouškách šarže – sledují vaši objednávku.
+related:
+  title: Související stránky B2B
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP destruktivního testování
+    - href: /quality-control
+      label: Rámec kontroly kvality
+    - href: /quality-control/factory-lab-tests
+      label: Tovární laboratorní testy (kampaň Felizbay)
+    - href: /manufacturing
+      label: Výrobní proces
+    - href: /products/specs#pressure
+      label: Úplné specifikace
+    - href: /request-quotation
+      label: Požádejte o cenovou nabídku
+ai: 'Inflatable Pool Factory zveřejnil výsledky destruktivních testů, kampaň RPT-FB-QC-20261113, řízená QMS SOP WI-QC-DS-2026-001 (V1.0). Testovaný model FB-DSP-400 (katalogová položka SR341220), šarže LOT-202611-A08, tři hotové jednotky. Referenční tlak typové zkoušky Pw = 8,0 PSI. Všech osm destruktivních položek prošlo: odlupovací skupina znamená 136,5–149,4 N/5 cm se 100% roztržením kohezního vlákna, tlaková punkce 406,2–425,0 N s roztržením ≤ 18,2 mm a bez prasknutí, 48hodinové tečení s maximální expanzí 5,2 mm a skluzem 17 25 = 0,42 Q 3.18× Pw, 72hodinové přetížení 110% vodou při náklonu 5.6°, zatížení ráfku 150 kg, 500 nárazů kyvadla s nulovými úniky, točivý moment ventilu 31,9–36,4 N·m a vytažení vypouštěcího otvoru 1 185 N. Čtyři podepsané zprávy lze stáhnout jako PDF.'

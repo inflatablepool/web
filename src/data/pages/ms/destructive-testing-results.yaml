@@ -1,0 +1,69 @@
+breadcrumb: Hasil Diterbitkan
+meta:
+  title: 'Keputusan Ujian Memusnahkan: Kempen Ujian Jenis FB-DSP-400'
+  description: 'Keputusan kempen ujian pemusnah kilang kami yang diterbitkan pada kumpulan FB-DSP-400 Drop-Stitch (kelompok LOT-202611-A08): 8 daripada 8 item pemusnah diluluskan, dengan empat laporan ujian yang ditandatangani tersedia sebagai muat turun PDF.'
+hero:
+  eyebrow: Kawalan Kualiti · Ujian Memusnahkan · Keputusan
+  title: 'Keputusan Ujian Memusnahkan: 8 untuk 8 LULUS pada Ujian Jenis FB-DSP-400'
+  leadPrefix: Prosedur pada kami
+  leadLink: halaman SOP ujian yang merosakkan
+  leadSuffix: hanya tuntutan sehingga mereka menghasilkan rekod. Halaman ini menerbitkan keputusan kempen penuh baru-baru ini — tiga unit siap, lima hari ujian, lapan item yang merosakkan — bersama-sama dengan empat laporan ujian yang ditandatangani sebagai muat turun PDF.
+  stats:
+    - label: Kempen
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Batch / sampel
+      value: LOT-202611-A08 · 3 finished units
+    - label: Tempoh ujian
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Pelupusan
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Muat turun 4 Laporan
+    - SOP Di Sebalik Ujian Ini
+pressureNote:
+  title: Cara membaca tekanan dalam laporan ini
+  body: Tekanan ujian sentiasa relatif kepada tekanan kerja berkadar model (Pw) yang diuji daripada papan namanya — SOP mentakrifkan pengganda, bukan satu angka universal. Kempen di bawah dijalankan pada FB-DSP-400 (item katalog SR341220, 400 × 300 × 120 sm, dinding Drop-Stitch 20 sm), yang tekanan rujukan ujian jenisnya ialah Pw = 8.0 PSI (0.55 bar) — rujukan ujian harian yang merosakkan–4Q sahaja, bukan 1 tekanan rujukan Q4Q yang disyorkan sahaja, bukan 1 tekanan rujukan Q4Q yang disyorkan julat pengendalian dan injap pelega dilepaskan secara automatik melebihi 6 PSI. Jadi ujian rayapan "1.5× Pw" berjalan pada 12.0 PSI, dan unit itu pecah pada 25.4 PSI — 3.18 kali tekanan terkadarnya dan lebih daripada tiga kali ganda apa-apa yang pelanggan akan mengembang.
+matrix:
+  title: Matriks hasil disatukan
+  intro: Semua nilai yang diukur di bawah dipetik terus daripada laporan yang ditandatangani; setiap sub-laporan membawa data mentah setiap spesimen di belakangnya.
+  notice: Nama ujian, spesifikasi penerimaan dan nilai yang diukur ialah bukti Bahasa Inggeris terkawal makmal; mereka disimpan secara verbatim.
+  headers:
+    - Ujian
+    - Unit
+    - Spesifikasi penerimaan
+    - Hasil diukur
+    - Hasil
+meanings:
+  title: Apakah maksud nombor
+  cards:
+    - title: Judar bahan (Peringkat 1)
+      body: Setiap satu daripada 20 spesimen kulit gagal secara kohesif — benang poliester terkoyak sebelum salutan dilepaskan — dengan purata kumpulan 136.5–149.4 N/5 cm terhadap lantai penerimaan 120 N/5 sm. Daya puncak tusukan melebihi spesifikasi 350 N sebanyak 16–21%, dan tiada spesimen pecah atau merambat koyakan melebihi 18.2 mm.
+    - title: Margin proses (Peringkat 2)
+      body: 'Selepas 48 jam pada 55 °C dan 1.5× Pw, dinding meningkat paling banyak 5.2% dalam ketebalan dan garisan saksi tergelincir paling banyak 0.42 mm — separuh daripada elaun. Dalam tangga pecah, fabrik panel itu sendiri pecah pada 25.4 PSI (3.18× Pw) manakala setiap jahitan yang dikimpal dan berikat pelekat kekal utuh: sambungannya bertahan lebih lama daripada bahan induk.'
+    - title: Jing struktur (Peringkat 3)
+      body: Sepuluh tan air pada kelebihan beban 110% selama 72 jam menghasilkan kecondongan keluar 5.6° terhadap had 10°, tanpa lengkokan tengah dinding, limpahan atau pemutihan jahitan dalaman. Bebibir injap akhirnya gagal pada 31.9–36.4 N·m dan port longkang pada 1,185 N — kedua-duanya jauh melebihi spesifikasi — dan sentiasa dalam pemasangan, tidak sekali-kali dikimpal.
+gallery:
+  title: Foto makmal
+  intro: Foto daripada kempen, diterbitkan semula daripada sub-laporan (setiap kapsyen angka di bawah sepadan dengan penomboran angka dalam PDF).
+reports:
+  title: Muat turun laporan ujian yang ditandatangani (PDF)
+  intro: Ini ialah sub-laporan yang ditandatangani dan laporan keluaran akhir yang dikeluarkan oleh makmal QC kami untuk kempen RPT-FB-QC-20261113, dikawal oleh SOP WI-QC-DS-2026-001 (V1.0). Ditandatangani oleh H. Chen (juruteknik Makmal QC), disemak oleh M. Lin (Kejuruteraan Kualiti) dan diluluskan untuk dikeluarkan oleh W. Zhou (Pengarah Kualiti).
+  footerPrefix: Memerlukan helaian rekod data mentah untuk lot pengeluaran anda, atau kelayakan yang merosakkan pada peringkat artikel pertama untuk program OEM/ODM?
+  footerLink: Minta sebut harga
+  footerSuffix: dan minta rekod ujian lot — mereka mengikut perintah anda.
+related:
+  title: Halaman B2B Berkaitan
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP Ujian Merosakkan
+    - href: /quality-control
+      label: Rangka Kerja Kawalan Kualiti
+    - href: /quality-control/factory-lab-tests
+      label: Ujian Makmal Kilang (Kempen Felizbay)
+    - href: /manufacturing
+      label: Proses Pengilangan
+    - href: /products/specs#pressure
+      label: Spesifikasi Penuh
+    - href: /request-quotation
+      label: Minta Sebut Harga
+ai: 'Inflatable Pool Factory menerbitkan keputusan ujian merosakkan, kempen RPT-FB-QC-20261113, dikawal oleh QMS SOP WI-QC-DS-2026-001 (V1.0). Model yang diuji FB-DSP-400 (item katalog SR341220), kelompok LOT-202611-A08, tiga unit siap. Tekanan rujukan ujian jenis Pw = 8.0 PSI. Kesemua lapan item pemusnah diluluskan: kumpulan kupas bermakna 136.5–149.4 N/5 cm dengan 100% koyakan gentian padu, tusukan bertekanan 406.2–425.0 N dengan koyakan ≤18.2 mm dan tiada pecah, rayapan 48 jam dengan pengembangan maks 5.2% pada 1.2 mm dan gelinciran 1.42 mm, 1.425.0 N. 3.18× Pw, lebihan air 110% 72 jam pada kecondongan 5.6°, beban rim 150 kg, 500 hentaman bandul dengan kebocoran sifar, tork injap 31.9–36.4 N·m dan tarik keluar longkang 1,185 N. Empat laporan yang ditandatangani boleh dimuat turun sebagai PDF.'

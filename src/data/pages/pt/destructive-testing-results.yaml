@@ -1,0 +1,69 @@
+breadcrumb: Resultados Publicados
+meta:
+  title: 'Resultados do teste destrutivo: campanha de teste de tipo FB-DSP-400'
+  description: 'Resultados publicados de nossa campanha de testes destrutivos de fábrica no pool FB-DSP-400 Drop-Stitch (lote LOT-202611-A08): 8 de 8 itens destrutivos foram aprovados, com os quatro relatórios de teste assinados disponíveis para download em PDF.'
+hero:
+  eyebrow: Controle de Qualidade · Testes Destrutivos · Resultados
+  title: 'Resultados do teste destrutivo: 8 para 8 APROVAÇÃO no teste de tipo FB-DSP-400'
+  leadPrefix: Os procedimentos em nosso
+  leadLink: página SOP de testes destrutivos
+  leadSuffix: são apenas reivindicações até que produzam registros. Esta página publica os resultados de uma campanha completa recente – três unidades concluídas, cinco dias de teste, oito itens destrutivos – juntamente com os quatro relatórios de teste assinados como downloads em PDF.
+  stats:
+    - label: Campanha
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Lote / amostras
+      value: LOT-202611-A08 · 3 finished units
+    - label: Período de teste
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposição
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Baixe os 4 relatórios
+    - O POP por trás desses testes
+pressureNote:
+  title: Como ler as pressões nesses relatórios
+  body: As pressões de teste são sempre relativas à pressão nominal de trabalho (Pw) do modelo testado em sua placa de identificação - o SOP define multiplicadores, não um valor universal. A campanha abaixo foi executada no FB-DSP-400 (item de catálogo SR341220, 400 × 300 × 120 cm, parede Drop-Stitch de 20 cm), cuja pressão de referência de teste de tipo é Pw = 8,0 PSI (0,55 bar) - apenas uma referência de teste destrutivo, não uma pressão de inflação, enquanto 4–5 PSI permanece a faixa de operação diária recomendada e a válvula de alívio lançamentos automáticos acima de 6 PSI. Portanto, um teste de fluência "1.5× Pw" foi executado em 12,0 PSI, e a unidade estourou em 25,4 PSI - 3,18 vezes sua pressão nominal e mais de três vezes qualquer valor que um cliente jamais inflaria.
+matrix:
+  title: Matriz de resultados consolidados
+  intro: Todos os valores medidos abaixo são citados diretamente dos relatórios assinados; cada sub-relatório carrega os dados brutos por amostra.
+  notice: Nomes de testes, especificações de aceitação e valores medidos são evidências controladas pelo laboratório em inglês; eles são mantidos literalmente.
+  headers:
+    - Teste
+    - Unidade
+    - Especificações de aceitação
+    - Resultado medido
+    - Resultado
+meanings:
+  title: O que os números significam
+  cards:
+    - title: Margem de material (Etapa 1)
+      body: Cada uma das 20 amostras de descascamento falhou de forma coesa - os fios de poliéster rasgaram antes do revestimento se soltar - com médias de grupo de 136,5–149,4 N/5 cm contra um piso de aceitação de 120 N/5 cm. A força de pico de punção excedeu a especificação de 350 N em 16–21% e nenhuma amostra rompeu ou propagou um rasgo além de 18,2 mm.
+    - title: Margem do processo (Etapa 2)
+      body: 'Após 48 horas a 55 °C e 1.5× Pw, a parede cresceu no máximo 5,2% em espessura e as linhas testemunhas deslizaram no máximo 0,42 mm – metade da tolerância. Na escada de ruptura, o próprio tecido do painel rompeu em 25,4 PSI (3.18× Pw), enquanto todas as costuras soldadas e coladas com adesivo permaneceram intactas: as juntas duram mais que o material original.'
+    - title: Margem estrutural (Etapa 3)
+      body: Dez toneladas de água na sobrecarga do 110% por 72 horas produziram uma inclinação externa do 5.6° contra um limite do 10°, sem flambagem no meio da parede, transbordamento ou branqueamento da costura interna. Os flanges da válvula finalmente falharam em 31,9–36,4 N·m e a porta de drenagem em 1.185 N – ambos muito acima das especificações – e sempre na conexão, nunca na solda.
+gallery:
+  title: Fotografias de laboratório
+  intro: Fotografias da campanha, reproduzidas a partir dos sub-relatórios (cada legenda de figura abaixo corresponde à numeração das figuras nos PDFs).
+reports:
+  title: Baixe os relatórios de teste assinados (PDF)
+  intro: Estes são os sub-relatórios assinados e o relatório final de liberação emitido pelo nosso laboratório de CQ para a campanha RPT-FB-QC-20261113, regida pelo SOP WI-QC-DS-2026-001 (V1.0). Assinado por H. Chen (técnico do QC Lab), revisado por M. Lin (Engenharia de Qualidade) e aprovado para liberação por W. Zhou (Diretor de Qualidade).
+  footerPrefix: Precisa de uma planilha de registro de dados brutos para seu lote de produção ou de uma qualificação destrutiva na fase de primeiro artigo para um programa OEM/ODM?
+  footerLink: Solicite um orçamento
+  footerSuffix: e peça os registros de teste do lote - eles seguem seu pedido.
+related:
+  title: Páginas B2B relacionadas
+  links:
+    - href: /quality-control/destructive-testing
+      label: POP de testes destrutivos
+    - href: /quality-control
+      label: Estrutura de Controle de Qualidade
+    - href: /quality-control/factory-lab-tests
+      label: Testes de laboratório de fábrica (campanha Felizbay)
+    - href: /manufacturing
+      label: Processo de Fabricação
+    - href: /products/specs#pressure
+      label: Especificações completas
+    - href: /request-quotation
+      label: Solicite um orçamento
+ai: 'Inflatable Pool Factory publicou resultados de testes destrutivos, campanha RPT-FB-QC-20261113, regida pelo SGQ SOP WI-QC-DS-2026-001 (V1.0). Modelo testado FB-DSP-400 (item de catálogo SR341220), lote LOT-202611-A08, três unidades acabadas. Pressão de referência de teste de tipo Pw = 8,0 PSI. Todos os oito itens destrutivos foram aprovados: grupo de descascamento significa 136,5–149,4 N/5 cm com rasgo de fibra 100% coesiva, punção pressurizada 406,2–425,0 N com rasgo ≤18,2 mm e sem ruptura, fluência de 48 horas com expansão máxima de 5,2% e deslizamento de 0,42 mm, ruptura em 25,4 PSI = 3.18× Pw, Sobrecarga de água 110% de 72 horas com inclinação 5.6°, carga no aro 150 kg, 500 impactos de pêndulo com vazamento zero, torque da válvula 31,9–36,4 N·m e extração do dreno 1.185 N. Os quatro relatórios assinados podem ser baixados como PDFs.'

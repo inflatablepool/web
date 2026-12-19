@@ -1,0 +1,69 @@
+breadcrumb: Rezultatele publicate
+meta:
+  title: 'Rezultatele testelor distructive: campanie de testare de tip FB-DSP-400'
+  description: 'Rezultatele publicate ale campaniei noastre de testare distructivă din fabrică pe grupul FB-DSP-400 Drop-Stitch (lotul LOT-202611-A08): 8 din 8 articole distructive au trecut, cu cele patru rapoarte de testare semnate disponibile ca descărcări PDF.'
+hero:
+  eyebrow: Controlul calității · Testări distructive · Rezultate
+  title: 'Rezultatele testelor distructive: 8 pentru 8 PASS la testul de tip FB-DSP-400'
+  leadPrefix: Procedurile noastre
+  leadLink: pagină SOP de testare distructivă
+  leadSuffix: sunt revendicări doar până când produc înregistrări. Această pagină publică rezultatele unei campanii complete recente — trei unități terminate, cinci zile de testare, opt articole distructive — împreună cu cele patru rapoarte de testare semnate sub formă de descărcare PDF.
+  stats:
+    - label: Campanie
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Lot / mostre
+      value: LOT-202611-A08 · 3 finished units
+    - label: Perioada de testare
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispoziție
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Descărcați cele 4 rapoarte
+    - SOP din spatele acestor teste
+pressureNote:
+  title: Cum să citiți presiunile din aceste rapoarte
+  body: Presiunile de testare sunt întotdeauna relativ la presiunea de lucru nominală (Pw) a modelului testat de pe plăcuța de identificare - POS definește multiplicatori, nu o cifră universală. Campania de mai jos s-a desfășurat pe FB-DSP-400 (articol de catalog SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch perete), a cărui presiune de referință de test de tip este Pw = 8,0 PSI (0,55 bar) - o referință de test distructivă, în timp ce intervalul de presiune de umflare recomandat, nu în fiecare zi, rămâne Q174–5 supapa de siguranță se eliberează automat peste 6 PSI. Așadar, un test de fluaj „1.5× Pw” a rulat la 12,0 PSI, iar unitatea a explodat la 25,4 PSI — de 3,18 ori presiunea sa nominală și de peste trei ori mai mult decât orice s-ar umfla vreodată un client.
+matrix:
+  title: Matricea rezultatelor consolidate
+  intro: Toate valorile măsurate de mai jos sunt citate direct din rapoartele semnate; fiecare subraport poartă în spate datele brute per eșantion.
+  notice: Numele testelor, specificațiile de acceptare și valorile măsurate sunt dovezile în limba engleză controlate de laborator; sunt păstrate textual.
+  headers:
+    - Test
+    - Unitate
+    - Spec. de acceptare
+    - Rezultat măsurat
+    - Rezultat
+meanings:
+  title: Ce înseamnă numerele
+  cards:
+    - title: Marja materialului (Etapa 1)
+      body: Fiecare dintre cele 20 de exemplare de coajă a eșuat coeziv - firele de poliester s-au rupt înainte de a se lăsa acoperirea - cu mijloace de grup de 136,5–149,4 N/5 cm față de o podea de acceptare de 120 N/5 cm. Forța de vârf de perforare a depășit specificația de 350 N cu 16-21% și niciun specimen nu a izbucnit sau a propagat o ruptură peste 18,2 mm.
+    - title: Marja de proces (Etapa 2)
+      body: 'După 48 de ore la 55 °C și 1.5× Pw, peretele a crescut cu cel mult 5,2% în grosime și liniile martor au alunecat cel mult 0,42 mm - jumătate din toleranță. În scara de spargere, țesătura panoului în sine s-a rupt la 25,4 PSI (3.18× Pw), în timp ce fiecare cusătură sudată și lipită cu adeziv a rămas intactă: îmbinările rezista mai mult decât materialul de bază.'
+    - title: Marja structurală (Etapa 3)
+      body: Zece tone de apă la suprasarcină 110% timp de 72 de ore au produs o înclinare spre exterior a 5.6° față de o limită 10°, fără flambaj la mijlocul peretelui, preaplin sau albire a cusăturii interioare. Flanșele supapei s-au defectat în cele din urmă la 31,9–36,4 N·m și orificiul de scurgere la 1.185 N - ambele cu mult peste specificații - și întotdeauna în fiting, niciodată în sudură.
+gallery:
+  title: Fotografii de laborator
+  intro: Fotografii din campanie, reproduse din subrapoarte (fiecare legendă a cifrei de mai jos se potrivește cu numerotarea cifrelor din PDF-uri).
+reports:
+  title: Descărcați rapoartele de testare semnate (PDF)
+  intro: Acestea sunt subrapoartele semnate și raportul final de lansare emise de laboratorul nostru QC pentru campania RPT-FB-QC-20261113, guvernată de SOP WI-QC-DS-2026-001 (V1.0). Semnat de H. Chen (tehnician QC Lab), revizuit de M. Lin (Ingineria calității) și aprobat pentru eliberare de W. Zhou (Director de calitate).
+  footerPrefix: Aveți nevoie de fișa de înregistrare a datelor brute pentru lotul dvs. de producție sau de calificare distructivă în faza primului articol pentru un program OEM/ODM?
+  footerLink: Solicitați o ofertă
+  footerSuffix: și cereți înregistrările de testare ale lotului - acestea urmează comanda dvs.
+related:
+  title: Pagini B2B similare
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP de testare distructivă
+    - href: /quality-control
+      label: Cadrul de control al calității
+    - href: /quality-control/factory-lab-tests
+      label: Teste de laborator din fabrică (campania Felizbay)
+    - href: /manufacturing
+      label: Procesul de fabricație
+    - href: /products/specs#pressure
+      label: Specificații complete
+    - href: /request-quotation
+      label: Solicitați o cotație
+ai: 'Inflatable Pool Factory a publicat rezultatele testelor distructive, campania RPT-FB-QC-20261113, guvernată de QMS SOP WI-QC-DS-2026-001 (V1.0). Model testat FB-DSP-400 (articol de catalog SR341220), lot LOT-202611-A08, trei unitati finisate. Presiunea de referință pentru testul de tip Pw = 8,0 PSI. Toate cele opt articole distructive au trecut: grupul de exfoliere înseamnă 136,5–149,4 N/5 cm cu ruptură de fibre coezive 100%, perforare presurizată 406,2–425,0 N cu rupere ≤18,2 mm și fără explozie, fluaj de 48 de ore cu expansiune maximă de 5,2% și 42 mm buză la spargere. PSI = 3.18× Pw, 72 de ore 110% supraîncărcare cu apă la înclinare 5.6°, sarcină pe jantă 150 kg, 500 de impacturi pendulului cu zero scurgeri, cuplu supapei 31,9–36,4 N·m și tragere de scurgere 1.185 N. Cele patru rapoarte semnate pot fi descărcate în PDF.'

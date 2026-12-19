@@ -1,0 +1,69 @@
+breadcrumb: Yayınlanan Sonuçlar
+meta:
+  title: 'Tahribatlı Test Sonuçları: FB-DSP-400 Tip Test Kampanyası'
+  description: "FB-DSP-400 Drop-Stitch havuzunda fabrika tahribatlı test kampanyamızın yayınlanmış sonuçları (toplu LOT-202611-A08): 8 yıkıcı öğeden 8'i geçti; dört imzalı test raporu PDF olarak indirilebilir."
+hero:
+  eyebrow: Kalite Kontrol · Tahribatlı Test · Sonuçlar
+  title: 'Yıkıcı Test Sonuçları: FB-DSP-400 Tip Testinde 8 PASS için 8'
+  leadPrefix: Bizim prosedürlerimiz
+  leadLink: yıkıcı test SOP sayfası
+  leadSuffix: kayıtlar üretilene kadar yalnızca iddialardır. Bu sayfa, yakın zamanda gerçekleşen tam bir kampanyanın sonuçlarını (üç tamamlanmış ünite, beş test günü, sekiz yıkıcı öğe) PDF olarak indirilebilecek dört imzalı test raporuyla birlikte yayınlıyor.
+  stats:
+    - label: Kampanya
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Topluluk / numuneler
+      value: LOT-202611-A08 · 3 finished units
+    - label: Test süresi
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Pozisyon
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - 4 Raporu İndir
+    - Bu Testlerin Arkasındaki SOP
+pressureNote:
+  title: Bu raporlardaki baskılar nasıl okunmalı?
+  body: Test basınçları her zaman test edilen modelin isim plakasındaki nominal çalışma basıncına (Pw) bağlıdır — SOP, tek bir evrensel rakam değil, çarpanları tanımlar. Aşağıdaki kampanya, tip testi referans basıncı Pw = 8,0 PSI (0,55 bar) olan FB-DSP-400 (katalog öğesi SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch duvar) üzerinde yürütülmüştür; şişirme basıncı değil, yalnızca tahribatlı test referansıdır; 4–5 PSI ise önerilen günlük çalışma aralığı ve tahliye vanası olmaya devam etmektedir. 6 PSI'nun üzerinde otomatik yayınlar. Yani "1.5× Pw" sürünme testi 12,0 PSI'da yapıldı ve ünite 25,4 PSI'da patladı; bu, nominal basıncının 3,18 katı ve bir müşterinin şişirebileceği basıncın üç katından fazlaydı.
+matrix:
+  title: Konsolide sonuç matrisi
+  intro: Aşağıdaki tüm ölçülen değerler doğrudan imzalı raporlardan alıntıdır; her alt rapor, numune başına ham verileri arkalarında taşır.
+  notice: Test adları, kabul özellikleri ve ölçülen değerler laboratuvarın kontrollü İngilizce kanıtlarıdır; aynen tutulurlar.
+  headers:
+    - Test
+    - Birim
+    - Kabul spesifikasyonu
+    - Ölçülen sonuç
+    - Sonuç
+meanings:
+  title: Rakamların anlamı
+  cards:
+    - title: Malzeme marjı (Aşama 1)
+      body: 20 soyulma örneğinin her biri, 120 N/5 cm kabul zeminine karşı 136,5–149,4 N/5 cm grup ortalamalarıyla yapışkan olarak başarısız oldu - polyester iplikler kaplama ayrılmadan önce yırtıldı. Delinme tepe kuvveti 350 N spesifikasyonunu %16-21 oranında aştı ve hiçbir numune patlamadı veya 18,2 mm'nin ötesinde bir yırtılmaya neden olmadı.
+    - title: Süreç marjı (Aşama 2)
+      body: "55 °C'de ve 1.5× Pw'de 48 saat sonra, duvarın kalınlığı en fazla %5,2 arttı ve tanık çizgileri en fazla 0,42 mm kayarak izin verilenin yarısı kadar oldu. Patlama merdiveninde panel dokusunun kendisi 25,4 PSI (3.18× Pw) değerinde koptu ve tüm kaynaklı ve yapıştırıcıyla birleştirilmiş dikişler sağlam kaldı: eklemler ana malzemeden daha uzun süre dayandı."
+    - title: Yapısal marj (3. Aşama)
+      body: 72 saat boyunca 110% aşırı yükünde on ton su, duvar ortasında bükülme, taşma veya iç dikiş beyazlaması olmadan, 10° sınırına karşı 5.6°'nun dışa doğru eğilmesine neden oldu. Sonunda valf flanşları 31,9-36,4 N·m'de ve drenaj portu 1.185 N'de arızalandı - her ikisi de spesifikasyonların çok üstünde - ve her zaman bağlantı yerinde, asla kaynakta değil.
+gallery:
+  title: Laboratuvar fotoğrafları
+  intro: Kampanyadan fotoğraflar, alt raporlardan alınmıştır (aşağıdaki her şekil başlığı, PDF'lerdeki şekil numaralandırmasıyla eşleşir).
+reports:
+  title: İmzalı test raporlarını indirin (PDF)
+  intro: Bunlar, SOP WI-QC-DS-2026-001 (V1.0) tarafından yönetilen RPT-FB-QC-20261113 kampanyası için QC laboratuvarımız tarafından yayınlanan imzalı alt raporlar ve nihai sürüm raporudur. H. Chen (QC Laboratuvar teknisyeni) tarafından imzalanmış, M. Lin (Kalite Mühendisliği) tarafından incelenmiş ve W. Zhou (Kalite Direktörü) tarafından yayınlanması onaylanmıştır.
+  footerPrefix: Üretim partiniz için ham veri kayıt sayfasına veya bir OEM/ODM programı için ilk ürün aşamasında yıkıcı niteliğe mi ihtiyacınız var?
+  footerLink: Teklif isteyin
+  footerSuffix: ve partinin test kayıtlarını isteyin; siparişinizi yerine getiriyorlar.
+related:
+  title: İlgili B2B Sayfaları
+  links:
+    - href: /quality-control/destructive-testing
+      label: Tahribatlı Test SOP'si
+    - href: /quality-control
+      label: Kalite Kontrol Çerçevesi
+    - href: /quality-control/factory-lab-tests
+      label: Fabrika Laboratuvar Testleri (Felizbay Kampanyası)
+    - href: /manufacturing
+      label: Üretim Süreci
+    - href: /products/specs#pressure
+      label: Tüm Özellikler
+    - href: /request-quotation
+      label: Teklif İste
+ai: "Inflatable Pool Factory, QMS SOP WI-QC-DS-2026-001 (V1.0) tarafından yönetilen RPT-FB-QC-20261113 kampanyasındaki yıkıcı test sonuçlarını yayınladı. Test edilen model FB-DSP-400 (katalog öğesi SR341220), parti LOT-202611-A08, üç bitmiş ünite. Tip testi referans basıncı Pw = 8,0 PSI. Yıkıcı sekiz öğenin tümü geçti: soyma grubu, %100 yapışkan lif yırtılmasıyla 136,5–149,4 N/5 cm, ≤18,2 mm yırtılma ve patlama olmadan 406,2–425,0 N basınçlı delik, maksimum %5,2 genişleme ve 0,42 mm kayma ile 48 saatlik sürünme, 25,4'te patlama PSI = 3.18× Pw, 5.6° eğiminde 72 saatlik 110% su aşırı yükü, 150 kg jant yükü, sıfır sızıntıyla 500 sarkaç darbesi, 31,9–36,4 N·m valf torku ve 1.185 N drenaj çekmecesi. İmzalı dört rapor PDF olarak indirilebilir."

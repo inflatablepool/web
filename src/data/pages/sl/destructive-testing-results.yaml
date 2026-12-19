@@ -1,0 +1,69 @@
+breadcrumb: Objavljeni rezultati
+meta:
+  title: 'Rezultati uničujočega testa: Kampanja tipskega testiranja FB-DSP-400'
+  description: 'Objavljeni rezultati naše tovarniške kampanje uničujočega testiranja na skupini FB-DSP-400 Drop-Stitch (serija LOT-202611-A08): 8 od 8 uničujočih elementov je uspešno opravilo, s štirimi podpisanimi poročili o preskusih, ki so na voljo kot prenosi PDF.'
+hero:
+  eyebrow: Kontrola kakovosti · Destruktivno testiranje · Rezultati
+  title: 'Rezultati destruktivnega testa: 8 za 8 USPOREDI na tipskem testu FB-DSP-400'
+  leadPrefix: Postopki na našem
+  leadLink: stran SOP za destruktivno testiranje
+  leadSuffix: so le zahtevki, dokler ne ustvarijo zapisov. Ta stran objavlja rezultate nedavne celotne kampanje – tri dokončane enote, pet testnih dni, osem uničujočih predmetov – skupaj s štirimi podpisanimi testnimi poročili kot prenosi PDF.
+  stats:
+    - label: Kampanja
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Serija / vzorci
+      value: LOT-202611-A08 · 3 finished units
+    - label: Testno obdobje
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispozicija
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Prenesite 4 poročila
+    - SOP za temi testi
+pressureNote:
+  title: Kako brati pritiske v teh poročilih
+  body: Preizkusni tlaki so vedno relativni glede na nazivni delovni tlak testiranega modela (Pw) z njegove imenske tablice – SOP določa množitelje in ne eno univerzalno številko. Spodnja kampanja je potekala na FB-DSP-400 (kataloška postavka SR341220, 400 × 300 × 120 cm, 20 cm stene Drop-Stitch), katerega referenčni tlak tipskega preskusa je Pw = 8,0 PSI (0,55 bara) – samo referenčni test razrušitve, ne inflacijski tlak, medtem ko 4–5 PSI ostaja priporočeno vsakodnevno območje delovanja. in razbremenilni ventil se samodejno sprosti nad 6 PSI. Preizkus lezenja "1.5× Pw" je torej potekal pri 12,0 PSI, enota pa je počila pri 25,4 PSI — 3,18-kratnik njegovega nazivnega tlaka in več kot trikratnik vsega, do česar bi kupec kadarkoli napihnil.
+matrix:
+  title: Matrika konsolidiranih rezultatov
+  intro: Vse spodnje izmerjene vrednosti so navedene neposredno iz podpisanih poročil; vsako podporočilo nosi neobdelane podatke za posamezen vzorec.
+  notice: Imena testov, specifikacije sprejemljivosti in izmerjene vrednosti so dokazi v angleškem jeziku, ki jih kontrolira laboratorij; hranijo se dobesedno.
+  headers:
+    - Test
+    - Enota
+    - Spec
+    - Izmerjen rezultat
+    - Izid
+meanings:
+  title: Kaj pomenijo številke
+  cards:
+    - title: Materialni rob (1. stopnja)
+      body: Vsak od 20 olupljenih vzorcev je propadel kohezivno – poliestrska preja se je strgala, preden je prevleka popustila – s skupinskimi povprečji 136,5–149,4 N/5 cm proti 120 N/5 cm sprejemljivemu dnu. Najvišja sila vboda je presegla specifikacijo 350 N za 16–21 % in noben vzorec ni počil ali se raztrgal nad 18,2 mm.
+    - title: Procesna marža (2. stopnja)
+      body: 'Po 48 urah pri 55 °C in 1.5× Pw je stena zrasla za največ 5,2 % v debelini in vidne črte so zdrsnile za največ 0,42 mm — polovica dovoljene vrednosti. V lestvi porušitve se je sama tkanina plošče pretrgala pri 25,4 PSI (3.18× Pw), medtem ko so vsi zvarjeni in z lepilom povezani šivi ostali nedotaknjeni: spoji trajajo dlje od osnovnega materiala.'
+    - title: Strukturni rob (3. stopnja)
+      body: Deset ton vode pri preobremenitvi 110% za 72 ur je povzročilo nagib 5.6° navzven proti meji 10°, brez upogiba na sredini stene, prelivanja ali beljenja notranjih šivov. Prirobnice ventila so nazadnje odpovedale pri 31,9–36,4 N·m, odvodna odprtina pa pri 1185 N — oboje je daleč nad specifikacijami — in vedno v nastavku, nikoli v zvaru.
+gallery:
+  title: Laboratorijske fotografije
+  intro: Fotografije iz kampanje, reproducirane iz podporočil (vsak podnapis slike se ujema s številčenjem slik v PDF-jih).
+reports:
+  title: Prenesite podpisana poročila o preskusih (PDF)
+  intro: To so podpisana podporočila in končno poročilo o izdaji, ki ga je izdal naš QC laboratorij za kampanjo RPT-FB-QC-20261113, ki jo ureja SOP WI-QC-DS-2026-001 (V1.0). Podpisal H. Chen (tehnik laboratorija QC), pregledal M. Lin (inženiring kakovosti) in odobril za objavo W. Zhou (direktor kakovosti).
+  footerPrefix: Potrebujete evidenčni list z neobdelanimi podatki za svojo proizvodno serijo ali destruktivno kvalifikacijo na stopnji prvega izdelka za program OEM/ODM?
+  footerLink: Zahtevaj ponudbo
+  footerSuffix: in zahtevajte zapise o testiranju serije — sledijo vašemu naročilu.
+related:
+  title: Sorodne B2B strani
+  links:
+    - href: /quality-control/destructive-testing
+      label: Destructive Testing SOP
+    - href: /quality-control
+      label: Ogrodje nadzora kakovosti
+    - href: /quality-control/factory-lab-tests
+      label: Tovarniški laboratorijski testi (kampanja Felizbay)
+    - href: /manufacturing
+      label: Proizvodni proces
+    - href: /products/specs#pressure
+      label: Popolne specifikacije
+    - href: /request-quotation
+      label: Zahtevaj ponudbo
+ai: 'Inflatable Pool Factory je objavil rezultate destruktivnih testov, kampanja RPT-FB-QC-20261113, ki jih ureja QMS SOP WI-QC-DS-2026-001 (V1.0). Testiran model FB-DSP-400 (kataloška postavka SR341220), serija LOT-202611-A08, tri dokončane enote. Referenčni tlak tipskega preskusa Pw = 8,0 PSI. Vseh osem destruktivnih elementov je bilo uspešno: skupina luščenja pomeni 136,5–149,4 N/5 cm s 100-odstotnim strganjem kohezivnih vlaken, prebadanje pod pritiskom 406,2–425,0 N z trganjem ≤18,2 mm in brez poka, 48-urno lezenje z največjo ekspanzijo 5,2 % in zdrsom 0,42 mm, poči pri 25,4 PSI = 3.18× Pw, 72-urna vodna preobremenitev 110% pri nagibu 5.6°, obremenitev platišča 150 kg, 500 udarcev nihala z ničelnimi puščanji, navor ventila 31,9–36,4 N·m in izvlečenje odtoka 1185 N. Štiri podpisana poročila je mogoče prenesti kot datoteke PDF.'

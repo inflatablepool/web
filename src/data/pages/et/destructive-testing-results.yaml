@@ -1,0 +1,69 @@
+breadcrumb: Avaldatud tulemused
+meta:
+  title: 'Hävitavad testi tulemused: FB-DSP-400 tüübitesti kampaania'
+  description: 'Meie FB-DSP-400 Drop-Stitch kogumi tehase destruktiivse testimise kampaania (partii LOT-202611-A08) avaldatud tulemused: 8 8-st destruktiivsest üksusest läbisid, neli allkirjastatud testiaruannet on saadaval PDF-i allalaadimiseks.'
+hero:
+  eyebrow: Kvaliteedikontroll · Destruktiivne testimine · Tulemused
+  title: 'Hävitavad testitulemused: FB-DSP-400 tüübitesti puhul 8 PASS'
+  leadPrefix: Meie
+  leadLink: hävitava testimise SOP-leht
+  leadSuffix: on vaid nõuded seni, kuni nad ei loo andmeid. Sellel lehel avaldatakse hiljutise täieliku kampaania tulemused – kolm valmis ühikut, viis katsepäeva, kaheksa destruktiivset üksust – koos nelja allkirjastatud testiaruandega PDF-i allalaadimistena.
+  stats:
+    - label: Kampaania
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Partii / näidised
+      value: LOT-202611-A08 · 3 finished units
+    - label: Testiperiood
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispositsioon
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Laadige alla 4 aruannet
+    - Soovitav tegevus nende testide taga
+pressureNote:
+  title: Kuidas lugeda nende aruannete survet
+  body: Testi rõhud on alati suhtelised testitava mudeli nimitöörõhuga (Pw) selle andmesildil – SOP määratleb kordajad, mitte üks universaalne arv. Allolevat kampaaniat kasutas FB-DSP-400 (kataloogiartikkel SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch sein), mille tüübitesti võrdlusrõhk on Pw = 8,0 PSI (0,55 baari) – destruktiivse testimise etalonrõhk jääb ainult töörõhuks, mitte soovitatavaks igapäevaseks töörõhuks Q1. vahemik ja kaitseklapp vabastab automaatselt üle 6 PSI. Nii et "1.5× Pw" roomekatse toimus 12,0 PSI juures ja seade lõhkes 25,4 PSI - 3,18 korda suurem nimirõhk ja rohkem kui kolm korda kõik, milleni klient kunagi õhku paisuks.
+matrix:
+  title: Koondtulemuste maatriks
+  intro: Kõik allpool mõõdetud väärtused on tsiteeritud otse allkirjastatud aruannetest; iga alamaruanne kannab endas eksemplari algandmeid.
+  notice: Testi nimetused, vastuvõtuspetsifikatsioonid ja mõõdetud väärtused on labori kontrollitud ingliskeelsed tõendid; neid hoitakse sõna-sõnalt.
+  headers:
+    - Test
+    - Ühik
+    - Vastuvõtu spetsifikatsioon
+    - Mõõdetud tulemus
+    - Tulemus
+meanings:
+  title: Mida numbrid tähendavad
+  cards:
+    - title: Materiaalne varu (1. etapp)
+      body: Kõik 20-st kooritud isendist ei suutnud ühtlustuda – polüesterlõngad rebenesid enne katte lahtilaskmist – rühma keskmine väärtus oli 136,5–149,4 N/5 cm 120 N/5 cm vastuvõetava põranda vastu. Torke tippjõud ületas 350 N spetsifikatsiooni 16–21% ja ükski proov ei lõhkenud ega tekitanud rebenemist üle 18,2 mm.
+    - title: Protsessi veeris (2. etapp)
+      body: 'Pärast 48 tundi temperatuuril 55 °C ja 1.5× Pw kasvas sein maksimaalselt 5,2% paksuseks ja tunnistajaliinid libisesid maksimaalselt 0,42 mm – poole vähem. Lõhkeredelis purunes paneeli kangas ise 25,4 PSI (3.18× Pw) juures, samas kui kõik keevitatud ja liimitud õmblused jäid terveks: liitekohad kestavad põhimaterjalist kauem.'
+    - title: Struktuurne veeris (3. etapp)
+      body: Kümme tonni vett 110% ülekoormusel 72 tunni jooksul tekitas 5.6° väljapoole kalde 10° piiri suhtes, ilma seina keskosa paindumise, ülevoolu või siseõmbluste valgendamiseta. Ventiili äärikud purunesid lõpuks 31,9–36,4 N·m ja tühjendusava 1185 N juures – mõlemad üle spetsifikatsiooni – ja alati liitmikus, mitte kunagi keevisõmbluses.
+gallery:
+  title: Laborifotod
+  intro: Fotod kampaaniast, reprodutseeritud alamaruannetest (iga allolevate jooniste pealdised ühtivad PDF-is olevate jooniste nummerdamisega).
+reports:
+  title: Laadige alla allkirjastatud testiaruanded (PDF)
+  intro: Need on allkirjastatud alamaruanded ja lõplik väljalaskearuanne, mille on välja andnud meie kvaliteedikontrolli labor kampaania RPT-FB-QC-20261113 jaoks, mida reguleerib SOP WI-QC-DS-2026-001 (V1.0). Allkirjastanud H. Chen (QC Labi tehnik), üle vaadanud M. Lin (kvaliteeditehnika) ja heaks kiitnud W. Zhou (kvaliteedidirektor).
+  footerPrefix: Kas vajate oma tootmispartii jaoks algandmete salvestuslehte või OEM/ODM programmi jaoks hävitavat kvalifikatsiooni artikli esimeses etapis?
+  footerLink: Küsi hinnapakkumist
+  footerSuffix: ja küsige partii katseprotokolle – need järgivad teie korraldust.
+related:
+  title: Seotud B2B lehed
+  links:
+    - href: /quality-control/destructive-testing
+      label: Destruktiivse testimise SOP
+    - href: /quality-control
+      label: Kvaliteedikontrolli raamistik
+    - href: /quality-control/factory-lab-tests
+      label: Tehase laboritestid (Felizbay kampaania)
+    - href: /manufacturing
+      label: Tootmisprotsess
+    - href: /products/specs#pressure
+      label: Täielikud tehnilised andmed
+    - href: /request-quotation
+      label: Küsi hinnapakkumist
+ai: 'Inflatable Pool Factory avaldas hävitava testi tulemused, kampaania RPT-FB-QC-20261113, mida juhib QMS SOP WI-QC-DS-2026-001 (V1.0). Testitud mudel FB-DSP-400 (kataloogiartikkel SR341220), partii LOT-202611-A08, kolm valmis ühikut. Tüübikatse võrdlusrõhk Pw = 8,0 PSI. Kõik kaheksa hävitavat elementi läbisid: koorimisrühm tähendab 136,5–149,4 N/5 cm 100% sidusa kiu rebendiga, rõhu all olev punktsioon 406,2–425,0 N rebendiga ≤18,2 mm ja ilma lõhkemiseta, 48-tunnine roome maksimaalse paisumisega 5,2% ja 4,2,5,2 mm. PSI = 3.18× Pw, 72-tunnine 110% vee ülekoormus 5.6° kalde juures, 150 kg veljekoormus, 500 pendli lööki ilma lekketa, klapi pöördemoment 31,9–36,4 N·m ja äravoolu väljatõmbejõud 1185 N. Neli allkirjastatud PDF-aruannet on allalaaditavad.'

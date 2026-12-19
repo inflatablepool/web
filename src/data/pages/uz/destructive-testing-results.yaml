@@ -1,0 +1,69 @@
+breadcrumb: Natijalar chop etildi
+meta:
+  title: "Buzg'unchi sinov natijalari: FB-DSP-400 turi-test kampaniyasi"
+  description: "FB-DSP-400 Drop-Stitch hovuzidagi zavoddagi halokatli sinov kampaniyamizning nashr etilgan natijalari (lot-202611-A08 to'plami): 8 ta halokatli elementdan 8 tasi o'tdi, to'rtta imzolangan sinov hisoboti PDF formatida yuklab olish mumkin."
+hero:
+  eyebrow: Sifat nazorati · Destruktiv sinov · Natijalar
+  title: "Buzg'unchi sinov natijalari: FB-DSP-400 turi testida 8 PASS uchun 8 ball"
+  leadPrefix: Bizning tartib-qoidalar
+  leadLink: buzg'unchi sinov SOP sahifasi
+  leadSuffix: bu faqat yozuvlar yaratilmaguncha daʼvo hisoblanadi. Ushbu sahifada yaqinda o'tkazilgan to'liq kampaniya natijalari - uchta tugallangan birlik, besh sinov kuni, sakkizta halokatli narsa - to'rtta imzolangan sinov hisoboti PDF formatida yuklab olinadi.
+  stats:
+    - label: Kampaniya
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Toʻplam / namunalar
+      value: LOT-202611-A08 · 3 finished units
+    - label: Sinov davri
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Mazkur
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - 4 ta hisobotni yuklab oling
+    - Ushbu sinovlar ortidagi SOP
+pressureNote:
+  title: Ushbu hisobotlardagi bosimlarni qanday o'qish mumkin
+  body: Test bosimlari har doim sinovdan o'tgan modelning nominal ish bosimiga (Pw) uning nom plaketiga nisbatan bo'ladi — SOP bitta universal raqamni emas, ko'paytiruvchilarni belgilaydi. Quyidagi kampaniya FB-DSP-400 (katalog moddasi SR341220, 400 × 300 × 120 sm, 20 sm Drop-Stitch devori) da olib borildi, uning turi sinovidagi mos yozuvlar bosimi Pw = 8,0 PSI (0,55 bar) - buzg'unchi sinov ma'lumotnomasi faqat Q14 bo'lmaganda, tavsiya etilgan Q14 bosim ko'rsatkichi emas. kundalik ish diapazoni va relyef klapan 6 PSI dan yuqori avtomatik relizlar. Shunday qilib, "1.5× Pw" siqish testi 12,0 PSI da ishladi va birlik 25,4 PSI da yorilib ketdi - bu uning nominal bosimidan 3,18 baravar ko'p va mijoz hech qachon shishiradigan narsadan uch baravar ko'p.
+matrix:
+  title: Birlashtirilgan natijalar matritsasi
+  intro: Quyidagi barcha oʻlchov qiymatlari toʻgʻridan-toʻgʻri imzolangan hisobotlardan keltirilgan; har bir kichik hisobot ularning orqasida har bir namunadagi dastlabki ma'lumotlarni olib yuradi.
+  notice: Sinov nomlari, qabul qilish spetsifikatsiyalari va o'lchangan qiymatlar laboratoriya nazorati ostidagi ingliz dalilidir; ular so'zma-so'z saqlanadi.
+  headers:
+    - Test
+    - Birlik
+    - Qabul qilish spetsifikatsiyasi
+    - Oʻlchangan natija
+    - Natija
+meanings:
+  title: Raqamlar nimani anglatadi
+  cards:
+    - title: Material chegarasi (1-bosqich)
+      body: 20 ta poʻstlogʻi namunalarining har biri bir-biriga bogʻliq boʻlmagan – poliester iplar qoplama qoʻyib yuborilgunga qadar yirtilgan – 120 N/5 sm qabul qilish qavatiga nisbatan 136,5–149,4 N/5 sm guruhli vositalar bilan. Teshilishning eng yuqori kuchi 350 N spesifikasiyadan 16-21% ga oshdi va hech qanday namuna 18,2 mm dan oshmadi yoki yirtilmadi.
+    - title: Jarayon chegarasi (2-bosqich)
+      body: "55 °C va 1.5× Pw haroratda 48 soatdan so‘ng devor qalinligi ko‘pi bilan 5,2% ga o‘sdi va guvohlik chiziqlari ko‘pi bilan 0,42 mm sirg‘alib ketdi – bu ruxsat etilgan miqdorning yarmi. Portlash zinapoyasida panel matosining o'zi 25,4 PSI (3.18× Pw) da yorilib ketdi, shu bilan birga har bir payvandlangan va yopishtiruvchi tikuv saqlanib qoldi: bo'g'inlar asosiy materialdan uzoqroq."
+    - title: Tuzilish chegarasi (3-bosqich)
+      body: 110% haddan tashqari yuklanishida 72 soat davomida oʻn tonna suv 5.6° 10° chegarasiga nisbatan tashqariga egilish hosil qildi, bunda devor oʻrtasida bukilish, toʻlib ketish yoki ichki tikuv oqartirilmaydi. Vana gardishlari nihoyat 31,9–36,4 N·m va drenaj porti 1185 N da ishlamay qoldi - har ikkalasi ham spetsifikatsiyadan ancha yuqori - va har doim fittingda, hech qachon payvand chokida.
+gallery:
+  title: Laboratoriya fotosuratlari
+  intro: Aksiyadan olingan suratlar, quyi hisobotlardan koʻpaytirildi (quyidagi har bir rasm sarlavhasi PDF-fayllardagi raqamlarga mos keladi).
+reports:
+  title: Imzolangan test hisobotlarini yuklab olish (PDF)
+  intro: Bular SOP WI-QC-DS-2026-001 (V1.0) tomonidan boshqariladigan RPT-FB-QC-20261113 kampaniyasi uchun QC laboratoriyamiz tomonidan chiqarilgan imzolangan quyi hisobotlar va yakuniy nashr hisobotidir. H. Chen (QC laboratoriyasi bo'yicha mutaxassis) tomonidan imzolangan, M. Lin (Sifat muhandisligi) tomonidan ko'rib chiqilgan va W. Zhou (Sifat direktori) tomonidan chiqarish uchun tasdiqlangan.
+  footerPrefix: Ishlab chiqarish partiyangiz uchun dastlabki maʼlumotlar varaqasi yoki OEM/ODM dasturi uchun birinchi maqola bosqichida halokatli malaka kerakmi?
+  footerLink: Iqtibos so'rash
+  footerSuffix: va lotning sinov yozuvlarini soʻrang — ular sizning buyurtmangizga amal qiladi.
+related:
+  title: Tegishli B2B sahifalar
+  links:
+    - href: /quality-control/destructive-testing
+      label: Buzg'unchi sinov SOP
+    - href: /quality-control
+      label: Sifatni boshqarish tizimi
+    - href: /quality-control/factory-lab-tests
+      label: Zavod laboratoriya sinovlari (Felizbay kampaniyasi)
+    - href: /manufacturing
+      label: Ishlab chiqarish jarayoni
+    - href: /products/specs#pressure
+      label: Toʻliq texnik xususiyatlar
+    - href: /request-quotation
+      label: Iqtibos so‘rash
+ai: "Inflatable Pool Factory buzg'unchi sinov natijalarini e'lon qildi, RPT-FB-QC-20261113 kampaniyasi, QMS SOP WI-QC-DS-2026-001 (V1.0) tomonidan boshqariladi. Sinovdan o'tgan FB-DSP-400 modeli (katalog moddasi SR341220), partiya LOT-202611-A08, uchta tayyor birlik. Turi-sinov mos yozuvlar bosimi Pw = 8,0 PSI. Barcha sakkizta halokatli element o'tdi: po'stlog'i guruhi 136,5–149,4 N/5 sm, 100% yopishqoq tola yirtilishi, bosim ostida teshilishi 406,2–425,0 N, yirtiq ≤18,2 mm va portlashsiz, 48 soatlik o'rmalanish, maksimal kengayish va 2% portlash va 02 mm. 25.4 PSI = 3.18× Pw, 5.6° egilishda 72 soatlik 110% suvning haddan tashqari yuklanishi, 150 kg jant yuki, nol oqishi bilan 500 ta mayatnik zarbasi, vana momenti 31,9–36,4 N·m va drenajni tortib olish to'rtta PDF hisoboti sifatida yuklab olinadi."

@@ -1,0 +1,69 @@
+breadcrumb: Publicēti rezultāti
+meta:
+  title: 'Destruktīvā testa rezultāti: FB-DSP-400 tipa pārbaudes kampaņa'
+  description: 'Publicēti mūsu rūpnīcas destruktīvās testēšanas kampaņas rezultāti FB-DSP-400 Drop-Stitch pūlam (partija LOT-202611-A08): izturēti 8 no 8 destruktīvajiem vienumiem, un četri parakstītie testa ziņojumi ir pieejami kā PDF lejupielādes.'
+hero:
+  eyebrow: Kvalitātes kontrole · Destruktīvā pārbaude · Rezultāti
+  title: 'Sagraujošie testa rezultāti: 8 par 8 PASS FB-DSP-400 tipa testā'
+  leadPrefix: Procedūras par mūsu
+  leadLink: destruktīvas pārbaudes SOP lapa
+  leadSuffix: ir tikai prasības, līdz tiek iegūti ieraksti. Šajā lapā tiek publicēti nesenās pilnas kampaņas rezultāti — trīs pabeigtas vienības, piecas pārbaudes dienas, astoņi destruktīvi vienumi — kopā ar četriem parakstītiem testa ziņojumiem kā PDF lejupielādes.
+  stats:
+    - label: Kampaņa
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Partija/paraugi
+      value: LOT-202611-A08 · 3 finished units
+    - label: Pārbaudes periods
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Izvietojums
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Lejupielādējiet 4 pārskatus
+    - SOP aiz šiem testiem
+pressureNote:
+  title: Kā lasīt spiedienu šajos ziņojumos
+  body: Pārbaudes spiediens vienmēr ir saistīts ar pārbaudītā modeļa nominālo darba spiedienu (Pw), kas norādīts tā datu plāksnītē — SOP nosaka reizinātājus, nevis vienu universālu skaitli. Tālāk norādītā kampaņa darbojās ar FB-DSP-400 (kataloga vienums SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch siena), kura tipa pārbaudes atsauces spiediens ir Pw = 8,0 PSI (0,55 bāri) — destruktīvas pārbaudes atskaites spiediens paliek tikai darba spiediens, bet nav ieteicams ikdienas Q1. diapazons un drošības vārsts automātiski izlaiž virs 6 PSI. Tātad "1.5× Pw" šļūdes tests tika veikts pie 12,0 PSI, un iekārta pārsprāga pie 25,4 PSI — 3,18 reizes pārsniedz nominālo spiedienu un vairāk nekā trīs reizes jebko, līdz ko klients varētu piepūst.
+matrix:
+  title: Konsolidēto rezultātu matrica
+  intro: Visas zemāk esošās izmērītās vērtības ir citētas tieši no parakstītajiem ziņojumiem; katrā apakšziņojumā ir neapstrādāti dati par katru paraugu.
+  notice: Pārbaudes nosaukumi, pieņemšanas specifikācijas un izmērītās vērtības ir laboratorijas kontrolētie angļu valodas pierādījumi; tie tiek saglabāti burtiski.
+  headers:
+    - Pārbaude
+    - Vienība
+    - Pieņemšanas specifikācija
+    - Izmērītais rezultāts
+    - Rezultāts
+meanings:
+  title: Ko nozīmē skaitļi
+  cards:
+    - title: Materiāla rezerve (1. posms)
+      body: Katrs no 20 nolobītajiem paraugiem cieta neveiksmi — poliestera pavedieni saplīsa pirms pārklājuma atlaišanas — ar grupas vidējo lielumu 136,5–149,4 N/5 cm pret 120 N/5 cm pieņemšanas grīdu. Maksimālais caurduršanas spēks pārsniedza 350 N specifikāciju par 16–21%, un neviens paraugs neplīsa vai neizplatīja plīsumu, kas pārsniedz 18,2 mm.
+    - title: Procesa rezerve (2. posms)
+      body: 'Pēc 48 stundām 55 °C temperatūrā un 1.5× Pw sienas biezums palielinājās ne vairāk kā par 5,2%, un liecinieku līnijas noslīdēja ne vairāk kā 0,42 mm — puse no pieļaujamās vērtības. Plīstošajās kāpnēs pats paneļa audums pārplīsa pie 25,4 PSI (3.18× Pw), kamēr katra metinātā un ar līmi savienotā šuve palika neskarta: savienojumi ilgst ilgāk nekā pamatmateriāls.'
+    - title: Strukturālā rezerve (3. posms)
+      body: Desmit tonnas ūdens pie 110% pārslodzes 72 stundas radīja 5.6° slīpumu uz āru pret 10° ierobežojumu, bez sienas vidus izliekšanās, pārplūdes vai iekšējo šuvju balināšanas. Vārsta atloki beidzot sabojājās pie 31,9–36,4 N·m un iztukšošanas pieslēgvieta pie 1185 N — abi ir daudz virs specifikācijas — un vienmēr ir savienotājā, nevis metinātajā šuvē.
+gallery:
+  title: Laboratorijas fotogrāfijas
+  intro: Kampaņas fotoattēli, kas reproducēti no apakšpārskatiem (katrs attēla paraksts atbilst PDF faila attēlu numerācijai).
+reports:
+  title: Lejupielādēt parakstītos testa ziņojumus (PDF)
+  intro: Šie ir mūsu kvalitātes kontroles laboratorijas parakstītie apakšziņojumi un galīgais izlaišanas ziņojums par kampaņu RPT-FB-QC-20261113, ko regulē SOP WI-QC-DS-2026-001 (V1.0). Parakstījis H. Čens (QC Lab tehniķis), pārskatījis M. Lins (Kvalitātes inženierija) un apstiprinājis izlaišanai V. Džou (kvalitātes direktors).
+  footerPrefix: Vai nepieciešama neapstrādātu datu uzskaites lapa jūsu ražošanas partijai vai destruktīva kvalifikācija pirmā raksta posmā OEM/ODM programmai?
+  footerLink: Pieprasiet citātu
+  footerSuffix: un pieprasiet partijas pārbaudes ierakstus — tie ievēro jūsu pasūtījumu.
+related:
+  title: Saistītās B2B lapas
+  links:
+    - href: /quality-control/destructive-testing
+      label: Sagraujošās pārbaudes SOP
+    - href: /quality-control
+      label: Kvalitātes kontroles sistēma
+    - href: /quality-control/factory-lab-tests
+      label: Rūpnīcas laboratorijas testi (Felizbay kampaņa)
+    - href: /manufacturing
+      label: Ražošanas process
+    - href: /products/specs#pressure
+      label: Pilnas specifikācijas
+    - href: /request-quotation
+      label: Pieprasīt cenas piedāvājumu
+ai: 'Inflatable Pool Factory publicēja destruktīvās pārbaudes rezultātus kampaņā RPT-FB-QC-20261113, ko regulē QMS SOP WI-QC-DS-2026-001 (V1.0). Pārbaudīts modelis FB-DSP-400 (kataloga prece SR341220), partija LOT-202611-A08, trīs gatavie mezgli. Tipa testa atsauces spiediens Pw = 8,0 PSI. Tika izturēti visi astoņi destruktīvie elementi: mizu grupa nozīmē 136,5–149,4 N/5 cm ar 100% kohēzijas šķiedras plīsumu, spiediena punkcija 406,2–425,0 N ar plīsumu ≤18,2 mm un bez pārrāvuma, 48 stundu šļūde ar maksimālo izplešanos 5,2 % un 4,2 mm. PSI = 3.18× Pw, 72 stundu 110% ūdens pārslodze pie 5.6° slīpuma, 150 kg loka slodze, 500 svārsta triecieni bez noplūdēm, vārsta griezes moments 31,9–36,4 N·m un notekas izvilkums 1185 N. Četri parakstīti pārskati ir lejupielādējami PDF formātā.'

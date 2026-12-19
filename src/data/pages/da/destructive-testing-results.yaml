@@ -1,0 +1,69 @@
+breadcrumb: Offentliggjorte resultater
+meta:
+  title: 'Destruktive testresultater: FB-DSP-400 Type-Test Campaign'
+  description: 'Udgivne resultater af vores fabriksdestruktive testkampagne på FB-DSP-400 Drop-Stitch-puljen (batch LOT-202611-A08): 8 af 8 destruktive elementer bestået, med de fire signerede testrapporter tilgængelige som PDF-downloads.'
+hero:
+  eyebrow: Kvalitetskontrol · Destruktiv testning · Resultater
+  title: 'Destruktive testresultater: 8 for 8 PASS på FB-DSP-400 Type Test'
+  leadPrefix: Procedurerne på vores
+  leadLink: destruktiv-test SOP-side
+  leadSuffix: er kun krav, indtil de producerer poster. Denne side offentliggør resultaterne af en nylig fuld kampagne - tre færdige enheder, fem testdage, otte destruktive elementer - sammen med de fire underskrevne testrapporter som PDF-downloads.
+  stats:
+    - label: Kampagne
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Batch/prøver
+      value: LOT-202611-A08 · 3 finished units
+    - label: Testperiode
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposition
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Download de 4 rapporter
+    - SOP bag disse tests
+pressureNote:
+  title: Sådan læser du presset i disse rapporter
+  body: Testtrykket er altid i forhold til den testede models nominelle arbejdstryk (Pw) fra dens navneskilt – SOP definerer multiplikatorer, ikke ét universelt tal. Nedenstående kampagne kørte på FB-DSP-400 (katalogvare SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch væg), hvis typetestreferencetryk er Pw = 8,0 PSI (0,55 bar) - kun en destruktiv testreference, ikke et 7-dages driftstryk, mens 4-5 dages driftstryk forbliver Q1. aflastningsventil frigiver automatisk over 6 PSI. Så en "1.5× Pw" krybetest kørte ved 12,0 PSI, og enheden sprængte ved 25,4 PSI - 3,18 gange dets nominelle tryk og mere end tre gange hvad en kunde nogensinde ville puste op til.
+matrix:
+  title: Konsolideret resultatmatrix
+  intro: Alle målte værdier nedenfor er citeret direkte fra de underskrevne rapporter; hver delrapport bærer rådata pr. prøve bag sig.
+  notice: Testnavne, acceptspecifikationer og målte værdier er laboratoriets kontrollerede engelske beviser; de holdes ordret.
+  headers:
+    - Test
+    - Enhed
+    - Acceptspecifikation
+    - Målt resultat
+    - Resultat
+meanings:
+  title: Hvad tallene betyder
+  cards:
+    - title: Materialemargin (trin 1)
+      body: Hver enkelt af de 20 afskallede prøver svigtede sammenhængende - polyestergarnene rev sig, før belægningen slap - med gruppemiddel på 136,5-149,4 N/5 cm mod et 120 N/5 cm acceptgulv. Punkturspidskraften oversteg 350 N-specifikationen med 16-21 %, og ingen prøve sprængtes eller forplantede sig en flænge ud over 18,2 mm.
+    - title: Procesmargin (trin 2)
+      body: 'Efter 48 timer ved 55 °C og 1.5× Pw voksede væggen højst 5,2 % i tykkelse, og vidnelinjerne gled højst 0,42 mm - halvdelen af kvoten. I sprængstigen revnede selve panelstoffet ved 25,4 PSI (3.18× Pw), mens hver svejste og klæbende søm forblev intakt: samlingerne holder længere end modermaterialet.'
+    - title: Strukturel margen (trin 3)
+      body: Ti tons vand ved 110%-overbelastning i 72 timer producerede en 5.6° udadtilt mod en 10°-grænse uden knæk i midtervæggen, overløb eller indvendig sømmeblegning. Ventilflangerne fejlede endelig ved 31,9-36,4 N·m og dræningsporten ved 1.185 N - begge langt over specifikationerne - og altid i fittingen, aldrig svejsningen.
+gallery:
+  title: Laboratoriefotografier
+  intro: Fotografier fra kampagnen, gengivet fra delrapporterne (hver figurtekst nedenfor matcher figurnummereringen i PDF'erne).
+reports:
+  title: Download de signerede testrapporter (PDF)
+  intro: Dette er de underskrevne underrapporter og den endelige udgivelsesrapport udstedt af vores QC-laboratorium for kampagnen RPT-FB-QC-20261113, styret af SOP WI-QC-DS-2026-001 (V1.0). Underskrevet af H. Chen (QC laboratorietekniker), anmeldt af M. Lin (Quality Engineering) og godkendt til frigivelse af W. Zhou (Quality Director).
+  footerPrefix: Har du brug for rådataarket til dit produktionsparti, eller destruktiv kvalifikation i første artikelfase for et OEM/ODM-program?
+  footerLink: Anmod om et tilbud
+  footerSuffix: og spørg efter partiets testregistreringer – de følger din ordre.
+related:
+  title: Relaterede B2B-sider
+  links:
+    - href: /quality-control/destructive-testing
+      label: Destruktiv test SOP
+    - href: /quality-control
+      label: Kvalitetskontrolramme
+    - href: /quality-control/factory-lab-tests
+      label: Fabrikslaboratorietest (Felizbay-kampagne)
+    - href: /manufacturing
+      label: Fremstillingsproces
+    - href: /products/specs#pressure
+      label: Fulde specifikationer
+    - href: /request-quotation
+      label: Anmod om et tilbud
+ai: 'Inflatable Pool Factory offentliggjorde destruktive testresultater, kampagne RPT-FB-QC-20261113, styret af QMS SOP WI-QC-DS-2026-001 (V1.0). Testet model FB-DSP-400 (katalogvare SR341220), batch LOT-202611-A08, tre færdige enheder. Typetest referencetryk Pw = 8,0 PSI. Alle otte destruktive genstande bestået: afskalningsgruppe betyder 136,5–149,4 N/5 cm med 100 % sammenhængende fiberrivning, trykpunktur 406,2–425,0 N med afrivning ≤18,2 mm og ingen sprængning, 48-timers krybning med maks. ekspansion 5,4 %Q og skridning ved 5,4 %Q, 1,42 mm, Q. = 3.18× Pw, 72-timers 110% vandoverbelastning ved 5.6° hældning, 150 kg fælgbelastning, 500 pendulstød uden utætheder, ventilmoment 31,9–36,4 N·m og afløbsudtræk 1.185 N. De fire signerede PDF-rapporter kan downloades.'

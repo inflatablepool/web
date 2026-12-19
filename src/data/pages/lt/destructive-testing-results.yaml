@@ -1,0 +1,69 @@
+breadcrumb: Paskelbti rezultatai
+meta:
+  title: 'Ardomojo bandymo rezultatai: FB-DSP-400 tipo bandymo kampanija'
+  description: 'Paskelbti mūsų gamyklos ardomojo bandymo kampanijos FB-DSP-400 Drop-Stitch telkinyje (partija LOT-202611-A08) rezultatai: 8 iš 8 ardomųjų elementų buvo išlaikyti, keturios pasirašytos bandymų ataskaitos pasiekiamos PDF formatu.'
+hero:
+  eyebrow: Kokybės kontrolė · Ardomasis bandymas · Rezultatai
+  title: 'Ardomieji bandymo rezultatai: 8 už 8 PASS FB-DSP-400 tipo bandyme'
+  leadPrefix: Procedūros mūsų
+  leadLink: ardomojo bandymo SOP puslapis
+  leadSuffix: yra tik pretenzijos, kol nepateikia įrašų. Šiame puslapyje skelbiami naujausios visos kampanijos rezultatai – trys baigti vienetai, penkios bandymo dienos, aštuoni destruktyvūs elementai – kartu su keturiomis pasirašytomis bandymų ataskaitomis kaip atsisiuntimo PDF formatu.
+  stats:
+    - label: Kampanija
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Paketas / pavyzdžiai
+      value: LOT-202611-A08 · 3 finished units
+    - label: Bandomasis laikotarpis
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispozicija
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Atsisiųskite 4 ataskaitas
+    - SOP už šių bandymų
+pressureNote:
+  title: Kaip perskaityti spaudimą šiose ataskaitose
+  body: Bandymo slėgis visada yra susijęs su bandomojo modelio vardiniu darbiniu slėgiu (Pw), nurodyta jo vardinėje plokštelėje – SOP apibrėžia daugiklius, o ne vieną universalų skaičių. Žemiau pateikta kampanija buvo vykdoma naudojant FB-DSP-400 (katalogo elementas SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch siena), kurio tipo bandymo etaloninis slėgis yra Pw = 8,0 PSI (0,55 baro) – ardomojo bandymo etaloninis slėgis išlieka tik darbinis slėgis, o ne rekomenduojamas kasdieninis Q1. diapazonas, o apsauginis vožtuvas automatiškai atleidžia daugiau nei 6 PSI. Taigi „1.5× Pw“ valkšnumo testas buvo atliktas esant 12,0 PSI, o įrenginys sprogo ties 25,4 PSI – 3,18 karto didesnis už vardinį slėgį ir daugiau nei tris kartus daugiau nei bet koks klientas kada nors pripūstų.
+matrix:
+  title: Konsoliduota rezultatų matrica
+  intro: Visos toliau pateiktos išmatuotos vertės cituojamos tiesiogiai iš pasirašytų ataskaitų; kiekvienoje antrinėje ataskaitoje yra neapdoroti kiekvieno egzemplioriaus duomenys.
+  notice: Tyrimų pavadinimai, priimtinumo specifikacijos ir išmatuotos vertės yra laboratorijos kontroliuojami anglų kalbos įrodymai; jie laikomi pažodžiui.
+  headers:
+    - Bandymas
+    - Vieta
+    - Priėmimo spec
+    - Išmatuotas rezultatas
+    - Rezultatas
+meanings:
+  title: Ką reiškia skaičiai
+  cards:
+    - title: Medžiagos marža (1 etapas)
+      body: Kiekvienas iš 20 nuluptų egzempliorių nesutvirtino – poliesterio siūlai suplyšo prieš nuleidžiant dangą – grupės vidurkis buvo 136,5–149,4 N/5 cm prieš 120 N/5 cm priėmimo grindis. Didžiausia pradūrimo jėga viršijo 350 N specifikaciją 16–21 %, ir nė vienas mėginys nesprogo arba neplyšo daugiau nei 18,2 mm.
+    - title: Proceso paraštė (2 etapas)
+      body: 'Po 48 valandų 55 °C temperatūroje ir 1.5× Pw siena išaugo daugiausiai 5,2 %, o liudininkų linijos nuslydo daugiausiai 0,42 mm – perpus mažiau. Plyšusiose kopėčiose pats plokštės audinys plyšo ties 25,4 PSI (3.18× Pw), o kiekviena suvirinta ir klijais suklijuota siūlė liko nepažeista: jungtys trunka ilgiau nei pagrindinė medžiaga.'
+    - title: Struktūrinė paraštė (3 etapas)
+      body: Dešimt tonų vandens esant 110% perkrovai 72 valandas sukėlė 5.6° pakreipimą į išorę prieš 10° ribą, be sienos vidurio sulinkimo, perpildymo ar vidinių siūlių balinimo. Vožtuvo flanšai galutinai sugedo esant 31,9–36,4 N·m, o išleidimo anga prie 1 185 N – abu gerokai viršija specifikacijas – ir visada sugedo jungtyje, o ne suvirinimo siūle.
+gallery:
+  title: Laboratorijos nuotraukos
+  intro: Nuotraukos iš kampanijos, paimtos iš antrinių ataskaitų (kiekviena paveikslo antraštė žemiau atitinka paveikslų numeraciją PDF failuose).
+reports:
+  title: Atsisiųskite pasirašytas bandymų ataskaitas (PDF)
+  intro: Tai yra pasirašytos antrinės ataskaitos ir galutinė išleidimo ataskaita, kurią išleido mūsų kokybės kontrolės laboratorija kampanijai RPT-FB-QC-20261113, kuriai taikoma SOP WI-QC-DS-2026-001 (V1.0). Pasirašė H. Chen (QC Lab technikas), peržiūrėjo M. Lin (kokybės inžinerija) ir patvirtino W. Zhou (kokybės direktorius).
+  footerPrefix: Reikia neapdorotų duomenų įrašo lapo jūsų gamybos partijai arba destruktyvios kvalifikacijos pirmojo straipsnio etape OEM/ODM programai?
+  footerLink: Prašyti kainos pasiūlymo
+  footerSuffix: ir paprašykite partijos bandymų įrašų – jie laikosi jūsų nurodymo.
+related:
+  title: Susiję B2B puslapiai
+  links:
+    - href: /quality-control/destructive-testing
+      label: Ardomojo bandymo SOP
+    - href: /quality-control
+      label: Kokybės kontrolės sistema
+    - href: /quality-control/factory-lab-tests
+      label: Gamykliniai laboratorijos testai (Felizbay kampanija)
+    - href: /manufacturing
+      label: Gamybos procesas
+    - href: /products/specs#pressure
+      label: Visos specifikacijos
+    - href: /request-quotation
+      label: Prašyti kainos pasiūlymo
+ai: 'Inflatable Pool Factory paskelbė ardomojo bandymo rezultatus, kampaniją RPT-FB-QC-20261113, valdo QMS SOP WI-QC-DS-2026-001 (V1.0). Išbandytas modelis FB-DSP-400 (katalogo prekė SR341220), partija LOT-202611-A08, trys baigti vienetai. Tipo bandymo etaloninis slėgis Pw = 8,0 PSI. Praėjo visi aštuoni destruktyvūs elementai: nulupimo grupė reiškia 136,5–149,4 N/5 cm su 100 % vientiso pluošto plyšimu, slėginė punkcija 406,2–425,0 N su plyšimu ≤ 18,2 mm ir be sprogimo, 48 valandų šliaužimas su maksimaliu išsiplėtimu 5,2 %, 5,0 % plyšimu 2 mm. PSI = 3.18× Pw, 72 valandų 110% vandens perkrova esant 5.6° pakreipimui, 150 kg ratlankio apkrova, 500 švytuoklės smūgių be nutekėjimo, vožtuvo sukimo momentas 31,9–36,4 N·m ir nutekėjimo ištraukimas 1 185 N. Keturias pasirašytas ataskaitas galima atsisiųsti PDF formatu.'

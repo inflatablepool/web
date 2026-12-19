@@ -1,0 +1,69 @@
+breadcrumb: Opublikowane wyniki
+meta:
+  title: 'Wyniki testów niszczących: Kampania testów typu FB-DSP-400'
+  description: 'Opublikowane wyniki naszej kampanii testów niszczących w fabryce na basenie FB-DSP-400 Drop-Stitch (partia LOT-202611-A08): 8 z 8 elementów niszczących przeszło pomyślnie, a cztery podpisane raporty z testów są dostępne do pobrania w formacie PDF.'
+hero:
+  eyebrow: Kontrola jakości · Badania niszczące · Wyniki
+  title: 'Wyniki testu niszczącego: 8 na 8 PASS w teście typu FB-DSP-400'
+  leadPrefix: Procedury na naszym
+  leadLink: Strona SOP dotycząca testów niszczących
+  leadSuffix: są roszczeniami tylko do czasu przedstawienia dokumentacji. Na tej stronie publikuje się wyniki niedawnej pełnej kampanii — trzy ukończone jednostki, pięć dni testowych, osiem elementów niszczących — wraz z czterema podpisanymi raportami z testów do pobrania w formacie PDF.
+  stats:
+    - label: Kampania
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Partia / próbki
+      value: LOT-202611-A08 · 3 finished units
+    - label: Okres testowy
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Usposobienie
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Pobierz 4 raporty
+    - SOP leżący u podstaw tych testów
+pressureNote:
+  title: Jak czytać naciski w tych raportach
+  body: Ciśnienia próbne zawsze odnoszą się do znamionowego ciśnienia roboczego testowanego modelu (Pw) z tabliczki znamionowej — SOP definiuje mnożniki, a nie jedną uniwersalną wartość. Poniższa kampania dotyczyła FB-DSP-400 (pozycja katalogu SR341220, 400 × 300 × 120 cm, ściana 20 cm Drop-Stitch), którego ciśnienie odniesienia w teście typu wynosi Pw = 8,0 PSI (0,55 bar) – jest to jedynie odniesienie do testu niszczącego, a nie ciśnienie napompowania, podczas gdy 4–5 PSI pozostaje zalecanym codziennym zakresem pracy i zaworem nadmiarowym automatyczne wydania powyżej 6 PSI. Zatem test pełzania „1.5× Pw” przebiegł przy 12,0 PSI, a jednostka pękła przy 25,4 PSI — czyli 3,18 razy więcej niż ciśnienie znamionowe i ponad trzykrotnie więcej niż kiedykolwiek nadmuchałby klient.
+matrix:
+  title: Skonsolidowana macierz wyników
+  intro: Wszystkie poniższe zmierzone wartości są cytowane bezpośrednio z podpisanych raportów; każdy raport cząstkowy zawiera surowe dane dotyczące poszczególnych próbek.
+  notice: Nazwy testów, specyfikacje akceptacji i zmierzone wartości są kontrolowanymi dokumentami laboratoryjnymi w języku angielskim; są zachowane dosłownie.
+  headers:
+    - Test
+    - Jednostka
+    - Specyfikacja akceptacji
+    - Zmierzony wynik
+    - Wynik
+meanings:
+  title: Co oznaczają liczby
+  cards:
+    - title: Marża rzeczowa (etap 1)
+      body: Każda z 20 próbek odrywanych nie wykazała spójności – przędze poliestrowe rozerwały się, zanim powłoka puściła – ze średnią grupową 136,5–149,4 N/5 cm w porównaniu z dolnym poziomem akceptacji 120 N/5 cm. Szczytowa siła przebicia przekroczyła specyfikację 350 N o 16–21% i żadna próbka nie pękła ani nie rozerwała się na głębokość większą niż 18,2 mm.
+    - title: Marża procesowa (etap 2)
+      body: 'Po 48 godzinach w temperaturze 55°C i 1.5× Pw grubość ściany wzrosła maksymalnie o 5,2%, a linie pomocnicze przesunęły się co najwyżej o 0,42 mm — czyli o połowę mniej. W drabinie pękającej sama tkanina panelowa pękła przy 25,4 PSI (3.18× Pw), podczas gdy każdy szew spawany i klejony pozostał nienaruszony: połączenia są trwalsze niż materiał macierzysty.'
+    - title: Marża strukturalna (etap 3)
+      body: Dziesięć ton wody przy przeciążeniu 110% przez 72 godziny spowodowało przechylenie 5.6° na zewnątrz w stosunku do limitu 10°, bez wyboczenia środkowej ściany, przelewania się lub wybielenia wewnętrznych szwów. Kołnierze zaworów ostatecznie zawiodły przy 31,9–36,4 N·m, a króciec spustowy przy 1185 N — oba znacznie powyżej specyfikacji — i zawsze w złączce, nigdy w spoinie.
+gallery:
+  title: Zdjęcia laboratoryjne
+  intro: Zdjęcia z kampanii, reprodukowane z podraportów (każdy podpis ryciny poniżej odpowiada numeracji rycin w plikach PDF).
+reports:
+  title: Pobierz podpisane raporty z testów (PDF)
+  intro: To są podpisane raporty cząstkowe i raport końcowy wydany przez nasze laboratorium kontroli jakości dla kampanii RPT-FB-QC-20261113, regulowanej przez SOP WI-QC-DS-2026-001 (V1.0). Podpisano przez H. Chena (technika laboratorium kontroli jakości), przejrzano przez M. Lin (inżynieria jakości) i zatwierdzono do publikacji przez W. Zhou (dyrektor ds. jakości).
+  footerPrefix: Potrzebujesz wykresówki z nieprzetworzonymi danymi dla swojej partii produkcyjnej lub kwalifikacji niszczącej na etapie pierwszego artykułu dla programu OEM/ODM?
+  footerLink: Zapytaj o wycenę
+  footerSuffix: i poproś o zapisy z testów partii — zostaną one wykonane zgodnie z Twoim zamówieniem.
+related:
+  title: Powiązane strony B2B
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP badań niszczących
+    - href: /quality-control
+      label: Ramy kontroli jakości
+    - href: /quality-control/factory-lab-tests
+      label: Testy laboratoryjne w fabryce (kampania Felizbay)
+    - href: /manufacturing
+      label: Proces produkcyjny
+    - href: /products/specs#pressure
+      label: Pełna specyfikacja
+    - href: /request-quotation
+      label: Poproś o wycenę
+ai: 'Inflatable Pool Factory opublikował wyniki testów niszczących, kampania RPT-FB-QC-20261113, regulowana przez QMS SOP WI-QC-DS-2026-001 (V1.0). Testowany model FB-DSP-400 (pozycja katalogowa SR341220), partia LOT-202611-A08, trzy gotowe jednostki. Ciśnienie odniesienia w badaniu typu Pw = 8,0 PSI. Zaliczone wszystkie osiem elementów niszczących: grupa odrywania oznacza 136,5–149,4 N/5 cm przy 100% spoistym rozdarciu włókien, przebicie pod ciśnieniem 406,2–425,0 N przy rozdarciu ≤18,2 mm i bez rozerwania, 48-godzinne pełzanie z maksymalnym wydłużeniem 5,2% i poślizgiem 0,42 mm, pęknięcie przy 25,4 PSI = 3.18× Pw, 72-godzinne przeciążenie wodą 110% przy pochyleniu 5.6°, obciążenie obręczy 150 kg, 500 uderzeń wahadłem przy zerowych wyciekach, moment obrotowy zaworu 31,9–36,4 N·m i moment wyciągnięcia spustu 1185 N. Cztery podpisane raporty można pobrać w formacie PDF.'

@@ -1,0 +1,69 @@
+breadcrumb: Hasil yang Dipublikasikan
+meta:
+  title: 'Hasil Uji Merusak: Kampanye Uji Tipe FB-DSP-400'
+  description: 'Hasil yang dipublikasikan dari kampanye pengujian destruktif pabrik kami pada kumpulan FB-DSP-400 Drop-Stitch (batch LOT-202611-A08): 8 dari 8 item destruktif lolos, dengan empat laporan pengujian yang ditandatangani tersedia sebagai unduhan PDF.'
+hero:
+  eyebrow: Kontrol Mutu · Pengujian Merusak · Hasil
+  title: 'Hasil Uji Merusak: 8 untuk 8 LULUS pada Uji Tipe FB-DSP-400'
+  leadPrefix: Prosedur di kami
+  leadLink: halaman SOP pengujian destruktif
+  leadSuffix: hanya merupakan klaim sampai menghasilkan catatan. Halaman ini mempublikasikan hasil kampanye lengkap baru-baru ini — tiga unit selesai, lima hari pengujian, delapan item destruktif — bersama dengan empat laporan pengujian yang ditandatangani sebagai unduhan PDF.
+  stats:
+    - label: Kampanye
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Batch / sampel
+      value: LOT-202611-A08 · 3 finished units
+    - label: Periode pengujian
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposisi
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Unduh 4 Laporan
+    - SOP Dibalik Tes Ini
+pressureNote:
+  title: Cara membaca tekanan dalam laporan ini
+  body: Tekanan pengujian selalu relatif terhadap tekanan kerja terukur (Pw) model yang diuji dari pelat namanya — SOP mendefinisikan pengganda, bukan satu angka universal. Kampanye di bawah ini dijalankan pada FB-DSP-400 (item katalog SR341220, 400 × 300 × 120 cm, dinding Drop-Stitch 20 cm), yang tekanan referensi pengujian tipenya adalah Pw = 8,0 PSI (0,55 bar) — hanya referensi pengujian destruktif, bukan tekanan inflasi, sedangkan 4–5 PSI tetap menjadi rentang pengoperasian sehari-hari yang direkomendasikan dan pelepasan otomatis katup pelepas di atas 6 PSI. Jadi uji mulur "1.5× Pw" dijalankan pada 12,0 PSI, dan unit meledak pada 25,4 PSI — 3,18 kali tekanan terukurnya dan lebih dari tiga kali lipat tekanan yang dapat dipompa oleh pelanggan.
+matrix:
+  title: Matriks hasil konsolidasi
+  intro: Semua nilai terukur di bawah dikutip langsung dari laporan yang ditandatangani; setiap sub-laporan membawa data mentah per spesimen di belakangnya.
+  notice: Nama pengujian, spesifikasi penerimaan, dan nilai terukur adalah bukti berbahasa Inggris yang dikontrol laboratorium; mereka disimpan kata demi kata.
+  headers:
+    - Tes
+    - Satuan
+    - Spesifikasi penerimaan
+    - Hasil yang diukur
+    - Hasil
+meanings:
+  title: Apa arti angka-angka itu
+  cards:
+    - title: Margin material (Tahap 1)
+      body: Setiap satu dari 20 spesimen pengelupasan gagal secara kohesif - benang poliester robek sebelum lapisan terlepas - dengan rata-rata kelompok 136,5–149,4 N/5 cm dibandingkan dengan batas penerimaan 120 N/5 cm. Kekuatan puncak tusukan melebihi spesifikasi 350 N sebesar 16–21%, dan tidak ada spesimen yang pecah atau menyebabkan robekan melebihi 18,2 mm.
+    - title: Margin proses (Tahap 2)
+      body: 'Setelah 48 jam pada suhu 55 °C dan 1.5× Pw, ketebalan dinding bertambah paling banyak 5,2% dan garis saksi tergelincir paling banyak 0,42 mm — setengah dari batas yang diperbolehkan. Pada tangga pecah, kain panel itu sendiri pecah pada 25,4 PSI (3.18× Pw) sementara setiap lapisan yang dilas dan direkatkan dengan perekat tetap utuh: sambungannya bertahan lebih lama dari bahan induknya.'
+    - title: Margin struktural (Tahap 3)
+      body: Sepuluh ton air pada beban berlebih 110% selama 72 jam menghasilkan kemiringan luar 5.6° terhadap batas 10°, tanpa tekuk di tengah dinding, luapan, atau pemutihan lapisan dalam. Flensa katup akhirnya rusak pada 31,9–36,4 N·m dan saluran pembuangan pada 1.185 N — keduanya jauh di atas spesifikasi — dan selalu dalam fitting, tidak pernah dalam pengelasan.
+gallery:
+  title: Foto laboratorium
+  intro: Foto-foto kampanye, direproduksi dari sub-laporan (setiap keterangan gambar di bawah sesuai dengan penomoran gambar dalam PDF).
+reports:
+  title: Unduh laporan pengujian yang ditandatangani (PDF)
+  intro: Ini adalah sub-laporan yang ditandatangani dan laporan rilis akhir yang dikeluarkan oleh laboratorium QC kami untuk kampanye RPT-FB-QC-20261113, yang diatur oleh SOP WI-QC-DS-2026-001 (V1.0). Ditandatangani oleh H. Chen (teknisi Lab QC), ditinjau oleh M. Lin (Rekayasa Mutu) dan disetujui untuk dirilis oleh W. Zhou (Direktur Mutu).
+  footerPrefix: Membutuhkan lembar catatan data mentah untuk lot produksi Anda, atau kualifikasi destruktif pada tahap artikel pertama untuk program OEM/ODM?
+  footerLink: Minta penawaran
+  footerSuffix: dan mintalah catatan pengujian lot — mereka mengikuti pesanan Anda.
+related:
+  title: Halaman B2B Terkait
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP Pengujian Merusak
+    - href: /quality-control
+      label: Kerangka Pengendalian Mutu
+    - href: /quality-control/factory-lab-tests
+      label: Uji Lab Pabrik (Kampanye Felizbay)
+    - href: /manufacturing
+      label: Proses Pembuatan
+    - href: /products/specs#pressure
+      label: Spesifikasi Lengkap
+    - href: /request-quotation
+      label: Minta Penawaran
+ai: 'Inflatable Pool Factory menerbitkan hasil pengujian destruktif, kampanye RPT-FB-QC-20261113, diatur oleh SOP QMS WI-QC-DS-2026-001 (V1.0). Model yang diuji FB-DSP-400 (item katalog SR341220), batch LOT-202611-A08, tiga unit jadi. Tekanan referensi uji tipe Pw = 8,0 PSI. Kedelapan item destruktif lolos: kelompok pengelupasan berarti 136,5–149,4 N/5 cm dengan robekan serat kohesif 100%, tusukan bertekanan 406,2–425,0 N dengan robekan ≤18,2 mm dan tidak pecah, mulur 48 jam dengan ekspansi maksimal 5,2% dan slip 0,42 mm, pecah pada 25,4 PSI = 3.18× Pw, Kelebihan air 110% selama 72 jam pada kemiringan 5.6°, beban pelek 150 kg, 500 tumbukan pendulum tanpa kebocoran, torsi katup 31,9–36,4 N·m dan penarikan saluran pembuangan 1,185 N. Keempat laporan yang ditandatangani dapat diunduh dalam bentuk PDF.'

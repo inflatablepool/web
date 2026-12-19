@@ -1,0 +1,69 @@
+breadcrumb: Resultados publicados
+meta:
+  title: 'Resultados de la prueba destructiva: campaña de prueba de tipo FB-DSP-400'
+  description: 'Resultados publicados de nuestra campaña de pruebas destructivas en fábrica en el grupo FB-DSP-400 Drop-Stitch (lote LOT-202611-A08): 8 de 8 elementos destructivos pasaron, con los cuatro informes de prueba firmados disponibles como descargas en PDF.'
+hero:
+  eyebrow: Control de Calidad · Ensayos Destructivos · Resultados
+  title: 'Resultados de la prueba destructiva: 8 de 8 PASA en la prueba de tipo FB-DSP-400'
+  leadPrefix: Los procedimientos en nuestro
+  leadLink: página SOP de pruebas destructivas
+  leadSuffix: son sólo reclamaciones hasta que produzcan registros. Esta página publica los resultados de una campaña completa reciente (tres unidades terminadas, cinco días de prueba, ocho elementos destructivos) junto con los cuatro informes de prueba firmados como descargas en PDF.
+  stats:
+    - label: Campaña
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Lote / muestras
+      value: LOT-202611-A08 · 3 finished units
+    - label: Período de prueba
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposición
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Descarga los 4 Informes
+    - El SOP detrás de estas pruebas
+pressureNote:
+  title: Cómo leer las presiones en estos informes
+  body: 'Las presiones de prueba siempre son relativas a la presión de trabajo nominal (Pw) del modelo probado que figura en su placa de identificación; el SOP define multiplicadores, no una cifra universal. La siguiente campaña se ejecutó en el FB-DSP-400 (artículo de catálogo SR341220, 400 × 300 × 120 cm, pared Drop-Stitch de 20 cm), cuya presión de referencia para la prueba de tipo es Pw = 8,0 PSI (0,55 bar): una referencia de prueba destructiva únicamente, no una presión de inflado, mientras que 4–5 PSI sigue siendo el rango de funcionamiento diario recomendado y la válvula de alivio. lanzamientos automáticos por encima de 6 PSI. Entonces, se realizó una prueba de fluencia "1.5× Pw" a 12,0 PSI y la unidad explotó a 25,4 PSI: 3,18 veces su presión nominal y más de tres veces la presión a la que un cliente podría inflarse.'
+matrix:
+  title: Matriz de resultados consolidados
+  intro: Todos los valores medidos a continuación se citan directamente de los informes firmados; cada subinforme contiene los datos brutos por muestra detrás de ellos.
+  notice: Los nombres de las pruebas, las especificaciones de aceptación y los valores medidos son evidencia controlada en inglés del laboratorio; se mantienen palabra por palabra.
+  headers:
+    - Prueba
+    - Unidad
+    - Especificación de aceptación
+    - Resultado medido
+    - Resultado
+meanings:
+  title: Qué significan los números
+  cards:
+    - title: Margen material (Etapa 1)
+      body: Cada una de las 20 muestras de pelado falló de manera cohesiva (los hilos de poliéster se rasgaron antes de que se soltara el recubrimiento) con medias grupales de 136,5–149,4 N/5 cm contra un piso de aceptación de 120 N/5 cm. La fuerza máxima de perforación superó la especificación de 350 N en un 16-21%, y ninguna muestra estalló ni propagó un desgarro más allá de 18,2 mm.
+    - title: Margen del proceso (Etapa 2)
+      body: 'Después de 48 horas a 55 °C y 1.5× Pw, el espesor de la pared creció como máximo un 5,2% y las líneas testigo se deslizaron como máximo 0,42 mm, la mitad del margen. En la escalera de rotura, la tela del panel se rompió a 25,4 PSI (3.18× Pw), mientras que todas las costuras soldadas y unidas con adhesivo permanecieron intactas: las juntas duran más que el material original.'
+    - title: Margen estructural (Etapa 3)
+      body: Diez toneladas de agua con sobrecarga de 110% durante 72 horas produjeron una inclinación hacia afuera de 5.6° contra un límite de 10°, sin pandeo en la pared media, desbordamiento ni blanqueamiento de las costuras interiores. Las bridas de la válvula finalmente fallaron a 31,9–36,4 N·m y el puerto de drenaje a 1185 N (ambos muy por encima de las especificaciones) y siempre en el conector, nunca en la soldadura.
+gallery:
+  title: Fotografías de laboratorio
+  intro: Fotografías de la campaña, reproducidas de los subinformes (el título de cada figura a continuación coincide con la numeración de las figuras en los archivos PDF).
+reports:
+  title: Descargar los informes de prueba firmados (PDF)
+  intro: Estos son los subinformes firmados y el informe de liberación final emitido por nuestro laboratorio de control de calidad para la campaña RPT-FB-QC-20261113, regido por el SOP WI-QC-DS-2026-001 (V1.0). Firmado por H. Chen (técnico del laboratorio de control de calidad), revisado por M. Lin (Ingeniería de calidad) y aprobado para su publicación por W. Zhou (Director de calidad).
+  footerPrefix: ¿Necesita la hoja de registro de datos brutos para su lote de producción o la calificación destructiva en la etapa del primer artículo para un programa OEM/ODM?
+  footerLink: Solicitar cotización
+  footerSuffix: 'y solicite los registros de prueba del lote: siguen su orden.'
+related:
+  title: Páginas B2B relacionadas
+  links:
+    - href: /quality-control/destructive-testing
+      label: POE de pruebas destructivas
+    - href: /quality-control
+      label: Marco de control de calidad
+    - href: /quality-control/factory-lab-tests
+      label: Pruebas de laboratorio de fábrica (Campaña Felizbay)
+    - href: /manufacturing
+      label: Proceso de fabricación
+    - href: /products/specs#pressure
+      label: Especificaciones completas
+    - href: /request-quotation
+      label: Solicitar una cotización
+ai: 'Inflatable Pool Factory publicó resultados de pruebas destructivas, campaña RPT-FB-QC-20261113, regido por QMS SOP WI-QC-DS-2026-001 (V1.0). Modelo probado FB-DSP-400 (artículo de catálogo SR341220), lote LOT-202611-A08, tres unidades terminadas. Presión de referencia para la prueba de tipo Pw = 8,0 PSI. Se aprobaron los ocho elementos destructivos: grupo de pelado significa 136,5–149,4 N/5 cm con desgarro de fibra 100 % cohesiva, punción presurizada 406,2–425,0 N con desgarro ≤18,2 mm y sin estallido, fluencia de 48 horas con expansión máxima del 5,2 % y deslizamiento de 0,42 mm, estallido a 25,4 PSI = 3.18× Pw, sobrecarga de agua del 110% durante 72 horas con inclinación del 5.6°, carga del borde del 150 kg, 500 impactos de péndulo sin fugas, torque de la válvula de 31,9 a 36,4 N·m y extracción del drenaje de 1185 N. Los cuatro informes firmados se pueden descargar en formato PDF.'

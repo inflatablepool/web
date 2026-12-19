@@ -1,0 +1,69 @@
+breadcrumb: Közzétett eredmények
+meta:
+  title: 'Romboló teszteredmények: FB-DSP-400 típusteszt kampány'
+  description: 'Az FB-DSP-400 Drop-Stitch készleten végzett gyári roncsolásos tesztelési kampányunk közzétett eredményei (LOT-202611-A08 köteg): 8 roncsoló elemből 8 sikeres, a négy aláírt tesztjelentés PDF-ként letölthető.'
+hero:
+  eyebrow: Minőségellenőrzés · Romboló tesztelés · Eredmények
+  title: 'Romboló teszteredmények: 8 az FB-DSP-400 típusteszten 8 PASS-ra'
+  leadPrefix: Az eljárások a mi
+  leadLink: roncsoló-tesztelő SOP oldal
+  leadSuffix: csak követelések, amíg nem készítenek rekordokat. Ez az oldal a közelmúltban lezajlott teljes kampány eredményeit – három kész egység, öt tesztnap, nyolc pusztító tétel – a négy aláírt tesztjelentéssel együtt PDF-letöltésként teszi közzé.
+  stats:
+    - label: Kampány
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Köteg / minták
+      value: LOT-202611-A08 · 3 finished units
+    - label: Tesztidőszak
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Rendelés
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Töltse le a 4 jelentést
+    - Az SOP a tesztek mögött
+pressureNote:
+  title: Hogyan értelmezhető ezekben a jelentésekben a nyomás
+  body: 'A tesztnyomások mindig a vizsgált modell névleges üzemi nyomásához (Pw) vonatkoznak, amely az adattáblán található – az SOP szorzókat határoz meg, nem pedig egy univerzális számot. Az alábbi kampány FB-DSP-400-on futott (katalóguscikk: SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch fal), amelynek típusvizsgálati referencianyomása Pw = 8,0 PSI (0,55 bar) – roncsolásos tesztreferencia csak az üzemi nyomás marad, a Q1 nem ajánlott a mindennapi 74-ben. tartomány és a nyomáscsökkentő szelep automatikusan kiold 6 PSI felett. Tehát a "1.5× Pw" kúszási teszt 12,0 PSI-nál futott, és az egység 25,4 PSI-nál robbant fel – 3,18-szorosa a névleges nyomásnak, és több mint háromszorosa annak, amire egy vásárló valaha is felfújna.'
+matrix:
+  title: Összevont eredménymátrix
+  intro: Az alábbi mért értékek közvetlenül az aláírt jelentésekből származnak; minden részjelentés magában hordozza a példányonkénti nyers adatokat.
+  notice: A tesztek nevei, átvételi specifikációi és mért értékek a laboratórium által ellenőrzött angol nyelvű bizonyítékok; szó szerint megtartják.
+  headers:
+    - Teszt
+    - Egység
+    - Elfogadási specifikáció
+    - Mért eredmény
+    - Eredmény
+meanings:
+  title: Mit jelentenek a számok?
+  cards:
+    - title: Anyag margó (1. szakasz)
+      body: A 20 lefejtett minta mindegyike meghibásodott – a poliészter fonalak elszakadtak a bevonat elengedése előtt –, a csoport átlaga 136,5–149,4 N/5 cm a 120 N/5 cm-es befogadópadlóval szemben. A lyukasztási csúcserő 16-21%-kal haladta meg a 350 N-es specifikációt, és egyetlen minta sem tört ki, vagy tépett szét 18,2 mm-nél nagyobb mértékben.
+    - title: Folyamat margó (2. szakasz)
+      body: '48 óra 55 °C-on és 1.5× Pw mellett a fal vastagsága legfeljebb 5,2%-kal nőtt, és a tanúvonalak legfeljebb 0,42 mm-t csúsztak el – ez a ráhagyás fele. A szétrobbanó létrában maga a panelszövet 25,4 PSI (3.18× Pw) értéknél elszakadt, miközben minden hegesztett és ragasztott varrat sértetlen maradt: az illesztések túlnyúlnak az alapanyagon.'
+    - title: Strukturális margó (3. szakasz)
+      body: Tíz tonna víz 110% túlterhelés mellett 72 órán keresztül 5.6° kifelé dőlést eredményezett a 10° határértékkel szemben, a fal közepén nem horpadt, túlcsordult vagy a belső varrás fehéredne. A szelepkarimák végül 31,9–36,4 N·m-nél, a leeresztőnyílás pedig 1185 N-nél tönkrementek – mindkettő jóval meghaladja a specifikációt –, és mindig a szerelvényben, a hegesztésben soha.
+gallery:
+  title: Laborfényképek
+  intro: Fényképek a kampányból, az aljelentésekből reprodukálva (az alábbi ábrák mindegyike megegyezik a PDF-ben szereplő ábra számozásával).
+reports:
+  title: Az aláírt tesztjelentések letöltése (PDF)
+  intro: Ezek a QC laboratóriumunk által az SOP WI-QC-DS-2026-001 (V1.0) által szabályozott RPT-FB-QC-20261113 kampányhoz aláírt részjelentések és végleges kiadási jelentések. H. Chen (QC Lab technikus) írta alá, M. Lin (Quality Engineering) felülvizsgálta, és W. Zhou (minőségi igazgató) jóváhagyta a kiadást.
+  footerPrefix: Szüksége van a nyers adatrögzítő lapra a gyártási tételhez, vagy romboló minősítésre van szüksége az első cikk szakaszában egy OEM/ODM programhoz?
+  footerLink: Kérjen árajánlatot
+  footerSuffix: ', és kérje a tétel vizsgálati jegyzőkönyveit – követik az Ön sorrendjét.'
+related:
+  title: Kapcsolódó B2B oldalak
+  links:
+    - href: /quality-control/destructive-testing
+      label: A roncsolásos tesztelés SOP
+    - href: /quality-control
+      label: Minőségellenőrzési keretrendszer
+    - href: /quality-control/factory-lab-tests
+      label: Gyári laboratóriumi tesztek (Felizbay-kampány)
+    - href: /manufacturing
+      label: Gyártási folyamat
+    - href: /products/specs#pressure
+      label: Teljes műszaki adatok
+    - href: /request-quotation
+      label: Kérjen árajánlatot
+ai: 'A Inflatable Pool Factory közzétette a roncsolásos teszt eredményeit az RPT-FB-QC-20261113 kampányban, amelyet a QMS SOP WI-QC-DS-2026-001 (V1.0) szabályoz. Tesztelt FB-DSP-400 modell (SR341220 katalóguscikk), LOT-202611-A08 tétel, három kész egység. Típusvizsgálati referencianyomás Pw = 8,0 PSI. Mind a nyolc roncsoló elem átment: a lehúzási csoport jelentése 136,5–149,4 N/5 cm 100%-os kohéziós rostszakadással, nyomás alatti szúrás 406,2–425,0 N, ≤18,2 mm szakadás és repedés nélkül, 48 órás kúszás max. PSI = 3.18× Pw, 72 órás 110% víztúlterhelés 5.6° dőlésnél, 150 kg felniterhelés, 500 ingaütés nulla szivárgás mellett, szelepnyomaték 31,9–36,4 N·m és leeresztő kihúzás 1185 N. A négy aláírt PDF jelentés letölthető.'

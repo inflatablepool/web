@@ -1,0 +1,69 @@
+breadcrumb: Nəticələr dərc edilmişdir
+meta:
+  title: 'Dağıdıcı Test Nəticələri: FB-DSP-400 Tip Test Kampaniyası'
+  description: 'FB-DSP-400 Drop-Stitch hovuzunda (toplu LOT-202611-A08) fabrik dağıdıcı sınaq kampaniyamızın dərc olunmuş nəticələri: 8 dağıdıcı elementdən 8-i keçdi, imzalanmış dörd sınaq hesabatı PDF formatında endirilə bilər.'
+hero:
+  eyebrow: Keyfiyyətə Nəzarət · Dağıdıcı Test · Nəticələr
+  title: 'Dağıdıcı Test Nəticələri: FB-DSP-400 Tip Testində 8 PASS üçün 8'
+  leadPrefix: Bizimlə bağlı prosedurlar
+  leadLink: dağıdıcı sınaq SOP səhifəsi
+  leadSuffix: yalnız qeydlər hazırlayana qədər iddialardır. Bu səhifə son tam kampaniyanın nəticələrini - üç bitmiş vahid, beş sınaq günü, səkkiz dağıdıcı maddə - imzalanmış dörd sınaq hesabatı ilə birlikdə PDF yükləmələri kimi dərc edir.
+  stats:
+    - label: Kampaniya
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Paket / nümunələr
+      value: LOT-202611-A08 · 3 finished units
+    - label: Sınaq müddəti
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Əmlak
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - 4 Hesabatı endirin
+    - Bu Testlərin Arxasındakı SOP
+pressureNote:
+  title: Bu hesabatlardakı təzyiqləri necə oxumaq olar
+  body: Test təzyiqləri həmişə sınaqdan keçirilmiş modelin ad lövhəsindəki nominal iş təzyiqinə (Pw) nisbidir — SOP bir universal rəqəmi deyil, çarpanları müəyyən edir. Aşağıdakı kampaniya FB-DSP-400 (kataloq elementi SR341220, 400 × 300 × 120 sm, 20 sm Drop-Stitch divarı) üzərində həyata keçirilirdi, onun tip-sınaq istinad təzyiqi Pw = 8.0 PSI (0.55 bar) - yalnız dağıdıcı sınaq istinadıdır, Q17 təzyiqi tövsiyə edilmir5. gündəlik iş diapazonu və relyef klapan 6 PSI-dən yuxarı avtomatik buraxılır. Beləliklə, "1.5× Pw" sürüşmə sınağı 12.0 PSI-da keçdi və qurğu 25.4 PSI-da partladı - nominal təzyiqdən 3.18 dəfə və müştərinin heç vaxt şişirdəcəyi hər şeydən üç dəfə çox.
+matrix:
+  title: Birləşdirilmiş nəticələr matrisi
+  intro: Aşağıdakı bütün ölçülmüş qiymətlər birbaşa imzalanmış hesabatlardan sitat gətirilmişdir; hər bir alt hesabat onların arxasında hər bir nümunə üzrə xam məlumatları daşıyır.
+  notice: Sınaq adları, qəbul xüsusiyyətləri və ölçülmüş dəyərlər laboratoriyanın nəzarət edilən ingilis dili sübutudur; sözlə saxlanılırlar.
+  headers:
+    - Sınaq
+    - Vahid
+    - Qəbul spesifikasiyası
+    - Ölçülən nəticə
+    - Nəticə
+meanings:
+  title: Rəqəmlər nə deməkdir
+  cards:
+    - title: Material marja (Mərhələ 1)
+      body: 20 soyma nümunəsinin hər biri bir-birinə uyğun gəlmir - poliester ipliklər örtük getməzdən əvvəl cırılıb. Punksiya pik gücü 350 N spesifikasiyasını 16-21% keçdi və heç bir nümunə 18,2 mm-dən çox yırtılmadı və ya yayılmadı.
+    - title: Proses marjası (Mərhələ 2)
+      body: '55 °C və 1.5× Pw temperaturda 48 saatdan sonra divar ən çox 5,2% qalınlığında böyüdü və şahid xətləri ən çox 0,42 mm sürüşdü - bu, icazə verilən məbləğin yarısıdır. Partlayış nərdivanında panel parçasının özü 25,4 PSI (3.18× Pw) ilə parçalandı, hər bir qaynaqlanmış və yapışqanla bağlanmış tikişlər toxunulmaz qaldı: birləşmələr əsas materialdan daha uzun müddət davam edir.'
+    - title: Struktur kənarı (Mərhələ 3)
+      body: 110% həddən artıq yüklənməsində 72 saat ərzində on ton su 10° limitinə qarşı 5.6° kənara əyilməyə səbəb oldu, orta divarın bükülməsi, daşması və daxili tikişlərin ağardılması olmadan. Nəhayət, klapan flanşları 31,9–36,4 N·m və drenaj portu 1,185 N-də uğursuz oldu - hər ikisi spesifikasiyadan çox yüksəkdir - və həmişə fitinqdə, heç vaxt qaynaqda.
+gallery:
+  title: Laboratoriya fotoşəkilləri
+  intro: Kampaniyadan fotolar, alt hesabatlardan təkrar hazırlanmışdır (aşağıdakı hər bir şəkil başlığı PDF sənədlərindəki rəqəmlərin nömrələnməsinə uyğundur).
+reports:
+  title: İmzalanmış test hesabatlarını endirin (PDF)
+  intro: Bunlar, SOP WI-QC-DS-2026-001 (V1.0) ilə idarə olunan RPT-FB-QC-20261113 kampaniyası üçün QC laboratoriyamız tərəfindən buraxılmış imzalanmış alt hesabatlar və yekun buraxılış hesabatıdır. H. Chen (QC Laboratoriyası üzrə texnik) tərəfindən imzalanmış, M. Lin (Keyfiyyət Mühəndisliyi) tərəfindən nəzərdən keçirilmiş və W. Zhou (Keyfiyyət Direktoru) tərəfindən buraxılması təsdiq edilmişdir.
+  footerPrefix: İstehsal partiyanız üçün xammal məlumatı qeyd vərəqinə və ya OEM/ODM proqramı üçün birinci məqalə mərhələsində dağıdıcı ixtisasa ehtiyacınız varmı?
+  footerLink: Təklif tələb edin
+  footerSuffix: və lotun sınaq qeydlərini soruşun — onlar sizin sifarişinizə əməl edirlər.
+related:
+  title: Əlaqədar B2B Səhifələr
+  links:
+    - href: /quality-control/destructive-testing
+      label: Dağıdıcı Sınaq SOP
+    - href: /quality-control
+      label: Keyfiyyətə Nəzarət Çərçivəsi
+    - href: /quality-control/factory-lab-tests
+      label: Zavod Laboratoriyası Testləri (Felizbay Kampaniyası)
+    - href: /manufacturing
+      label: İstehsal Prosesi
+    - href: /products/specs#pressure
+      label: Tam Spesifikasiyalar
+    - href: /request-quotation
+      label: Sitat tələb edin
+ai: 'Inflatable Pool Factory, QMS SOP WI-QC-DS-2026-001 (V1.0) ilə idarə olunan RPT-FB-QC-20261113 kampaniyası, dağıdıcı test nəticələrini dərc etdi. Test edilmiş model FB-DSP-400 (kataloq bəndi SR341220), partiya LOT-202611-A08, üç hazır blok. Tip-sınaq istinad təzyiqi Pw = 8.0 PSI. Bütün səkkiz dağıdıcı element keçdi: soyma qrupu 100% yapışqan lif yırtığı ilə 136,5–149,4 N/5 sm, təzyiqli ponksiyon ≤18,2 mm yırtılma və partlama olmadan 406,2–425,0 N deməkdir, maksimum genişlənmə ilə 48 saatlıq sürünmə və max2.mm2. 25.4 PSI = 3.18× Pw, 5.6° əyilməsində 72 saatlıq 110% su yüklənməsi, 150 kg halqa yükü, sıfır sızma ilə 500 sarkaç zərbəsi, klapan fırlanma anı 31,9–36,4 N·m və drenajın çıxarılması N 1, PDF işarəsi N 1 kimi endirilə bilər.'

@@ -1,0 +1,69 @@
+breadcrumb: Veröffentlichte Ergebnisse
+meta:
+  title: 'Zerstörende Testergebnisse: FB-DSP-400-Typtestkampagne'
+  description: 'Veröffentlichte Ergebnisse unserer werkseigenen Zerstörungstestkampagne für den FB-DSP-400 Drop-Stitch-Pool (Charge LOT-202611-A08): 8 von 8 Zerstörungsgegenständen bestanden, die vier unterzeichneten Testberichte stehen als PDF-Downloads zur Verfügung.'
+hero:
+  eyebrow: Qualitätskontrolle · Zerstörungsprüfung · Ergebnisse
+  title: 'Zerstörende Testergebnisse: 8 für 8 PASS beim FB-DSP-400-Typtest'
+  leadPrefix: Die Verfahren auf unserer
+  leadLink: SOP-Seite für zerstörende Tests
+  leadSuffix: sind nur Ansprüche, bis sie Aufzeichnungen vorlegen. Auf dieser Seite werden die Ergebnisse einer kürzlich durchgeführten vollständigen Kampagne – drei fertige Einheiten, fünf Testtage, acht zerstörerische Gegenstände – zusammen mit den vier unterzeichneten Testberichten als PDF-Downloads veröffentlicht.
+  stats:
+    - label: Kampagne
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Charge / Proben
+      value: LOT-202611-A08 · 3 finished units
+    - label: Testzeitraum
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposition
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Laden Sie die 4 Berichte herunter
+    - Die SOP hinter diesen Tests
+pressureNote:
+  title: Wie ist der Druck in diesen Berichten zu lesen?
+  body: Testdrücke beziehen sich immer auf den Nennarbeitsdruck (Pw) des getesteten Modells auf dem Typenschild – die SOP definiert Multiplikatoren, nicht eine universelle Zahl. Die folgende Kampagne lief auf dem FB-DSP-400 (Katalogartikel SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch-Wand), dessen Typtest-Referenzdruck Pw = 8,0 PSI (0,55 bar) ist – nur eine Zerstörungstest-Referenz, kein Aufblasdruck, während 4–5 PSI der empfohlene Alltagsbetriebsbereich und das Überdruckventil bleibt Autoreleases über 6 PSI. So lief ein „1.5× Pw“-Kriechtest bei 12,0 PSI, und das Gerät platzte bei 25,4 PSI – das 3,18-fache seines Nenndrucks und mehr als das Dreifache dessen, bis zu welchem ​​ein Kunde jemals aufpumpen würde.
+matrix:
+  title: Konsolidierte Ergebnismatrix
+  intro: Alle unten aufgeführten Messwerte stammen direkt aus den unterzeichneten Berichten; Hinter jedem Unterbericht stehen die Rohdaten pro Probe.
+  notice: Testnamen, Abnahmespezifikationen und Messwerte sind die kontrollierten englischen Nachweise des Labors; sie werden wörtlich gehalten.
+  headers:
+    - Testen
+    - Einheit
+    - Abnahmespez
+    - Messergebnis
+    - Ergebnis
+meanings:
+  title: Was die Zahlen bedeuten
+  cards:
+    - title: Materialreserve (Stufe 1)
+      body: Jede der 20 Schälproben versagte kohäsiv – die Polyestergarne rissen, bevor sich die Beschichtung löste – mit Gruppenmittelwerten von 136,5–149,4 N/5 cm gegenüber einem Akzeptanzboden von 120 N/5 cm. Die maximale Durchstoßkraft überstieg die Spezifikation von 350 N um 16–21 %, und keine Probe platzte oder riss einen Riss über 18,2 mm hinaus.
+    - title: Prozessmarge (Stufe 2)
+      body: 'Nach 48 Stunden bei 55 °C und 1.5× Pw wuchs die Wand um höchstens 5,2 % an Dicke und die Hilfslinien verrutschten um höchstens 0,42 mm – die Hälfte der Toleranz. Bei der Berstleiter brach das Plattengewebe selbst bei 25,4 PSI (3.18× Pw), während jede Schweiß- und Klebenaht intakt blieb: Die Verbindungen überdauern das Grundmaterial.'
+    - title: Struktureller Spielraum (Stufe 3)
+      body: Zehn Tonnen Wasser mit 110%-Überlastung über 72 Stunden führten zu einer nach außen gerichteten Neigung von 5.6° gegenüber einem 10°-Grenzwert, ohne Knickung in der Mitte der Wand, Überlauf oder Weißwerden der Innennaht. Die Ventilflansche versagten schließlich bei 31,9–36,4 N·m und der Ablassanschluss bei 1.185 N – beides weit über den Spezifikationen – und immer in der Armatur, niemals in der Schweißnaht.
+gallery:
+  title: Laborfotos
+  intro: Fotos der Kampagne, reproduziert aus den Unterberichten (jede Bildunterschrift unten entspricht der Nummerierung der Abbildungen in den PDFs).
+reports:
+  title: Laden Sie die signierten Testberichte herunter (PDF)
+  intro: Dies sind die unterzeichneten Unterberichte und der endgültige Freigabebericht, die von unserem QC-Labor für die Kampagne RPT-FB-QC-20261113 herausgegeben wurden und der SOP WI-QC-DS-2026-001 (V1.0) unterliegen. Unterzeichnet von H. Chen (QC-Labortechniker), geprüft von M. Lin (Qualitätstechnik) und zur Freigabe freigegeben von W. Zhou (Qualitätsdirektor).
+  footerPrefix: Benötigen Sie das Rohdaten-Erfassungsblatt für Ihr Produktionslos oder eine zerstörende Qualifizierung im Erstartikelstadium für ein OEM/ODM-Programm?
+  footerLink: Fordern Sie ein Angebot an
+  footerSuffix: und fragen Sie nach den Testaufzeichnungen der Charge – sie folgen Ihrer Bestellung.
+related:
+  title: Ähnliche B2B-Seiten
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP für zerstörende Tests
+    - href: /quality-control
+      label: Qualitätskontrollrahmen
+    - href: /quality-control/factory-lab-tests
+      label: Werkslabortests (Felizbay-Kampagne)
+    - href: /manufacturing
+      label: Herstellungsprozess
+    - href: /products/specs#pressure
+      label: Vollständige Spezifikationen
+    - href: /request-quotation
+      label: Fordern Sie ein Angebot an
+ai: 'Inflatable Pool Factory veröffentlichte zerstörende Testergebnisse, Kampagne RPT-FB-QC-20261113, geregelt durch QMS SOP WI-QC-DS-2026-001 (V1.0). Getestetes Modell FB-DSP-400 (Katalogartikel SR341220), Charge LOT-202611-A08, drei fertige Einheiten. Referenzdruck Typprüfung Pw = 8,0 PSI. Alle acht zerstörerischen Prüfungen haben bestanden: Schälgruppe bedeutet 136,5–149,4 N/5 cm mit 100 % kohäsivem Faserriss, druckbeaufschlagter Einstich 406,2–425,0 N mit Riss ≤18,2 mm und ohne Platzen, 48-Stunden-Kriechen mit maximaler Ausdehnung 5,2 % und Schlupf 0,42 mm, Platzen bei 25,4 PSI = 3.18× Pw, 72-Stunden-110%-Wasserüberlastung bei 5.6°-Neigung, 150 kg-Felgenlast, 500 Pendelschläge ohne Lecks, Ventildrehmoment 31,9–36,4 N·m und Ablaufauszug 1.185 N. Die vier unterzeichneten Berichte können als PDFs heruntergeladen werden.'

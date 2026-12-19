@@ -1,0 +1,69 @@
+breadcrumb: Risultati pubblicati
+meta:
+  title: 'Risultati dei test distruttivi: campagna di test di tipo FB-DSP-400'
+  description: 'Risultati pubblicati della nostra campagna di test distruttivi in fabbrica sul pool FB-DSP-400 Drop-Stitch (lotto LOT-202611-A08): 8 elementi distruttivi su 8 sono stati superati, con i quattro rapporti di test firmati disponibili come download PDF.'
+hero:
+  eyebrow: Controllo qualità · Test distruttivi · Risultati
+  title: 'Risultati del test distruttivo: 8 su 8 PASS sul test di tipo FB-DSP-400'
+  leadPrefix: Le procedure sul ns
+  leadLink: pagina SOP test distruttivi
+  leadSuffix: sono solo affermazioni finché non producono documenti. Questa pagina pubblica i risultati di una recente campagna completa (tre unità finite, cinque giorni di test, otto elementi distruttivi) insieme ai quattro rapporti di test firmati come download PDF.
+  stats:
+    - label: Campagna
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Lotto/campioni
+      value: LOT-202611-A08 · 3 finished units
+    - label: Periodo di prova
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposizione
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Scarica i 4 Report
+    - La SOP dietro questi test
+pressureNote:
+  title: Come leggere le pressioni presenti in questi rapporti
+  body: 'Le pressioni di prova sono sempre relative alla pressione di esercizio nominale (Pw) del modello testato indicata sulla targhetta: la SOP definisce moltiplicatori, non una cifra universale. La campagna seguente è stata eseguita sul FB-DSP-400 (articolo di catalogo SR341220, 400 × 300 × 120 cm, parete Drop-Stitch da 20 cm), la cui pressione di riferimento per il test di tipo è Pw = 8,0 PSI (0,55 bar) - solo un riferimento per test distruttivo, non una pressione di gonfiaggio, mentre 4–5 PSI rimane il range operativo quotidiano raccomandato e la valvola di sicurezza rilasci automatici superiori a 6 PSI. Quindi un test di creep "1.5× Pw" è stato eseguito a 12,0 PSI e l''unità è scoppiata a 25,4 PSI: 3,18 volte la sua pressione nominale e più di tre volte quella a cui un cliente potrebbe mai gonfiarsi.'
+matrix:
+  title: Matrice dei risultati consolidati
+  intro: Tutti i valori misurati di seguito sono citati direttamente dai rapporti firmati; ogni sotto-rapporto porta con sé i dati grezzi per campione.
+  notice: I nomi dei test, le specifiche di accettazione e i valori misurati sono prove in inglese controllate dal laboratorio; sono mantenuti alla lettera.
+  headers:
+    - Prova
+    - Unità
+    - Specifiche di accettazione
+    - Risultato misurato
+    - Risultato
+meanings:
+  title: Cosa significano i numeri
+  cards:
+    - title: Margine materiale (Fase 1)
+      body: Ognuno dei 20 campioni di peeling ha fallito in modo coesivo (i fili di poliestere si sono strappati prima che il rivestimento si staccasse) con medie di gruppo di 136,5–149,4 N/5 cm contro un pavimento di accettazione di 120 N/5 cm. La forza di picco della perforazione ha superato la specifica di 350 N del 16-21% e nessun provino è scoppiato o ha propagato uno strappo oltre i 18,2 mm.
+    - title: Margine del processo (Fase 2)
+      body: 'Dopo 48 ore a 55 °C e 1.5× Pw, il muro è cresciuto al massimo del 5,2% in spessore e le linee testimone sono scivolate al massimo di 0,42 mm, la metà del margine. Nella scala scoppiata, il tessuto del pannello stesso si è rotto a 25,4 PSI (3.18× Pw) mentre ogni cucitura saldata e incollata è rimasta intatta: le giunture durano più a lungo del materiale principale.'
+    - title: Margine strutturale (Fase 3)
+      body: Dieci tonnellate di acqua con sovraccarico di 110% per 72 ore hanno prodotto un'inclinazione verso l'esterno di 5.6° contro un limite di 10°, senza deformazioni a metà parete, traboccamento o sbiancamento delle cuciture interne. Le flange della valvola alla fine hanno ceduto a 31,9–36,4 N·m e la porta di scarico a 1.185 N — entrambe molto al di sopra delle specifiche — e sempre nel raccordo, mai nella saldatura.
+gallery:
+  title: Fotografie di laboratorio
+  intro: Fotografie della campagna, riprodotte dai sottorapporti (ogni didascalia delle figure sotto corrisponde alla numerazione delle figure nei PDF).
+reports:
+  title: Scarica i rapporti di prova firmati (PDF)
+  intro: Questi sono i sottoreport firmati e il rapporto di rilascio finale emessi dal nostro laboratorio di controllo qualità per la campagna RPT-FB-QC-20261113, disciplinata dalla SOP WI-QC-DS-2026-001 (V1.0). Firmato da H. Chen (tecnico del laboratorio di controllo qualità), rivisto da M. Lin (ingegneria della qualità) e approvato per il rilascio da W. Zhou (direttore della qualità).
+  footerPrefix: Hai bisogno della scheda dati grezzi del tuo lotto di produzione, oppure della qualificazione distruttiva in fase primo articolo per un programma OEM/ODM?
+  footerLink: Richiedi un preventivo
+  footerSuffix: 'e chiedi i record dei test del lotto: seguono il tuo ordine.'
+related:
+  title: Pagine B2B correlate
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP per test distruttivi
+    - href: /quality-control
+      label: Quadro di controllo della qualità
+    - href: /quality-control/factory-lab-tests
+      label: Test di laboratorio in fabbrica (campagna Felizbay)
+    - href: /manufacturing
+      label: Processo di produzione
+    - href: /products/specs#pressure
+      label: Specifiche complete
+    - href: /request-quotation
+      label: Richiedi un preventivo
+ai: "Inflatable Pool Factory ha pubblicato i risultati dei test distruttivi, campagna RPT-FB-QC-20261113, disciplinata da QMS SOP WI-QC-DS-2026-001 (V1.0). Modello testato FB-DSP-400 (articolo di catalogo SR341220), lotto LOT-202611-A08, tre unità finite. Pressione di riferimento per la prova di tipo Pw = 8,0 PSI. Tutti gli otto elementi distruttivi sono stati superati: gruppo di distacco significa 136,5–149,4 N/5 cm con strappo di fibra coesa al 100%, perforazione pressurizzata 406,2–425,0 N con strappo ≤18,2 mm e nessuna rottura, scorrimento di 48 ore con espansione massima 5,2% e scorrimento 0,42 mm, scoppio a 25,4 PSI = 3.18× Pw, Sovraccarico d'acqua 110% di 72 ore con inclinazione 5.6°, carico del bordo 150 kg, 500 impatti del pendolo con zero perdite, coppia della valvola 31,9–36,4 N·m e estrazione dello scarico 1.185 N. I quattro rapporti firmati sono scaricabili come PDF."

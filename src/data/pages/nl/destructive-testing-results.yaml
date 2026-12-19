@@ -1,0 +1,69 @@
+breadcrumb: Gepubliceerde resultaten
+meta:
+  title: 'Destructieve testresultaten: FB-DSP-400 typetestcampagne'
+  description: 'Gepubliceerde resultaten van onze destructieve testcampagne in de fabriek op de FB-DSP-400 Drop-Stitch-pool (batch LOT-202611-A08): 8 van de 8 destructieve items zijn geslaagd, met de vier ondertekende testrapporten beschikbaar als PDF-downloads.'
+hero:
+  eyebrow: Kwaliteitscontrole · Destructief testen · Resultaten
+  title: 'Destructieve testresultaten: 8 voor 8 PASS op de FB-DSP-400 typetest'
+  leadPrefix: De procedures op onze
+  leadLink: SOP-pagina voor destructief testen
+  leadSuffix: zijn slechts claims totdat ze gegevens opleveren. Deze pagina publiceert de resultaten van een recente volledige campagne – drie voltooide eenheden, vijf testdagen, acht destructieve items – samen met de vier ondertekende testrapporten als pdf-downloads.
+  stats:
+    - label: Campagne
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Batch/monsters
+      value: LOT-202611-A08 · 3 finished units
+    - label: Testperiode
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Dispositie
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Download de 4 rapporten
+    - De SOP achter deze tests
+pressureNote:
+  title: Hoe u de druk in deze rapporten leest
+  body: Testdrukken zijn altijd gerelateerd aan de nominale werkdruk (Pw) van het geteste model op het typeplaatje; de SOP definieert vermenigvuldigers, niet één universeel getal. De onderstaande campagne liep op de FB-DSP-400 (catalogusitem SR341220, 400 × 300 × 120 cm, 20 cm Drop-Stitch-wand), waarvan de referentiedruk voor de typetest Pw = 8,0 PSI (0,55 bar) is - alleen een destructieve testreferentie, geen inflatiedruk, terwijl 4–5 PSI het aanbevolen dagelijkse werkingsbereik blijft en de overdrukklep automatisch wordt vrijgegeven boven 6 PSI. Dus een "1.5× Pw"-kruiptest liep bij 12,0 PSI, en de eenheid barstte bij 25,4 PSI - 3,18 keer de nominale druk en meer dan drie keer alles waartoe een klant ooit zou opblazen.
+matrix:
+  title: Geconsolideerde resultatenmatrix
+  intro: Alle onderstaande meetwaarden zijn rechtstreeks afkomstig uit de ondertekende rapporten; elk subrapport bevat de ruwe gegevens per monster.
+  notice: Testnamen, acceptatiespecificaties en gemeten waarden zijn het gecontroleerde Engelse bewijsmateriaal van het laboratorium; ze worden woordelijk weergegeven.
+  headers:
+    - Test
+    - Eenheid
+    - Acceptatiespec
+    - Gemeten resultaat
+    - Uitkomst
+meanings:
+  title: Wat de cijfers betekenen
+  cards:
+    - title: Materiaalmarge (fase 1)
+      body: Elk van de twintig afpelmonsters faalde in samenhang – de polyestergarens scheurden voordat de coating losliet – met groepsgemiddelden van 136,5–149,4 N/5 cm tegen een acceptatievloer van 120 N/5 cm. De piekkracht van de lek overschreed de specificatie van 350 N met 16-21%, en geen enkel exemplaar barstte of verspreidde een scheur van meer dan 18,2 mm.
+    - title: Procesmarge (fase 2)
+      body: 'Na 48 uur bij 55 °C en 1.5× Pw groeide de muur met maximaal 5,2% in dikte en verschoven de getuigelijnen maximaal 0,42 mm – de helft van de toegestane hoeveelheid. Bij de barstladder scheurde het paneelweefsel zelf bij 25,4 PSI (3.18× Pw), terwijl elke las- en lijmnaad intact bleef: de verbindingen gaan langer mee dan het moedermateriaal.'
+    - title: Structurele marge (fase 3)
+      body: Tien ton water bij 110%-overbelasting gedurende 72 uur veroorzaakte een 5.6° naar buiten kantelen tegen een 10°-limiet, zonder knikken in de middenwand, overlopen of bleken van de binnennaden. De klepflenzen begaven het uiteindelijk bij 31,9–36,4 N·m en de afvoerpoort bij 1.185 N – beide ver boven de specificaties – en altijd in de fitting, nooit in de las.
+gallery:
+  title: Labfoto's
+  intro: Foto's van de campagne, overgenomen uit de deelrapporten (elk bijschrift van de figuren hieronder komt overeen met de nummering van de figuren in de pdf's).
+reports:
+  title: Download de ondertekende testrapporten (PDF)
+  intro: Dit zijn de ondertekende subrapporten en het definitieve releaserapport uitgegeven door ons QC-laboratorium voor campagne RPT-FB-QC-20261113, beheerst door SOP WI-QC-DS-2026-001 (V1.0). Ondertekend door H. Chen (QC Lab-technicus), beoordeeld door M. Lin (Quality Engineering) en goedgekeurd voor vrijgave door W. Zhou (Quality Director).
+  footerPrefix: Heeft u een registratieblad met onbewerkte gegevens nodig voor uw productiepartij, of heeft u een destructieve kwalificatie nodig in de eerste artikelfase voor een OEM/ODM-programma?
+  footerLink: Vraag een offerte aan
+  footerSuffix: en vraag naar de testgegevens van de partij; deze volgen uw bestelling.
+related:
+  title: Gerelateerde B2B-pagina's
+  links:
+    - href: /quality-control/destructive-testing
+      label: SOP voor destructief testen
+    - href: /quality-control
+      label: Kwaliteitsbeheersingskader
+    - href: /quality-control/factory-lab-tests
+      label: Fabriekslaboratoriumtests (Felizbay-campagne)
+    - href: /manufacturing
+      label: Productieproces
+    - href: /products/specs#pressure
+      label: Volledige specificaties
+    - href: /request-quotation
+      label: Vraag een offerte aan
+ai: 'Inflatable Pool Factory publiceerde resultaten van destructieve tests, campagne RPT-FB-QC-20261113, beheerd door QMS SOP WI-QC-DS-2026-001 (V1.0). Geteste model FB-DSP-400 (catalogusitem SR341220), batch LOT-202611-A08, drie voltooide eenheden. Referentiedruk typetest Pw = 8,0 PSI. Alle acht destructieve items zijn geslaagd: afpelgroep betekent 136,5–149,4 N/5 cm met scheuring van 100% cohesieve vezels, lekke band onder druk 406,2–425,0 N met scheur ≤18,2 mm en geen barst, 48 uur kruip met maximale uitzetting 5,2% en slip 0,42 mm, barst bij 25,4 PSI = 3.18× Pw, 72 uur 110% wateroverbelasting bij 5.6° kanteling, 150 kg velgbelasting, 500 slingerstoten zonder lekkage, klepkoppel 31,9–36,4 N·m en afvoeruittreksel 1.185 N. De vier ondertekende rapporten kunnen als pdf worden gedownload.'

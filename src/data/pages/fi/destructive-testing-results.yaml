@@ -1,0 +1,69 @@
+breadcrumb: Published Results
+meta:
+  title: 'Destructive Test Results: FB-DSP-400 Type-Test Campaign'
+  description: 'Published results of our factory destructive-testing campaign on the FB-DSP-400 drop-stitch pool (batch LOT-202611-A08): 8 of 8 destructive items passed, with the four signed test reports available as PDF downloads.'
+hero:
+  eyebrow: Quality Control · Destructive Testing · Results
+  title: 'Destructive Test Results: 8 for 8 PASS on the FB-DSP-400 Type Test'
+  leadPrefix: The procedures on our
+  leadLink: destructive-testing SOP page
+  leadSuffix: are only claims until they produce records. This page publishes the results of a recent full campaign — three finished units, five test days, eight destructive items — together with the four signed test reports as PDF downloads.
+  stats:
+    - label: Campaign
+      value: RPT-FB-QC-20261113 (S1 / S2 / S3 / FINAL)
+    - label: Batch / samples
+      value: LOT-202611-A08 · 3 finished units
+    - label: Test period
+      value: 2026-11-09 → 2026-11-13 (incl. 48 h + 72 h holds)
+    - label: Disposition
+      value: 8 / 8 PASS — batch released
+  buttons:
+    - Download the 4 Reports
+    - The SOP Behind These Tests
+pressureNote:
+  title: How to read the pressures in these reports
+  body: Test pressures are always relative to the tested model's rated working pressure (Pw) from its nameplate — the SOP defines multipliers, not one universal figure. The campaign below ran on the FB-DSP-400 (catalog item SR341220, 400 × 300 × 120 cm, 20 cm drop-stitch wall), whose type-test reference pressure is Pw = 8.0 PSI (0.55 bar) — a destructive-test reference only, not an inflation pressure, while 4–5 PSI remains the recommended everyday operating range and the relief valve autoreleases above 6 PSI. So a "1.5× Pw" creep test ran at 12.0 PSI, and the unit burst at 25.4 PSI — 3.18 times its rated pressure and more than three times anything a customer would ever inflate to.
+matrix:
+  title: Consolidated results matrix
+  intro: All measured values below are quoted directly from the signed reports; each sub-report carries the per-specimen raw data behind them.
+  notice: Test names, acceptance specs and measured values are the laboratory's controlled English evidence; they are kept verbatim.
+  headers:
+    - Test
+    - Yksikkö
+    - Hyväksymistiedot
+    - Mitattu tulos
+    - Lopputulos
+meanings:
+  title: Mitä numerot tarkoittavat
+  cards:
+    - title: Materiaalimarginaali (vaihe 1)
+      body: Jokainen 20 kuoritusta näytteestä epäonnistui yhtenäisesti – polyesterilangat repeytyivät ennen pinnoitteen irtoamista – ryhmän keskiarvolla 136,5–149,4 N/5 cm 120 N/5 cm:n vastaanottolattiaa vastaan. Puhkaisuhuippu ylitti 350 N:n spesifikaation 16–21 %, eikä yksikään näyte räjähtänyt tai repeänyt yli 18,2 mm:n.
+    - title: Prosessin marginaali (vaihe 2)
+      body: '48 tunnin jälkeen 55 °C:ssa ja 1.5× Pw:ssa seinän paksuus kasvoi korkeintaan 5,2 % ja todistajaviivat luisuivat enintään 0,42 mm – puolet sallimasta. Murtotikkaassa itse paneelikangas repeytyi arvossa 25,4 PSI (3.18× Pw), kun taas jokainen hitsattu ja liimattu sauma pysyi ehjänä: liitokset kestävät perusmateriaalia kauemmin.'
+    - title: Rakennemarginaali (vaihe 3)
+      body: Kymmenen tonnia vettä 110%:n ylikuormituksella 72 tunnin ajan aiheutti 5.6°:n kallistuksen ulospäin 10°-rajaa vasten ilman keskiseinän nurjahdusta, ylivuotoa tai sisäsaumojen valkaisua. Venttiilin laipat menivät lopulta rikki 31,9–36,4 N·m:ssä ja tyhjennysaukko 1 185 N:ssä – molemmat paljon yli spesifikaation – ja aina liittimessä, ei koskaan hitsissä.
+gallery:
+  title: Laboratoriokuvat
+  intro: Valokuvia kampanjasta, toistettu osaraporteista (jokainen alla olevan kuvan otsikko vastaa PDF-tiedostojen numerointia).
+reports:
+  title: Lataa allekirjoitetut testiraportit (PDF)
+  intro: Nämä ovat QC-laboratoriomme allekirjoittamat osaraportit ja lopullinen julkaisuraportti kampanjalle RPT-FB-QC-20261113, jota säätelee SOP WI-QC-DS-2026-001 (V1.0). Allekirjoittanut H. Chen (QC Lab teknikko), tarkastanut M. Lin (laatutekniikka) ja hyväksynyt julkaistavaksi W. Zhou (laatujohtaja).
+  footerPrefix: Tarvitsetko raakadata-arkiston tuotantoerällesi tai tuhoavan pätevyyden ensimmäisen artikkelin vaiheessa OEM/ODM-ohjelmaa varten?
+  footerLink: Pyydä tarjous
+  footerSuffix: ja pyydä erän testipöytäkirjoja – ne noudattavat tilaustasi.
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  links:
+    - href: /quality-control/destructive-testing
+      label: Tuhoavan testauksen SOP
+    - href: /quality-control
+      label: Laadunvalvontakehys
+    - href: /quality-control/factory-lab-tests
+      label: Tehdaslaboratoriotestit (Felizbay-kampanja)
+    - href: /manufacturing
+      label: Valmistusprosessi
+    - href: /products/specs#pressure
+      label: Täydelliset tekniset tiedot
+    - href: /request-quotation
+      label: Pyydä tarjous
+ai: 'Inflatable Pool Factory julkaisi tuhoavien testien tulokset, kampanja RPT-FB-QC-20261113, jota ohjaa QMS SOP WI-QC-DS-2026-001 (V1.0). Testattu malli FB-DSP-400 (luettelotuote SR341220), erä LOT-202611-A08, kolme valmiita yksikköä. Tyyppitestin vertailupaine Pw = 8,0 PSI. Kaikki kahdeksan tuhoavaa kohdetta läpäisivät: kuoriutumisryhmä tarkoittaa 136,5–149,4 N/5 cm 100 % koheesiokuiturepeämillä, paineistettu puhkaisu 406,2–425,0 N repeämillä ≤ 18,2 mm ja ilman räjähdystä, 48 tunnin ryömintä max. PSI = 3.18× Pw, 72 tunnin 110% veden ylikuormitus 5.6° kallistuksessa, 150 kg vanteen kuormitus, 500 heiluriiskua ilman vuotoja, venttiilin vääntömomentti 31,9–36,4 N·m ja tyhjennysvedon ulosveto 1 185 N. Neljä allekirjoitettua PDF-raporttia ovat ladattavissa.'
