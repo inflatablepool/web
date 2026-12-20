@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Accedi
+  loginDescription: Accedi al tuo account Inflatable Pool Factory per monitorare gli ordini, registrare la garanzia e ricevere supporto.
+  registerTitle: Crea un account
+  registerDescription: Crea il tuo account Inflatable Pool Factory per il monitoraggio degli ordini, la registrazione della garanzia e il supporto.
+login:
+  title: Bentornato
+  subtitle: Accedi al tuo account
+  google: Continua con Google
+  or: o
+  email: E-mail
+  password: Password
+  emailPlaceholder: tu@esempio.com
+  passwordPlaceholder: Inserisci la tua password
+  submit: Accedi
+  submitting: Accesso in corso...
+  noAccount: Nuovo qui?
+  createAccount: Crea un account
+  invalid: Email o password non validi
+  network: Errore di rete. Per favore riprova.
+  googleFail: Impossibile avviare l'accesso a Google
+register:
+  title: Crea un account
+  subtitle: Registrati con Inflatable Pool Factory
+  google: Continua con Google
+  or: o
+  name: Nome
+  email: E-mail
+  password: Password
+  namePlaceholder: Il tuo nome
+  emailPlaceholder: tu@esempio.com
+  passwordPlaceholder: Almeno 8 caratteri
+  submit: Crea un account
+  submitting: Creazione dell'account...
+  haveAccount: Hai già un account?
+  signIn: Accedi
+  createFail: Impossibile creare l'account
+  network: Errore di rete. Per favore riprova.
+  googleFail: Impossibile avviare l'accesso a Google

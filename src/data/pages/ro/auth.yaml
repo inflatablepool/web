@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Conectează-te
+  loginDescription: Conectați-vă la contul dvs. Inflatable Pool Factory pentru urmărirea comenzilor, înregistrarea garanției și asistență.
+  registerTitle: Creează un cont
+  registerDescription: Creați-vă contul Inflatable Pool Factory pentru urmărirea comenzilor, înregistrarea garanției și asistență.
+login:
+  title: Bine ați revenit
+  subtitle: Conectează-te la contul tău
+  google: Continuați cu Google
+  or: sau
+  email: E-mail
+  password: Parola
+  emailPlaceholder: tu@example.com
+  passwordPlaceholder: Introduceți parola
+  submit: Conectează-te
+  submitting: Se conectează...
+  noAccount: Est nou aici?
+  createAccount: Creați un cont
+  invalid: E-mail sau parolă nevalidă
+  network: Eroare de rețea. Vă rugăm să încercați din nou.
+  googleFail: Nu s-a putut porni conectarea la Google
+register:
+  title: Creează un cont
+  subtitle: Înregistrați-vă cu Inflatable Pool Factory
+  google: Continuați cu Google
+  or: sau
+  name: Nume
+  email: E-mail
+  password: Parola
+  namePlaceholder: Numele tău
+  emailPlaceholder: tu@example.com
+  passwordPlaceholder: Cel puțin 8 caractere
+  submit: Creează un cont
+  submitting: Se creează contul...
+  haveAccount: Aveți deja un cont?
+  signIn: Conectează-te
+  createFail: Nu s-a putut crea contul
+  network: Eroare de rețea. Vă rugăm să încercați din nou.
+  googleFail: Nu s-a putut porni conectarea la Google

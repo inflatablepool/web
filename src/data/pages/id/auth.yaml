@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Masuk
+  loginDescription: Masuk ke akun Inflatable Pool Factory Anda untuk pelacakan pesanan, pendaftaran garansi, dan dukungan.
+  registerTitle: Buat Akun
+  registerDescription: Buat akun Inflatable Pool Factory Anda untuk pelacakan pesanan, pendaftaran garansi, dan dukungan.
+login:
+  title: Selamat datang kembali
+  subtitle: Masuk ke akun Anda
+  google: Lanjutkan dengan Google
+  or: atau
+  email: Email
+  password: Kata Sandi
+  emailPlaceholder: Anda@example.com
+  passwordPlaceholder: Masukkan kata sandi Anda
+  submit: Masuk
+  submitting: Masuk...
+  noAccount: Baru di sini?
+  createAccount: Buat akun
+  invalid: Email atau kata sandi tidak valid
+  network: Kesalahan jaringan. Silakan coba lagi.
+  googleFail: Tidak dapat memulai proses masuk dengan Google
+register:
+  title: Buat akun
+  subtitle: Daftar dengan Inflatable Pool Factory
+  google: Lanjutkan dengan Google
+  or: atau
+  name: Nama
+  email: Email
+  password: Kata Sandi
+  namePlaceholder: Nama Anda
+  emailPlaceholder: Anda@example.com
+  passwordPlaceholder: Minimal 8 karakter
+  submit: Buat Akun
+  submitting: Membuat akun...
+  haveAccount: Sudah punya akun?
+  signIn: Masuk
+  createFail: Tidak dapat membuat akun
+  network: Kesalahan jaringan. Silakan coba lagi.
+  googleFail: Tidak dapat memulai proses masuk dengan Google

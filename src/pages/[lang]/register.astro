@@ -1,0 +1,19 @@
+---
+export const prerender = true;
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/auth.ts';
+import { languages } from '~/i18n/config';
+import AuthPage from '~/components/pages/AuthPage.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+setPageContentData(__pageData);
+const content = getPageContent(locale, 'auth') || getPageContent('en', 'auth');
+---
+
+<AuthPage mode="register" content={content} locale={locale} />

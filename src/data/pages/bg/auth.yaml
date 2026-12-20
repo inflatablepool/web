@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Влезте
+  loginDescription: Влезте във вашия Inflatable Pool Factory акаунт за проследяване на поръчки, регистрация на гаранция и поддръжка.
+  registerTitle: Създайте акаунт
+  registerDescription: Създайте своя Inflatable Pool Factory акаунт за проследяване на поръчки, регистрация на гаранция и поддръжка.
+login:
+  title: Добре дошъл отново
+  subtitle: Влезте в акаунта си
+  google: Продължете с Google
+  or: или
+  email: Имейл
+  password: Парола
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Въведете вашата парола
+  submit: Влезте
+  submitting: Вписване...
+  noAccount: Нови сте тук?
+  createAccount: Създайте акаунт
+  invalid: Невалиден имейл или парола
+  network: Грешка в мрежата. Моля, опитайте отново.
+  googleFail: Влизането в Google не може да започне
+register:
+  title: Създайте акаунт
+  subtitle: Регистрирайте се с Inflatable Pool Factory
+  google: Продължете с Google
+  or: или
+  name: Име
+  email: Имейл
+  password: Парола
+  namePlaceholder: Вашето име
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Поне 8 знака
+  submit: Създайте акаунт
+  submitting: Създаване на акаунт...
+  haveAccount: Вече имате акаунт?
+  signIn: Влезте
+  createFail: Не може да се създаде акаунт
+  network: Грешка в мрежата. Моля, опитайте отново.
+  googleFail: Влизането в Google не може да започне

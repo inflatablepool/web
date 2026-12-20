@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Mag-sign In
+  loginDescription: Mag-sign in sa iyong Inflatable Pool Factory account para sa pagsubaybay sa order, pagpaparehistro ng warranty, at suporta.
+  registerTitle: Gumawa ng Account
+  registerDescription: Gumawa ng iyong Inflatable Pool Factory account para sa pagsubaybay sa order, pagpaparehistro ng warranty, at suporta.
+login:
+  title: Maligayang pagbabalik
+  subtitle: Mag-sign in sa iyong account
+  google: Magpatuloy sa Google
+  or: o
+  email: Email
+  password: Password
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Ilagay ang iyong password
+  submit: Mag-sign In
+  submitting: Nagsa-sign in...
+  noAccount: Bago dito?
+  createAccount: Gumawa ng account
+  invalid: Di-wastong email o password
+  network: Error sa network. Pakisubukang muli.
+  googleFail: Hindi masimulan ang pag-sign in sa Google
+register:
+  title: Gumawa ng account
+  subtitle: Magparehistro sa Inflatable Pool Factory
+  google: Magpatuloy sa Google
+  or: o
+  name: Pangalan
+  email: Email
+  password: Password
+  namePlaceholder: Ang iyong pangalan
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Hindi bababa sa 8 character
+  submit: Gumawa ng Account
+  submitting: Gumagawa ng account...
+  haveAccount: Mayroon ka nang account?
+  signIn: Mag-sign in
+  createFail: Hindi makalikha ng account
+  network: Error sa network. Pakisubukang muli.
+  googleFail: Hindi masimulan ang pag-sign in sa Google

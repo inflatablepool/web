@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Logi sisse
+  loginDescription: Tellimuste jälgimiseks, garantii registreerimiseks ja toe saamiseks logige sisse oma Inflatable Pool Factory kontole.
+  registerTitle: Loo konto
+  registerDescription: Looge oma Inflatable Pool Factory konto tellimuste jälgimiseks, garantii registreerimiseks ja toeks.
+login:
+  title: Tere tulemast tagasi
+  subtitle: Logige oma kontole sisse
+  google: Jätkake Google'iga
+  or: või
+  email: E-post
+  password: Parool
+  emailPlaceholder: sina@example.com
+  passwordPlaceholder: Sisestage oma parool
+  submit: Logi sisse
+  submitting: Sisselogimine...
+  noAccount: Uus siin?
+  createAccount: Loo konto
+  invalid: Vigane e-posti aadress või parool
+  network: Võrgu viga. Palun proovi uuesti.
+  googleFail: Google'i sisselogimist ei saanud käivitada
+register:
+  title: Loo konto
+  subtitle: Registreeruge Inflatable Pool Factory-ga
+  google: Jätkake Google'iga
+  or: või
+  name: Nimi
+  email: E-post
+  password: Parool
+  namePlaceholder: Teie nimi
+  emailPlaceholder: sina@example.com
+  passwordPlaceholder: Vähemalt 8 tähemärki
+  submit: Loo konto
+  submitting: Konto loomine...
+  haveAccount: Kas teil on juba konto?
+  signIn: Logi sisse
+  createFail: Konto loomine ebaõnnestus
+  network: Võrgu viga. Palun proovi uuesti.
+  googleFail: Google'i sisselogimist ei saanud käivitada

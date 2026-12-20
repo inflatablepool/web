@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Oturum Aç
+  loginDescription: Sipariş takibi, garanti kaydı ve destek için Inflatable Pool Factory hesabınızda oturum açın.
+  registerTitle: Hesap Oluştur
+  registerDescription: Sipariş takibi, garanti kaydı ve destek için Inflatable Pool Factory hesabınızı oluşturun.
+login:
+  title: Tekrar hoş geldiniz
+  subtitle: Hesabınızda oturum açın
+  google: Google ile devam et
+  or: veya
+  email: E-posta
+  password: Şifre
+  emailPlaceholder: siz@example.com
+  passwordPlaceholder: Şifrenizi girin
+  submit: Oturum Aç
+  submitting: Oturum açılıyor...
+  noAccount: Burada yeni misiniz?
+  createAccount: Bir hesap oluştur
+  invalid: Geçersiz e-posta veya şifre
+  network: Ağ hatası. Lütfen tekrar deneyin.
+  googleFail: Google ile oturum açma işlemi başlatılamadı
+register:
+  title: Hesap oluştur
+  subtitle: Inflatable Pool Factory'ya kaydolun
+  google: Google ile devam et
+  or: veya
+  name: Ad
+  email: E-posta
+  password: Şifre
+  namePlaceholder: Adınız
+  emailPlaceholder: siz@example.com
+  passwordPlaceholder: En az 8 karakter
+  submit: Hesap Oluştur
+  submitting: Hesap oluşturuluyor...
+  haveAccount: Zaten bir hesabınız var mı?
+  signIn: Oturum aç
+  createFail: Hesap oluşturulamadı
+  network: Ağ hatası. Lütfen tekrar deneyin.
+  googleFail: Google ile oturum açma işlemi başlatılamadı

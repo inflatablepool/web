@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Pierakstīties
+  loginDescription: Pierakstieties savā Inflatable Pool Factory kontā, lai saņemtu pasūtījumu izsekošanu, garantijas reģistrāciju un atbalstu.
+  registerTitle: Izveidot kontu
+  registerDescription: Izveidojiet savu Inflatable Pool Factory kontu pasūtījumu izsekošanai, garantijas reģistrācijai un atbalstam.
+login:
+  title: Laipni lūdzam atpakaļ!
+  subtitle: Pierakstieties savā kontā
+  google: Turpiniet ar Google
+  or: vai
+  email: E-pasts
+  password: Parole
+  emailPlaceholder: jūs@example.com
+  passwordPlaceholder: Ievadiet savu paroli
+  submit: Pierakstīties
+  submitting: Pierakstīšanās...
+  noAccount: Vai esat šeit jauns?
+  createAccount: Izveidojiet kontu
+  invalid: Nederīga e-pasta adrese vai parole
+  network: Tīkla kļūda. Lūdzu, mēģiniet vēlreiz.
+  googleFail: Nevarēja sākt Google pierakstīšanos
+register:
+  title: Izveidot kontu
+  subtitle: Reģistrējieties Inflatable Pool Factory
+  google: Turpiniet ar Google
+  or: vai
+  name: Vārds
+  email: E-pasts
+  password: Parole
+  namePlaceholder: Jūsu vārds
+  emailPlaceholder: jūs@example.com
+  passwordPlaceholder: Vismaz 8 rakstzīmes
+  submit: Izveidot kontu
+  submitting: Notiek konta izveide...
+  haveAccount: Vai jums jau ir konts?
+  signIn: Pierakstīties
+  createFail: Nevarēja izveidot kontu
+  network: Tīkla kļūda. Lūdzu, mēģiniet vēlreiz.
+  googleFail: Nevarēja sākt Google pierakstīšanos

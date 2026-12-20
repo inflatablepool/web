@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Sign In
+  loginDescription: Тапсырысты қадағалау, кепілдікті тіркеу және қолдау көрсету үшін Inflatable Pool Factory тіркелгіңізге кіріңіз.
+  registerTitle: Create Account
+  registerDescription: Тапсырысты қадағалау, кепілдікті тіркеу және қолдау көрсету үшін Inflatable Pool Factory тіркелгіңізді жасаңыз.
+login:
+  title: Welcome back
+  subtitle: Есептік жазбаңызға кіріңіз
+  google: Google арқылы жалғастыру
+  or: or
+  email: Email
+  password: Password
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Құпия сөзді енгізіңіз
+  submit: Sign In
+  submitting: Signing in...
+  noAccount: New here?
+  createAccount: Тіркелгі жасау
+  invalid: Жарамсыз электрондық пошта немесе құпия сөз
+  network: Network error. Қайталап көріңіз.
+  googleFail: Google жүйесіне кіруді бастау мүмкін болмады
+register:
+  title: Create account
+  subtitle: Inflatable Pool Factory арқылы тіркеліңіз
+  google: Google арқылы жалғастыру
+  or: or
+  name: Name
+  email: Email
+  password: Password
+  namePlaceholder: Your name
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Кемінде 8 таңба
+  submit: Create Account
+  submitting: Тіркелгі жасау...
+  haveAccount: Тіркелгі бар ма?
+  signIn: Жүйеге кіру
+  createFail: Тіркелгі жасау мүмкін болмады
+  network: Network error. Қайталап көріңіз.
+  googleFail: Google жүйесіне кіруді бастау мүмкін болмады

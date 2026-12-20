@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Logg på
+  loginDescription: Logg på Inflatable Pool Factory-kontoen din for ordresporing, garantiregistrering og støtte.
+  registerTitle: Opprett konto
+  registerDescription: Opprett din Inflatable Pool Factory-konto for ordresporing, garantiregistrering og støtte.
+login:
+  title: Velkommen tilbake
+  subtitle: Logg på kontoen din
+  google: Fortsett med Google
+  or: eller
+  email: E-post
+  password: Passord
+  emailPlaceholder: du@example.com
+  passwordPlaceholder: Skriv inn passordet ditt
+  submit: Logg på
+  submitting: Logger på...
+  noAccount: Ny her?
+  createAccount: Opprett en konto
+  invalid: Ugyldig e-postadresse eller passord
+  network: Nettverksfeil. Vennligst prøv igjen.
+  googleFail: Kunne ikke starte Google-pålogging
+register:
+  title: Opprett konto
+  subtitle: Registrer deg med Inflatable Pool Factory
+  google: Fortsett med Google
+  or: eller
+  name: Navn
+  email: E-post
+  password: Passord
+  namePlaceholder: Ditt navn
+  emailPlaceholder: du@example.com
+  passwordPlaceholder: Minst 8 tegn
+  submit: Opprett konto
+  submitting: Oppretter konto...
+  haveAccount: Har du allerede en konto?
+  signIn: Logg på
+  createFail: Kunne ikke opprette konto
+  network: Nettverksfeil. Vennligst prøv igjen.
+  googleFail: Kunne ikke starte Google-pålogging

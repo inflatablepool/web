@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Tizimga kiring
+  loginDescription: Buyurtmani kuzatish, kafolatni roʻyxatdan oʻtkazish va qoʻllab-quvvatlash uchun Inflatable Pool Factory hisobingizga kiring.
+  registerTitle: Hisob yaratish
+  registerDescription: Buyurtmani kuzatish, kafolatni roʻyxatdan oʻtkazish va qoʻllab-quvvatlash uchun Inflatable Pool Factory hisobingizni yarating.
+login:
+  title: Qaytib xush kelibsiz
+  subtitle: Hisobingizga kiring
+  google: Google bilan davom eting
+  or: yoki
+  email: E-pochta
+  password: Parol
+  emailPlaceholder: siz@example.com
+  passwordPlaceholder: Parolingizni kiriting
+  submit: Tizimga kiring
+  submitting: Tizimga kirish...
+  noAccount: Bu yerda yangimi?
+  createAccount: Hisob yaratish
+  invalid: Yaroqsiz email yoki parol
+  network: Tarmoq xatosi. Iltimos, qayta urinib koʻring.
+  googleFail: Google hisobiga kirishni boshlab boʻlmadi
+register:
+  title: Hisob yaratish
+  subtitle: Inflatable Pool Factory bilan roʻyxatdan oʻting
+  google: Google bilan davom eting
+  or: yoki
+  name: Ism
+  email: E-pochta
+  password: Parol
+  namePlaceholder: Ismingiz
+  emailPlaceholder: siz@example.com
+  passwordPlaceholder: Kamida 8 ta belgi
+  submit: Hisob yaratish
+  submitting: Hisob yaratilmoqda...
+  haveAccount: Allaqachon hisobingiz bormi?
+  signIn: Tizimga kiring
+  createFail: Hisob yaratib bo‘lmadi
+  network: Tarmoq xatosi. Iltimos, qayta urinib koʻring.
+  googleFail: Google hisobiga kirishni boshlab boʻlmadi

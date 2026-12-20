@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Jelentkezzen be
+  loginDescription: Jelentkezzen be Inflatable Pool Factory-fiókjába a rendelések nyomon követéséhez, a garanciális regisztrációhoz és a támogatáshoz.
+  registerTitle: Fiók létrehozása
+  registerDescription: Hozza létre Inflatable Pool Factory-fiókját a rendelések nyomon követéséhez, a garanciális regisztrációhoz és a támogatáshoz.
+login:
+  title: Üdvözöljük
+  subtitle: Jelentkezzen be fiókjába
+  google: Folytatás a Google-lal
+  or: vagy
+  email: E-mail
+  password: Jelszó
+  emailPlaceholder: te@example.com
+  passwordPlaceholder: Adja meg jelszavát
+  submit: Jelentkezzen be
+  submitting: Bejelentkezés...
+  noAccount: Új itt?
+  createAccount: Hozzon létre egy fiókot
+  invalid: Érvénytelen e-mail cím vagy jelszó
+  network: Hálózati hiba. Kérjük, próbálja újra.
+  googleFail: Nem sikerült elindítani a Google-bejelentkezést
+register:
+  title: Fiók létrehozása
+  subtitle: Regisztráljon a Inflatable Pool Factory-val
+  google: Folytatás a Google-lal
+  or: vagy
+  name: Név
+  email: E-mail
+  password: Jelszó
+  namePlaceholder: Az Ön neve
+  emailPlaceholder: te@example.com
+  passwordPlaceholder: Legalább 8 karakter
+  submit: Fiók létrehozása
+  submitting: Fiók létrehozása...
+  haveAccount: Van már fiókja?
+  signIn: Jelentkezzen be
+  createFail: Nem sikerült létrehozni a fiókot
+  network: Hálózati hiba. Kérjük, próbálja újra.
+  googleFail: Nem sikerült elindítani a Google-bejelentkezést

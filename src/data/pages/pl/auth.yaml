@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Zaloguj się
+  loginDescription: Zaloguj się na swoje konto Inflatable Pool Factory, aby śledzić zamówienia, rejestrować gwarancję i uzyskać wsparcie.
+  registerTitle: Utwórz konto
+  registerDescription: Utwórz konto Inflatable Pool Factory w celu śledzenia zamówień, rejestracji gwarancji i wsparcia.
+login:
+  title: Witamy ponownie
+  subtitle: Zaloguj się na swoje konto
+  google: Kontynuuj korzystanie z Google
+  or: lub
+  email: E-mail
+  password: Hasło
+  emailPlaceholder: ty@example.com
+  passwordPlaceholder: Wpisz swoje hasło
+  submit: Zaloguj się
+  submitting: Logowanie się...
+  noAccount: Nowy tutaj?
+  createAccount: Utwórz konto
+  invalid: Nieprawidłowy adres e-mail lub hasło
+  network: Błąd sieci. Spróbuj ponownie.
+  googleFail: Nie można rozpocząć logowania do Google
+register:
+  title: Utwórz konto
+  subtitle: Zarejestruj się w Inflatable Pool Factory
+  google: Kontynuuj korzystanie z Google
+  or: lub
+  name: Imię
+  email: E-mail
+  password: Hasło
+  namePlaceholder: Twoje imię
+  emailPlaceholder: ty@example.com
+  passwordPlaceholder: Co najmniej 8 znaków
+  submit: Utwórz konto
+  submitting: Tworzenie konta...
+  haveAccount: Masz już konto?
+  signIn: Zaloguj się
+  createFail: Nie można utworzyć konta
+  network: Błąd sieci. Spróbuj ponownie.
+  googleFail: Nie można rozpocząć logowania do Google

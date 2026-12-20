@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Prisijunkite
+  loginDescription: Prisijunkite prie Inflatable Pool Factory paskyros, kad galėtumėte stebėti užsakymus, registraciją garantuoti ir palaikymą.
+  registerTitle: Sukurti paskyrą
+  registerDescription: Sukurkite savo Inflatable Pool Factory paskyrą, kad galėtumėte sekti užsakymus, registruoti garantiją ir palaikyti pagalbą.
+login:
+  title: Sveiki sugrįžę
+  subtitle: Prisijunkite prie savo paskyros
+  google: Tęskite naudodami „Google“.
+  or: arba
+  email: El
+  password: Slaptažodis
+  emailPlaceholder: jūs@example.com
+  passwordPlaceholder: Įveskite slaptažodį
+  submit: Prisijunkite
+  submitting: Prisijungimas...
+  noAccount: Čia nauja?
+  createAccount: Sukurkite paskyrą
+  invalid: Neteisingas el. pašto adresas arba slaptažodis
+  network: Tinklo klaida. Bandykite dar kartą.
+  googleFail: Nepavyko pradėti „Google“ prisijungimo
+register:
+  title: Sukurti paskyrą
+  subtitle: Užsiregistruokite Inflatable Pool Factory
+  google: Tęskite naudodami „Google“.
+  or: arba
+  name: Vardas
+  email: El
+  password: Slaptažodis
+  namePlaceholder: Jūsų vardas
+  emailPlaceholder: jūs@example.com
+  passwordPlaceholder: Mažiausiai 8 simboliai
+  submit: Sukurti paskyrą
+  submitting: Kuriama paskyra...
+  haveAccount: Jau turite paskyrą?
+  signIn: Prisijunkite
+  createFail: Nepavyko sukurti paskyros
+  network: Tinklo klaida. Bandykite dar kartą.
+  googleFail: Nepavyko pradėti „Google“ prisijungimo

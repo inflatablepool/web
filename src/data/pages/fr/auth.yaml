@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Connexion
+  loginDescription: Connectez-vous à votre compte Inflatable Pool Factory pour le suivi des commandes, l'enregistrement de la garantie et l'assistance.
+  registerTitle: Créer un compte
+  registerDescription: Créez votre compte Inflatable Pool Factory pour le suivi des commandes, l'enregistrement de la garantie et l'assistance.
+login:
+  title: Bienvenue à nouveau
+  subtitle: Connectez-vous à votre compte
+  google: Continuer avec Google
+  or: ou
+  email: E-mail
+  password: Mot de passe
+  emailPlaceholder: vous@exemple.com
+  passwordPlaceholder: Entrez votre mot de passe
+  submit: Connexion
+  submitting: Connexion...
+  noAccount: Nouveau ici ?
+  createAccount: Créer un compte
+  invalid: E-mail ou mot de passe invalide
+  network: Erreur réseau. Veuillez réessayer.
+  googleFail: Impossible de démarrer la connexion à Google
+register:
+  title: Créer un compte
+  subtitle: Inscrivez-vous au Inflatable Pool Factory
+  google: Continuer avec Google
+  or: ou
+  name: Nom
+  email: E-mail
+  password: Mot de passe
+  namePlaceholder: Votre nom
+  emailPlaceholder: vous@exemple.com
+  passwordPlaceholder: Au moins 8 caractères
+  submit: Créer un compte
+  submitting: Création d'un compte...
+  haveAccount: Vous avez déjà un compte ?
+  signIn: Connectez-vous
+  createFail: Impossible de créer un compte
+  network: Erreur réseau. Veuillez réessayer.
+  googleFail: Impossible de démarrer la connexion à Google

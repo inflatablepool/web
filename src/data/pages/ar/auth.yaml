@@ -1,0 +1,39 @@
+meta:
+  loginTitle: تسجيل الدخول
+  loginDescription: قم بتسجيل الدخول إلى حساب Inflatable Pool Factory الخاص بك لتتبع الطلب وتسجيل الضمان والدعم.
+  registerTitle: إنشاء حساب
+  registerDescription: قم بإنشاء حساب Inflatable Pool Factory الخاص بك لتتبع الطلب وتسجيل الضمان والدعم.
+login:
+  title: أهلا بكم من جديد
+  subtitle: قم بتسجيل الدخول إلى حسابك
+  google: المتابعة مع جوجل
+  or: أو
+  email: البريد الإلكتروني
+  password: كلمة المرور
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: أدخل كلمة المرور الخاصة بك
+  submit: تسجيل الدخول
+  submitting: تسجيل الدخول...
+  noAccount: هل أنت جديد هنا؟
+  createAccount: إنشاء حساب
+  invalid: البريد الإلكتروني أو كلمة المرور غير صالحة
+  network: خطأ في الشبكة. يرجى المحاولة مرة أخرى.
+  googleFail: تعذر بدء تسجيل الدخول إلى Google
+register:
+  title: إنشاء حساب
+  subtitle: سجل في Inflatable Pool Factory
+  google: المتابعة مع جوجل
+  or: أو
+  name: الاسم
+  email: البريد الإلكتروني
+  password: كلمة المرور
+  namePlaceholder: اسمك
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: 8 أحرف على الأقل
+  submit: إنشاء حساب
+  submitting: جارٍ إنشاء الحساب...
+  haveAccount: هل لديك حساب بالفعل؟
+  signIn: تسجيل الدخول
+  createFail: تعذر إنشاء حساب
+  network: خطأ في الشبكة. يرجى المحاولة مرة أخرى.
+  googleFail: تعذر بدء تسجيل الدخول إلى Google

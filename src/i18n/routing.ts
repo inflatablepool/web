@@ -31,6 +31,8 @@ export const LOCALIZED_ROUTES = new Set([
   '/inflatable-pool-water-capacity',
   '/inflatable-pool-packaging-shipping',
   '/ai-answer-center',
+  '/login',
+  '/register',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

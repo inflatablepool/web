@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Войти
+  loginDescription: Войдите в свою учетную запись Inflatable Pool Factory, чтобы отслеживать заказы, регистрировать гарантию и получать поддержку.
+  registerTitle: Создать аккаунт
+  registerDescription: Создайте учетную запись Inflatable Pool Factory для отслеживания заказов, регистрации гарантии и поддержки.
+login:
+  title: С возвращением
+  subtitle: Войдите в свою учетную запись
+  google: Продолжить с Google
+  or: или
+  email: Электронная почта
+  password: Пароль
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Введите пароль
+  submit: Войти
+  submitting: Вход...
+  noAccount: Новенький здесь?
+  createAccount: Создать аккаунт
+  invalid: Неверный адрес электронной почты или пароль
+  network: Ошибка сети. Пожалуйста, попробуйте еще раз.
+  googleFail: Не удалось начать вход в Google.
+register:
+  title: Создать аккаунт
+  subtitle: Зарегистрируйтесь с помощью Inflatable Pool Factory
+  google: Продолжить с Google
+  or: или
+  name: Имя
+  email: Электронная почта
+  password: Пароль
+  namePlaceholder: Ваше имя
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Не менее 8 символов
+  submit: Создать аккаунт
+  submitting: Создание аккаунта...
+  haveAccount: У вас уже есть аккаунт?
+  signIn: Войти
+  createFail: Не удалось создать учетную запись
+  network: Ошибка сети. Пожалуйста, попробуйте еще раз.
+  googleFail: Не удалось начать вход в Google.

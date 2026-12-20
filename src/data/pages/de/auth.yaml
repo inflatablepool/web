@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Anmelden
+  loginDescription: Melden Sie sich bei Ihrem Inflatable Pool Factory-Konto an, um die Auftragsverfolgung, die Garantieregistrierung und den Support zu nutzen.
+  registerTitle: Konto erstellen
+  registerDescription: Erstellen Sie Ihr Inflatable Pool Factory-Konto für die Auftragsverfolgung, Garantieregistrierung und Support.
+login:
+  title: Willkommen zurück
+  subtitle: Melden Sie sich bei Ihrem Konto an
+  google: Weiter mit Google
+  or: oder
+  email: E-Mail
+  password: Passwort
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Geben Sie Ihr Passwort ein
+  submit: Anmelden
+  submitting: Anmelden...
+  noAccount: Neu hier?
+  createAccount: Erstellen Sie ein Konto
+  invalid: Ungültige E-Mail-Adresse oder ungültiges Passwort
+  network: Netzwerkfehler. Bitte versuchen Sie es erneut.
+  googleFail: Die Google-Anmeldung konnte nicht gestartet werden
+register:
+  title: Konto erstellen
+  subtitle: Registrieren Sie sich bei Inflatable Pool Factory
+  google: Weiter mit Google
+  or: oder
+  name: Name
+  email: E-Mail
+  password: Passwort
+  namePlaceholder: Dein Name
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: Mindestens 8 Zeichen
+  submit: Konto erstellen
+  submitting: Konto wird erstellt...
+  haveAccount: Haben Sie bereits ein Konto?
+  signIn: Anmelden
+  createFail: Konto konnte nicht erstellt werden
+  network: Netzwerkfehler. Bitte versuchen Sie es erneut.
+  googleFail: Die Google-Anmeldung konnte nicht gestartet werden

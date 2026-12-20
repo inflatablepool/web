@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Přihlaste se
+  loginDescription: Přihlaste se ke svému účtu Inflatable Pool Factory pro sledování objednávek, registraci záruky a podporu.
+  registerTitle: Vytvořit účet
+  registerDescription: Vytvořte si účet Inflatable Pool Factory pro sledování objednávek, registraci záruky a podporu.
+login:
+  title: Vítejte zpět
+  subtitle: Přihlaste se ke svému účtu
+  google: Pokračujte s Google
+  or: nebo
+  email: E-mail
+  password: Heslo
+  emailPlaceholder: vy@example.com
+  passwordPlaceholder: Zadejte své heslo
+  submit: Přihlaste se
+  submitting: Přihlašování...
+  noAccount: Nové?
+  createAccount: Vytvořte si účet
+  invalid: Neplatný e-mail nebo heslo
+  network: Chyba sítě. Zkuste to prosím znovu.
+  googleFail: Přihlášení přes Google nelze spustit
+register:
+  title: Vytvořit účet
+  subtitle: Zaregistrujte se u Inflatable Pool Factory
+  google: Pokračujte s Google
+  or: nebo
+  name: Jméno
+  email: E-mail
+  password: Heslo
+  namePlaceholder: Vaše jméno
+  emailPlaceholder: vy@example.com
+  passwordPlaceholder: Minimálně 8 znaků
+  submit: Vytvořit účet
+  submitting: Vytváření účtu...
+  haveAccount: Already have an account?
+  signIn: Přihlaste se
+  createFail: Could not create account
+  network: Chyba sítě. Zkuste to prosím znovu.
+  googleFail: Přihlášení přes Google nelze spustit

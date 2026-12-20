@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Prijava
+  loginDescription: Prijavite se na svoj Inflatable Pool Factory račun za praćenje narudžbi, registraciju jamstva i podršku.
+  registerTitle: Izradi račun
+  registerDescription: Izradite svoj Inflatable Pool Factory račun za praćenje narudžbi, registraciju jamstva i podršku.
+login:
+  title: Dobro došao natrag
+  subtitle: Prijavite se na svoj račun
+  google: Nastavite s Googleom
+  or: ili
+  email: E-pošta
+  password: Lozinka
+  emailPlaceholder: vi@example.com
+  passwordPlaceholder: Unesite svoju lozinku
+  submit: Prijava
+  submitting: Prijava...
+  noAccount: Novi ste ovdje?
+  createAccount: Napravite račun
+  invalid: Nevažeća adresa e-pošte ili lozinka
+  network: Greška mreže. Molimo pokušajte ponovo.
+  googleFail: Nije moguće pokrenuti Google prijavu
+register:
+  title: Izradi račun
+  subtitle: Registrirajte se s Inflatable Pool Factory
+  google: Nastavite s Googleom
+  or: ili
+  name: Ime
+  email: E-pošta
+  password: Lozinka
+  namePlaceholder: Vaše ime
+  emailPlaceholder: vi@example.com
+  passwordPlaceholder: Najmanje 8 znakova
+  submit: Izradi račun
+  submitting: Izrada računa...
+  haveAccount: Već imate račun?
+  signIn: Prijavite se
+  createFail: Nije moguće stvoriti račun
+  network: Greška mreže. Molimo pokušajte ponovo.
+  googleFail: Nije moguće pokrenuti Google prijavu

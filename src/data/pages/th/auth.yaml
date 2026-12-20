@@ -1,0 +1,39 @@
+meta:
+  loginTitle: เข้าสู่ระบบ
+  loginDescription: ลงชื่อเข้าใช้บัญชี Inflatable Pool Factory ของคุณเพื่อติดตามคำสั่งซื้อ การลงทะเบียนการรับประกัน และการสนับสนุน
+  registerTitle: สร้างบัญชี
+  registerDescription: สร้างบัญชี Inflatable Pool Factory ของคุณสำหรับการติดตามคำสั่งซื้อ การลงทะเบียนการรับประกัน และการสนับสนุน
+login:
+  title: ยินดีต้อนรับกลับมา
+  subtitle: ลงชื่อเข้าใช้บัญชีของคุณ
+  google: ดำเนินการต่อด้วย Google
+  or: หรือ
+  email: อีเมล
+  password: รหัสผ่าน
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: กรอกรหัสผ่านของคุณ
+  submit: เข้าสู่ระบบ
+  submitting: กำลังลงชื่อเข้าใช้...
+  noAccount: มาใหม่เหรอ?
+  createAccount: สร้างบัญชี
+  invalid: อีเมลหรือรหัสผ่านไม่ถูกต้อง
+  network: ข้อผิดพลาดของเครือข่าย โปรดลองอีกครั้ง
+  googleFail: ไม่สามารถเริ่มการลงชื่อเข้าใช้ Google ได้
+register:
+  title: สร้างบัญชี
+  subtitle: ลงทะเบียนกับ Inflatable Pool Factory
+  google: ดำเนินการต่อด้วย Google
+  or: หรือ
+  name: ชื่อ
+  email: อีเมล
+  password: รหัสผ่าน
+  namePlaceholder: ชื่อของคุณ
+  emailPlaceholder: you@example.com
+  passwordPlaceholder: อย่างน้อย 8 ตัวอักษร
+  submit: สร้างบัญชี
+  submitting: กำลังสร้างบัญชี...
+  haveAccount: มีบัญชีอยู่แล้ว?
+  signIn: ลงชื่อเข้าใช้
+  createFail: ไม่สามารถสร้างบัญชีได้
+  network: ข้อผิดพลาดของเครือข่าย โปรดลองอีกครั้ง
+  googleFail: ไม่สามารถเริ่มการลงชื่อเข้าใช้ Google ได้

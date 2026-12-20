@@ -1,0 +1,39 @@
+meta:
+  loginTitle: Пријавите се
+  loginDescription: Пријавите се на свој К101К налог за праћење поруџбина, регистрацију гаранције и подршку.
+  registerTitle: Направи налог
+  registerDescription: Креирајте свој К101К налог за праћење поруџбина, регистрацију гаранције и подршку.
+login:
+  title: Добро дошли назад
+  subtitle: Пријавите се на свој налог
+  google: Наставите са Гоогле-ом
+  or: или
+  email: Е-пошта
+  password: Лозинка
+  emailPlaceholder: ви@екампле.цом
+  passwordPlaceholder: Унесите своју лозинку
+  submit: Пријавите се
+  submitting: Пријављивање...
+  noAccount: Нови сте овде?
+  createAccount: Направите налог
+  invalid: Неважећи емаил или лозинка
+  network: Мрежна грешка. Покушајте поново.
+  googleFail: Није могуће покренути пријављивање на Гоогле
+register:
+  title: Направи налог
+  subtitle: Региструјте се са К101К
+  google: Наставите са Гоогле-ом
+  or: или
+  name: Име
+  email: Е-пошта
+  password: Лозинка
+  namePlaceholder: Ваше име
+  emailPlaceholder: ви@екампле.цом
+  passwordPlaceholder: Најмање 8 знакова
+  submit: Направи налог
+  submitting: Креирање налога...
+  haveAccount: Већ имате налог?
+  signIn: Пријавите се
+  createFail: Није могуће креирати налог
+  network: Мрежна грешка. Покушајте поново.
+  googleFail: Није могуће покренути пријављивање на Гоогле

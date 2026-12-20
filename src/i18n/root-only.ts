@@ -1,9 +1,7 @@
 export const ROOT_ONLY_ROUTES = [
   '/internal',
-  '/login',
   '/ai-context',
   '/factory/tour',
-  '/register',
   '/404',
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.
