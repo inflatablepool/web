@@ -1,0 +1,119 @@
+breadcrumb: Verpackung und Containerversand
+meta:
+  title: 'Verpackung und Versand von aufblasbaren Pools: Packgewichte, Containerrechner'
+  description: 'Aufblasbare Poolverpackung und Containerversand: veröffentlichte Packgewichte nach SKU, 20GP vs. 40HQ-Referenz, ein gewichtsbasierter Containerladerechner und die Kartondaten, die mit jedem Angebot bestätigt werden.'
+hero:
+  eyebrow: Verpackung und Versand
+  title: Verpackung und Containertransport für aufblasbare Pools
+  lead: Veröffentlichte Packgewichte nach SKU, die 20GP vs. 40HQ-Referenz und ein gewichtsbasierter Containerladerechner für die Planung von Poolsendungen – wobei die Daten auf Kartonebene in jedem Angebot bestätigt werden.
+containers:
+  title: 'Containerreferenz: 20GP vs. 40HQ'
+  intro: Ein entleerter Drop-Stitch-Pool hat ungefähr 5–10 % des Volumens eines gleichwertigen starren Acryl- oder Glasfaserpools, daher ist das Packgewicht – nicht das Volumen – normalerweise die entscheidende Planungseinschränkung. Bei den folgenden Abbildungen handelt es sich um Standardplanungsreferenzen. Ihr Spediteur bestätigt die endgültige Containerspezifikation.
+  capacity: Kapazität
+  payload: Nutzlast
+  caveatTitle: Das verpackte Gewicht ist kein Bruttogewicht.
+  caveatBody: Das veröffentlichte „Verpackte Gewicht“ ist das Gewicht des verpackten Produkts aus dem Werksangebotsblatt. Es wird nicht separat als Nettogewicht (N.W.) oder Bruttogewicht (G.W.) veröffentlicht; Bestätigen Sie in Ihrem Angebot sowohl die Kartonmaße als auch den Paletten-/Ladeplan.
+calculator:
+  title: Containerladerechner
+  intro: 'Ein gewichtsbasierter Planungsrahmen: Erstellen Sie Ihren SKU-Mix und vergleichen Sie sein verpacktes Gesamtgewicht mit der Container-Nutzlastreferenz. Die Würfelnutzung und die Stückzahl pro Behälter können erst berechnet werden, wenn die Kartonabmessungen pro SKU bestätigt wurden – diese sind im Ladeplan auf Kartonebene in Ihrem Angebot enthalten.'
+  containerLegend: 1. Behälter
+  mixLegend: 2. SKU-Mix
+  addSku: SKU hinzufügen
+  selectSku: SKU auswählen
+  selectSkuOption: Wählen Sie eine SKU aus…
+  weightOnRequest: Gewicht auf Anfrage
+  quantity: Menge
+  removeRow: SKU-Zeile entfernen
+  estimateTitle: Planungsschätzung
+  selectedContainer: ausgewählter Container
+  totalWeight: Gesamtgewicht verpackt
+  utilization: Nutzlastauslastung
+  totalUnits: Gesamteinheiten
+  cube: Cube-Nutzung
+  pendingCarton: Ausstehende Kartondaten
+  disclaimer: Gewichtsbasierte Schätzung ausschließlich unter Verwendung veröffentlichter Packgewichte. Ausgenommen sind Zubehör, Ersatzkartons, Paletten und Stauholz, es handelt sich nicht um einen Ladeplan. Für die Stückzahl pro Behälter und für die Würfelauslastung sind die Kartonabmessungen pro SKU aus dem Beladungsplan der Fabrik erforderlich.
+  statusEmpty: Fügen Sie SKUs hinzu, um den Versand zu planen.
+  statusSelectAll: Wählen Sie in jeder Zeile eine SKU aus oder entfernen Sie die leere Zeile.
+  errorRows: Jede Zeile benötigt eine ausgewählte SKU. SKUs ohne veröffentlichtes Packgewicht werden deaktiviert und zum Angebot bestätigt.
+  statusExceeds: Das geschätzte Packgewicht überschreitet die Nutzlastreferenz ≥{payload} t {code}. Reduzieren Sie die Mischung, teilen Sie sie auf Container auf oder fragen Sie nach einem 40HQ-/Multi-Container-Ladeplan.
+  statusWithin: Innerhalb der {code}-Nutzlastreferenz von ≥{payload} t. Für die Würfelauslastung und Stückzahl pro Behälter ist der Beladungsplan auf Kartonebene aus Ihrem Angebot erforderlich.
+weights:
+  title: Veröffentlichte verpackte Gewichte nach SKU
+  introPrefix: Standard-SKUs in vier Serien.
+  introWithWeight: SKUs haben ein veröffentlichtes Packgewicht; im Übrigen wird es im Angebot bestätigt. Gewicht skaliert mit Stofffläche und Wandstärke – deshalb überwiegt der Ø 6 × 1,6 m mit 135 kg den größeren Ø 7 × 1,2 m mit 130 kg.
+  item: Artikelnr.
+  size: Größe (m)
+  wall: Wand
+  packedWeight: Verpacktes Gewicht
+  carton: Karton (L × B × H)
+  onRequest: Auf Anfrage
+pending:
+  title: Logistikdaten mit Ihrem Angebot bestätigt
+  intro: Die obige Tabelle veröffentlicht, was im Werksangebotsblatt veröffentlicht wird. Die folgenden Felder werden pro SKU im Angebot und im Ladeplan auf Kartonebene bestätigt – sie werden auf dieser Seite nicht geschätzt.
+  headers:
+    - Feld
+    - Status
+    - Wie es bestätigt wird
+  status: On request
+  rows:
+    - field: Kartonabmessungen (L × B × H)
+      note: Die Kartonmaße pro SKU werden mit dem Angebot und dem Ladeplan bestätigt.
+    - field: Nettogewicht (N.W.) / Bruttogewicht (G.W.)
+      note: Das veröffentlichte „Packgewicht“ ist nicht in N.W. aufgeteilt. und G.W.; beide werden pro SKU bestätigt.
+    - field: MOQ pro SKU
+      note: Bestätigt pro SKU, Bestellmenge und Anpassungsgrad im Angebot.
+    - field: Einheiten pro 20GP / 40HQ
+      note: Die tatsächlichen Ladezahlen pro SKU hängen von den Kartonabmessungen und dem bestätigten Ladeplan ab.
+options:
+  title: Verpackungsoptionen
+  intro: Die Verpackung wird für Ihren Kanal spezifiziert und anhand des Behälters dimensioniert, nicht anhand des Produkts allein – ein Farbkarton, der 2 cm pro Seite hinzufügt, kann eine ganze Ladungsebene über Hunderte von Kartons hinweg kosten.
+  items:
+    - icon: tabler:package
+      title: Standard-Exportkarton
+      body: Die Standardeinstellung für Großhandels- und Mischcontainerbestellungen. Das Packgewicht und die Kartonabmessungen werden pro SKU im Angebot bestätigt.
+    - icon: tabler:palette
+      title: Einzelhandelsfarbbox
+      body: Bedruckte Farbkartons mit Produktfotografie für Gartenregale; Pro Projekt werden Ihre Kunstwerke und Markenwerte überprüft.
+    - icon: tabler:box
+      title: E-Commerce-Versandkarton
+      body: Kompakte Versandkartons, optimiert für Paketnetzwerke, plus Handbücher und Anhängeetiketten unter Ihrer Marke; Abgestimmt auf Ihre Logistik.
+planning:
+  title: Planungssequenz wird geladen
+  intro: Die Reihenfolge empfehlen wir Käufern, die einen Poolversand aus Qingdao planen.
+  steps:
+    - Korrigieren Sie den SKU-Mix und die Menge pro SKU anhand Ihrer Verkaufsprognose
+    - Verpacktes Gewicht, Netto-/Bruttogewicht und Kartonabmessungen pro SKU beim Werk anfordern
+    - Berechnen Sie das Bruttogewicht der Sendung und den Gesamtwürfel. Vergleichen Sie es mit der Nutzlast und Kapazität des Containers
+    - Fragen Sie die Fabrik nach einem Beladungsplan auf Kartonebene (Stücke pro Etage, Kartons pro Reihe, Stapelgrenzen).
+    - Bestätigen Sie Versandmarkierungen, Kartonetikettierung und etwaige Palettierung mit Ihrem Ziellager
+    - Buchen Sie bei Ihrem Spediteur zu FOB Qingdao-Bedingungen und stimmen Sie das Ladedatum mit dem Schiffsschluss ab
+faq:
+  title: FAQ zu Verpackung und Versand
+  items:
+    - q: Wie viele Pools passen in einen Container?
+      a: Das hängt ganz von der SKU-Mischung ab. Kompakte Pools mit einem Durchmesser von 2 m und einem Packgewicht von 18,4 kg ermöglichen Hunderte von Gewichtseinheiten; Ø 10 m Eventbecken mit 250 kg ermöglichen Dutzende. Der folgende Rechner liefert eine gewichtsbasierte Planungsschätzung; Die verbindliche Antwort ist der Beladungsplan auf Kartonebene, der Ihrem Angebot beiliegt.
+    - q: Ist das veröffentlichte Packgewicht das Bruttogewicht?
+      a: Nein. Der Katalog veröffentlicht eine einzige Zahl für das „Verpackte Gewicht“ pro SKU aus dem Werksangebotsblatt. Es wird nicht separat als Nettogewicht (N.W.) oder Bruttogewicht (G.W.) veröffentlicht. Sowohl die Kartonabmessungen als auch der Paletten-/Ladeplan werden pro SKU im Angebot bestätigt.
+    - q: Welche Verpackungsoptionen sind verfügbar?
+      a: Standard-Exportkartons sind die Standardeinstellung. Für Einzelhandels- und E-Commerce-Programme können für jedes Projekt bedruckte Farbkartons und Versandkartons in der Größe von Garten-Einzelhandelsregalen oder Paketnetzwerken überprüft werden, außerdem Handbücher und Anhängeetiketten unter Ihrer Marke. Packgewicht und Kartonmaße werden auf Ihre Logistik abgestimmt.
+    - q: 20GP oder 40HQ – was soll ich buchen?
+      a: Da entleerte Pools dicht gepackt sind, treffen die meisten Importeure die Nutzlast, bevor sie den Würfel füllen. Verwenden Sie einen 20GP für eine Probebestellung oder ein schmales Sortiment und steigen Sie auf einen 40HQ für ein vollständiges Programm mit mehreren Serien auf. Durch die Konsolidierung von Pools mit Zubehör – Leitern, Pumpen, Sandfilter – im selben Container wird die Fracht über einen höheren Frachtwert amortisiert.
+related:
+  title: Verwandte Seiten
+  items:
+    - title: Container-Ladeanleitung
+      description: 20GP vs. 40HQ Planung im Detail, Packgewichte und was sich auf die Ladung auswirkt.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Pool-Spezifikationen
+      description: Alle 48 Standard-SKUs mit Größen, Wänden und indikativen FOB Qingdao-Preisen.
+      href: /products/specs
+    - title: Zertifizierungszentrum
+      description: Veröffentlichte Testnachweise, Design-Referenzstandards und Zertifizierungsumfang.
+      href: /certifications
+disclaimer:
+  title: Geltungsbereich und Haftungsausschluss
+  body: Diese Seite und der dazugehörige Rechner sind Planungshilfen. Bei den Packgewichten handelt es sich um veröffentlichte Zahlen aus dem Werksangebotsblatt; Der Rechner summiert sie ohne Kartons, Paletten, Stauholz oder Zubehör und überprüft nicht die Containervorschriften, Straßengewichtsgrenzen oder Stapelbeschränkungen. Die verbindlichen Zahlen – Netto- und Bruttogewicht, Kartonabmessungen, Stück pro Container und die Ladereihenfolge – werden pro SKU in Ihrem Angebot und dem dazugehörigen Ladeplan auf Kartonebene bestätigt.
+cta:
+  body: Fordern Sie Packgewichte, Kartonabmessungen und einen Ladeplan auf Kartonebene mit Ihrem detaillierten FOB-Angebot an.
+  primary: Fordern Sie ein Angebot an
+ai: 'Inflatable Pool Factory-Verpackung und Containerversand: Entleerte Drop-Stitch-Pools haben ein Packmaß von 5–10 % des Volumens gleichwertiger starrer Pools, daher ist das Packgewicht die übliche Planungseinschränkung. Containerreferenz: 20GP ca. 33 m³ und 21–22 t Nutzlast; 40HQ ca. 76 m³ bei vergleichbarer Nutzlast. Das veröffentlichte Packgewicht wird nicht in Nettogewicht und Bruttogewicht aufgeteilt. Kartonabmessungen, N.W./G.W., MOQ und Einheiten pro 20GP/40HQ werden pro SKU im Angebot und im Ladeplan auf Kartonebene bestätigt; Der Vor-Ort-Rechner ist lediglich ein gewichtsbasierter Planungsrahmen. Zu den Verpackungsoptionen gehören Standard-Exportkartons, Einzelhandels-Farbkartons und E-Commerce-Versandkartons. FOB Qingdao ist der Standard-Incoterm.'

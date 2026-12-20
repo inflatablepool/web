@@ -1,0 +1,119 @@
+breadcrumb: Qadoqlash va konteyner orqali jo‘natish
+meta:
+  title: 'Puflanadigan hovuzni qadoqlash va jo‘natish: qadoqlangan og‘irliklar, konteyner kalkulyatori'
+  description: "Puflanadigan hovuz qadoqlash va konteyner tashish: SKU bo'yicha chop etilgan qadoqlangan og'irliklar, 20GP va 40HQ ma'lumotnomasi, vaznga asoslangan konteyner yuklash kalkulyatori va har bir kotirovka bilan tasdiqlangan karton ma'lumotlari."
+hero:
+  eyebrow: Qadoqlash va yetkazib berish
+  title: Havuzda shishiriladigan qadoqlash va konteynerlarni tashish
+  lead: SKU boʻyicha qadoqlangan ogʻirliklar, 20GP va 40HQ maʼlumotnomasi va hovuzga joʻnatishni rejalashtirish uchun vaznga asoslangan konteyner yuklash kalkulyatori — har bir kotirovkada tasdiqlangan karton darajasidagi maʼlumotlar bilan chop etilgan.
+containers:
+  title: 'Konteyner maʼlumotnomasi: 20GP va 40HQ'
+  intro: Deflated Drop-Stitch basseyni ekvivalent qattiq akril yoki shisha tolali hovuz hajmining taxminan 5-10% ni tashkil qiladi, shuning uchun hajmi emas, balki qadoqlangan og'irligi odatda rejalashtirish cheklovi hisoblanadi. Quyidagi raqamlar standart rejalashtirish ma'lumotnomalaridir; Sizning ekspeditoringiz oxirgi konteyner spetsifikatsiyasini tasdiqlaydi.
+  capacity: Imkoniyat
+  payload: Yuqori
+  caveatTitle: Qadoqlangan ogʻirlik yalpi ogʻirlik emas.
+  caveatBody: Nashr etilgan "Qadoqlangan vazn" zavod kotirovka varag'idagi qadoqlangan mahsulotning og'irligidir. U aniq vazn (N.W.) yoki yalpi og'irlik (G.W.) sifatida alohida nashr etilmaydi; ikkalasini ham, karton o'lchamlarini va kotirovkangizda sxemasidan / yuklash rejasini tasdiqlang.
+calculator:
+  title: Konteynerlarni yuklash kalkulyatori
+  intro: "Ogʻirlikka asoslangan rejalashtirish tizimi: SKU miksingizni yarating va uning umumiy qadoqlangan ogʻirligini konteyner yuki maʼlumoti bilan solishtiring. Har bir SKU karton o'lchamlari tasdiqlanmaguncha kubdan foydalanish va konteynerdagi donalarni hisoblab bo'lmaydi - ular sizning kotirovkangizda karton darajasidagi yuklash rejasi bilan birga keladi."
+  containerLegend: 1. Konteyner
+  mixLegend: 2. SKU aralashmasi
+  addSku: SKU qo‘shish
+  selectSku: SKU ni tanlang
+  selectSkuOption: SKU tanlang…
+  weightOnRequest: talab bo'yicha vazn
+  quantity: Miqdor
+  removeRow: SKU qatorini olib tashlash
+  estimateTitle: Rejalashtirish taxmini
+  selectedContainer: tanlangan konteyner
+  totalWeight: Toʻplangan umumiy ogʻirlik
+  utilization: Foydali yukdan foydalanish
+  totalUnits: Jami birliklar
+  cube: Kubikdan foydalanish
+  pendingCarton: Kutilayotgan karton maʼlumotlari
+  disclaimer: Faqat nashr etilgan paketli vaznlardan foydalangan holda vaznga asoslangan taxmin. U aksessuarlar, zaxira kartonlar, tagliklar va zinapoyalarni o'z ichiga olmaydi va bu yuklash rejasi emas. Har bir konteyner va kubdan foydalanish uchun bo'laklar zavod yuklash rejasidan har bir SKU karton o'lchamlarini talab qiladi.
+  statusEmpty: Yuklashni rejalashtirish uchun SKU qoʻshing.
+  statusSelectAll: Har bir qatorda SKU tanlang yoki boʻsh qatorni olib tashlang.
+  errorRows: Har bir qatorga tanlangan SKU kerak. Eʼlon qilingan vazni boʻlmagan SKUlar oʻchirib qoʻyiladi va kotirovkada tasdiqlanadi.
+  statusExceeds: Taxminiy oʻram ogʻirligi ≥{payload} t {code} foydali yuk koʻrsatkichidan oshib ketdi. Aralashmani kamaytiring, uni konteynerlarga bo'ling yoki 40HQ / ko'p konteynerli yuklash rejasini so'rang.
+  statusWithin: ≥{foydali yuk} t {code} foydali yuk ma'lumotnomasi ichida. Kubdan foydalanish va har bir konteyner uchun bo'laklar sizning taklifingizdan karton darajasidagi yuklash rejasini talab qiladi.
+weights:
+  title: SKU tomonidan qadoqlangan vaznlar chop etilgan
+  introPrefix: to‘rtta seriyadagi standart SKU.
+  introWithWeight: SKU'lar e'lon qilingan qadoqlangan vaznga ega; qolganlari uchun kotirovkada tasdiqlanadi. Mato maydoni va devor qalinligi bilan tarozilar - shuning uchun 135 kg da Ø 6 × 1,6 m kattaroq diametrli Ø 7 × 1,2 m dan 130 kg og'irlikda.
+  item: Element raqami.
+  size: Hajmi (m)
+  wall: Devor
+  packedWeight: Qadoqlangan vazn
+  carton: Karton (U × G × Y)
+  onRequest: Soʻrov boʻyicha
+pending:
+  title: Logistik maʼlumotlar kotirovkangiz bilan tasdiqlangan
+  intro: Yuqoridagi jadvalda zavod kotirovkalari varaqasi nima nashr etayotgani koʻrsatilgan. Quyidagi maydonlar kotirovkada va karton darajasidagi yuklash rejasida har bir SKU uchun tasdiqlangan — ular bu sahifada hisoblanmaydi.
+  headers:
+    - Dala
+    - Holat
+    - Bu qanday tasdiqlangan
+  status: On request
+  rows:
+    - field: Karton oʻlchamlari (U × G × Y)
+      note: Har bir SKU karton oʻlchovi kotirovka va yuklash rejasi bilan tasdiqlangan.
+    - field: Sof vazn (N.W.) / Brüt ogʻirligi (G.V.)
+      note: Nashr etilgan "Qadoqlangan vazn" N.V.ga bo'lingan emas. va G.V.; ikkalasi ham SKU bo'yicha tasdiqlangan.
+    - field: Har bir SKU uchun MOQ
+      note: Har bir SKU, buyurtma miqdori va kotirovkada moslashtirish darajasi tasdiqlangan.
+    - field: 20GP / 40HQ uchun birliklar
+      note: Har bir SKU uchun real yuklanish soni karton oʻlchamlari va tasdiqlangan yuklash rejasiga bogʻliq.
+options:
+  title: Qadoqlash opsiyalari
+  intro: Qadoqlash kanalingiz uchun koʻrsatilgan va faqat mahsulotga nisbatan emas, balki konteynerga nisbatan oʻlchanadi — har bir tomoniga 2 sm qoʻshadigan rangli quti yuzlab kartonlarni toʻliq oʻrnatish uchun sarflanishi mumkin.
+  items:
+    - icon: tabler:package
+      title: Standart eksport karton
+      body: Ulgurji va aralash konteyner buyurtmalari uchun birlamchi. Qadoqlangan vazn va karton o'lchamlari har bir SKU uchun kotirovkada tasdiqlangan.
+    - icon: tabler:palette
+      title: Chakana rangli quti
+      body: Bog 'chakana savdo rastalari uchun mahsulot fotosurati bilan bosilgan rangli qutilar; sanʼat asaringiz va brend aktivlaringiz bilan har bir loyiha boʻyicha koʻrib chiqiladi.
+    - icon: tabler:box
+      title: Elektron tijorat pochta qutisi
+      body: Posilka tarmoqlari uchun optimallashtirilgan ixcham pochta qutilari, shuningdek brendingiz ostidagi qoʻllanmalar va osilgan teglar; logistikangizga moslashtirilgan.
+planning:
+  title: Rejalashtirish ketma-ketligi yuklanmoqda
+  intro: Qingdaodan hovuz orqali joʻnatishni rejalashtirayotgan xaridorlarga tavsiya etilgan ketma-ketlik.
+  steps:
+    - SKU aralashmasi va har bir SKU miqdorini savdo prognozingizga nisbatan tuzating
+    - Zavoddan har bir SKU uchun qadoqlangan ogʻirlik, sof/brutto ogʻirlik va karton oʻlchamlarini soʻrang
+    - Yuk tashishning yalpi og'irligi va jami kubini hisoblang; konteyner yuki va sig'imi bilan solishtiring
+    - Zavoddan karton darajasidagi yuklash rejasini so'rang (har bir qatlam uchun dona, har bir satr uchun karton, yig'ish chegaralari)
+    - Maqsad omboringiz bilan jo‘natish belgilari, karton yorlig‘i va har qanday palletizatsiyani tasdiqlang
+    - FOB Qingdao shartlari bo'yicha ekspeditoringiz bilan band qiling va yuklash sanasini kema chegarasiga moslang
+faq:
+  title: Qadoqlash va jo‘natish haqida tez-tez so‘raladigan savollar
+  items:
+    - q: Bir idishga nechta hovuz sig'adi?
+      a: Bu butunlay SKU miksasiga bog‘liq. 18,4 kg qadoqlangan Ø 2 m ixcham hovuzlar og'irligi bo'yicha yuzlab birliklarga ruxsat beradi; Ø 250 kg da 10 m hodisa hovuzlar o'nlab ruxsat. Quyidagi kalkulyator vaznga asoslangan rejalashtirish smetasini beradi; majburiy javob - bu sizning taklifingiz bilan birga keladigan karton darajasidagi yuklash rejasi.
+    - q: Nashr qilingan qadoqlangan vazn yalpi og'irlikmi?
+      a: Yo‘q. Katalog zavod kotirovkalari varag'idan SKU uchun bitta "Qadoqlangan vazn" ko'rsatkichini nashr etadi. U aniq vazn (N.W.) yoki yalpi vazn (G.W.) sifatida alohida nashr etilmaydi. Ikkala karton o'lchamlari va palletlar / yuklash rejasi har bir SKU uchun kotirovkada tasdiqlangan.
+    - q: Qadoqlashning qanday variantlari mavjud?
+      a: Standart eksport kartonlari birlamchi hisoblanadi. Chakana savdo va elektron tijorat dasturlari uchun bog 'chakana savdo javonlari yoki posilka tarmoqlari uchun o'lchamdagi bosilgan rangli qutilar va pochta qutilari har bir loyihada ko'rib chiqilishi mumkin, shuningdek qo'llanmalar va brendingiz ostidagi teglar. Qadoqlangan vazn va karton o'lchamlari sizning logistikangizga moslashtirilgan.
+    - q: 20GP yoki 40HQ — qaysi birini bron qilishim kerak?
+      a: Deflatsiyalangan hovuzlar zich joylashganligi sababli, koʻpchilik importchilar kubni toʻldirishdan oldin foydali yukni uradilar. Sinov buyurtmasi yoki tor assortiment uchun 20GP dan foydalaning va to'liq ko'p seriyali dastur uchun 40HQgacha qadam qo'ying. Hovuzlarni aksessuarlar - narvonlar, nasoslar, qum filtrlari bilan bir xil konteynerda birlashtirish yukni yuqori yuk qiymati bo'yicha amortizatsiya qiladi.
+related:
+  title: Aloqador sahifalar
+  items:
+    - title: Konteynerni yuklash boʻyicha qoʻllanma
+      description: 20GP va 40HQni chuqur rejalashtirish, yuklangan og'irliklar va yukga nima ta'sir qiladi.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Hovuzning texnik xususiyatlari
+      description: Oʻlchamlari, devorlari va FOB Qingdao indikativ narxlari bilan barcha 48 ta standart SKU.
+      href: /products/specs
+    - title: Sertifikatlashtirish markazi
+      description: Nashr etilgan sinov dalillari, dizayn-ma'lumotnoma standartlari va sertifikatlash doirasi.
+      href: /certifications
+disclaimer:
+  title: Davom etish doirasi va rad etish
+  body: Ushbu sahifa va uning kalkulyatori rejalashtirish uchun yordamchidir. Qadoqlangan og'irliklar zavod kotirovka varag'idan chop etilgan raqamlardir; kalkulyator ularni kartonlar, tagliklar, zinapoyalar yoki aksessuarlarsiz jamlaydi va konteyner qoidalarini, yo'lning og'irligi chegaralarini yoki stacking cheklovlarini tasdiqlamaydi. Majburiy ko'rsatkichlar - aniq va yalpi og'irlik, karton o'lchamlari, har bir konteyner bo'laklari va yuklash ketma-ketligi - sizning kotirovkangizda va uning karton darajasidagi yuklash rejasida har bir SKU bo'yicha tasdiqlangan.
+cta:
+  body: FOB kotirovkasi bilan qadoqlangan ogʻirliklar, karton oʻlchamlari va karton darajasidagi yuklash rejasini soʻrang.
+  primary: Iqtibos so'rash
+ai: "Inflatable Pool Factory qadoqlash va konteyner tashish: deflatsiyalangan Drop-Stitch basseynlari ekvivalent qattiq hovuzlar hajmining 5-10% ni tashkil qiladi, shuning uchun qadoqlangan og'irlik rejalashtirish uchun odatiy cheklovdir. Konteyner ma'lumoti: 20GP taxminan 33 m³ va 21–22 t foydali yuk; Taqqoslash mumkin bo'lgan foydali yuk bilan 40HQ taxminan 76 m³. Nashr qilingan qadoqlangan vazn sof og'irlik va yalpi og'irlikga bo'linmaydi. Karton o'lchamlari, N.W./G.W., MOQ va 20GP/40HQ uchun birliklar har bir SKU uchun kotirovkada va karton darajasidagi yuklash rejasida tasdiqlangan; saytdagi kalkulyator faqat vaznga asoslangan rejalashtirish asosidir. Qadoqlash opsiyalariga standart eksport kartonlari, chakana rangli qutilar va elektron tijorat pochta qutilari kiradi. FOB Qingdao standart inkoterm hisoblanadi."

@@ -1,0 +1,559 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { SITE } from 'site:config';
+import { skuEngineeringRecords, CONTAINER_REFERENCE } from '~/data/sku-engineering';
+import { poolSeries } from '~/data/pool-catalog';
+
+export interface Props {
+  content: any;
+  locale: string;
+}
+
+const { content, locale } = Astro.props;
+const c = content;
+const L = (path: string) => localizeHref(path, locale);
+
+const metadata = {
+  title: `${c.meta?.title ?? 'Packaging & Shipping'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+};
+
+const crumbs = [
+  { name: getUiForLang(locale)?.['nav.home'] || 'Home', href: `/${locale}/` },
+  { name: c.breadcrumb ?? 'Packaging & Container Shipping' },
+];
+
+const totalSkuCount = skuEngineeringRecords.length;
+const skusWithWeight = skuEngineeringRecords.filter((r) => r.packedWeightKg !== null);
+
+const skuOptions = skuEngineeringRecords.map((record) => ({
+  sku: record.sku,
+  label: `${record.sku} — ${record.size} m${
+    record.packedWeightKg !== null ? ` (${record.packedWeightKg} kg)` : ` (${c.calculator.weightOnRequest})`
+  }`,
+  weightKg: record.packedWeightKg,
+}));
+
+const containerOptions: Record<string, { capacityM3: number; payloadKg: number }> = {};
+for (const container of CONTAINER_REFERENCE) {
+  containerOptions[container.code] = { capacityM3: container.capacityM3, payloadKg: container.payloadKg };
+}
+
+const calcI18n = {
+  locale,
+  statusEmpty: c.calculator.statusEmpty,
+  statusSelectAll: c.calculator.statusSelectAll,
+  errorRows: c.calculator.errorRows,
+  statusExceeds: c.calculator.statusExceeds,
+  statusWithin: c.calculator.statusWithin,
+};
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <script type="application/json" id="sku-options-data" set:html={JSON.stringify(skuOptions)} />
+  <script type="application/json" id="container-options-data" set:html={JSON.stringify(containerOptions)} />
+  <script type="application/json" id="packaging-i18n" set:html={JSON.stringify(calcI18n)} />
+
+  <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+    <header class="mb-10 md:mb-12 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {c.hero.eyebrow}
+      </p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.hero.title}</h1>
+      <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{c.hero.lead}</p>
+    </header>
+
+    <section id="containers" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.containers.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.containers.intro}</p>
+      <div class="grid sm:grid-cols-2 gap-4 mb-6">
+        {
+          CONTAINER_REFERENCE.map((container) => (
+            <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100">{container.code}</h3>
+                <span class="text-xs font-medium text-gray-500 dark:text-slate-500">{container.name}</span>
+              </div>
+              <dl class="grid grid-cols-2 gap-3 text-sm">
+                <div>
+                  <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-0.5">
+                    {c.containers.capacity}
+                  </dt>
+                  <dd class="font-bold text-gray-900 dark:text-slate-100">≥ {container.capacityM3} m³</dd>
+                </div>
+                <div>
+                  <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-500 mb-0.5">
+                    {c.containers.payload}
+                  </dt>
+                  <dd class="font-bold text-gray-900 dark:text-slate-100">
+                    ≥ {Math.floor(container.payloadKg / 1000)}–22 t
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          ))
+        }
+      </div>
+      <div class="rounded-xl border border-amber-200 dark:border-amber-800/60 bg-amber-50 dark:bg-amber-900/20 p-4">
+        <p class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
+          <strong>{c.containers.caveatTitle}</strong>
+          {c.containers.caveatBody}
+        </p>
+      </div>
+    </section>
+
+    <section id="calculator" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.calculator.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.calculator.intro}</p>
+
+      <div class="grid lg:grid-cols-5 gap-6">
+        <div
+          class="lg:col-span-3 rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-5 md:p-7"
+        >
+          <form id="loading-form" novalidate data-locale={locale}>
+            <fieldset class="mb-6">
+              <legend class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3"
+                >{c.calculator.containerLegend}</legend
+              >
+              <div class="grid grid-cols-2 gap-2">
+                {
+                  CONTAINER_REFERENCE.map((container, i) => (
+                    <label class="cursor-pointer">
+                      <input
+                        type="radio"
+                        name="container"
+                        value={container.code}
+                        class="peer sr-only"
+                        checked={i === 0}
+                      />
+                      <span class="flex flex-col items-center gap-1 rounded-xl border border-gray-200 dark:border-slate-700 px-2 py-3 text-xs font-medium text-gray-600 dark:text-slate-300 peer-checked:border-sky-500 peer-checked:bg-sky-50 peer-checked:text-sky-800 dark:peer-checked:bg-sky-900/30 dark:peer-checked:text-sky-300 transition-colors">
+                        <Icon name="tabler:container" class="w-5 h-5" />
+                        {container.code} — ≥ {container.capacityM3} m³ / ≥ {Math.floor(container.payloadKg / 1000)}–22 t
+                      </span>
+                    </label>
+                  ))
+                }
+              </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+              <legend class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-3"
+                >{c.calculator.mixLegend}</legend
+              >
+              <div id="sku-rows" class="space-y-3"></div>
+              <button
+                type="button"
+                id="add-row"
+                class="mt-3 inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-dashed border-gray-300 dark:border-slate-600 text-xs font-semibold text-gray-600 dark:text-slate-300 hover:border-sky-400 hover:text-primary dark:hover:text-sky-300 transition-colors"
+              >
+                <Icon name="tabler:plus" class="w-3.5 h-3.5" />
+                {c.calculator.addSku}
+              </button>
+              <p
+                id="loading-error"
+                class="hidden mt-3 rounded-xl border border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-900/20 px-4 py-3 text-sm text-red-800 dark:text-red-300"
+                role="alert"
+              >
+              </p>
+            </fieldset>
+          </form>
+
+          <template id="sku-row-template">
+            <div class="sku-row grid grid-cols-[1fr_auto_auto] gap-2 items-center">
+              <select
+                class="sku-select rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm text-gray-900 dark:text-slate-100 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                aria-label={c.calculator.selectSku}
+              >
+                <option value="">{c.calculator.selectSkuOption}</option>
+              </select>
+              <input
+                type="number"
+                inputmode="numeric"
+                min="1"
+                step="1"
+                value="1"
+                class="sku-qty w-20 rounded-xl border border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm text-gray-900 dark:text-slate-100 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 outline-none"
+                aria-label={c.calculator.quantity}
+              />
+              <button
+                type="button"
+                class="remove-row p-2 rounded-lg text-gray-400 hover:text-red-500 dark:text-slate-500 dark:hover:text-red-400 transition-colors"
+                aria-label={c.calculator.removeRow}
+              >
+                <Icon name="tabler:trash" class="w-4 h-4" />
+              </button>
+            </div>
+          </template>
+        </div>
+
+        <div class="lg:col-span-2 rounded-2xl bg-slate-900 p-5 md:p-7 text-white">
+          <p class="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-4">{c.calculator.estimateTitle}</p>
+          <div aria-live="polite">
+            <div class="mb-5">
+              <div id="result-container" class="text-3xl md:text-4xl font-bold tracking-tight">-</div>
+              <div class="text-xs text-slate-400 mt-1">{c.calculator.selectedContainer}</div>
+            </div>
+            <dl class="space-y-3 text-sm border-t border-slate-700 pt-4">
+              <div class="flex items-baseline justify-between gap-3">
+                <dt class="text-slate-400">{c.calculator.totalWeight}</dt>
+                <dd id="result-weight" class="font-semibold text-right">-</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-3">
+                <dt class="text-slate-400">{c.calculator.utilization}</dt>
+                <dd id="result-utilization" class="font-semibold text-right">-</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-3">
+                <dt class="text-slate-400">{c.calculator.totalUnits}</dt>
+                <dd id="result-units" class="font-semibold text-right">-</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-3 border-t border-slate-700 pt-3">
+                <dt class="text-slate-400">{c.calculator.cube}</dt>
+                <dd class="font-semibold text-right text-slate-400">{c.calculator.pendingCarton}</dd>
+              </div>
+            </dl>
+            <p id="result-status" class="mt-4 text-xs leading-relaxed text-slate-400">{c.calculator.statusEmpty}</p>
+          </div>
+          <p class="mt-5 text-[11px] leading-relaxed text-slate-400">{c.calculator.disclaimer}</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="packed-weights" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.weights.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">
+        {totalSkuCount}
+        {c.weights.introPrefix}
+        {skusWithWeight.length}
+        {c.weights.introWithWeight}
+      </p>
+      <div class="space-y-8">
+        {
+          poolSeries.map((series) => (
+            <div>
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-2">
+                {series.name} <span class="font-normal text-gray-500 dark:text-slate-500">— {series.heading}</span>
+              </h3>
+              <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+                <table class="w-full text-sm">
+                  <thead>
+                    <tr class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
+                      <th class="px-4 py-3">{c.weights.item}</th>
+                      <th class="px-4 py-3">{c.weights.size}</th>
+                      <th class="px-4 py-3">{c.weights.wall}</th>
+                      <th class="px-4 py-3">{c.weights.packedWeight}</th>
+                      <th class="px-4 py-3">{c.weights.carton}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {series.items.map((item, i) => (
+                      <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                        <td class="px-4 py-2.5 font-mono text-xs text-gray-500 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                          {item.item}
+                        </td>
+                        <td class="px-4 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                          {item.size}
+                        </td>
+                        <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                          {item.wall}
+                        </td>
+                        <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                          {item.weightKg ? `${item.weightKg} kg` : c.weights.onRequest}
+                        </td>
+                        <td class="px-4 py-2.5 text-gray-500 dark:text-slate-500 border-b border-gray-100 dark:border-slate-800">
+                          {c.weights.onRequest}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="pending-data" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.pending.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.pending.intro}</p>
+      <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+        <table class="w-full text-sm">
+          <thead>
+            <tr
+              class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400"
+            >
+              {c.pending.headers.map((header: string) => <th class="px-4 py-3">{header}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {
+              c.pending.rows.map((row: any, i: number) => (
+                <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                  <td class="px-4 py-3 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                    {row.field}
+                  </td>
+                  <td class="px-4 py-3 border-b border-gray-100 dark:border-slate-800">
+                    <span class="px-2.5 py-1 bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 text-xs font-medium rounded-full">
+                      {c.pending.status}
+                    </span>
+                  </td>
+                  <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 leading-relaxed">
+                    {row.note}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="packaging-options" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.options.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.options.intro}</p>
+      <div class="grid sm:grid-cols-3 gap-4">
+        {
+          c.options.items.map((opt: any) => (
+            <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <span class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300 mb-3">
+                <Icon name={opt.icon} class="w-5 h-5" />
+              </span>
+              <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{opt.title}</h3>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{opt.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="planning" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+        {c.planning.title}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">{c.planning.intro}</p>
+      <ol class="space-y-3">
+        {
+          c.planning.steps.map((step: string, i: number) => (
+            <li class="flex gap-4 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+              <span class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-sm font-bold">
+                {i + 1}
+              </span>
+              <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{step}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section id="faq" class="scroll-mt-24 mb-14">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">
+        {c.faq.title}
+      </h2>
+      <div class="space-y-3">
+        {
+          c.faq.items.map((faq: any) => (
+            <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+                {faq.q}
+                <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+                  &#9660;
+                </span>
+              </summary>
+              <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+                {faq.a}
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{c.related.title}</h2>
+      <div class="grid sm:grid-cols-3 gap-3">
+        {
+          c.related.items.map((page: any) => (
+            <a
+              href={L(page.href)}
+              class="p-4 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-sky-300 dark:hover:border-sky-700 transition-colors"
+            >
+              <span class="block text-sm font-semibold text-gray-900 dark:text-slate-100">{page.title}</span>
+              <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+                {page.description}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="mb-14">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{c.disclaimer.title}</h2>
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.disclaimer.body}</p>
+    </section>
+
+    <section class="mt-12 text-center">
+      <p class="text-lg text-gray-600 dark:text-slate-400 mb-5 max-w-2xl mx-auto">{c.cta.body}</p>
+      <a
+        href={L('/request-quotation')}
+        class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-5 h-5" />
+        {c.cta.primary}
+      </a>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="packaging-shipping" aria-hidden="true">
+    <p>{c.ai}</p>
+  </section>
+</Layout>
+
+<script>
+  (() => {
+    const form = document.getElementById('loading-form') as HTMLFormElement | null;
+    const rowsEl = document.getElementById('sku-rows');
+    const template = document.getElementById('sku-row-template') as HTMLTemplateElement | null;
+    const addBtn = document.getElementById('add-row');
+    const errorEl = document.getElementById('loading-error');
+
+    const rawI18n = document.getElementById('packaging-i18n')?.textContent;
+    const i18n = rawI18n ? JSON.parse(rawI18n) : {};
+    const locale = i18n.locale || 'en';
+
+    const SKU_OPTIONS: any[] = JSON.parse(document.getElementById('sku-options-data')?.textContent || '[]');
+    const CONTAINERS: any = JSON.parse(document.getElementById('container-options-data')?.textContent || '{}');
+
+    const out = {
+      container: document.getElementById('result-container'),
+      weight: document.getElementById('result-weight'),
+      utilization: document.getElementById('result-utilization'),
+      units: document.getElementById('result-units'),
+      status: document.getElementById('result-status'),
+    };
+
+    const fmt = (value: number, digits: number) =>
+      new Intl.NumberFormat(locale, {
+        minimumFractionDigits: digits,
+        maximumFractionDigits: digits,
+      }).format(value);
+
+    const getContainerCode = () => {
+      const checked = form?.querySelector<HTMLInputElement>('input[name="container"]:checked');
+      return checked ? checked.value : '20GP';
+    };
+
+    const buildOptions = (select: HTMLSelectElement) => {
+      for (const opt of SKU_OPTIONS) {
+        const option = document.createElement('option');
+        option.value = opt.sku;
+        option.textContent = opt.label;
+        option.disabled = opt.weightKg === null;
+        select.appendChild(option);
+      }
+    };
+
+    const createRow = () => {
+      if (!template || !rowsEl) return;
+      const row = template.content.firstElementChild?.cloneNode(true) as HTMLElement | null;
+      if (!row) return;
+      const select = row.querySelector<HTMLSelectElement>('.sku-select');
+      if (select) buildOptions(select);
+      row.querySelector<HTMLButtonElement>('.remove-row')?.addEventListener('click', () => {
+        row.remove();
+        calculate();
+      });
+      rowsEl.appendChild(row);
+    };
+
+    const showError = (message: string) => {
+      if (!errorEl) return;
+      errorEl.textContent = message;
+      errorEl.classList.remove('hidden');
+    };
+
+    const hideError = () => {
+      if (!errorEl) return;
+      errorEl.textContent = '';
+      errorEl.classList.add('hidden');
+    };
+
+    const calculate = () => {
+      const code = getContainerCode();
+      const container = CONTAINERS[code] || CONTAINERS['20GP'];
+      if (out.container) out.container.textContent = code;
+
+      const rows = rowsEl ? Array.from(rowsEl.querySelectorAll('.sku-row')) : [];
+      let totalWeight = 0;
+      let totalUnits = 0;
+      let emptyRow = false;
+      let countedRows = 0;
+
+      for (const row of rows) {
+        const select = row.querySelector<HTMLSelectElement>('.sku-select');
+        const qtyInput = row.querySelector<HTMLInputElement>('.sku-qty');
+        if (!select || !qtyInput) continue;
+        const qty = Number.parseInt(qtyInput.value, 10);
+        if (!select.value) {
+          if (Number.isFinite(qty) && qty > 0) emptyRow = true;
+          continue;
+        }
+        const sku = SKU_OPTIONS.find((o) => o.sku === select.value);
+        if (!sku || !Number.isFinite(qty) || qty <= 0) continue;
+        totalUnits += qty;
+        countedRows++;
+        if (sku.weightKg !== null) totalWeight += sku.weightKg * qty;
+      }
+
+      if (out.units) out.units.textContent = totalUnits > 0 ? fmt(totalUnits, 0) : '-';
+      if (out.weight) out.weight.textContent = totalWeight > 0 ? `${fmt(totalWeight, 0)} kg` : '-';
+      if (out.utilization) {
+        out.utilization.textContent =
+          totalWeight > 0 && container ? `${fmt((totalWeight / container.payloadKg) * 100, 0)}%` : '-';
+      }
+
+      const status = out.status;
+      if (!status) return;
+      if (countedRows === 0 && !emptyRow) {
+        hideError();
+        status.textContent = i18n.statusEmpty;
+        return;
+      }
+      if (emptyRow) {
+        showError(i18n.errorRows);
+        status.textContent = i18n.statusSelectAll;
+        return;
+      }
+      hideError();
+      const payload = fmt(container.payloadKg / 1000, 1);
+      if (totalWeight > container.payloadKg) {
+        status.textContent = i18n.statusExceeds.replace('{payload}', payload).replace('{code}', code);
+      } else {
+        status.textContent = i18n.statusWithin.replace('{payload}', payload).replace('{code}', code);
+      }
+    };
+
+    addBtn?.addEventListener('click', () => {
+      createRow();
+      calculate();
+    });
+    form?.addEventListener('input', calculate);
+    form?.addEventListener('change', calculate);
+
+    createRow();
+    calculate();
+  })();
+</script>

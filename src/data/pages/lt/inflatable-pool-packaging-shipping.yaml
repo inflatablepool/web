@@ -1,0 +1,119 @@
+breadcrumb: Pakavimas ir gabenimas konteineriais
+meta:
+  title: 'Pripučiamo baseino pakavimas ir pristatymas: supakuoti svoriai, konteinerių skaičiuoklė'
+  description: 'Pripučiamos baseino pakuotės ir konteinerių gabenimas: paskelbti supakuotų svoriai pagal SKU, 20GP ir 40HQ nuoroda, svoriu pagrįsta konteinerio pakrovimo skaičiuoklė ir dėžutės duomenys, patvirtinami su kiekviena citata.'
+hero:
+  eyebrow: Pakavimas ir pristatymas
+  title: Pripučiamų baseinų pakavimas ir konteinerių gabenimas
+  lead: Paskelbti supakuoti svoriai pagal SKU, 20GP vs 40HQ nuoroda ir svoriu pagrįsta konteinerių pakrovimo skaičiuoklė, skirta planuoti siuntų pristatymą kartu su dėžutės lygio duomenimis, patvirtintais kiekvienoje citatoje.
+containers:
+  title: 'Sudėtinio rodinio nuoroda: 20GP ir 40HQ'
+  intro: Ištuštintas Drop-Stitch baseinas sudaro maždaug 5–10 % lygiaverčio standaus akrilo ar stiklo pluošto baseino tūrio, todėl paprastai svarbus planavimo apribojimas yra pakuotės svoris, o ne tūris. Žemiau pateikti skaičiai yra standartinės planavimo nuorodos; jūsų ekspeditorius patvirtina galutinę konteinerio specifikaciją.
+  capacity: Pajėgumai
+  payload: Naudinga apkrova
+  caveatTitle: Pakuotės svoris nėra bruto svoris.
+  caveatBody: Skelbiamas „Supakuoto svoris“ yra supakuoto produkto svoris iš gamyklos citatų lapo. Jis atskirai neskelbiamas kaip neto svoris (N.W.) arba bruto svoris (G.W.); Pasiūlyme patvirtinkite tiek dėžutės matmenis, tiek padėklo/pakrovimo planą.
+calculator:
+  title: Konteinerių pakrovimo skaičiuoklė
+  intro: 'Svoriu pagrįsta planavimo sistema: sukurkite SKU derinį ir palyginkite jo bendrą supakuoto svorį su konteinerio naudingosios apkrovos nuoroda. Negalima skaičiuoti kubo panaudojimo ir vienetų vienam konteineriui, kol nepatvirtinti SKU dėžutės matmenys – jie pateikiami kartu su dėžutės lygio pakrovimo planu jūsų pasiūlyme.'
+  containerLegend: 1. Konteineris
+  mixLegend: 2. SKU mišinys
+  addSku: Pridėti SKU
+  selectSku: Pasirinkite SKU
+  selectSkuOption: Pasirinkite SKU…
+  weightOnRequest: svoris pagal pageidavimą
+  quantity: Kiekis
+  removeRow: Pašalinti SKU eilutę
+  estimateTitle: Planavimo sąmata
+  selectedContainer: pasirinktas konteineris
+  totalWeight: Bendras pakuotės svoris
+  utilization: Naudingosios apkrovos panaudojimas
+  totalUnits: Iš viso vienetų
+  cube: Kubo panaudojimas
+  pendingCarton: Laukiami dėžutės duomenys
+  disclaimer: Svoriu pagrįstas įvertinimas naudojant tik paskelbtus supakuotus svorius. Tai neapima priedų, atsarginių dėžių, padėklų ir pakrovimo plano. Vienetų vienam konteineriui ir kubo panaudojimui reikalingi SKU dėžutės matmenys, nurodyti gamykliniame pakrovimo plane.
+  statusEmpty: Pridėkite SKU, kad planuotumėte siuntą.
+  statusSelectAll: Kiekvienoje eilutėje pasirinkite SKU arba pašalinkite tuščią eilutę.
+  errorRows: Kiekvienoje eilutėje reikia pasirinkti SKU. SKU be paskelbto supakuoto svorio išjungiami ir patvirtinami siūlant kainą.
+  statusExceeds: Apskaičiuotas pakuotės svoris viršija ≥{payload} t {code} naudingos apkrovos nuorodą. Sumažinkite mišinį, padalinkite jį į konteinerius arba paprašykite 40 HQ / kelių konteinerių pakrovimo plano.
+  statusWithin: Pagal {code} naudingosios apkrovos nuorodą ≥{payload} t. Kubo panaudojimui ir vienetams viename konteineryje reikalingas dėžutės lygio pakrovimo planas iš jūsų pasiūlymo.
+weights:
+  title: Paskelbti supakuoti svoriai pagal SKU
+  introPrefix: standartiniai SKU keturiose serijose.
+  introWithWeight: SKU paskelbtas pakuotės svoris; likusiai dalis patvirtinama citatoje. Svarstyklės su audinio plotu ir sienelės storiu – štai kodėl Ø 6 × 1,6 m, kai svoris 135 kg, yra didesnis nei didesnio skersmens Ø 7 × 1,2 m, sveriantis 130 kg.
+  item: Prekės Nr.
+  size: Dydis (m)
+  wall: Siena
+  packedWeight: Pakuotės svoris
+  carton: Dėžutė (I × P × A)
+  onRequest: Paprašius
+pending:
+  title: Logistikos duomenys patvirtinti jūsų citata
+  intro: Aukščiau pateiktoje lentelėje skelbiama, kas skelbiama gamyklos citatų lape. Šie laukai yra patvirtinti kiekvienam SKU pasiūlyme ir dėžutės lygio pakrovimo plane – šiame puslapyje jie nėra įvertinti.
+  headers:
+    - Laukas
+    - Būsena
+    - Kaip tai patvirtinama
+  status: On request
+  rows:
+    - field: Dėžutės matmenys (I × P × A)
+      note: Vienos SKU kartoninės dėžutės matavimai patvirtinti su pasiūlymu ir pakrovimo planu.
+    - field: Grynasis svoris (N.W.) / Bruto svoris (G.W.)
+      note: Paskelbtas „Supakuotas svoris“ nėra padalintas į N.W. ir G. W.; abu yra patvirtinti pagal SKU.
+    - field: MOQ vienam SKU
+      note: Patvirtinta pagal SKU, užsakymo kiekį ir tinkinimo lygį pasiūlyme.
+    - field: Vienetai už 20GP / 40HQ
+      note: Tikrasis SKU pakrovimo skaičius priklauso nuo dėžutės matmenų ir patvirtinto pakrovimo plano.
+options:
+  title: Pakavimo parinktys
+  intro: Pakuotė nurodyta jūsų kanalui ir matmenys atitinka konteinerį, o ne tik gaminį – spalvota dėžutė, kurios pusė prideda 2 cm, gali kainuoti visą pakrovimo lygį per šimtus kartoninių dėžių.
+  items:
+    - icon: tabler:package
+      title: Standartinė eksporto dėžutė
+      body: Numatytasis didmeninių ir mišrių konteinerių užsakymų nustatymas. Pakuotės svoris ir dėžutės matmenys yra patvirtinti pasiūlyme kiekvienam SKU.
+    - icon: tabler:palette
+      title: Mažmeninė spalvų dėžutė
+      body: Spausdintos spalvotos dėžutės su gaminių fotografija sodo ir mažmeninės prekybos lentynoms; peržiūrima pagal projektą su jūsų meno kūriniais ir prekės ženklo ištekliais.
+    - icon: tabler:box
+      title: El. prekybos pašto dėžutė
+      body: Kompaktiškos pašto dėžutės, optimizuotos siuntų tinklams, taip pat vadovai ir pakabinamos etiketės su jūsų prekės ženklu; pritaikytas jūsų logistikai.
+planning:
+  title: Įkėlimo planavimo seka
+  intro: Seka, kurią rekomenduojame pirkėjams, planuojantiems pristatyti baseiną iš Čingdao.
+  steps:
+    - Pataisykite SKU derinį ir kiekį pagal savo pardavimo prognozę
+    - Gamykloje paprašykite pakuotės svorio, neto / bruto svorio ir dėžutės matmenų pagal SKU
+    - Apskaičiuokite siuntos bruto svorį ir bendrą kubą; palyginti su konteinerio naudingąja apkrova ir talpa
+    - Paprašykite gamyklos kartoninės dėžės pakrovimo plano (vienetai vienoje pakopoje, dėžutės eilutėje, krovimo ribos)
+    - Patvirtinkite siuntimo ženklus, kartono ženklinimą ir bet kokį padėklų išdėstymą paskirties sandėlyje
+    - Užsisakykite savo ekspeditoriui FOB Qingdao sąlygomis ir suderinkite pakrovimo datą su laivo ribojimu
+faq:
+  title: DUK apie pakavimą ir pristatymą
+  items:
+    - q: Kiek baseinų telpa viename konteineryje?
+      a: Tai visiškai priklauso nuo SKU derinio. Kompaktiški Ø 2 m baseinai su 18,4 kg supakuoti leidžia šimtus vienetų pagal svorį; Ø 10 m renginių baseinai 250 kg leidžia dešimtis. Žemiau esantis skaičiuotuvas pateikia svoriu pagrįstą planavimo sąmatą; privalomas atsakymas yra dėžutės lygio pakrovimo planas, pateikiamas kartu su jūsų citata.
+    - q: Ar paskelbtas svoris pakuotėje yra bruto svoris?
+      a: Ne. Kataloge skelbiamas vienas „Supakuoto svorio“ skaičius kiekvienam SKU iš gamyklos citatų lapo. Jis nėra atskirai skelbiamas kaip neto svoris (N.W.) arba bruto svoris (G.W.). Tiek dėžutės matmenys, tiek padėklo/pakrovimo planas yra patvirtinti pasiūlyme kiekvienam SKU.
+    - q: Kokie pakavimo variantai galimi?
+      a: Standartinės eksporto dėžutės yra numatytosios. Mažmeninės prekybos ir el. prekybos programose galima peržiūrėti spausdintas spalvotas dėžutes ir pašto dėžutes, pritaikytas sodo mažmeninės prekybos lentynoms arba siuntų tinklams, taip pat vadovus ir pakabinti žymas pagal jūsų prekės ženklą. Pakuotės svoris ir dėžutės matmenys yra pritaikyti jūsų logistikai.
+    - q: 20GP ar 40HQ – kurį turėčiau užsisakyti?
+      a: Kadangi ištuštinti baseinai yra tankūs, dauguma importuotojų pasiekia naudingą apkrovą prieš užpildydami kubą. Naudokite 20GP bandomajam užsakymui arba siauram asortimentui ir padidinkite iki 40HQ, kad galėtumėte naudotis visa kelių serijų programa. Baseinų sujungimas su priedais – kopėčiomis, siurbliais, smėlio filtrais – į tą patį konteinerį amortizuoja krovinius per didesnę krovinio vertę.
+related:
+  title: Susiję puslapiai
+  items:
+    - title: Konteinerio įkrovimo vadovas
+      description: 20GP vs 40HQ išsamus planavimas, supakuoti svoriai ir tai, kas turi įtakos apkrovai.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Baseino specifikacijos
+      description: Visi 48 standartiniai SKU su dydžiais, sienelėmis ir orientacinėmis FOB Qingdao kainomis.
+      href: /products/specs
+    - title: Sertifikavimo centras
+      description: Paskelbti bandymų įrodymai, projektavimo etaloniniai standartai ir sertifikavimo apimtis.
+      href: /certifications
+disclaimer:
+  title: Taikymo sritis ir atsisakymas
+  body: Šis puslapis ir jo skaičiuoklė yra pagalbinės planavimo priemonės. Supakuoti svoriai yra paskelbti gamyklos citatų lape; skaičiuotuvas susumuoja juos be kartoninių dėžių, padėklų, dangos ar priedų ir netikrina konteinerių taisyklių, kelių svorio apribojimų ar krovimo apribojimų. Įrišimo skaičiai – neto ir bruto svoris, dėžutės matmenys, vienetai viename konteineryje ir pakrovimo seka – yra patvirtinti pagal SKU jūsų pasiūlyme ir kartono pakrovimo plane.
+cta:
+  body: Prašykite supakuotų svorių, dėžutės matmenų ir dėžutės lygio pakrovimo plano su detalia FOB kaina.
+  primary: Prašyti citatos
+ai: 'Inflatable Pool Factory pakuotė ir konteinerių gabenimas: ištuštinti Drop-Stitch baseinai supakuoti 5–10 % lygiaverčių standžių baseinų tūrio, todėl supakuoto svoris yra įprastas planavimo apribojimas. Konteinerio nuoroda: 20GP apie 33 m³ ir 21–22 t naudingoji apkrova; 40HQ apie 76 m³ su panašia naudingąja apkrova. Paskelbtas pakuotės svoris nėra padalintas į neto ir bruto svorį. Dėžutės matmenys, N.W./G.W., MOQ ir vienetai pagal 20GP/40HQ yra patvirtinti SKU pasiūlyme ir dėžutės lygio pakrovimo plane; vietoje esantis skaičiuotuvas yra tik pagal svorį pagrįsta planavimo sistema. Pakavimo parinktys apima standartines eksporto dėžutes, mažmenines spalvotas dėžutes ir elektroninės prekybos pašto dėžutes. FOB Qingdao yra standartinis incoterm.'

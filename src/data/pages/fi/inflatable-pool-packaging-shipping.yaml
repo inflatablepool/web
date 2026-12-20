@@ -1,0 +1,119 @@
+breadcrumb: Pakkaukset ja konttikuljetukset
+meta:
+  title: 'Täytteisen uima-altaan pakkaus ja toimitus: painot pakattuna, konttilaskin'
+  description: 'Täytteiset allaspakkaukset ja konttikuljetukset: julkaistut pakatut painot SKU:n mukaan, 20GP vs 40HQ, painoon perustuva kontin lastauslaskin ja jokaisen tarjouksen yhteydessä vahvistetut kartonkitiedot.'
+hero:
+  eyebrow: Pakkaukset ja toimitus
+  title: Pakkaukset puhallettavalle uima-altaalle ja konttikuljetukset
+  lead: Julkaistu pakatut painot SKU:n mukaan, 20GP vs 40HQ -viite ja painoon perustuva kontin lastauslaskin poolien lähetysten suunnittelua varten – laatikkotason tiedot vahvistetaan jokaisessa tarjouksessa.
+containers:
+  title: 'Säilön viite: 20GP vs 40HQ'
+  intro: Tyhjennetty Drop-Stitch-allas pakkaa noin 5–10 % vastaavan jäykän akryyli- tai lasikuitualtaan tilavuudesta, joten pakatun paino – ei tilavuus – on yleensä suunnittelurajoite, joka ratkaisee. Alla olevat kuvat ovat standardinmukaisia ​​suunnitteluviitteitä; huolitsija vahvistaa lopullisen konttimäärityksen.
+  capacity: Kapasiteetti
+  payload: Hyötykuorma
+  caveatTitle: Pakkauksen paino ei ole bruttopaino.
+  caveatBody: Julkaistu "Pakattu paino" on pakatun tuotteen paino tehtaan tarjouslomakkeesta. Sitä ei julkaista erikseen nettopainona (N.W.) tai bruttopainona (G.W.); vahvista tarjouksessasi sekä laatikon mitat että lava-/lastaussuunnitelma.
+calculator:
+  title: Kontin latauslaskin
+  intro: 'Painoon perustuva suunnittelukehys: rakenna SKU-yhdistelmäsi ja vertaa sen pakatun kokonaispainoa kontin hyötykuorman viitearvoon. Kuutioiden käyttöä ja kappaletta säiliötä kohti ei voida laskea ennen kuin SKU-kartonkikohtaiset mitat on vahvistettu – ne tulevat tarjouksessasi olevan laatikkotason lastaussuunnitelman mukana.'
+  containerLegend: 1. Säiliö
+  mixLegend: 2. SKU-sekoitus
+  addSku: Lisää SKU
+  selectSku: Valitse SKU
+  selectSkuOption: Valitse SKU…
+  weightOnRequest: paino pyynnöstä
+  quantity: Määrä
+  removeRow: Poista SKU-rivi
+  estimateTitle: Suunnitteluarvio
+  selectedContainer: valittu kontti
+  totalWeight: Pakatun kokonaispaino
+  utilization: Hyötykuorman käyttöaste
+  totalUnits: Yksikköjä yhteensä
+  cube: Kuution käyttö
+  pendingCarton: Odottaa kartonkitietoja
+  disclaimer: Painoon perustuva arvio, jossa käytetään vain julkaistuja pakattuja painoja. Se ei sisällä lisävarusteita, varalaatikoita, kuormalavoja ja hylsyjä, eikä se ole lastaussuunnitelma. Kappale per kontti ja kuutiokäyttö edellyttävät SKU-kartonkikohtaiset mitat tehtaan lastaussuunnitelmasta.
+  statusEmpty: Lisää SKU:ita lähetyksen suunnittelua varten.
+  statusSelectAll: Valitse SKU jokaiselta riviltä tai poista tyhjä rivi.
+  errorRows: Jokaisella rivillä on oltava valittu SKU. SKU:t, joissa ei ole julkaistua pakkauspainoa, poistetaan käytöstä ja vahvistetaan tarjouksessa.
+  statusExceeds: Arvioitu pakattu paino ylittää hyötykuorman viitearvon ≥{payload} t {code}. Vähennä sekoitusta, jaa se konteille tai pyydä 40HQ / usean kontin lastaussuunnitelma.
+  statusWithin: Hyötykuormaviitteen {code} sisällä ≥{payload} t. Kuutioiden käyttö ja kappaleet per kontti edellyttävät tarjouksestasi kartonkitason lastaussuunnitelman.
+weights:
+  title: Julkaistu pakatut painot SKU:n mukaan
+  introPrefix: vakio SKU:t neljässä sarjassa.
+  introWithWeight: SKU:illa on julkaistu pakkauspaino; muilta osin se vahvistetaan tarjouksessa. Vaa'at, joissa on kankaan pinta-ala ja seinämän paksuus – minkä vuoksi Ø 6 × 1,6 m 135 kg:lla painaa suurempia halkaisijaltaan Ø 7 × 1,2 m 130 kg:lla.
+  item: Tuotenumero
+  size: Koko (m)
+  wall: Muuri
+  packedWeight: Pakkauksen paino
+  carton: Pahvipakkaus (P × L × K)
+  onRequest: Pyynnöstä
+pending:
+  title: Logistiikkatiedot vahvistetaan tarjouksellasi
+  intro: Yllä oleva taulukko julkaisee sen, mitä tehtaan tarjouslomake julkaisee. Seuraavat kentät vahvistetaan SKU-kohtaisesti tarjouksessa ja laatikkotason lastaussuunnitelmassa – niitä ei ole arvioitu tällä sivulla.
+  headers:
+    - Kenttä
+    - Tila
+    - Miten se vahvistetaan
+  status: On request
+  rows:
+    - field: Pakkauksen mitat (P × L × K)
+      note: SKU-kartonkikohtaiset mitat vahvistetaan tarjous- ja lastaussuunnitelmalla.
+    - field: Nettopaino (N.W.) / Bruttopaino (G.W.)
+      note: Julkaistua "Pakattu paino" ei ole jaettu N.W. ja G.W.; molemmat vahvistetaan SKU-kohtaisesti.
+    - field: MOQ per SKU
+      note: Vahvistettu SKU:n, tilausmäärän ja tarjouksen mukautustason mukaan.
+    - field: Yksikköä per 20GP / 40HQ
+      note: Todelliset tuotekohtaiset latausmäärät riippuvat laatikon mitoista ja vahvistetusta lataussuunnitelmasta.
+options:
+  title: Pakkausvaihtoehdot
+  intro: Pakkaus on määritetty kanavallesi ja mitoitettu astiaa vasten, ei pelkästään tuotetta vasten – värillinen laatikko, joka lisää 2 cm:n sivua kohden, voi maksaa täyden lataustason satojen laatikoiden kesken.
+  items:
+    - icon: tabler:package
+      title: Vakiovientipakkaus
+      body: Oletusarvo tukku- ja sekasäiliötilauksille. Pakatun paino ja laatikon mitat vahvistetaan tarjouksessa SKU-kohtaisesti.
+    - icon: tabler:palette
+      title: Vähittäiskaupan värilaatikko
+      body: Painetut värilaatikot tuotevalokuvilla puutarhakaupan hyllyille; tarkistetaan projektikohtaisesti taideteoksesi ja brändiesi kanssa.
+    - icon: tabler:box
+      title: Sähköisen kaupan postilaatikko
+      body: Pakettiverkostoon optimoidut kompaktit postilaatikot sekä oppaat ja ripustuslaput tuotemerkkisi alla; viritetty logistiikkaasi varten.
+planning:
+  title: Ladataan suunnittelujärjestystä
+  intro: Sekvenssi, jota suosittelemme ostajille, jotka suunnittelevat allaslähetystä Qingdaosta.
+  steps:
+    - Korjaa SKU-yhdistelmä ja SKU-määrä myyntiennusteeseesi nähden
+    - Pyydä tehtaalta pakatun paino, netto/bruttopaino ja laatikon mitat SKU-kohtaisesti
+    - Laske lähetyksen bruttopaino ja kokonaiskuutio; verrata kontin hyötykuormaan ja kapasiteettiin
+    - Pyydä tehtaalta laatikkotason lastaussuunnitelma (kpl per taso, laatikot per rivi, pinoamisrajoitukset)
+    - Varmista lähetysmerkit, laatikoiden merkinnät ja mahdolliset lavaukset kohdevarastostasi
+    - Varaa huolitsijaltasi FOB Qingdao-ehdoilla ja sovita lastauspäivä aluksen katkaisuun
+faq:
+  title: Pakkauksen ja toimituksen UKK
+  items:
+    - q: Kuinka monta allasta mahtuu yhteen astiaan?
+      a: Se riippuu täysin SKU-yhdistelmästä. Kompaktit Ø 2 m altaat 18,4 kg pakattuna mahdollistavat satoja painoyksiköitä; Ø 10 m tapahtumaaltaat 250 kg sallivat kymmeniä. Alla oleva laskin antaa painoon perustuvan suunnitteluarvion; sitova vastaus on tarjouksesi mukana tuleva laatikkotason lastaussuunnitelma.
+    - q: Onko julkaistu pakkauspaino bruttopaino?
+      a: Ei. Luettelossa julkaistaan ​​yksittäinen "Pakattu paino" -luku SKU:ta kohti tehtaan tarjouslomakkeesta. Sitä ei julkaista erikseen nettopainona (N.W.) tai bruttopainona (G.W.). Sekä laatikon mitat että lava-/lastaussuunnitelma vahvistetaan tarjouksessa SKU-kohtaisesti.
+    - q: Mitä pakkausvaihtoehtoja on saatavilla?
+      a: Vakiovientipakkaukset ovat oletuksena. Vähittäiskaupan ja sähköisen kaupankäynnin ohjelmia varten tulostetut värilliset laatikot ja postilaatikot, jotka on mitoitettu puutarhan vähittäiskaupan hyllyille tai pakettiverkostoille, voidaan tarkastella projektikohtaisesti, sekä käsikirjat ja ripustaa merkinnät brändisi alle. Pakkauksen paino ja laatikon mitat on säädetty logistiikkasi mukaan.
+    - q: 20GP vai 40HQ – kumpi kannattaa varata?
+      a: Koska tyhjennetyt altaat ovat tiheitä, useimmat maahantuojat osuvat hyötykuormaan ennen kuin ne täyttävät kuution. Käytä 20GP:tä koetilaukseen tai kapeaan valikoimaan ja nouse 40HQ:hen täydessä monisarjaohjelmassa. Altaiden yhdistäminen tarvikkeilla – tikkailla, pumpuilla, hiekkasuodattimilla – samaan konttiin kuolettaa rahtia suuremmalla lastiarvolla.
+related:
+  title: Aiheeseen liittyvät sivut
+  items:
+    - title: Säilön latausopas
+      description: 20GP vs 40HQ suunnittelu perusteellisesti, pakatut painot ja mikä kuormaan vaikuttaa.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Uima-altaan tiedot
+      description: Kaikki 48 vakiotuoteyksikköä koot, seinät ja ohjeelliset FOB Qingdao-hinnat.
+      href: /products/specs
+    - title: Sertifiointikeskus
+      description: Julkaistu testitodisteet, suunnittelun vertailustandardit ja sertifioinnin laajuus.
+      href: /certifications
+disclaimer:
+  title: Soveltamisala ja vastuuvapauslauseke
+  body: Tämä sivu ja sen laskin ovat suunnitteluapua. Pakatut painot ovat julkaistuja lukuja tehtaan tarjouslomakkeesta; Laskin laskee ne ilman laatikoita, kuormalavoja, hylsyjä tai lisävarusteita eikä tarkista konttimääräyksiä, tien painorajoituksia tai pinoamisrajoituksia. Sitovat luvut – netto- ja bruttopaino, laatikon mitat, kappaleet per kontti ja latausjärjestys – vahvistetaan SKU-kohtaisesti tarjouksessasi ja sen laatikkotason lastaussuunnitelmassa.
+cta:
+  body: Pyydä pakatun painot, laatikon mitat ja laatikkotason lastaussuunnitelma eritellyllä FOB-tarjouksellasi.
+  primary: Pyydä tarjous
+ai: 'Inflatable Pool Factory-pakkaus ja konttikuljetus: tyhjennetyt Drop-Stitch-altaat pakataan 5–10 % vastaavien jäykkien altaiden tilavuudesta, joten pakatun paino on tavallinen suunnittelurajoitus. Kontin viite: 20GP noin 33 m³ ja hyötykuorma 21–22 t; 40HQ noin 76 m³ vastaavalla hyötykuormalla. Julkaistua pakkauspainoa ei jaeta nettopainoon ja bruttopainoon. Pakkauksen mitat, N.W./G.W., MOQ ja yksiköt 20GP/40HQ:ta kohti vahvistetaan SKU-kohtaisesti tarjouksessa ja laatikkotason lastaussuunnitelmassa; paikan päällä oleva laskin on vain painoon perustuva suunnittelukehys. Pakkausvaihtoehtoja ovat tavalliset vientipakkaukset, vähittäiskaupan värilaatikot ja verkkokaupan postituslaatikot. FOB Qingdao on standardi incoterm.'

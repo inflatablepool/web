@@ -1,0 +1,119 @@
+breadcrumb: Imballaggio e spedizione di container
+meta:
+  title: 'Imballaggio e spedizione di piscine gonfiabili: pesi imballati, calcolatore del contenitore'
+  description: 'Imballaggio di piscine gonfiabili e spedizione di container: pesi imballati pubblicati per SKU, riferimento 20GP vs 40HQ, un calcolatore di carico del container basato sul peso e dati sul cartone confermati con ogni preventivo.'
+hero:
+  eyebrow: Imballaggio e spedizione
+  title: Imballaggio di piscine gonfiabili e spedizione di container
+  lead: Pesi imballati pubblicati per SKU, riferimento 20GP rispetto a 40HQ e un calcolatore di carico dei container basato sul peso per pianificare spedizioni in pool, con i dati a livello di cartone confermati in ogni preventivo.
+containers:
+  title: 'Riferimento contenitore: 20GP contro 40HQ'
+  intro: Una piscina Drop-Stitch sgonfia si compatta a circa il 5-10% del volume di una piscina rigida equivalente in acrilico o fibra di vetro, quindi il peso imballato, non il volume, è solitamente il vincolo di pianificazione che conta. Le figure seguenti sono riferimenti di pianificazione standard; il tuo spedizioniere conferma le specifiche finali del contenitore.
+  capacity: Capacità
+  payload: Carico utile
+  caveatTitle: Il peso imballato non è il peso lordo.
+  caveatBody: Il "Peso imballato" pubblicato è il peso del prodotto imballato indicato nel preventivo di fabbrica. Non è pubblicato separatamente come peso netto (N.W.) o peso lordo (G.W.); conferma sia le dimensioni del cartone che il pallet/piano di carico nel tuo preventivo.
+calculator:
+  title: Calcolatore per il caricamento dei container
+  intro: "Un quadro di pianificazione basato sul peso: crea il tuo mix di SKU e confronta il peso totale imballato con il riferimento del carico utile del container. L'utilizzo del cubo e i pezzi per contenitore non possono essere calcolati finché non vengono confermate le dimensioni del cartone per SKU: quelle vengono fornite con il piano di carico a livello di cartone nel preventivo."
+  containerLegend: 1. Contenitore
+  mixLegend: 2. Miscela di codici
+  addSku: Aggiungi SKU
+  selectSku: Seleziona SKU
+  selectSkuOption: Seleziona uno SKU...
+  weightOnRequest: peso su richiesta
+  quantity: Quantità
+  removeRow: Rimuovi la riga SKU
+  estimateTitle: Preventivo di pianificazione
+  selectedContainer: contenitore selezionato
+  totalWeight: Peso totale imballato
+  utilization: Utilizzo del carico utile
+  totalUnits: Unità totali
+  cube: Utilizzo del cubo
+  pendingCarton: Dati cartone in sospeso
+  disclaimer: Stima basata sul peso utilizzando solo i pesi imballati pubblicati. Sono esclusi accessori, cartoni di scorta, pallet e paglioli e non costituisce un piano di carico. L'utilizzo dei pezzi per contenitore e del cubo richiede le dimensioni del cartone per SKU dal piano di carico della fabbrica.
+  statusEmpty: Aggiungi SKU per pianificare la spedizione.
+  statusSelectAll: Seleziona uno SKU in ogni riga o rimuovi la riga vuota.
+  errorRows: Ogni riga necessita di uno SKU selezionato. Gli SKU senza peso imballato pubblicato vengono disabilitati e confermati al momento del preventivo.
+  statusExceeds: Il peso stimato del carico supera il riferimento del carico utile ≥{payload} t {code}. Riduci il mix, suddividilo tra container o richiedi un piano di carico 40HQ / multi-container.
+  statusWithin: Entro il riferimento del payload {code} di ≥{payload} t. L'utilizzo del cubo e i pezzi per contenitore richiedono il piano di carico a livello di cartone indicato nel preventivo.
+weights:
+  title: Pesi imballati pubblicati per SKU
+  introPrefix: SKU standard in quattro serie.
+  introWithWeight: 'Gli SKU hanno un peso imballato pubblicato; per il resto è confermato a preventivo. Bilance con superficie in tessuto e spessore delle pareti: ecco perché la Ø 6 × 1,6 m con 135 kg supera quella dal diametro maggiore Ø 7 × 1,2 m con 130 kg.'
+  item: Articolo n.
+  size: Taglia (m)
+  wall: Muro
+  packedWeight: Peso imballato
+  carton: Scatola (L × P × A)
+  onRequest: Su richiesta
+pending:
+  title: Dati logistici confermati con il tuo preventivo
+  intro: 'La tabella sopra pubblica ciò che pubblica il foglio delle quotazioni di fabbrica. I seguenti campi sono confermati per SKU nel preventivo e nel piano di carico a livello di cartone: non sono stimati in questa pagina.'
+  headers:
+    - Campo
+    - Stato
+    - Come viene confermato
+  status: On request
+  rows:
+    - field: Dimensioni della scatola (L × P × A)
+      note: Le misurazioni del cartone per SKU sono confermate con il preventivo e il piano di carico.
+    - field: Peso netto (N.W.) / Peso lordo (G.W.)
+      note: Il "Peso imballato" pubblicato non è suddiviso in N.W. e GW; entrambi sono confermati per SKU.
+    - field: MOQ per SKU
+      note: Confermato per SKU, quantità dell'ordine e livello di personalizzazione nel preventivo.
+    - field: Unità per 20GP / 40HQ
+      note: I conteggi reali dei carichi per SKU dipendono dalle dimensioni del cartone e dal piano di carico confermato.
+options:
+  title: Opzioni di imballaggio
+  intro: "L'imballaggio è specificato per il tuo canale e dimensionato rispetto al contenitore, non rispetto al solo prodotto: una scatola colorata che aggiunge 2 cm per lato può costare un intero livello di caricamento su centinaia di cartoni."
+  items:
+    - icon: tabler:package
+      title: Scatola standard per esportazione
+      body: L'impostazione predefinita per gli ordini all'ingrosso e con contenitori misti. Il peso dell'imballaggio e le dimensioni del cartone sono confermati per SKU nel preventivo.
+    - icon: tabler:palette
+      title: Scatola dei colori al dettaglio
+      body: Scatole a colori stampate con fotografie di prodotto per scaffali di negozi di giardinaggio; revisionato per progetto con la grafica e le risorse del marchio.
+    - icon: tabler:box
+      title: Cartone postale per e-commerce
+      body: Cartoni postali compatti ottimizzati per le reti di pacchi, oltre a manuali e cartellini con il tuo marchio; sintonizzato sulla tua logistica.
+planning:
+  title: Caricamento sequenza di pianificazione
+  intro: La sequenza che consigliamo agli acquirenti che pianificano una spedizione in pool da Qingdao.
+  steps:
+    - Correggi il mix di SKU e la quantità per SKU rispetto alle previsioni di vendita
+    - Richiedi alla fabbrica il peso imballato, il peso netto/lordo e le dimensioni del cartone per SKU
+    - Calcola il peso lordo della spedizione e il cubo totale; confrontare con il carico utile e la capacità del container
+    - Richiedere alla fabbrica un piano di carico a livello di cartone (pezzi per livello, cartoni per fila, limiti di impilamento)
+    - Conferma i contrassegni di spedizione, l'etichettatura del cartone e l'eventuale pallettizzazione con il magazzino di destinazione
+    - Prenota con il tuo spedizioniere alle condizioni FOB Qingdao e allinea la data di carico con il limite massimo della nave
+faq:
+  title: Domande frequenti su imballaggio e spedizione
+  items:
+    - q: Quante piscine possono contenere un contenitore?
+      a: Dipende interamente dal mix di SKU. Le piscine compatte Ø 2 m da 18,4 kg imballate consentono centinaia di unità in peso; Le piscine per eventi Ø 10 m a 250 kg ne consentono decine. Il calcolatore riportato di seguito fornisce una stima della pianificazione basata sul peso; la risposta vincolante è il piano di carico a livello di cartone fornito con il preventivo.
+    - q: Il peso imballato pubblicato è il peso lordo?
+      a: No. Il catalogo pubblica un'unica cifra di "Peso imballato" per SKU dal foglio dei preventivi di fabbrica. Non è pubblicato separatamente come peso netto (N.W.) o peso lordo (G.W.). Sia le dimensioni del cartone che il pallet/piano di carico sono confermati per SKU nel preventivo.
+    - q: Quali opzioni di imballaggio sono disponibili?
+      a: I cartoni di esportazione standard sono quelli predefiniti. Per i programmi di vendita al dettaglio e di e-commerce, è possibile rivedere per progetto scatole colorate stampate e cartoni postali dimensionati per scaffali di negozi di giardinaggio o reti di pacchi, oltre a manuali e cartellini con il proprio marchio. Il peso dell'imballaggio e le dimensioni del cartone sono adattati alla vostra logistica.
+    - q: '20GP o 40HQ: quale dovrei prenotare?'
+      a: Poiché le piscine sgonfie sono dense, la maggior parte degli importatori raggiunge il carico utile prima di riempire il cubo. Utilizza un 20GP per un ordine di prova o un assortimento ristretto e passa a un 40HQ per un programma multi-serie completo. Il consolidamento delle piscine con accessori (scale, pompe, filtri a sabbia) nello stesso contenitore ammortizza il trasporto con un valore di carico più elevato.
+related:
+  title: Pagine correlate
+  items:
+    - title: Guida al caricamento dei contenitori
+      description: 20GP vs 40HQ pianificazione approfondita, pesi imballati e cosa influenza il carico.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specifiche della piscina
+      description: Tutti i 48 SKU standard con dimensioni, pareti e prezzi indicativi FOB Qingdao.
+      href: /products/specs
+    - title: Centro di certificazione
+      description: Prove di prova pubblicate, standard di riferimento della progettazione e ambito di certificazione.
+      href: /certifications
+disclaimer:
+  title: Ambito e clausola di esclusione della responsabilità
+  body: Questa pagina e il suo calcolatore sono aiuti alla pianificazione. I pesi imballati sono dati pubblicati dal foglio dei preventivi di fabbrica; il calcolatore li somma senza cartoni, pallet, paglioli o accessori e non verifica le normative sui contenitori, i limiti di peso su strada o i vincoli di impilamento. I dati vincolanti (peso netto e lordo, dimensioni del cartone, pezzi per contenitore e sequenza di carico) sono confermati per SKU nel preventivo e nel relativo piano di carico a livello di cartone.
+cta:
+  body: Richiedi i pesi imballati, le dimensioni del cartone e un piano di carico a livello di cartone con il tuo preventivo FOB dettagliato.
+  primary: Richiedi un preventivo
+ai: "Imballaggio Inflatable Pool Factory e spedizione in container: le piscine Drop-Stitch sgonfie si imballano al 5–10% del volume delle piscine rigide equivalenti, quindi il peso imballato è il consueto vincolo di pianificazione. Riferimento container: 20GP circa 33 m³ e carico utile 21–22 t; 40HQ circa 76 m³ con carico utile comparabile. Il peso imballato pubblicato non è suddiviso in peso netto e peso lordo. Le dimensioni del cartone, N.W./G.W., MOQ e unità per 20GP/40HQ sono confermate per SKU nel preventivo e nel piano di carico a livello di cartone; il calcolatore in loco è solo un quadro di pianificazione basato sul peso. Le opzioni di imballaggio includono cartoni standard per l'esportazione, scatole colorate per la vendita al dettaglio e cartoni per spedizioni postali per l'e-commerce. FOB Qingdao è l'incoterm standard."

@@ -1,0 +1,119 @@
+breadcrumb: Ambalare și transport în containere
+meta:
+  title: 'Ambalare și livrare pentru piscina gonflabilă: Greutăți ambalate, Calculator pentru containere'
+  description: 'Ambalarea pentru piscine gonflabile și transportul containerelor: greutăți ambalate publicate după SKU, referință 20GP vs 40HQ, un calculator de încărcare a containerului bazat pe greutate și datele cutiei confirmate cu fiecare ofertă.'
+hero:
+  eyebrow: Ambalare și expediere
+  title: Ambalare pentru piscină gonflabilă și transport de containere
+  lead: Greutățile ambalate publicate în funcție de SKU, referința 20GP vs 40HQ și un calculator de încărcare a containerelor bazat pe greutate pentru planificarea livrărilor la bazin - cu datele la nivel de cutie confirmate în fiecare ofertă.
+containers:
+  title: 'Referință container: 20GP vs 40HQ'
+  intro: O piscină Drop-Stitch dezumflată se împachetează la aproximativ 5-10% din volumul unei piscine rigide echivalente din acril sau fibră de sticlă, așa că greutatea ambalată - nu volumul - este de obicei constrângerea de planificare care contează. Cifrele de mai jos sunt referințe standard de planificare; expeditorul confirmă specificația finală a containerului.
+  capacity: Capacitate
+  payload: sarcină utilă
+  caveatTitle: Greutatea ambalată nu este greutatea brută.
+  caveatBody: „Greutatea ambalată” publicată este greutatea produsului ambalat din foaia de cotație din fabrică. Nu este publicat separat ca greutate netă (N.W.) sau greutate brută (G.W.); confirmați atât dimensiunile cartonului, cât și planul de paleți/încărcare în oferta dvs.
+calculator:
+  title: Calcul de încărcare a containerelor
+  intro: 'Un cadru de planificare bazat pe greutate: creați combinația de SKU și comparați greutatea totală a ambalajului cu referința la sarcina utilă a containerului. Utilizarea cuburilor și bucățile pe container nu pot fi calculate până când dimensiunile cutiei pentru fiecare SKU nu sunt confirmate - acestea vin cu planul de încărcare la nivel de cutie în ofertă.'
+  containerLegend: 1. Container
+  mixLegend: 2. Mix SKU
+  addSku: Adăugați SKU
+  selectSku: Selectați SKU
+  selectSkuOption: Selectați un SKU...
+  weightOnRequest: greutate la cerere
+  quantity: Cantitate
+  removeRow: Eliminați rândul SKU
+  estimateTitle: Estimarea de planificare
+  selectedContainer: containerul selectat
+  totalWeight: Greutate totală ambalată
+  utilization: Utilizarea sarcinii utile
+  totalUnits: Unități totale
+  cube: Utilizarea cubului
+  pendingCarton: Date cutie în așteptare
+  disclaimer: Estimarea bazată pe greutate folosind numai greutățile împachetate publicate. Exclude accesoriile, cutiile de rezervă, paleții și gunoiul și nu este un plan de încărcare. Piesele per container și utilizarea cubului necesită dimensiunile cartonului per SKU din planul de încărcare din fabrică.
+  statusEmpty: Adăugați coduri SKU pentru a planifica expedierea.
+  statusSelectAll: Selectați un SKU în fiecare rând sau eliminați rândul gol.
+  errorRows: Fiecare rând are nevoie de un SKU selectat. SKU-urile fără greutatea ambalată publicată sunt dezactivate și confirmate la cotație.
+  statusExceeds: Greutatea estimată a pachetului depășește referința la sarcina utilă ≥{payload} t {code}. Reduceți amestecul, împărțiți-l în containere sau solicitați un plan de încărcare cu 40HQ / multi-containere.
+  statusWithin: În cadrul referinței de sarcină utilă {code} de ≥{sarcină utilă} t. Utilizarea cuburilor și bucățile per container necesită planul de încărcare la nivel de carton din oferta dvs.
+weights:
+  title: Greutățile ambalate publicate după SKU
+  introPrefix: SKU standard din patru serii.
+  introWithWeight: SKU-urile au o greutate publicată la pachet; in rest se confirma la cotatie. Cântare cu suprafața țesăturii și grosimea peretelui - motiv pentru care Ø 6 × 1,6 m la 135 kg depășește diametrul mai mare Ø 7 × 1,2 m la 130 kg.
+  item: Articol nr.
+  size: Dimensiune (m)
+  wall: Perete
+  packedWeight: Greutate ambalată
+  carton: Cutie (L × L × H)
+  onRequest: La cerere
+pending:
+  title: Datele logistice au fost confirmate cu oferta dvs
+  intro: Tabelul de mai sus publică ceea ce publică fișa de cotație din fabrică. Următoarele câmpuri sunt confirmate pe SKU în cotație și în planul de încărcare la nivel de cutie - nu sunt estimate pe această pagină.
+  headers:
+    - Câmp
+    - Stare
+    - Cum se confirmă
+  status: On request
+  rows:
+    - field: Dimensiuni cutie (L × L × H)
+      note: Măsurările pe cutie SKU sunt confirmate cu cotația și planul de încărcare.
+    - field: Greutate netă (N.W.) / Greutate brută (G.W.)
+      note: „Greutatea ambalată” publicată nu este împărțită în N.W. și G.W.; ambele sunt confirmate pe SKU.
+    - field: MOQ per SKU
+      note: Confirmat pe SKU, cantitatea comenzii și nivelul de personalizare în ofertă.
+    - field: Unități pe 20GP / 40HQ
+      note: Numărările reale de încărcare per SKU depind de dimensiunile cutiei și de planul de încărcare confirmat.
+options:
+  title: Opțiuni de ambalare
+  intro: Ambalajul este specificat pentru canalul dvs. și dimensionat față de container, nu numai față de produs - o cutie de culoare care adaugă 2 cm pe parte poate costa un nivel complet de încărcare pe sute de cutii.
+  items:
+    - icon: tabler:package
+      title: Cutie standard de export
+      body: Valoare prestabilită pentru comenzile cu ridicata și cu containere mixte. Greutatea ambalajului și dimensiunile cutiei sunt confirmate pe SKU în cotație.
+    - icon: tabler:palette
+      title: Cutie de culoare pentru vânzare cu amănuntul
+      body: Cutii color imprimate cu fotografie de produs pentru rafturi de grădină-retail; revizuit per proiect cu lucrările dvs. de artă și activele mărcii.
+    - icon: tabler:box
+      title: Cutie de corespondență pentru comerț electronic
+      body: Cutii de poștă compacte optimizate pentru rețelele de colete, plus manuale și etichete agățate sub marca dvs.; adaptat la logistica dvs.
+planning:
+  title: Se încarcă secvența de planificare
+  intro: Secvența pe care o recomandăm cumpărătorilor care plănuiesc o expediere la piscină din Qingdao.
+  steps:
+    - Corectați combinația de SKU și cantitatea pe SKU în raport cu prognoza dvs. de vânzări
+    - Solicitați de la fabrică greutatea ambalată, greutatea netă/brută și dimensiunile cartonului pe SKU
+    - Calculați greutatea brută a expedierii și cubul total; comparați cu sarcina utilă și capacitatea containerului
+    - Solicitați fabricii un plan de încărcare la nivel de cutie (bucăți pe nivel, cutii pe rând, limite de stivuire)
+    - Confirmați mărcile de expediere, etichetarea cartonului și orice paletizare cu depozitul dvs. de destinație
+    - Rezervați cu expeditorul dvs. în condițiile FOB Qingdao și aliniați data de încărcare cu limitarea navei
+faq:
+  title: Întrebări frecvente privind ambalarea și expedierea
+  items:
+    - q: Câte piscine încap într-un singur container?
+      a: Depinde în întregime de combinația de SKU. Piscinele compacte Ø 2 m la 18,4 kg ambalate permit sute de unitati in greutate; Bazinele de evenimente Ø 10 m la 250 kg permit zeci. Calculatorul de mai jos oferă o estimare de planificare bazată pe greutate; răspunsul obligatoriu este planul de încărcare la nivel de carton care vine cu oferta dvs.
+    - q: Greutatea ambalată publicată este greutatea brută?
+      a: Nu. Catalogul publică o singură cifră „Greutate ambalată” per SKU din foaia de cotație din fabrică. Nu este publicat separat ca greutate netă (N.W.) sau greutate brută (G.W.). Atât dimensiunile cartonului, cât și planul de palet/încărcare, sunt confirmate pe SKU în cotație.
+    - q: Ce opțiuni de ambalare sunt disponibile?
+      a: Cutiile standard de export sunt implicite. Pentru programele de vânzare cu amănuntul și de comerț electronic, cutiile color imprimate și cutiile de carton dimensionate pentru rafturi de grădină sau rețele de colete pot fi revizuite pe proiect, plus manuale și etichete agățate sub marca dvs. Greutatea ambalajului și dimensiunile cutiei sunt adaptate logisticii dumneavoastră.
+    - q: 20GP sau 40HQ — care ar trebui să rezerv?
+      a: Deoarece bazinele dezumflate sunt dense, majoritatea importatorilor ating sarcina utilă înainte de a umple cubul. Utilizați un 20GP pentru o comandă de probă sau un sortiment restrâns și treceți până la 40HQ pentru un program complet cu mai multe serii. Consolidarea piscinelor cu accesorii — scări, pompe, filtre de nisip — în același container amortizează transportul cu o valoare mai mare a mărfurilor.
+related:
+  title: Pagini similare
+  items:
+    - title: Ghid de încărcare a containerelor
+      description: 20GP vs 40HQ planificare în profunzime, greutăți ambalate și ceea ce afectează încărcătura.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specificațiile piscinei
+      description: Toate cele 48 de SKU-uri standard cu dimensiuni, pereți și prețuri orientative FOB Qingdao.
+      href: /products/specs
+    - title: Centrul de certificare
+      description: Dovezi de testare publicate, standarde de referință de proiectare și domeniul de certificare.
+      href: /certifications
+disclaimer:
+  title: Domeniul de aplicare și declinarea răspunderii
+  body: Această pagină și calculatorul ei sunt ajutoare pentru planificare. Greutățile ambalate sunt cifre publicate din foaia de cotație din fabrică; calculatorul le totalizează fără cutii de carton, paleți, calaj sau accesorii și nu verifică reglementările privind containerele, limitele de greutate pe drum sau constrângerile de stivuire. Cifrele obligatorii — greutatea netă și brută, dimensiunile cartonului, bucăți per container și secvența de încărcare — sunt confirmate pe SKU în oferta dvs. și în planul său de încărcare la nivel de cutie.
+cta:
+  body: Solicitați greutățile ambalate, dimensiunile cutiei și un plan de încărcare la nivel de cutie cu oferta dvs. FOB detaliată.
+  primary: Solicitați o cotație
+ai: 'Ambalarea Inflatable Pool Factory și transportul containerelor: piscinele Drop-Stitch dezumflate se ambalează la 5–10% din volumul piscinelor rigide echivalente, astfel încât greutatea ambalată este constrângerea obișnuită de planificare. Referință container: 20GP aproximativ 33 m³ și sarcină utilă 21–22 t; 40HQ aproximativ 76 m³ cu sarcină utilă comparabilă. Greutatea ambalată publicată nu este împărțită în greutate netă și greutate brută. Dimensiunile cutiei, N.W./G.W., MOQ și unitățile pe 20GP/40HQ sunt confirmate pe SKU în cotație și în planul de încărcare la nivel de cutie; calculatorul la fața locului este doar un cadru de planificare bazat pe greutate. Opțiunile de ambalare includ cutii standard de export, cutii colorate pentru vânzarea cu amănuntul și cutii de e-commerce. FOB Qingdao este incoterm-ul standard.'

@@ -1,0 +1,119 @@
+breadcrumb: Packaging at Container Shipping
+meta:
+  title: 'Inflatable Pool Packaging at Pagpapadala: Packed Weights, Container Calculator'
+  description: 'Inflatable pool packaging at container shipping: na-publish na mga packed weight ng SKU, 20GP vs 40HQ reference, isang weight-based na calculator sa pag-load ng container at ang data ng karton na nakumpirma sa bawat quotation.'
+hero:
+  eyebrow: Packaging at Pagpapadala
+  title: Inflatable Pool Packaging at Container Shipping
+  lead: Na-publish na mga packed weight ng SKU, ang 20GP vs 40HQ reference, at isang weight-based na container loading calculator para sa pagpaplano ng mga pagpapadala ng pool — na may data sa antas ng karton na nakumpirma sa bawat quotation.
+containers:
+  title: 'Reference ng container: 20GP vs 40HQ'
+  intro: Ang isang naka-deflate na Drop-Stitch pool pack sa humigit-kumulang 5–10% ng volume ng isang katumbas na matibay na acrylic o fiberglass pool, kaya naka-pack na timbang — hindi volume — ay karaniwang ang hadlang sa pagpaplano na mahalaga. Ang mga numero sa ibaba ay karaniwang mga sanggunian sa pagpaplano; kinukumpirma ng iyong forwarder ang panghuling detalye ng container.
+  capacity: Kakayahan
+  payload: Payload
+  caveatTitle: Ang naka-pack na timbang ay hindi kabuuang timbang.
+  caveatBody: Ang na-publish na "Packed weight" ay ang bigat ng naka-pack na produkto mula sa factory quotation sheet. Hindi ito hiwalay na na-publish bilang net weight (N.W.) o gross weight (G.W.); kumpirmahin pareho, ang mga sukat ng karton at ang papag/plano ng pag-load sa iyong quotation.
+calculator:
+  title: calculator sa paglo-load ng container
+  intro: 'Isang balangkas ng pagpaplanong nakabatay sa timbang: buuin ang iyong SKU mix at ihambing ang kabuuang naka-pack na timbang nito sa reference ng container payload. Ang paggamit ng cube at mga piraso-bawat-lalagyan ay hindi maaaring kalkulahin hanggang sa makumpirma ang mga dimensyon ng karton ng bawat SKU — ang mga iyon ay kasama ng plano sa pagkarga sa antas ng karton sa iyong quotation.'
+  containerLegend: 1. Lalagyan
+  mixLegend: 2. Halo ng SKU
+  addSku: Magdagdag ng SKU
+  selectSku: Piliin ang SKU
+  selectSkuOption: Pumili ng SKU...
+  weightOnRequest: timbang kapag hiniling
+  quantity: Dami
+  removeRow: Alisin ang SKU row
+  estimateTitle: Pagtatantya sa pagpaplano
+  selectedContainer: napiling lalagyan
+  totalWeight: Kabuuang naka-pack na timbang
+  utilization: Paggamit ng payload
+  totalUnits: Kabuuang mga unit
+  cube: Paggamit ng cube
+  pendingCarton: Nakabinbing data ng karton
+  disclaimer: Ang pagtatantya na nakabatay sa timbang gamit lang ang naka-publish na mga naka-pack na timbang. Hindi nito kasama ang mga accessory, ekstrang karton, pallet at dunnage, at hindi ito isang plano sa pag-load. Ang mga piraso sa bawat container at paggamit ng cube ay nangangailangan ng mga dimensyon ng per-SKU na karton mula sa factory loading plan.
+  statusEmpty: Magdagdag ng mga SKU para planuhin ang pagpapadala.
+  statusSelectAll: Pumili ng SKU sa bawat row, o alisin ang walang laman na row.
+  errorRows: Kailangan ng bawat row ng napiling SKU. Ang mga SKU na walang naka-publish na naka-pack na timbang ay hindi pinagana at nakumpirma sa panipi.
+  statusExceeds: Ang tinantyang naka-pack na timbang ay lumampas sa ≥{payload} t {code} payload reference. Bawasan ang halo, hatiin ito sa mga container, o humingi ng 40HQ / multi-container na plano sa pag-load.
+  statusWithin: Sa loob ng {code} payload reference na ≥{payload} t. Ang paggamit ng cube at mga piraso sa bawat container ay nangangailangan ng carton-level loading plan mula sa iyong quotation.
+weights:
+  title: Na-publish ang mga packed weight ng SKU
+  introPrefix: mga karaniwang SKU sa apat na serye.
+  introWithWeight: Ang mga SKU ay may naka-publish na naka-pack na timbang; para sa iba ito ay nakumpirma sa panipi. Timbang timbang na may lugar ng tela at kapal ng dingding — kaya naman ang Ø 6 × 1.6 m sa 135 kg ay mas malaki kaysa sa mas malaking diameter na Ø 7 × 1.2 m sa 130 kg.
+  item: Item Blg.
+  size: Laki (m)
+  wall: Pader
+  packedWeight: Packed weight
+  carton: Carton (L × W × H)
+  onRequest: Sa kahilingan
+pending:
+  title: Nakumpirma ang data ng logistik sa iyong quotation
+  intro: Ini-publish ng talahanayan sa itaas kung ano ang ini-publish ng factory quotation sheet. Ang mga sumusunod na field ay kinumpirma sa bawat SKU sa quotation at sa carton-level loading plan — hindi sila tinatantya sa page na ito.
+  headers:
+    - Parangan
+    - Status
+    - Paano ito nakumpirma
+  status: On request
+  rows:
+    - field: Mga sukat ng karton (L × W × H)
+      note: Ang mga sukat ng per-SKU na karton ay kinumpirma gamit ang quotation at plano sa paglo-load.
+    - field: Netong timbang (N.W.) / Gross weight (G.W.)
+      note: Ang nai-publish na "Packed weight" ay hindi nahahati sa N.W. at G.W.; pareho ay nakumpirma sa bawat SKU.
+    - field: MOQ bawat SKU
+      note: Nakumpirma sa bawat SKU, dami ng order at antas ng pag-customize sa quotation.
+    - field: Mga unit bawat 20GP / 40HQ
+      note: Nakadepende ang totoong per-SKU na pag-load sa mga sukat ng karton at sa nakumpirmang plano sa pag-load.
+options:
+  title: Mga opsyon sa packaging
+  intro: Ang packaging ay tinukoy para sa iyong channel at naka-dimensyon laban sa lalagyan, hindi laban sa produkto lamang — isang color box na nagdaragdag ng 2 cm bawat gilid ay maaaring magastos ng isang buong antas ng pag-load sa daan-daang karton.
+  items:
+    - icon: tabler:package
+      title: Karaniwang karton sa pag-export
+      body: Ang default para sa wholesale at mixed-container na mga order. Ang naka-pack na timbang at mga sukat ng karton ay nakumpirma sa bawat SKU sa quotation.
+    - icon: tabler:palette
+      title: Kahon ng kulay ng tingi
+      body: Mga naka-print na color box na may product photography para sa mga garden-retail shelf; nasuri sa bawat proyekto gamit ang iyong artwork at mga asset ng brand.
+    - icon: tabler:box
+      title: E-commerce mailer na karton
+      body: Mga compact na mailer carton na na-optimize para sa mga parcel network, kasama ang mga manual at hang tag sa ilalim ng iyong brand; nakatutok sa iyong logistik.
+planning:
+  title: Naglo-load ng sequence ng pagpaplano
+  intro: Ang pagkakasunud-sunod na inirerekomenda namin sa mga mamimili na nagpaplano ng pagpapadala ng pool mula sa Qingdao.
+  steps:
+    - Ayusin ang halo at dami ng SKU bawat SKU laban sa iyong hula sa mga benta
+    - Humiling ng naka-pack na timbang, net/gross weight at mga dimensyon ng karton bawat SKU mula sa pabrika
+    - Kalkulahin ang kabuuang bigat ng kargamento at kabuuang cube; ihambing laban sa kargamento at kapasidad ng lalagyan
+    - Humiling sa pabrika ng plano sa pagkarga sa antas ng karton (mga piraso bawat baitang, mga karton bawat hilera, mga limitasyon sa pagsasalansan)
+    - Kumpirmahin ang mga marka sa pagpapadala, pag-label ng karton at anumang palletization sa iyong patutunguhang warehouse
+    - Mag-book sa iyong forwarder sa mga tuntunin ng FOB Qingdao at ihanay ang petsa ng pag-load sa cutoff ng barko
+faq:
+  title: FAQ sa packaging at pagpapadala
+  items:
+    - q: Ilang pool ang kasya sa isang lalagyan?
+      a: Lubos itong nakadepende sa halo ng SKU. Ang compact Ø 2 m pool sa 18.4 kg na nakaimpake ay nagbibigay-daan sa daan-daang unit ayon sa timbang; Ø 10 m event pool sa 250 kg ay nagbibigay-daan sa dose-dosenang. Ang calculator sa ibaba ay nagbibigay ng isang timbang-based na pagtatantya sa pagpaplano; ang may-bisang sagot ay ang carton-level loading plan na kasama ng iyong quotation.
+    - q: Ang naka-publish na naka-pack na timbang ba ay kabuuang timbang?
+      a: Hindi. Ang catalog ay nag-publish ng isang solong "Packed weight" na figure sa bawat SKU mula sa factory quotation sheet. Hindi ito hiwalay na na-publish bilang net weight (N.W.) o gross weight (G.W.). Parehong, ang mga sukat ng karton at ang papag/plano ng pag-load, ay nakumpirma sa bawat SKU sa quotation.
+    - q: Anong mga opsyon sa packaging ang available?
+      a: Ang mga karaniwang karton sa pag-export ay ang default. Para sa mga programang retail at e-commerce, maaaring suriin ang mga naka-print na color box at mailer carton na may sukat para sa mga garden-retail shelf o parcel network bawat proyekto, kasama ang mga manual at hang tag sa ilalim ng iyong brand. Naka-pack na timbang at mga sukat ng karton ay nakatutok sa iyong logistik.
+    - q: 20GP o 40HQ — alin ang dapat kong i-book?
+      a: Dahil siksikan ang mga na-deflate na pool, karamihan sa mga importer ay tinatamaan ang payload bago nila punan ang cube. Gumamit ng 20GP para sa isang trial order o isang makitid na assortment, at hakbang hanggang sa isang 40HQ para sa isang buong multi-series na programa. Ang pagsasama-sama ng mga pool na may mga accessory - mga hagdan, mga bomba, mga filter ng buhangin - sa parehong lalagyan ay nag-amortize ng kargamento sa mas mataas na halaga ng kargamento.
+related:
+  title: Mga kaugnay na pahina
+  items:
+    - title: Gabay sa Pag-load ng Container
+      description: 20GP vs 40HQ na pagpaplano nang malalim, mga packed weight at kung ano ang nakakaapekto sa pagkarga.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Mga detalye ng pool
+      description: Lahat ng 48 standard na SKU na may mga laki, pader, at indikatibong presyo ng FOB Qingdao.
+      href: /products/specs
+    - title: Certification center
+      description: Nai-publish na ebidensya sa pagsubok, mga pamantayan sa sanggunian sa disenyo at saklaw ng sertipikasyon.
+      href: /certifications
+disclaimer:
+  title: Saklaw at disclaimer
+  body: Ang pahinang ito at ang calculator nito ay nagpaplano ng mga tulong. Ang mga naka-pack na timbang ay nai-publish na mga numero mula sa factory quotation sheet; binibilang ng calculator ang mga ito nang walang mga karton, pallet, dunnage o accessories at hindi bini-verify ang mga regulasyon sa lalagyan, mga limitasyon sa timbang sa kalsada o mga hadlang sa pagsasalansan. Ang mga binding figure — neto at kabuuang timbang, mga dimensyon ng karton, mga piraso bawat lalagyan at ang pagkakasunud-sunod ng paglo-load — ay nakumpirma sa bawat SKU sa iyong quotation at sa antas ng karton na plano sa pagkarga nito.
+cta:
+  body: Humiling ng mga naka-pack na timbang, mga dimensyon ng karton at isang plano sa pagkarga sa antas ng karton gamit ang iyong naka-itemize na FOB quotation.
+  primary: Humiling ng Sipi
+ai: 'Inflatable Pool Factory packaging at container shipping: deflated Drop-Stitch pool pack sa 5–10% ng dami ng katumbas na rigid pool, kaya ang naka-pack na bigat ay ang karaniwang hadlang sa pagpaplano. Sanggunian ng lalagyan: 20GP mga 33 m³ at 21–22 t payload; 40HQ tungkol sa 76 m³ na may maihahambing na kargamento. Ang nai-publish na naka-pack na timbang ay hindi nahahati sa net weight at gross weight. Ang mga dimensyon ng karton, N.W./G.W., MOQ at mga unit sa bawat 20GP/40HQ ay nakumpirma sa bawat SKU sa quotation at sa carton-level loading plan; ang on-site na calculator ay isang weight-based planning framework lamang. Kasama sa mga opsyon sa pag-iimpake ang mga karaniwang karton na pang-export, mga kahon ng kulay ng tingi at mga karton ng e-commerce na mailer. Ang FOB Qingdao ay ang karaniwang incoterm.'

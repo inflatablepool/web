@@ -1,0 +1,119 @@
+breadcrumb: Embalaje y envío de contenedores
+meta:
+  title: 'Embalaje y envío de piscinas inflables: pesos empaquetados, calculadora de contenedores'
+  description: 'Embalaje de piscinas inflables y envío de contenedores: pesos empaquetados publicados por SKU, referencia 20GP frente a 40HQ, una calculadora de carga de contenedores basada en el peso y los datos de la caja confirmados con cada cotización.'
+hero:
+  eyebrow: Embalaje y envío
+  title: Embalaje y envío de contenedores para piscinas inflables
+  lead: Pesos empaquetados publicados por SKU, la referencia 20GP frente a 40HQ y una calculadora de carga de contenedores basada en el peso para planificar envíos en grupo, con los datos a nivel de caja confirmados en cada cotización.
+containers:
+  title: 'Referencia del contenedor: 20GP vs 40HQ'
+  intro: Una piscina Drop-Stitch desinflada se empaqueta aproximadamente entre el 5% y el 10% del volumen de una piscina rígida de acrílico o fibra de vidrio equivalente, por lo que el peso empaquetado, no el volumen, suele ser la restricción de planificación que importa. Las figuras siguientes son referencias de planificación estándar; Su transportista confirma las especificaciones finales del contenedor.
+  capacity: Capacidad
+  payload: Carga útil
+  caveatTitle: El peso empaquetado no es peso bruto.
+  caveatBody: El "Peso empaquetado" publicado es el peso del producto empaquetado de la hoja de cotización de fábrica. No se publica por separado como peso neto (N.W.) o peso bruto (G.W.); Confirme tanto las dimensiones de la caja como el palé/plan de carga en su cotización.
+calculator:
+  title: Calculadora de carga de contenedores
+  intro: 'Un marco de planificación basado en el peso: cree su combinación de SKU y compare su peso total empaquetado con la referencia de carga útil del contenedor. La utilización de cubos y las piezas por contenedor no se pueden calcular hasta que se confirmen las dimensiones de la caja por SKU; estas vienen con el plan de carga a nivel de caja en su cotización.'
+  containerLegend: 1. Contenedor
+  mixLegend: 2. Mezcla de SKU
+  addSku: Agregar SKU
+  selectSku: Seleccione SKU
+  selectSkuOption: Seleccione un SKU…
+  weightOnRequest: peso bajo pedido
+  quantity: Cantidad
+  removeRow: Eliminar fila de SKU
+  estimateTitle: Estimación de planificación
+  selectedContainer: contenedor seleccionado
+  totalWeight: Peso total empaquetado
+  utilization: Utilización de la carga útil
+  totalUnits: Unidades totales
+  cube: Utilización del cubo
+  pendingCarton: Datos de caja pendientes
+  disclaimer: Estimación basada en el peso utilizando únicamente los pesos empaquetados publicados. Excluye accesorios, cajas de repuesto, paletas y material de estiba, y no es un plan de carga. La utilización de piezas por contenedor y cubo requiere las dimensiones de caja por SKU del plan de carga de fábrica.
+  statusEmpty: Agrega SKU para planificar el envío.
+  statusSelectAll: Seleccione un SKU en cada fila o elimine la fila vacía.
+  errorRows: Cada fila necesita un SKU seleccionado. Los SKU sin un peso empaquetado publicado se desactivan y se confirman en la cotización.
+  statusExceeds: El peso empaquetado estimado excede la referencia de carga útil ≥{payload} t {code}. Reduzca la mezcla, divídala en contenedores o solicite un plan de carga de 40 HQ/contenedores múltiples.
+  statusWithin: Dentro de la referencia de carga útil {código} de ≥{carga útil} t. La utilización de cubos y las piezas por contenedor requieren el plan de carga a nivel de caja de su cotización.
+weights:
+  title: Pesos empaquetados publicados por SKU
+  introPrefix: SKU estándar en cuatro series.
+  introWithWeight: Los SKU tienen un peso empaquetado publicado; para el resto se confirma en cotización. Báscula con superficie de tejido y espesor de pared, por lo que la de Ø 6 × 1,6 m con 135 kg pesa más que la de mayor diámetro Ø 7 × 1,2 m con 130 kg.
+  item: Artículo No.
+  size: Tamaño (m)
+  wall: Muro
+  packedWeight: Peso embalado
+  carton: Cartón (largo × ancho × alto)
+  onRequest: Bajo pedido
+pending:
+  title: Datos logísticos confirmados con tu cotización
+  intro: La tabla anterior publica lo que publica la hoja de cotización de fábrica. Los siguientes campos se confirman por SKU en la cotización y el plan de carga a nivel de caja; no se estiman en esta página.
+  headers:
+    - Campo
+    - Estado
+    - Cómo se confirma
+  status: On request
+  rows:
+    - field: Dimensiones de la caja (largo × ancho × alto)
+      note: Las medidas de caja por SKU se confirman con la cotización y el plan de carga.
+    - field: Peso neto (N.W.) / Peso bruto (G.W.)
+      note: El "Peso empaquetado" publicado no está dividido en N.W. y GW; ambos están confirmados por SKU.
+    - field: MOQ por SKU
+      note: Confirmado por SKU, cantidad de pedido y nivel de personalización en la cotización.
+    - field: Unidades por 20GP / 40HQ
+      note: Los recuentos reales de carga por SKU dependen de las dimensiones de la caja y del plan de carga confirmado.
+options:
+  title: Opciones de embalaje
+  intro: 'El embalaje se especifica para su canal y se dimensiona según el contenedor, no solo según el producto: una caja de color que añade 2 cm por lado puede costar un nivel completo de carga en cientos de cajas.'
+  items:
+    - icon: tabler:package
+      title: Cartón de exportación estándar
+      body: El valor predeterminado para pedidos mayoristas y de contenedores mixtos. El peso empaquetado y las dimensiones de la caja se confirman por SKU en la cotización.
+    - icon: tabler:palette
+      title: Cuadro de color minorista
+      body: Cajas impresas en color con fotografía de producto para estanterías de jardín y comercio minorista; revisado por proyecto con su obra de arte y activos de marca.
+    - icon: tabler:box
+      title: Cartón de envío publicitario para comercio electrónico
+      body: Cartones de envío compactos optimizados para redes de paquetería, además de manuales y etiquetas colgantes con su marca; adaptado a su logística.
+planning:
+  title: Secuencia de planificación de carga
+  intro: La secuencia que recomendamos a los compradores que planean un envío conjunto desde Qingdao.
+  steps:
+    - Corrige la combinación de SKU y la cantidad por SKU con respecto a tu pronóstico de ventas.
+    - Solicitar a fábrica el peso empaquetado, el peso neto/bruto y las dimensiones de la caja por SKU
+    - Calcule el peso bruto del envío y el cubo total; comparar con la carga útil y la capacidad del contenedor
+    - Solicite a la fábrica un plan de carga a nivel de cajas (piezas por nivel, cajas por fila, límites de apilamiento)
+    - Confirma marcas de envío, etiquetado de cajas y cualquier paletización con tu almacén de destino.
+    - Reserve con su transportista en términos FOB Qingdao y alinee la fecha de carga con el límite del barco
+faq:
+  title: Preguntas frecuentes sobre embalaje y envío
+  items:
+    - q: ¿Cuántas piscinas caben en un contenedor?
+      a: Depende completamente de la combinación de SKU. Las piscinas compactas de Ø 2 m con un peso de 18,4 kg permiten empaquetar cientos de unidades por peso; Las piscinas para eventos de Ø 10 m y 250 kg permiten decenas. La siguiente calculadora proporciona una estimación de planificación basada en el peso; la respuesta vinculante es el plan de carga a nivel de caja que viene con su cotización.
+    - q: ¿El peso empaquetado publicado es el peso bruto?
+      a: No. El catálogo publica una única cifra de "Peso empaquetado" por SKU de la hoja de cotización de fábrica. No se publica por separado como peso neto (N.W.) o peso bruto (G.W.). Tanto las dimensiones de la caja como el pallet/plan de carga, se confirman por SKU en la cotización.
+    - q: ¿Qué opciones de embalaje están disponibles?
+      a: Las cajas de exportación estándar son las predeterminadas. Para programas minoristas y de comercio electrónico, las cajas de colores impresas y las cajas de cartón del tamaño de estantes minoristas de jardín o redes de paquetes se pueden revisar por proyecto, además de manuales y etiquetas colgantes bajo su marca. El peso del embalaje y las dimensiones de la caja se adaptan a su logística.
+    - q: '20GP o 40HQ: ¿cuál debo reservar?'
+      a: Debido a que los pools desinflados son muy compactos, la mayoría de los importadores alcanzan la carga útil antes de llenar el cubo. Utilice un 20GP para un pedido de prueba o un surtido reducido, y aumente a un 40HQ para un programa completo de varias series. La consolidación de piscinas con accesorios (escaleras, bombas, filtros de arena) en el mismo contenedor amortiza el flete a través de un valor de carga más alto.
+related:
+  title: Páginas relacionadas
+  items:
+    - title: Guía de carga de contenedores
+      description: 20GP vs 40HQ planificación en profundidad, pesos empaquetados y lo que afecta la carga.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Especificaciones de la piscina
+      description: Los 48 SKU estándar con tamaños, paredes y precios indicativos FOB Qingdao.
+      href: /products/specs
+    - title: Centro de certificación
+      description: Evidencia de prueba publicada, estándares de referencia de diseño y alcance de certificación.
+      href: /certifications
+disclaimer:
+  title: Alcance y descargo de responsabilidad
+  body: Esta página y su calculadora son ayudas para la planificación. Los pesos empaquetados son cifras publicadas en la hoja de cotizaciones de fábrica; la calculadora los suma sin cajas, paletas, material de estiba ni accesorios y no verifica las regulaciones de contenedores, los límites de peso en carretera ni las restricciones de apilamiento. Las cifras vinculantes (peso neto y bruto, dimensiones de la caja, piezas por contenedor y secuencia de carga) se confirman por SKU en su cotización y su plan de carga a nivel de caja.
+cta:
+  body: Solicite pesos empaquetados, dimensiones de las cajas y un plan de carga a nivel de caja con su cotización FOB detallada.
+  primary: Solicitar una cotización
+ai: 'Embalaje y envío de contenedores Inflatable Pool Factory: los grupos Drop-Stitch desinflados se empaquetan entre el 5% y el 10% del volumen de los grupos rígidos equivalentes, por lo que el peso empaquetado es la restricción de planificación habitual. Referencia del contenedor: 20GP de unos 33 m³ y 21-22 t de carga útil; 40HQ unos 76 m³ con carga útil comparable. El peso empaquetado publicado no se divide en peso neto y peso bruto. Las dimensiones de la caja, N.W./G.W., MOQ y unidades por 20GP/40HQ se confirman por SKU en la cotización y el plan de carga a nivel de caja; La calculadora in situ es únicamente un marco de planificación basado en el peso. Las opciones de embalaje incluyen cajas de cartón estándar para exportación, cajas de color para venta minorista y cajas de envío postal para comercio electrónico. FOB Qingdao es el incoterm estándar.'

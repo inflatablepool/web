@@ -1,0 +1,119 @@
+breadcrumb: Pakiranje i otprema kontejnera
+meta:
+  title: 'Pakiranje i otprema bazena na napuhavanje: zapakirane težine, kalkulator spremnika'
+  description: 'Pakiranje bazena na napuhavanje i otprema kontejnera: objavljene pakirane težine prema SKU-u, 20GP u odnosu na 40HQ referencu, kalkulator utovara kontejnera na temelju težine i podaci o kartonu potvrđeni sa svakom ponudom.'
+hero:
+  eyebrow: Pakiranje i otprema
+  title: Pakiranje bazena na napuhavanje i dostava kontejnera
+  lead: Objavljene pakirane težine prema SKU-u, 20GP u odnosu na 40HQ referencu i kalkulator punjenja spremnika temeljen na težini za planiranje skupnih pošiljaka — s podacima na razini kartona potvrđenim u svakoj ponudi.
+containers:
+  title: 'Referenca spremnika: 20GP naspram 40HQ'
+  intro: Ispraznjeni Drop-Stitch bazen ima otprilike 5-10% volumena ekvivalentnog bazena od krutog akrila ili staklenih vlakana, tako da je pakirana težina - a ne volumen - obično važno ograničenje pri planiranju. Slike ispod su standardne reference za planiranje; vaš otpremnik potvrđuje konačnu specifikaciju kontejnera.
+  capacity: Kapacitet
+  payload: Teret
+  caveatTitle: Težina pakiranja nije bruto težina.
+  caveatBody: Objavljena "težina pakiranja" je težina pakiranog proizvoda iz tvorničke ponude. Nije zasebno objavljeno kao neto težina (N.W.) ili bruto težina (G.W.); potvrdite i dimenzije kartona i plan palete/utovara u svojoj ponudi.
+calculator:
+  title: Kalkulator utovara kontejnera
+  intro: 'Okvir za planiranje temeljen na težini: izradite svoju kombinaciju SKU-a i usporedite njegovu ukupnu težinu pakiranja s referentnom nosivošću kontejnera. Iskorištenje kocke i komada po spremniku ne mogu se izračunati dok se ne potvrde dimenzije kartona po SKU-u — one dolaze s planom utovara na razini kartona u vašoj ponudi.'
+  containerLegend: 1. Kontejner
+  mixLegend: 2. SKU mješavina
+  addSku: Dodaj SKU
+  selectSku: Odaberite SKU
+  selectSkuOption: Odaberite SKU...
+  weightOnRequest: težina na upit
+  quantity: Količina
+  removeRow: Ukloni SKU red
+  estimateTitle: Planska procjena
+  selectedContainer: odabrani spremnik
+  totalWeight: Ukupna težina pakiranja
+  utilization: Iskorištenje nosivosti
+  totalUnits: Ukupno jedinica
+  cube: Iskorištenje kocke
+  pendingCarton: Podaci o kartonu na čekanju
+  disclaimer: Procjena temeljena na težini samo uz korištenje objavljenih pakiranih težina. Isključuje dodatnu opremu, rezervne kutije, palete i nosiljku i nije plan utovara. Komadi po spremniku i korištenje kocke zahtijevaju dimenzije kartona po SKU-u iz tvorničkog plana utovara.
+  statusEmpty: Dodajte SKU-ove za planiranje isporuke.
+  statusSelectAll: Odaberite SKU u svakom retku ili uklonite prazan red.
+  errorRows: Svaki red treba odabrani SKU. SKU-ovi bez objavljene pakirane težine onemogućeni su i potvrđuju se u ponudi.
+  statusExceeds: Procijenjena pakirana težina premašuje ≥{payload} t {code} referencu korisnog tereta. Smanjite mješavinu, podijelite je po kontejnerima ili zatražite plan utovara 40HQ / više kontejnera.
+  statusWithin: Unutar {code} reference korisnog opterećenja od ≥{payload} t. Iskorištenost kocke i komada po spremniku zahtijevaju plan utovara na razini kartona iz vaše ponude.
+weights:
+  title: Objavljene pakirane težine prema SKU-u
+  introPrefix: standardni SKU-ovi u četiri serije.
+  introWithWeight: SKU-ovi imaju objavljenu težinu pakiranja; za ostalo se potvrđuje na kotaciji. Vage s površinom tkanine i debljinom stjenke — zbog čega Ø 6 × 1,6 m sa 135 kg nadmašuje Ø 7 × 1,2 m većeg promjera sa 130 kg.
+  item: Br. stavke
+  size: Veličina (m)
+  wall: Zid
+  packedWeight: Težina pakiranja
+  carton: Karton (D × Š × V)
+  onRequest: Na upit
+pending:
+  title: Logistički podaci potvrđeni vašom ponudom
+  intro: Gornja tablica objavljuje ono što objavljuje tvornička ponuda. Sljedeća polja su potvrđena po SKU-u u ponudi i planu utovara na razini kartona — nisu procijenjena na ovoj stranici.
+  headers:
+    - Polje
+    - Status
+    - Kako se potvrđuje
+  status: On request
+  rows:
+    - field: Dimenzije kutije (D × Š × V)
+      note: Mjere po SKU kutiji potvrđene su ponudom i planom utovara.
+    - field: Neto težina (N.W.) / Bruto težina (G.W.)
+      note: Objavljena "pakirana težina" nije podijeljena na N.W. i G.W.; oba su potvrđena po SKU-u.
+    - field: MOQ po SKU
+      note: Potvrđeno po SKU-u, količini narudžbe i razini prilagodbe u ponudi.
+    - field: Jedinica po 20GP / 40HQ
+      note: Stvarni broj utovara po SKU-u ovisi o dimenzijama kartona i potvrđenom planu utovara.
+options:
+  title: Mogućnosti pakiranja
+  intro: Pakiranje je specificirano za vaš kanal i dimenzionirano prema spremniku, a ne prema samom proizvodu — kutija u boji koja dodaje 2 cm po strani može koštati punu razinu utovara na stotine kartona.
+  items:
+    - icon: tabler:package
+      title: Standardna kutija za izvoz
+      body: Zadano za veleprodajne i mješovite kontejnerske narudžbe. Težina pakiranja i dimenzije kartona potvrđene su po SKU-u u ponudi.
+    - icon: tabler:palette
+      title: Maloprodajna kutija u boji
+      body: Otisnute kutije u boji s fotografijom proizvoda za police u vrtu; pregledava se po projektu s vašim umjetničkim djelima i imovinom robne marke.
+    - icon: tabler:box
+      title: Karton za e-trgovinu
+      body: Kompaktne poštanske kutije optimizirane za mreže paketa, plus priručnike i viseće oznake pod vašim brendom; prilagođen vašoj logistici.
+planning:
+  title: Učitavanje slijeda planiranja
+  intro: Slijed koji preporučujemo kupcima koji planiraju isporuku iz Qingdaoa.
+  steps:
+    - Ispravite kombinaciju SKU-a i količinu po SKU-u u odnosu na svoju prognozu prodaje
+    - Zatražite težinu pakiranja, neto/bruto težinu i dimenzije kutije po SKU-u iz tvornice
+    - Izračunajte bruto težinu pošiljke i ukupni kub; usporedite s nosivošću i kapacitetom kontejnera
+    - Zatražite od tvornice plan utovara na razini kartona (komada po sloju, kartona po redu, ograničenja slaganja)
+    - Potvrdite oznake otpreme, etikete na kartonu i svu paletu u odredišnom skladištu
+    - Rezervirajte sa svojim otpremnikom prema uvjetima FOB Qingdao i uskladite datum utovara s prekidom plovidbe plovila
+faq:
+  title: Česta pitanja o pakiranju i otpremi
+  items:
+    - q: Koliko bazena stane u jedan spremnik?
+      a: U potpunosti ovisi o kombinaciji SKU-a. Kompaktni bazeni Ø 2 m s pakiranjem od 18,4 kg omogućuju stotine jedinica po težini; Bazeni za događaje od Ø 10 m od 250 kg dopuštaju desetke. Kalkulator u nastavku daje procjenu planiranja na temelju težine; obvezujući odgovor je plan utovara na razini kartona koji dolazi s vašom ponudom.
+    - q: Je li objavljena težina pakiranja bruto težina?
+      a: Ne. Katalog objavljuje jednu brojku "težine pakiranja" po SKU-u iz tvorničke ponude. Nije zasebno objavljena kao neto težina (N.W.) ili bruto težina (G.W.). I dimenzije kartona i plan palete/utovara potvrđuju se prema SKU-u u ponudi.
+    - q: Koje su opcije pakiranja dostupne?
+      a: Standardni izvozni kartoni su zadani. Za programe maloprodaje i e-trgovine, ispisane kutije u boji i kutije za poštanske pošiljke veličine vrtnih maloprodajnih polica ili paketnih mreža mogu se pregledati po projektu, plus priručnici i viseće oznake pod vašim brendom. Težina pakiranja i dimenzije kartona prilagođeni su vašoj logistici.
+    - q: 20GP ili 40HQ — što da rezerviram?
+      a: Budući da su ispuhani bazeni veliki, većina uvoznika dostiže nosivost prije nego što popuni kocku. Upotrijebite 20GP za probnu narudžbu ili uski asortiman, a povećajte se na 40HQ za puni višeserijski program. Konsolidiranje bazena s priborom - ljestvama, pumpama, pješčanim filtrima - u istom kontejneru amortizira teret preko veće vrijednosti tereta.
+related:
+  title: Povezane stranice
+  items:
+    - title: Vodič za utovar kontejnera
+      description: 20GP naspram 40HQ dubinsko planiranje, težine pakiranja i što utječe na opterećenje.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specifikacije bazena
+      description: Svih 48 standardnih SKU-ova s veličinama, zidovima i indikativnim FOB Qingdao cijenama.
+      href: /products/specs
+    - title: Certifikacijski centar
+      description: Objavljeni dokazi ispitivanja, referentni standardi dizajna i opseg certifikacije.
+      href: /certifications
+disclaimer:
+  title: Opseg i odricanje od odgovornosti
+  body: Ova stranica i njezin kalkulator su pomoć pri planiranju. Pakirane težine su objavljene brojke iz tvorničke ponude; kalkulator ih zbraja bez kartona, paleta, nosača ili dodataka i ne provjerava propise o kontejnerima, ograničenja težine na cesti ili ograničenja slaganja. Obvezujuće brojke — neto i bruto težina, dimenzije kutije, komadi po spremniku i redoslijed utovara — potvrđuju se po SKU-u u vašoj ponudi i njenom planu utovara na razini kutije.
+cta:
+  body: Zatražite težinu pakiranja, dimenzije kartona i plan utovara na razini kartona sa svojom FOB ponudom po stavkama.
+  primary: Zatražite ponudu
+ai: 'Inflatable Pool Factory pakiranje i otprema u kontejnerima: ispuhani Drop-Stitch bazeni pakiraju se na 5-10% volumena ekvivalentnih krutih bazena, tako da je pakirana težina uobičajeno ograničenje planiranja. Referenca kontejnera: 20GP oko 33 m³ i nosivosti 21–22 t; 40HQ oko 76 m³ s usporedivom nosivošću. Objavljena pakirana težina nije podijeljena na neto težinu i bruto težinu. Dimenzije kartona, N.W./G.W., MOQ i jedinice po 20GP/40HQ potvrđene su po SKU-u u ponudi i planu utovara na razini kartona; kalkulator na licu mjesta samo je okvir za planiranje koji se temelji na težini. Opcije pakiranja uključuju standardne izvozne kutije, maloprodajne kutije u boji i kutije za e-trgovinu. FOB Qingdao je standardni inkoterm.'

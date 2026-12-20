@@ -1,0 +1,119 @@
+breadcrumb: Pakendamine ja konteinerite saatmine
+meta:
+  title: 'Täispuhutava basseini pakkimine ja kohaletoimetamine: pakitud kaalud, konteineri kalkulaator'
+  description: 'Täispuhutavad basseinipakendid ja konteinerite saatmine: avaldatud pakitud kaalud SKU järgi, 20GP vs 40HQ, kaalupõhine konteineri laadimiskalkulaator ja iga hinnapakkumisega kinnitatud karbi andmed.'
+hero:
+  eyebrow: Pakendamine ja kohaletoimetamine
+  title: Täispuhutava basseini pakendamine ja konteinerite saatmine
+  lead: Avaldatud pakitud kaalud SKU järgi, võrdlus 20GP vs 40HQ ja kaalupõhine konteineri laadimiskalkulaator basseini saadetiste planeerimiseks – igas pakkumises kinnitatakse karbi tasemel andmeid.
+containers:
+  title: 'Konteinerite viide: 20GP vs 40HQ'
+  intro: Tühjendatud Drop-Stitch bassein mahutab ligikaudu 5–10% samaväärse jäigast akrüül- või klaaskiust basseini mahust, seega on tavaliselt oluline planeerimispiirang paki kaal, mitte maht. Allolevad joonised on standardse planeerimise viited; teie ekspediitor kinnitab lõpliku konteineri spetsifikatsiooni.
+  capacity: Maht
+  payload: Kasulik koormus
+  caveatTitle: Paki kaal ei ole brutokaal.
+  caveatBody: Avaldatud "Paki kaal" on pakendatud toote kaal tehase hinnapakkumise lehel. Seda ei avaldata eraldi netokaaluna (N.W.) ega brutokaaluna (G.W.); kinnitage oma hinnapakkumises nii karbi mõõtmed kui ka kaubaaluse/laadimisplaan.
+calculator:
+  title: Konteinerite laadimise kalkulaator
+  intro: 'Kaalupõhine planeerimise raamistik: koostage oma SKU-de segu ja võrrelge selle pakitud kogukaalu konteineri kasuliku koormuse viitega. Kuubiku kasutust ja tükki konteineri kohta ei saa arvutada enne, kui SKU-karbi mõõtmed on kinnitatud – need on teie pakkumises sisalduva kastitasandi laadimisplaaniga kaasas.'
+  containerLegend: 1. Konteiner
+  mixLegend: 2. SKU segu
+  addSku: Lisa SKU
+  selectSku: Valige SKU
+  selectSkuOption: Valige SKU…
+  weightOnRequest: kaal nõudmisel
+  quantity: Kogus
+  removeRow: Eemalda SKU rida
+  estimateTitle: Planeeringu prognoos
+  selectedContainer: valitud konteiner
+  totalWeight: Paki kogukaal
+  utilization: Kasuliku koormuse kasutamine
+  totalUnits: Ühikut kokku
+  cube: Kuubi kasutamine
+  pendingCarton: Karbi andmed on ootel
+  disclaimer: Kaalupõhine hinnang, kasutades ainult avaldatud pakitud kaalusid. See ei hõlma tarvikuid, varukarpe, kaubaaluseid ja kobarat ning see ei ole laadimisplaan. Tükid konteineri ja kuubiku kohta nõuavad tehase laadimisplaanis SKU-karbi mõõtmeid.
+  statusEmpty: Saadetise planeerimiseks lisage SKU-d.
+  statusSelectAll: Valige igas reas SKU või eemaldage tühi rida.
+  errorRows: Iga rida vajab valitud SKU-d. Ilma avaldatud pakikaaluta SKU-d keelatakse ja kinnitatakse hinnapakkumisel.
+  statusExceeds: Hinnanguline paki kaal ületab kasuliku koormuse viiteväärtust ≥{payload} t {code}. Vähendage segu, jagage see konteinerite vahel või küsige 40 HQ / mitme konteineri laadimisplaani.
+  statusWithin: Kasuliku koormuse viite {code} piires ≥{payload} t. Kuubiku kasutus ja tükid konteineri kohta nõuavad teie pakkumisest kastitasandi laadimisplaani.
+weights:
+  title: Avaldatud pakitud kaalud SKU järgi
+  introPrefix: standardsed SKU-d neljas seerias.
+  introWithWeight: SKU-del on avaldatud pakikaal; ülejäänud osas on see noteeringu juures kinnitatud. Kanga pindala ja seina paksusega kaalud — seepärast kaalub Ø 6 × 1,6 m 135 kg juures üles suurema läbimõõduga Ø 7 × 1,2 m 130 kg juures.
+  item: Kauba nr.
+  size: Suurus (m)
+  wall: Müür
+  packedWeight: Paki kaal
+  carton: Karp (P × L × K)
+  onRequest: Taotlusel
+pending:
+  title: Logistikaandmed on kinnitatud teie pakkumisega
+  intro: Ülaltoodud tabelis on avaldatud see, mida tehase hinnapakkumisleht avaldab. Järgmised väljad on pakkumises ja karbitaseme laadimisplaanis SKU-de kaupa kinnitatud – need ei ole sellel lehel hinnangulised.
+  headers:
+    - Põld
+    - Seis
+    - Kuidas seda kinnitatakse
+  status: On request
+  rows:
+    - field: Karbi mõõtmed (P × L × K)
+      note: SKU-karbi mõõtmised on kinnitatud hinnapakkumise ja laadimisplaaniga.
+    - field: Netokaal (N.W.) / Brutokaal (G.W.)
+      note: Avaldatud "Paki kaal" ei ole jagatud N.W. ja G.W.; mõlemad on kinnitatud SKU kohta.
+    - field: MOQ SKU kohta
+      note: Kinnitatud SKU, tellimuse koguse ja pakkumise kohandamise taseme kohta.
+    - field: Ühikut 20GP / 40HQ kohta
+      note: Tegelikud laadimisarvud SKU kohta sõltuvad karbi mõõtmetest ja kinnitatud laadimisplaanist.
+options:
+  title: Pakkimisvalikud
+  intro: Pakendamine on määratud teie kanalile ja selle mõõtmed on kohandatud konteineri, mitte ainult toote suhtes – värviline kast, mis lisab 2 cm ühele küljele, võib maksta sadade kastide kaupa täislaadimise astme.
+  items:
+    - icon: tabler:package
+      title: Standardne ekspordikarp
+      body: Hulgi- ja segakonteinerite tellimuste vaikeseade. Pakendatud kaal ja karbi mõõtmed on hinnapakkumises SKU kohta kinnitatud.
+    - icon: tabler:palette
+      title: Jaemüügi värvikast
+      body: Prinditud värvikarbid tootefotoga aia-jaemüügiriiulitele; iga projekti kohta koos teie kunstiteoste ja brändi varadega.
+    - icon: tabler:box
+      title: E-kaubanduse postipakk
+      body: Kompaktsed postipakid, mis on optimeeritud pakivõrkude jaoks, lisaks juhendid ja riputussildid teie kaubamärgi all; häälestatud teie logistikale.
+planning:
+  title: Laadimise planeerimise jada
+  intro: Järjestus, mida soovitame ostjatele, kes plaanivad basseini saadetist Qingdaost.
+  steps:
+    - Parandage SKU-de kombinatsioon ja kogus SKU-de kohta vastavalt oma müügiprognoosile
+    - Taotlege tehasest pakitud kaalu, neto/brutokaalu ja karbi mõõtmeid SKU kohta
+    - Arvutage saadetise brutomass ja kogukuubik; võrrelda konteineri kasuliku koormuse ja mahutavusega
+    - Küsige tehaselt kastitasandi laadimisplaani (tükid astme kohta, karbid rea kohta, virnastamispiirangud)
+    - Kinnitage oma sihtkoha laost tarnemärgid, karbi märgistus ja kõik kaubaalused
+    - Broneerige oma ekspediitori juures FOB Qingdao tingimused ja viige laadimiskuupäev vastavusse laeva piiranguga
+faq:
+  title: KKK pakkimise ja saatmise kohta
+  items:
+    - q: Mitu basseini mahub ühte konteinerisse?
+      a: See sõltub täielikult SKU segust. Kompaktsed Ø 2 m basseinid 18,4 kg pakendatuna võimaldavad sadu kaaluühikuid; Ø 10 m ürituste basseinid kaaluga 250 kg võimaldavad kümneid. Allolev kalkulaator annab kaalupõhise planeerimisprognoosi; siduv vastus on teie pakkumisega kaasas olev karbitaseme laadimisplaan.
+    - q: Kas avaldatud pakikaal on brutokaal?
+      a: Ei. Kataloogis avaldatakse tehase hinnapakkumise lehel üks arv "Pakendatud kaal" SKU kohta. Seda ei avaldata eraldi netokaaluna (N.W.) ega brutokaaluna (G.W.). Nii karbi mõõtmed kui ka kaubaaluse/laadimisplaan on hinnapakkumises SKU kohta kinnitatud.
+    - q: Millised pakendamisvõimalused on saadaval?
+      a: Vaikimisi on standardsed ekspordikarbid. Jaemüügi- ja e-kaubanduse programmide puhul saab iga projekti kohta üle vaadata prinditud värvilised kastid ja postikarbid, mis on mõeldud aia- ja jaemüügiriiulite või pakivõrkude jaoks, ning juhendid ja riputada sildid teie kaubamärgi alla. Pakendi kaal ja karbi mõõtmed on kohandatud teie logistikale.
+    - q: 20GP või 40HQ – kumba peaksin broneerima?
+      a: Kuna tühjendatud basseinid on tihedad, tabab enamik importijaid kasuliku koorma enne, kui nad kuubiku täidavad. Kasutage proovitellimuse või kitsa sortimendi jaoks 20GP-d ja täieliku mitmeseeria programmi jaoks tõuske 40 peakorterini. Basseinide koondamine tarvikutega – redelid, pumbad, liivafiltrid – samasse konteinerisse amortiseerib veoseid suurema kaubaväärtusega.
+related:
+  title: Seotud lehed
+  items:
+    - title: Konteinerite laadimise juhend
+      description: 20GP vs 40HQ põhjalik planeerimine, pakitud raskused ja see, mis koormust mõjutab.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Basseini tehnilised andmed
+      description: Kõik 48 standardset SKU-d koos suuruste, seinte ja FOB Qingdao soovituslike hindadega.
+      href: /products/specs
+    - title: Sertifitseerimiskeskus
+      description: Avaldatud katsetõendid, projekteerimisstandardid ja sertifitseerimise ulatus.
+      href: /certifications
+disclaimer:
+  title: Ulatus ja lahtiütlus
+  body: See leht ja selle kalkulaator on planeerimise abivahendid. Pakitud kaalud on avaldatud arvud tehase hinnapakkumise lehel; kalkulaator summeerib need ilma pappkastide, kaubaaluste, kobarate või tarvikuteta ega kontrolli konteinerite eeskirju, tee massipiiranguid ega virnastamispiiranguid. Köitmisnäitajad – neto- ja brutokaal, karbi mõõtmed, tükid konteineri kohta ja laadimisjärjestus – on kinnitatud SKU kohta teie pakkumises ja selle kastitasandi laadimisplaanis.
+cta:
+  body: Taotlege pakitud kaalu, karbi mõõtmeid ja kasti tasemel laadimisplaani koos üksikasjaliku FOB-pakkumisega.
+  primary: Küsi pakkumist
+ai: 'Inflatable Pool Factory pakend ja konteinerite saatmine: tühjendatud Drop-Stitch basseinid pakivad 5–10% samaväärsete jäikade basseinide mahust, seega on pakitud kaal tavaline planeerimispiirang. Konteinerite viide: 20GP umbes 33 m³ ja kandevõime 21–22 t; 40HQ umbes 76 m³ võrreldava kandevõimega. Avaldatud pakikaal ei ole jagatud netokaaluks ja brutokaaluks. Karbi mõõtmed, N.W./G.W., MOQ ja ühikud 20GP/40HQ kohta on SKU kohta kinnitatud pakkumises ja kastitasandi laadimisplaanis; kohapealne kalkulaator on ainult kaalupõhine planeerimisraamistik. Pakkimisvõimaluste hulka kuuluvad standardsed ekspordikarbid, jaemüügi värvilised kastid ja e-kaubanduse postikarpi. FOB Qingdao on standardne incoterm.'

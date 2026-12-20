@@ -1,0 +1,119 @@
+breadcrumb: Csomagolás és konténeres szállítás
+meta:
+  title: 'Felfújható medence csomagolása és szállítása: csomagolt súlyok, konténerkalkulátor'
+  description: 'Felfújható medencecsomagolás és konténerszállítás: közzétett csomagolt súlyok SKU szerint, 20GP vs 40HQ referencia, súlyalapú konténerbetöltési kalkulátor és minden árajánlattal megerősített kartonadatok.'
+hero:
+  eyebrow: Csomagolás és szállítás
+  title: Felfújható medencecsomagolás és konténerszállítás
+  lead: Közzé tett csomagolt súlyok SKU szerint, a 20GP vs 40HQ referencia, valamint egy súlyalapú konténerbetöltési kalkulátor a medence szállításának tervezéséhez – minden árajánlatban megerősített kartonszintű adatokkal.
+containers:
+  title: 'Konténer referencia: 20GP vs 40HQ'
+  intro: A leeresztett Drop-Stitch medence térfogatának nagyjából 5–10%-át tölti be egy ekvivalens merev akril vagy üvegszálas medence térfogatának, ezért általában a csomagolt tömeg – nem a térfogat – számít a tervezési korlátnak. Az alábbi ábrák szabványos tervezési referenciák; a szállítmányozója megerősíti a végleges konténerspecifikációt.
+  capacity: Kapacitás
+  payload: Hasznos teher
+  caveatTitle: A csomagolt súly nem bruttó tömeg.
+  caveatBody: A közzétett "Csomagolt tömeg" a csomagolt termék súlya a gyári árajánlatlapról. Nem jelent meg külön nettó tömegként (N.W.) vagy bruttó tömegként (G.W.); erősítse meg árajánlatában mind a kartondoboz méreteit, mind a raklap/rakodási tervet.
+calculator:
+  title: Konténerbetöltési kalkulátor
+  intro: 'Súlyalapú tervezési keret: készítse el SKU-keverékét, és hasonlítsa össze a teljes csomagolt tömegét a konténer hasznos teherreferenciájával. A kockafelhasználást és a konténerenkénti darabszámot nem lehet kiszámítani mindaddig, amíg a SKU kartondobozok méretét meg nem erősítették – ezek az árajánlatban szereplő kartonszintű rakodási tervhez tartoznak.'
+  containerLegend: 1. Konténer
+  mixLegend: 2. SKU mix
+  addSku: Cikkszám hozzáadása
+  selectSku: Válassza ki a cikkszámot
+  selectSkuOption: Válasszon cikkszámot…
+  weightOnRequest: súly kérésre
+  quantity: Mennyiség
+  removeRow: SKU-sor eltávolítása
+  estimateTitle: Tervezési becslés
+  selectedContainer: a kiválasztott tároló
+  totalWeight: Teljes csomagolt tömeg
+  utilization: Hasznos teher kihasználtsága
+  totalUnits: Összesen
+  cube: Kocka felhasználás
+  pendingCarton: Függőben lévő kartonadatok
+  disclaimer: Tömeg alapú becslés, csak közzétett csomagolt tömegek felhasználásával. Nem tartalmazza a tartozékokat, a tartalék kartonokat, a raklapokat és a raklapokat, és nem rakodási terv. A konténerenkénti darabok és a kockák felhasználása megköveteli a gyári rakodási terv SKU-nkénti kartonméreteit.
+  statusEmpty: Adjon hozzá cikkszámokat a szállítmány megtervezéséhez.
+  statusSelectAll: Válasszon ki egy cikkszámot minden sorban, vagy távolítsa el az üres sort.
+  errorRows: Minden sorhoz szükség van egy kiválasztott cikkszámra. A közzétett csomagolt súly nélküli cikkszámok letiltásra kerülnek, és az árajánlatnál megerősítésre kerülnek.
+  statusExceeds: A becsült csomagolt tömeg meghaladja a ≥{payload} t {code} hasznos teherreferenciát. Csökkentse a keveréket, ossza fel konténerek között, vagy kérjen 40 HQ / több konténeres rakodási tervet.
+  statusWithin: A ≥{payload} t {code} hasznos teherreferencián belül. A kockafelhasználás és a konténerenkénti darabszám igényli az árajánlatban szereplő kartonszintű rakodási tervet.
+weights:
+  title: Csomagolt súlyok SKU szerint
+  introPrefix: standard SKU-k négy sorozatban.
+  introWithWeight: Az SKU-knak van közzétett csomagolt súlya; a többinél az idézetnél megerősítik. Súlymérleg szövetfelülettel és falvastagsággal – ezért a Ø 6 × 1,6 m 135 kg-nál nagyobb, mint a nagyobb átmérőjű, Ø 7 × 1,2 m 130 kg-nál.
+  item: Tételszám
+  size: Méret (m)
+  wall: Fal
+  packedWeight: Csomagolt súly
+  carton: Karton (H × Szé × Ma)
+  onRequest: Kérésre
+pending:
+  title: A logisztikai adatok az Ön árajánlatával megerősítve
+  intro: A fenti táblázat azt publikálja, amit a gyári árajánlatlap közöl. A következő mezők SKU-nként megerősítve vannak az árajánlatban és a kartonszintű rakodási tervben – ezen az oldalon nincsenek becsült adatok.
+  headers:
+    - Mező
+    - Állapot
+    - Hogyan erősítik meg
+  status: On request
+  rows:
+    - field: Karton méretei (H × Szé × Ma)
+      note: Az SKU kartondobozonkénti méréseket az árajánlat és a rakodási terv igazolja.
+    - field: Nettó tömeg (N.W.) / Bruttó tömeg (G.W.)
+      note: A közzétett "Csomagolt súly" nincs felosztva N.W. és G.W.; mindkettő SKU-nként megerősített.
+    - field: MOQ cikkszámonként
+      note: SKU, rendelési mennyiség és az árajánlatban szereplő testreszabási szint alapján megerősítve.
+    - field: Egységek per 20GP / 40HQ
+      note: A valós cikkszámonkénti betöltési szám a kartondoboz méretétől és a megerősített betöltési tervtől függ.
+options:
+  title: Csomagolási lehetőségek
+  intro: A csomagolás az Ön csatornájához van megadva, és a tárolóedényhez mérve, nem csak a termékhez viszonyítva – egy színes doboz, amely oldalanként 2 cm-t tesz ki, több száz kartondoboz teljes betöltési szintjébe kerülhet.
+  items:
+    - icon: tabler:package
+      title: Szabványos export kartondoboz
+      body: A nagykereskedelmi és vegyes konténeres rendelések alapértelmezett értéke. A csomagolt súly és a doboz méretei az árajánlatban szereplő cikkszámonként vannak megerősítve.
+    - icon: tabler:palette
+      title: Kiskereskedelmi színdoboz
+      body: Nyomtatott színes dobozok termékfotózással kerti kiskereskedelmi polcokhoz; projektenként felülvizsgálja a műalkotásait és a márkaelemeit.
+    - icon: tabler:box
+      title: E-kereskedelmi levelezőkarton
+      body: Csomagküldő-hálózatokra optimalizált kompakt postai kartondobozok, valamint kézikönyvek és akasztócímkék az Ön márkája alatt; a logisztikára hangolva.
+planning:
+  title: Betöltési tervezési sorrend
+  intro: A sorozat, amelyet a Qingdaoból származó medenceszállítást tervező vásárlóknak ajánlunk.
+  steps:
+    - Javítsa a cikkszám-összetételt és a cikkszámonkénti mennyiséget az értékesítési előrejelzéséhez képest
+    - Csomagolt súly, nettó/bruttó tömeg és karton méretek SKU-nkénti kérése a gyártól
+    - Számítsa ki a szállítmány bruttó tömegét és teljes kockáját; összehasonlítani a konténer hasznos terhelésével és kapacitásával
+    - Kérjen a gyártól kartonszintű rakodási tervet (darab/réteg, kartonok soronként, halmozási korlátok)
+    - Erősítse meg a szállítási jeleket, a kartondobozok címkéit és a raklapozást a cél raktárral
+    - Foglaljon a szállítmányozójánál FOB Qingdao feltételekkel, és igazítsa a berakodás dátumát a hajó határértékéhez
+faq:
+  title: Csomagolás és szállítás GYIK
+  items:
+    - q: Hány medence fér el egy konténerben?
+      a: Ez teljes mértékben az SKU-keveréktől függ. A kompakt, Ø 2 m-es medencék 18,4 kg-os csomagolásban több száz egység tömegét teszik lehetővé; Ø 10 m-es rendezvénymedencék 250 kg-nál több tucatnyit tesznek lehetővé. Az alábbi kalkulátor súlyalapú tervezési becslést ad; a kötelező válasz az árajánlathoz mellékelt kartonszintű berakodási terv.
+    - q: A közzétett csomagolt tömeg a bruttó tömeg?
+      a: Nem. A katalógus egyetlen „Csomagolt tömeg” adatot tesz közzé cikkenként a gyári árajánlatlapról. Nem teszik közzé külön nettó tömegként (N.W.) vagy bruttó tömegként (G.W.). Mind a karton méretei, mind a raklap/rakodási terv SKU-nként megerősítve vannak az árajánlatban.
+    - q: Milyen csomagolási lehetőségek állnak rendelkezésre?
+      a: A szabványos export kartondobozok az alapértelmezettek. Kiskereskedelmi és e-kereskedelmi programok esetén a kerti kiskereskedelmi polcokhoz vagy csomaghálózatokhoz méretezett nyomtatott színes dobozok és kartondobozok áttekinthetők projektenként, valamint a kézikönyvek és a márkanév alatti címkék. A csomagolt súly és a karton méretei az Ön logisztikájához vannak hangolva.
+    - q: 20GP vagy 40HQ – melyiket vegyem le?
+      a: Mivel a leeresztett medencék sűrűn vannak csomagolva, a legtöbb importőr még azelőtt eléri a hasznos terhet, hogy megtöltené a kockát. Használjon 20GP-t próbarendeléshez vagy szűk választékhoz, és lépjen fel a 40HQ-ra a teljes többsorozatú programhoz. A medencék tartozékaival – létrák, szivattyúk, homokszűrők – ugyanabban a konténerben történő összevonása magasabb rakományértékkel amortizálja a fuvart.
+related:
+  title: Kapcsolódó oldalak
+  items:
+    - title: Útmutató a konténerbetöltéshez
+      description: 20GP vs 40HQ tervezés mélyreható, csomagolt súlyok és mi befolyásolja a terhelést.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: A medence specifikációi
+      description: Mind a 48 szabványos cikkszám méretekkel, falakkal és tájékoztató jellegű FOB Qingdao árakkal.
+      href: /products/specs
+    - title: Minősítési központ
+      description: Közzétett vizsgálati bizonyítékok, tervezési referenciaszabványok és tanúsítási hatókör.
+      href: /certifications
+disclaimer:
+  title: Hatály és felelősség kizárása
+  body: Ez az oldal és a kalkulátora tervezési segédlet. A csomagolt súlyok a gyári árajánlatlapon közzétett adatok; a számológép kartondobozok, raklapok, raklapok vagy tartozékok nélkül összesíti azokat, és nem ellenőrzi a konténerszabályokat, az úttömeg-korlátozásokat vagy a halmozási korlátozásokat. A kötési adatok – nettó és bruttó tömeg, karton méretek, darabok konténerenként és a betöltési sorrend – az árajánlatban és annak kartonszintű betöltési tervében SKU-nként meg vannak erősítve.
+cta:
+  body: Kérjen csomagolt súlyokat, kartondobozméreteket és kartonszintű rakodási tervet tételes FOB árajánlatával.
+  primary: Kérjen árajánlatot
+ai: 'Inflatable Pool Factory csomagolás és konténerszállítás: a leeresztett Drop-Stitch medencék az egyenértékű merev medencék térfogatának 5–10%-át teszik ki, ezért a csomagolt súly a szokásos tervezési megkötés. Konténer referencia: 20GP körülbelül 33 m³ és 21–22 t hasznos teher; 40 HQ körülbelül 76 m³, hasonló rakodással. A közzétett csomagolt tömeg nincs felosztva nettó és bruttó tömegre. A kartondoboz méretei, N.W./G.W., MOQ és egységek 20GP/40HQ-nként SKU-nként vannak megerősítve az árajánlatban és a kartonszintű rakodási tervben; a helyszíni számológép csak egy súlyalapú tervezési keretrendszer. A csomagolási lehetőségek közé tartoznak a szabványos export kartondobozok, a kiskereskedelmi színes dobozok és az e-kereskedelmi levelezőkartonok. A FOB Qingdao a standard incoterm.'

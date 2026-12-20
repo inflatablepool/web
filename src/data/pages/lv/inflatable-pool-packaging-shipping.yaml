@@ -1,0 +1,119 @@
+breadcrumb: Iepakojums un konteineru piegāde
+meta:
+  title: 'Piepūšamā baseina iepakojums un piegāde: iepakoti svari, konteineru kalkulators'
+  description: 'Piepūšamā baseina iepakojums un konteineru nosūtīšana: publicēti iepakojuma svari pēc SKU, 20GP un 40HQ atsauce, uz svaru balstīts konteineru iekraušanas kalkulators un kartona kastes dati, kas apstiprināti ar katru cenu.'
+hero:
+  eyebrow: Iepakojums un piegāde
+  title: Piepūšamā baseina iepakošana un konteineru piegāde
+  lead: Publicēti iepakotie svari pēc SKU, 20GP vs 40HQ atsauce un uz svaru balstīts konteineru iekraušanas kalkulators apvienoto sūtījumu plānošanai — ar kartona līmeņa datiem, kas apstiprināti katrā citā piedāvājumā.
+containers:
+  title: 'Konteinera atsauce: 20GP pret 40HQ'
+  intro: Iztukšots Drop-Stitch baseins satur aptuveni 5–10% no līdzvērtīga stingra akrila vai stikla šķiedras baseina tilpuma, tāpēc iepakotas svars, nevis tilpums, parasti ir plānošanas ierobežojums, kas ir svarīgs. Zemāk esošie skaitļi ir standarta plānošanas atsauces; jūsu ekspeditors apstiprina galīgo konteinera specifikāciju.
+  capacity: Ietilpība
+  payload: Lietderīgā slodze
+  caveatTitle: Iesaiņojuma svars nav bruto svars.
+  caveatBody: Publicētais "Iepakojuma svars" ir iepakotās preces svars no rūpnīcas citātu lapas. Tas nav atsevišķi publicēts kā neto svars (N.W.) vai bruto svars (G.W.); savā piedāvājumā apstipriniet gan kartona izmērus, gan paletes/iekraušanas plānu.
+calculator:
+  title: Konteinera iekraušanas kalkulators
+  intro: 'Uz svaru balstīta plānošanas sistēma: izveidojiet savu SKU kombināciju un salīdziniet tā kopējo iepakoto svaru ar konteinera kravnesības atsauci. Kuba izlietojumu un gabalus uz konteineru nevar aprēķināt, kamēr nav apstiprināti katras SKU kartona kastes izmēri — tie ir pievienoti jūsu piedāvājumā iekļautajam kartona līmeņa iekraušanas plānam.'
+  containerLegend: 1. Konteiners
+  mixLegend: 2. SKU maisījums
+  addSku: Pievienot SKU
+  selectSku: Atlasiet SKU
+  selectSkuOption: Atlasiet SKU…
+  weightOnRequest: svars pēc pieprasījuma
+  quantity: Daudzums
+  removeRow: Noņemt SKU rindu
+  estimateTitle: Plānošanas tāme
+  selectedContainer: izvēlētais konteiners
+  totalWeight: Kopējais iepakojuma svars
+  utilization: Lielās slodzes izmantošana
+  totalUnits: Vienības kopā
+  cube: Kuba izmantošana
+  pendingCarton: Gaida datus par kartona kārbām
+  disclaimer: Uz svaru balstīts aprēķins, izmantojot tikai publicētos iepakoto svarus. Tas neietver piederumus, rezerves kartona kārbas, paletes un paletes, un tas nav iekraušanas plāns. Vienam konteineram un kubam ir nepieciešami katras SKU kartona kastes izmēri rūpnīcas iekraušanas plānā.
+  statusEmpty: Pievienojiet SKU, lai plānotu sūtījumu.
+  statusSelectAll: Katrā rindā atlasiet SKU vai noņemiet tukšo rindu.
+  errorRows: Katrā rindā ir nepieciešams atlasītais SKU. SKU bez publicēta iepakojuma svara tiek atspējoti un apstiprināti piedāvājumā.
+  statusExceeds: Aptuvenais iepakojuma svars pārsniedz ≥{payload} t {code} lietderīgās kravas atsauci. Samaziniet maisījumu, sadaliet to pa konteineriem vai pieprasiet 40HQ/vairāku konteineru iekraušanas plānu.
+  statusWithin: Atsauces {code} ietvaros ≥{payload} t. Kuba izmantošanai un gabaliem vienā konteinerā ir nepieciešams kartona līmeņa iekraušanas plāns no jūsu piedāvājuma.
+weights:
+  title: Publicēti iepakotie svari pēc SKU
+  introPrefix: standarta SKU četrās sērijās.
+  introWithWeight: SKU ir publicēts iepakojuma svars; pārējā daļā tas ir apstiprināts citātā. Svari ar auduma laukumu un sieniņu biezumu — tāpēc Ø 6 × 1,6 m pie 135 kg atsver lielāka diametra Ø 7 × 1,2 m pie 130 kg.
+  item: Preces Nr.
+  size: Izmērs (m)
+  wall: Siena
+  packedWeight: Iesaiņojuma svars
+  carton: Kartona kārba (G × P × A)
+  onRequest: Pēc pieprasījuma
+pending:
+  title: Loģistikas dati apstiprināti ar jūsu citātu
+  intro: Augšējā tabulā ir publicēts rūpnīcas citātu lapas saturs. Tālāk norādītie lauki ir apstiprināti katram SKU piedāvājumā un kartona līmeņa iekraušanas plānā — šajā lapā tie nav aprēķināti.
+  headers:
+    - Lauks
+    - Statuss
+    - Kā tas tiek apstiprināts
+  status: On request
+  rows:
+    - field: Kartona izmēri (G × P × A)
+      note: Pa SKU kartona kastītes mērījumi ir apstiprināti ar piedāvājuma un iekraušanas plānu.
+    - field: Neto svars (N.W.) / Bruto svars (G.W.)
+      note: Publicētais "Iepakojuma svars" nav sadalīts N.W. un G.W.; abi ir apstiprināti pēc SKU.
+    - field: MOQ par SKU
+      note: Apstiprināts pēc SKU, pasūtījuma daudzuma un pielāgošanas līmeņa piedāvājumā.
+    - field: Vienības uz 20GP/40HQ
+      note: Reālais SKU iekraušanas skaits ir atkarīgs no kartona kārbas izmēriem un apstiprinātā iekraušanas plāna.
+options:
+  title: Iepakojuma iespējas
+  intro: Iepakojums ir norādīts jūsu kanālam, un tā izmēri ir pielāgoti konteineram, nevis produktam atsevišķi — krāsaina kaste, kas katrai pusei pievieno 2 cm, var maksāt pilnu iekraušanas pakāpi simtiem kartona kastīšu.
+  items:
+    - icon: tabler:package
+      title: Standarta eksporta kartons
+      body: Noklusējums vairumtirdzniecības un jauktu konteineru pasūtījumiem. Iepakojuma svars un kartona izmēri ir apstiprināti piedāvājumā katram SKU.
+    - icon: tabler:palette
+      title: Mazumtirdzniecības krāsu kaste
+      body: Drukātas krāsu kastes ar preču fotogrāfijām dārza mazumtirdzniecības plauktiem; pārskatīts katram projektam ar jūsu mākslas darbu un zīmola līdzekļiem.
+    - icon: tabler:box
+      title: E-komercijas pasta kastīte
+      body: Kompaktās pasta sūtījumu kastes, kas optimizētas pakomātu tīkliem, kā arī rokasgrāmatas un piekarināmas birkas ar jūsu zīmolu; pielāgota jūsu loģistikai.
+planning:
+  title: Ielādes plānošanas secība
+  intro: Secība, ko mēs iesakām pircējiem, kuri plāno baseina sūtījumu no Qingdao.
+  steps:
+    - Izlabojiet SKU kombināciju un daudzumu katrai SKU atbilstoši pārdošanas prognozei
+    - Pieprasīt rūpnīcā iepakojuma svaru, neto/bruto svaru un kartona izmērus katram SKU
+    - Aprēķināt sūtījuma bruto svaru un kopējo kubu; salīdzināt ar konteinera kravnesību un ietilpību
+    - Pieprasiet rūpnīcai kartona līmeņa iekraušanas plānu (gab. vienā līmenī, kartona kastes vienā rindā, kraušanas ierobežojumi)
+    - Apstipriniet nosūtīšanas atzīmes, kartona kastes marķējumu un jebkuru palešu novietošanu savā galamērķa noliktavā
+    - Rezervējiet pie sava ekspeditora par FOB Qingdao noteikumiem un saskaņojiet iekraušanas datumu ar kuģa pārtraukšanu
+faq:
+  title: Bieži uzdotie jautājumi par iepakošanu un piegādi
+  items:
+    - q: Cik baseinu ietilpst vienā konteinerā?
+      a: Tas pilnībā ir atkarīgs no SKU kombinācijas. Kompakti Ø 2 m baseini ar 18,4 kg iesaiņojumu pieļauj simtiem vienību pēc svara; Ø 10 m pasākumu baseini ar 250 kg pieļauj desmitiem. Tālāk redzamais kalkulators sniedz uz svaru balstītu plānošanas aprēķinu; saistošā atbilde ir kastes līmeņa iekraušanas plāns, kas ir pievienots jūsu piedāvājumam.
+    - q: Vai publicētais iepakojuma svars ir bruto svars?
+      a: Nē. Katalogā tiek publicēts viens skaitlis “Iesaiņojuma svars” katram SKU no rūpnīcas citātu lapas. Tas nav atsevišķi publicēts kā neto svars (N.W.) vai bruto svars (G.W.). Gan kartona kastes izmēri, gan paletes/iekraušanas plāns ir apstiprināti piedāvājumā katram SKU.
+    - q: Kādas iepakošanas iespējas ir pieejamas?
+      a: Noklusējums ir standarta eksporta kartona kastes. Mazumtirdzniecības un e-komercijas programmām katrā projektā var pārskatīt drukātas krāsainas kastes un pasta kastītes, kas piemērotas dārza mazumtirdzniecības plauktiem vai paku tīkliem, kā arī rokasgrāmatas un piekarināt birkas zem jūsu zīmola. Iepakojuma svars un kartona izmēri ir pielāgoti jūsu loģistikai.
+    - q: 20GP vai 40HQ — kuru man vajadzētu rezervēt?
+      a: Tā kā deflācijas baseini ir blīvi, lielākā daļa importētāju sasniedz lietderīgo kravu, pirms tie piepilda kubu. Izmantojiet 20GP izmēģinājuma pasūtījumam vai šauram sortimentam un palieliniet līdz 40HQ pilnai daudzsēriju programmai. Baseinu apvienošana ar piederumiem — kāpnēm, sūkņiem, smilšu filtriem — vienā konteinerā amortizē kravu ar lielāku kravas vērtību.
+related:
+  title: Saistītās lapas
+  items:
+    - title: Konteinera iekraušanas rokasgrāmata
+      description: 20GP pret 40HQ padziļināta plānošana, iepakotie svari un tas, kas ietekmē slodzi.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Baseina specifikācijas
+      description: Visi 48 standarta SKU ar izmēriem, sienām un orientējošām FOB Qingdao cenām.
+      href: /products/specs
+    - title: Sertifikācijas centrs
+      description: Publicēti testu pierādījumi, projektēšanas atsauces standarti un sertifikācijas joma.
+      href: /certifications
+disclaimer:
+  title: Darbības joma un atruna
+  body: Šī lapa un tās kalkulators ir plānošanas palīglīdzekļi. Iepakotie svari ir publicēti skaitļi no rūpnīcas citātu lapas; kalkulators tos summē bez kartona kārbām, paletēm, paklājiem vai piederumiem un nepārbauda konteineru noteikumus, ceļa svara ierobežojumus vai kraušanas ierobežojumus. Iesiešanas skaitļi — neto un bruto svars, kartona kārbas izmēri, gabali vienā konteinerā un iekraušanas secība — ir apstiprināti katram SKU jūsu piedāvājumā un tā kartona līmeņa iekraušanas plānā.
+cta:
+  body: Pieprasiet iepakoto svaru, kartona izmērus un kartona līmeņa iekraušanas plānu ar savu detalizēto FOB piedāvājumu.
+  primary: Pieprasiet citātu
+ai: 'Inflatable Pool Factory iepakojums un konteineru nosūtīšana: deflācijas Drop-Stitch baseini iepako 5–10% no līdzvērtīgu cieto baseinu tilpuma, tāpēc iepakotas svars ir parasts plānošanas ierobežojums. Konteinera atsauce: 20GP aptuveni 33 m³ un 21–22 t kravnesība; 40HQ apmēram 76 m³ ar salīdzināmu kravnesību. Publicētais iepakojuma svars nav sadalīts neto svarā un bruto svarā. Kartona izmēri, N.W./G.W., MOQ un vienības uz 20GP/40HQ ir apstiprināti katram SKU piedāvājumā un kartona līmeņa iekraušanas plānā; uz vietas esošais kalkulators ir tikai uz svaru balstīta plānošanas sistēma. Iepakošanas iespējas ietver standarta eksporta kartona kastes, mazumtirdzniecības krāsu kastes un e-komercijas pasta kastītes. FOB Qingdao ir standarta inkoterms.'

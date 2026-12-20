@@ -1,0 +1,119 @@
+breadcrumb: Pengemasan & Pengiriman Kontainer
+meta:
+  title: 'Pembungkusan & Pengiriman Kolam Tiup: Anak Timbangan yang Dikemas, Kalkulator Kontainer'
+  description: 'Pengemasan kolam tiup dan pengiriman kontainer: publikasi bobot kemasan berdasarkan SKU, referensi 20GP vs 40HQ, kalkulator pemuatan kontainer berdasarkan berat, dan data karton dikonfirmasi dengan setiap kutipan.'
+hero:
+  eyebrow: Pengemasan & Pengiriman
+  title: Pengemasan Kolam Tiup & Pengiriman Kontainer
+  lead: Mempublikasikan bobot kemasan berdasarkan SKU, referensi 20GP vs 40HQ, dan kalkulator pemuatan kontainer berdasarkan berat untuk merencanakan pengiriman kumpulan — dengan data tingkat karton dikonfirmasi di setiap kutipan.
+containers:
+  title: 'Referensi kontainer: 20GP vs 40HQ'
+  intro: Kolam Drop-Stitch yang kempes dikemas sekitar 5–10% volume kolam akrilik atau fiberglass kaku yang setara, sehingga berat kemasan — bukan volume — biasanya menjadi kendala perencanaan yang penting. Gambar di bawah ini merupakan acuan standar perencanaan; pengirim Anda mengonfirmasi spesifikasi kontainer akhir.
+  capacity: Kapasitas
+  payload: Muatan
+  caveatTitle: Berat yang dikemas bukanlah berat kotor.
+  caveatBody: '"Berat kemasan" yang dipublikasikan adalah berat produk yang dikemas dari lembar penawaran pabrik. Ini tidak diterbitkan secara terpisah sebagai berat bersih (N.W.) atau berat kotor (G.W.); konfirmasikan keduanya, dimensi karton dan rencana palet/pemuatan dalam penawaran Anda.'
+calculator:
+  title: Kalkulator pemuatan kontainer
+  intro: 'Kerangka perencanaan berbasis berat: buat campuran SKU Anda dan bandingkan total berat yang dikemas dengan referensi muatan kontainer. Pemanfaatan kubus dan potongan per kontainer tidak dapat dihitung sampai dimensi karton per SKU dikonfirmasi — dimensi tersebut disertakan dengan rencana pemuatan tingkat karton dalam penawaran Anda.'
+  containerLegend: 1. Wadah
+  mixLegend: 2. Campuran SKU
+  addSku: Tambahkan SKU
+  selectSku: Pilih SKU
+  selectSkuOption: Pilih SKU…
+  weightOnRequest: berat berdasarkan permintaan
+  quantity: Jumlah
+  removeRow: Hapus baris SKU
+  estimateTitle: Perkiraan perencanaan
+  selectedContainer: wadah yang dipilih
+  totalWeight: Total berat kemasan
+  utilization: Pemanfaatan muatan
+  totalUnits: Jumlah unit
+  cube: Pemanfaatan kubus
+  pendingCarton: Data karton tertunda
+  disclaimer: Estimasi berdasarkan berat badan hanya menggunakan berat kemasan yang dipublikasikan. Ini tidak termasuk aksesori, karton cadangan, palet, dan dunnage, dan ini bukan rencana pemuatan. Pemanfaatan potongan per kontainer dan kubus memerlukan dimensi karton per SKU dari rencana pemuatan pabrik.
+  statusEmpty: Tambahkan SKU untuk merencanakan pengiriman.
+  statusSelectAll: Pilih SKU di setiap baris, atau hapus baris kosong.
+  errorRows: Setiap baris memerlukan SKU yang dipilih. SKU tanpa bobot kemasan yang dipublikasikan dinonaktifkan dan dikonfirmasi pada saat penawaran harga.
+  statusExceeds: Perkiraan berat kemasan melebihi referensi muatan ≥{payload} t {code}. Kurangi campurannya, bagi ke dalam kontainer, atau minta rencana pemuatan 40HQ / multikontainer.
+  statusWithin: Dalam referensi payload {code} ≥{payload} t. Pemanfaatan kubus dan potongan per kontainer memerlukan rencana pemuatan tingkat karton dari penawaran Anda.
+weights:
+  title: Menerbitkan anak timbangan yang dikemas berdasarkan SKU
+  introPrefix: SKU standar di empat seri.
+  introWithWeight: SKU memiliki bobot kemasan yang dipublikasikan; selebihnya dikonfirmasi pada kutipan. Timbangan berat dengan luas kain dan ketebalan dinding — itulah sebabnya Ø 6 × 1,6 m dengan berat 135 kg lebih besar daripada timbangan berdiameter lebih besar Ø 7 × 1,2 m dengan berat 130 kg.
+  item: Nomor Barang.
+  size: Ukuran (m)
+  wall: Dinding
+  packedWeight: Berat kemasan
+  carton: Karton (P × L × T)
+  onRequest: Berdasarkan permintaan
+pending:
+  title: Data logistik dikonfirmasi dengan penawaran harga Anda
+  intro: Tabel di atas mempublikasikan apa yang diterbitkan oleh lembar kutipan pabrik. Bidang berikut dikonfirmasi per SKU dalam penawaran dan rencana pemuatan tingkat karton — bidang tersebut tidak diperkirakan di halaman ini.
+  headers:
+    - Lapangan
+    - Statusnya
+    - Bagaimana hal itu dikonfirmasi
+  status: On request
+  rows:
+    - field: Dimensi karton (P × L × T)
+      note: Pengukuran karton per SKU dikonfirmasi dengan kutipan dan rencana pemuatan.
+    - field: Berat bersih (N.W.) / Berat kotor (G.W.)
+      note: '"Berat kemasan" yang diterbitkan tidak dibagi menjadi N.W. dan GW; keduanya dikonfirmasi per SKU.'
+    - field: MOQ per SKU
+      note: Dikonfirmasi per SKU, jumlah pesanan, dan tingkat penyesuaian dalam penawaran.
+    - field: Unit per 20GP / 40HQ
+      note: Jumlah pemuatan nyata per SKU bergantung pada dimensi karton dan rencana pemuatan yang dikonfirmasi.
+options:
+  title: Opsi pengemasan
+  intro: Kemasan ditentukan untuk saluran Anda dan dimensinya disesuaikan dengan wadahnya, bukan berdasarkan produknya saja — kotak warna yang menambah 2 cm per sisi dapat dikenakan biaya pemuatan tingkat penuh dalam ratusan karton.
+  items:
+    - icon: tabler:package
+      title: Karton standar ekspor
+      body: Default untuk pesanan grosir dan kontainer campuran. Berat kemasan dan dimensi karton dikonfirmasi per SKU dalam kutipan.
+    - icon: tabler:palette
+      title: Kotak warna eceran
+      body: Kotak warna yang dicetak dengan fotografi produk untuk rak ritel taman; ditinjau per proyek dengan karya seni dan aset merek Anda.
+    - icon: tabler:box
+      title: Karton surat e-niaga
+      body: Karton surat kompak yang dioptimalkan untuk jaringan parsel, ditambah manual dan tag hang dengan merek Anda; disesuaikan dengan logistik Anda.
+planning:
+  title: Memuat urutan perencanaan
+  intro: Urutan yang kami rekomendasikan kepada pembeli yang merencanakan pengiriman gabungan dari Qingdao.
+  steps:
+    - Perbaiki campuran SKU dan kuantitas per SKU dengan perkiraan penjualan Anda
+    - Minta berat kemasan, berat bersih/kotor, dan dimensi karton per SKU dari pabrik
+    - Hitung berat kotor kiriman dan total kubus; bandingkan dengan muatan dan kapasitas kontainer
+    - Tanyakan kepada pabrik mengenai rencana pemuatan tingkat karton (potongan per tingkat, karton per baris, batas penumpukan)
+    - Konfirmasikan tanda pengiriman, pelabelan karton, dan paletisasi apa pun dengan gudang tujuan Anda
+    - Pesan dengan perusahaan ekspedisi Anda sesuai ketentuan FOB Qingdao dan sesuaikan tanggal pemuatan dengan batas waktu pengiriman
+faq:
+  title: FAQ pengemasan & pengiriman
+  items:
+    - q: Berapa banyak kolam yang dapat ditampung dalam satu wadah?
+      a: Tergantung sepenuhnya pada campuran SKU. Kolam kompak berukuran Ø 2 m dengan berat 18,4 kg memungkinkan ratusan unit berdasarkan berat; Ø Kolam acara 10 m dengan berat 250 kg memungkinkan lusinan. Kalkulator di bawah ini memberikan perkiraan perencanaan berdasarkan berat; jawaban yang mengikat adalah rencana pemuatan tingkat karton yang disertakan dengan penawaran Anda.
+    - q: Apakah berat kemasan yang dipublikasikan merupakan berat kotor?
+      a: Tidak. Katalog menerbitkan satu angka "Berat kemasan" per SKU dari lembar penawaran pabrik. Ini tidak diterbitkan secara terpisah sebagai berat bersih (N.W.) atau berat kotor (G.W.). Baik dimensi karton maupun palet/rencana pemuatan dikonfirmasi per SKU dalam penawaran.
+    - q: Pilihan kemasan apa saja yang tersedia?
+      a: Karton ekspor standar adalah default. Untuk program ritel dan e-commerce, kotak warna cetak dan karton surat berukuran untuk rak ritel taman atau jaringan parsel dapat ditinjau per proyek, ditambah manual dan label gantung di bawah merek Anda. Berat kemasan dan dimensi karton disesuaikan dengan logistik Anda.
+    - q: 20GP atau 40HQ — mana yang harus saya pesan?
+      a: Karena kumpulan kolam yang kempes padat, sebagian besar importir mencapai muatan sebelum mereka mengisi kubus tersebut. Gunakan 20GP untuk pesanan percobaan atau pilihan terbatas, dan tingkatkan hingga 40HQ untuk program multi-seri penuh. Menggabungkan kumpulan dengan aksesori — tangga, pompa, filter pasir — dalam wadah yang sama mengamortisasi pengangkutan dengan nilai kargo yang lebih tinggi.
+related:
+  title: Halaman terkait
+  items:
+    - title: Panduan Pemuatan Kontainer
+      description: Perencanaan 20GP vs 40HQ secara mendalam, bobot yang dikemas, dan apa yang memengaruhi beban.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Spesifikasi kolam
+      description: Semua 48 SKU standar dengan ukuran, dinding, dan harga indikatif FOB Qingdao.
+      href: /products/specs
+    - title: Pusat sertifikasi
+      description: Bukti pengujian yang dipublikasikan, standar referensi desain, dan ruang lingkup sertifikasi.
+      href: /certifications
+disclaimer:
+  title: Cakupan dan penafian
+  body: Halaman ini dan kalkulatornya merupakan alat bantu perencanaan. Bobot yang dikemas adalah angka yang diterbitkan dari lembar kutipan pabrik; kalkulator menjumlahkannya tanpa karton, palet, dunnage atau aksesori dan tidak memverifikasi peraturan kontainer, batas berat jalan atau batasan penumpukan. Angka pengikatan — berat bersih dan kotor, dimensi karton, potongan per kontainer, dan urutan pemuatan — dikonfirmasi per SKU dalam penawaran Anda dan rencana pemuatan tingkat kartonnya.
+cta:
+  body: Minta berat kemasan, dimensi karton, dan rencana pemuatan tingkat karton dengan penawaran FOB terperinci Anda.
+  primary: Minta Penawaran
+ai: 'Pengemasan Inflatable Pool Factory dan pengiriman kontainer: kumpulan Drop-Stitch yang kempes dikemas dengan volume 5–10% dari volume kumpulan kaku yang setara, sehingga berat kemasan merupakan kendala perencanaan yang biasa. Referensi kontainer: 20GP sekitar 33 m³ dan muatan 21–22 t; 40HQ sekitar 76 m³ dengan muatan yang sebanding. Berat kemasan yang dipublikasikan tidak dibagi menjadi berat bersih dan berat kotor. Dimensi karton, N.W./G.W., MOQ dan unit per 20GP/40HQ dikonfirmasi per SKU dalam penawaran dan rencana pemuatan tingkat karton; kalkulator di tempat hanya merupakan kerangka perencanaan berdasarkan berat badan. Opsi pengemasan mencakup karton standar ekspor, kotak warna ritel, dan karton surat e-niaga. FOB Qingdao adalah incoterm standar.'

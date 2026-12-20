@@ -1,0 +1,123 @@
+breadcrumb: Ambalajlama ve Konteyner Gönderimi
+meta:
+  title: 'Şişme Havuz Paketleme ve Nakliye: Paketlenmiş Ağırlıklar, Konteyner Hesaplayıcı'
+  description: "Şişme havuz ambalajı ve konteyner nakliyesi: SKU'ya göre yayınlanmış ambalajlı ağırlıklar, 20GP ve 40HQ referansı, ağırlığa dayalı konteyner yükleme hesaplayıcısı ve her fiyat teklifiyle onaylanan karton verileri."
+hero:
+  eyebrow: Paketleme ve Gönderim
+  title: Şişme Havuz Paketleme ve Konteyner Nakliyesi
+  lead: SKU'ya göre paketlenmiş ağırlıklar, 20GP ve 40HQ referansı ve havuz sevkiyatlarını planlamak için ağırlığa dayalı bir konteyner yükleme hesaplayıcısı yayınlandı; her teklifte karton düzeyindeki veriler onaylandı.
+containers:
+  title: 'Konteyner referansı: 20GP ve 40HQ'
+  intro: Sönük bir Drop-Stitch havuz, eşdeğer bir sert akrilik veya fiberglas havuzun hacminin kabaca %5-10'unu paketler, dolayısıyla önemli olan planlama kısıtlaması genellikle hacim değil, paket ağırlığıdır. Aşağıdaki şekiller standart planlama referanslarıdır; Nakliyeciniz son konteyner spesifikasyonunu onaylar.
+  capacity: Kapasite
+  payload: Yük
+  caveatTitle: Paketlenmiş ağırlık brüt ağırlık değildir.
+  caveatBody: Yayınlanan "Paketlenmiş ağırlık", paketlenmiş ürünün fabrika teklif sayfasındaki ağırlığıdır. Net ağırlık (N.W.) veya brüt ağırlık (G.W.) olarak ayrı ayrı yayınlanmaz; Teklifinizdeki karton boyutlarını ve palet/yükleme planını onaylayın.
+calculator:
+  title: Konteyner yükleme hesaplayıcısı
+  intro: 'Ağırlığa dayalı planlama çerçevesi: SKU karışımınızı oluşturun ve toplam paketlenmiş ağırlığını konteyner yük referansıyla karşılaştırın. Küp kullanımı ve kap başına parça sayısı, SKU başına karton boyutları onaylanana kadar hesaplanamaz; bunlar teklifinizde karton düzeyinde yükleme planıyla birlikte gelir.'
+  containerLegend: 1. Konteyner
+  mixLegend: 2. SKU karışımı
+  addSku: SKU'yu ekle
+  selectSku: SKU'yu seçin
+  selectSkuOption: Bir SKU seçin…
+  weightOnRequest: ağırlık istek üzerine
+  quantity: Miktar
+  removeRow: SKU satırını kaldır
+  estimateTitle: Planlama tahmini
+  selectedContainer: seçili kapsayıcı
+  totalWeight: Toplam paketlenmiş ağırlık
+  utilization: Yük kullanımı
+  totalUnits: Toplam birim
+  cube: Küp kullanımı
+  pendingCarton: Karton verileri bekleniyor
+  disclaimer: Yalnızca yayınlanmış paketlenmiş ağırlıkları kullanan ağırlığa dayalı tahmin. Aksesuarları, yedek kartonları, paletleri ve destek malzemelerini kapsamaz ve bir yükleme planı değildir. Konteyner başına adet ve küp kullanımı, fabrika yükleme planındaki SKU başına karton boyutlarını gerektirir.
+  statusEmpty: Gönderiyi planlamak için SKU'ları ekleyin.
+  statusSelectAll: Her satırda bir SKU seçin veya boş satırı kaldırın.
+  errorRows: Her satırın seçilmiş bir SKU'ya ihtiyacı vardır. Yayınlanmış paketlenmiş ağırlığı olmayan SKU'lar devre dışı bırakılır ve teklif sırasında onaylanır.
+  statusExceeds: Tahmini paket ağırlığı, ≥{yük} t {kod} yük referansını aşıyor. Karışımı azaltın, konteynerlere bölün veya 40HQ / çok konteynerli yükleme planı isteyin.
+  statusWithin: ≥{payload} t'lik {code} yük referansı dahilinde. Küp kullanımı ve kap başına adet, teklifinizdeki karton düzeyinde yükleme planı gerektirir.
+weights:
+  title: |-
+    SKU'ya göre paketlenmiş ağırlıklar yayınlandı
+    Dört serideki
+  introPrefix: standart SKU'lar.
+  introWithWeight: SKU'ların yayınlanmış bir paketlenmiş ağırlığı vardır; geri kalanı için teklifte onaylanmıştır. Kumaş alanına ve et kalınlığına sahip ağırlık terazileri; bu nedenle 135 kg'da Ø 6 × 1,6 m, 130 kg'da daha büyük çaplı Ø 7 × 1,2 m'den daha ağır basar.
+  item: Ürün No.
+  size: Boyut (m)
+  wall: Duvar
+  packedWeight: Paketlenmiş ağırlık
+  carton: Karton (U × G × Y)
+  onRequest: İstek üzerine
+pending:
+  title: Lojistik verileri teklifinizle onaylandı
+  intro: Yukarıdaki tablo fabrika teklif sayfasında yayınlananları yayınlamaktadır. Aşağıdaki alanlar, teklifte ve karton düzeyinde yükleme planında SKU başına onaylanmıştır; bunlar bu sayfada tahmin edilmemiştir.
+  headers:
+    - Alan
+    - Durum
+    - Nasıl onaylandı?
+  status: On request
+  rows:
+    - field: Karton boyutları (U × G × Y)
+      note: SKU başına karton ölçümleri teklif ve yükleme planıyla onaylanır.
+    - field: Net ağırlık (N.W.) / Brüt ağırlık (G.W.)
+      note: |-
+        Yayınlanan "Paketli ağırlık" N.W.'ye bölünmemiştir. ve G.W.; her ikisi de SKU başına onaylanmıştır.
+        SKU başına
+    - field: Adedi
+      note: Teklifteki SKU, sipariş miktarı ve özelleştirme düzeyine göre onaylandı.
+    - field: 20GP / 40HQ başına birim
+      note: SKU başına gerçek yükleme sayıları, karton boyutlarına ve onaylanmış yükleme planına bağlıdır.
+options:
+  title: Paketleme seçenekleri
+  intro: Ambalaj, kanalınız için belirlenir ve yalnızca ürüne göre değil, konteynere göre boyutlandırılır; her tarafa 2 cm ekleyen bir renk kutusu, yüzlerce kartonda tam bir yükleme katmanına mal olabilir.
+  items:
+    - icon: tabler:package
+      title: Standart ihracat kartonu
+      body: Toptan ve karışık konteyner siparişleri için varsayılan. Paketlenmiş ağırlık ve karton boyutları, teklifte SKU'ya göre onaylanır.
+    - icon: tabler:palette
+      title: Perakende renk kutusu
+      body: Bahçe-perakende rafları için ürün fotoğraflı baskılı renkli kutular; sanat eserleriniz ve marka varlıklarınızla birlikte proje başına incelenir.
+    - icon: tabler:box
+      title: E-ticaret posta kutusu
+      body: Koli ağları için optimize edilmiş kompakt posta kartonları, ayrıca markanız altında kılavuzlar ve askılı etiketler; Lojistiğinize göre ayarlandı.
+planning:
+  title: Planlama sırası yükleniyor
+  intro: Qingdao'dan havuz sevkiyatı planlayan alıcılara önerdiğimiz sıra.
+  steps:
+    - Satış tahmininize göre SKU karışımını ve SKU başına miktarı düzeltin
+    - Fabrikadan SKU'ya göre paketlenmiş ağırlık, net/brüt ağırlık ve karton boyutlarını isteyin
+    - Gönderinin brüt ağırlığını ve toplam küpünü hesaplayın; konteyner yükü ve kapasitesiyle karşılaştırın
+    - Fabrikadan karton düzeyinde bir yükleme planı isteyin (katman başına parça, sıra başına karton, istifleme sınırları)
+    - Gönderi işaretlerini, karton etiketlemeyi ve tüm paletleme işlemlerini varış deponuzla onaylayın
+    - Nakliyecinizle FOB Qingdao şartlarına göre rezervasyon yapın ve yükleme tarihini gemi kesintisine göre ayarlayın
+faq:
+  title: Paketleme ve gönderimle ilgili SSS
+  items:
+    - q: Bir konteynere kaç havuz sığar?
+      a: Tamamen SKU karışımına bağlıdır. 18,4 kg'lık paketteki kompakt Ø 2 m havuzlar, ağırlıkça yüzlerce üniteye izin verir; Ø 10 m'lik 250 kg'lık onlarca etkinlik havuzuna olanak sağlar. Aşağıdaki hesaplayıcı, ağırlığa dayalı bir planlama tahmini verir; bağlayıcı cevap, teklifinizle birlikte gelen karton düzeyinde yükleme planıdır.
+    - q: Yayınlanan paketli ağırlık brüt ağırlık mıdır?
+      a: Hayır. Katalog, fabrika teklif sayfasından SKU başına tek bir "Paketli ağırlık" rakamı yayınlar. Net ağırlık (N.W.) veya brüt ağırlık (G.W.) olarak ayrı ayrı yayınlanmaz. Hem karton boyutları hem de palet/yükleme planı, teklifte SKU başına doğrulanır.
+    - q: Hangi paketleme seçenekleri mevcut?
+      a: Standart ihracat kartonları varsayılandır. Perakende ve e-ticaret programları için, bahçe-perakende rafları veya paket ağları için boyutlandırılmış baskılı renkli kutular ve posta kartonları, projeye göre incelenebilir, ayrıca markanız altındaki kılavuzlar ve askılı etiketler de incelenebilir. Paketlenmiş ağırlık ve karton boyutları lojistiğinize göre ayarlanır.
+    - q: 20GP veya 40HQ — hangisinden rezervasyon yapmalıyım?
+      a: Söndürülmüş havuzlar yoğun olduğundan çoğu ithalatçı küpü doldurmadan önce yüke ulaşır. Deneme siparişi veya dar bir ürün yelpazesi için 20GP kullanın ve tam bir çoklu seri program için 40HQ'ya çıkın. Havuzları merdivenler, pompalar, kum filtreleri gibi aksesuarlarla aynı konteynerde birleştirmek, navlunu daha yüksek bir kargo değeri üzerinden amorti eder.
+related:
+  title: İlgili sayfalar
+  items:
+    - title: Konteyner Yükleme Kılavuzu
+      description: 20GP ile 40HQ'nun derinlemesine planlaması, paketlenmiş ağırlıklar ve yükü neyin etkilediği.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Havuz özellikleri
+      description: Boyutları, duvarları ve gösterge niteliğindeki FOB Qingdao fiyatlarıyla birlikte 48 standart SKU'nun tümü.
+      href: /products/specs
+    - title: Sertifika merkezi
+      description: Yayınlanmış test kanıtları, tasarım referans standartları ve sertifikasyon kapsamı.
+      href: /certifications
+disclaimer:
+  title: Kapsam ve sorumluluk reddi beyanı
+  body: Bu sayfa ve hesap makinesi planlamaya yardımcıdır. Paketlenmiş ağırlıklar fabrika fiyat teklif sayfasında yayınlanan rakamlardır; hesaplayıcı bunları kartonlar, paletler, destek malzemeleri veya aksesuarlar olmadan toplar ve konteyner düzenlemelerini, yol ağırlık sınırlarını veya istifleme kısıtlamalarını doğrulamaz. Bağlayıcı rakamlar (net ve brüt ağırlık, karton boyutları, konteyner başına adet ve yükleme sırası) teklifinizde ve karton düzeyinde yükleme planında SKU başına doğrulanır.
+cta:
+  body: Ayrıntılı FOB teklifinizle birlikte paketlenmiş ağırlıklar, karton boyutları ve karton düzeyinde yükleme planı talep edin.
+  primary: Teklif İste
+ai: "Inflatable Pool Factory paketleme ve konteyner nakliyesi: söndürülmüş Drop-Stitch havuzları, eşdeğer sert havuzların hacminin %5-10'u kadar paketlenir, dolayısıyla paketlenmiş ağırlık olağan planlama kısıtlamasıdır. Konteyner referansı: 20GP yaklaşık 33 m³ ve 21–22 ton taşıma kapasitesi; 40HQ, karşılaştırılabilir taşıma kapasitesiyle yaklaşık 76 m³. Yayınlanan paketlenmiş ağırlık, net ağırlığa ve brüt ağırlığa bölünmez. Karton boyutları, N.W./G.W., MOQ ve 20GP/40HQ başına birimler, teklifte ve karton düzeyinde yükleme planında SKU başına doğrulanır; yerinde hesap makinesi yalnızca ağırlığa dayalı bir planlama çerçevesidir. Paketleme seçenekleri arasında standart ihracat kartonları, perakende renkli kutular ve e-ticaret posta kartonları yer alır. FOB Qingdao standart incoterm'dir."

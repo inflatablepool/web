@@ -1,0 +1,119 @@
+breadcrumb: Balení a přeprava kontejnerů
+meta:
+  title: 'Balení a doprava nafukovacího bazénu: Hmotnosti v balení, Kalkulačka kontejneru'
+  description: 'Balení nafukovacího bazénu a přeprava kontejnerů: zveřejněné hmotnosti balení podle SKU, reference 20GP vs 40HQ, kalkulačka naložení kontejneru na základě hmotnosti a údaje o kartonech potvrzené u každé nabídky.'
+hero:
+  eyebrow: Balení a doprava
+  title: Balení nafukovacích bazénů a přeprava kontejnerů
+  lead: Publikované hmotnosti balení podle SKU, reference 20GP vs 40HQ a kalkulačka nakládání kontejnerů na základě hmotnosti pro plánování hromadných zásilek – s údaji na úrovni kartonu potvrzenými v každé nabídce.
+containers:
+  title: 'Odkaz na kontejner: 20GP vs 40HQ'
+  intro: Vypuštěný bazén Drop-Stitch se sbalí zhruba na 5–10 % objemu ekvivalentního pevného akrylátového bazénu nebo bazénu ze skleněných vláken, takže hmotnost sbalení – nikoli objem – je obvykle omezením plánování, na kterém záleží. Níže uvedené obrázky jsou standardní plánovací reference; váš přepravce potvrdí konečnou specifikaci kontejneru.
+  capacity: Kapacita
+  payload: Úžitkové zatížení
+  caveatTitle: Hmotnost balení není hrubá hmotnost.
+  caveatBody: Zveřejněná "hmotnost balení" je hmotnost zabaleného produktu z výrobního listu. Neuvádí se samostatně jako čistá hmotnost (N.W.) nebo hrubá hmotnost (G.W.); ve své nabídce potvrďte jak rozměry kartonu, tak plán palety/nakládky.
+calculator:
+  title: Kalkulačka nakládání kontejnerů
+  intro: 'Plánovací rámec založený na hmotnosti: sestavte svůj mix SKU a porovnejte jeho celkovou zabalenou hmotnost s referenčním užitečným zatížením kontejneru. Využití krychlí a kusů na kontejner nelze vypočítat, dokud nebudou potvrzeny rozměry kartonu SKU – ty jsou součástí plánu nakládky na úrovni kartonu ve vaší nabídce.'
+  containerLegend: 1. Kontejner
+  mixLegend: 2. SKU mix
+  addSku: Přidat SKU
+  selectSku: Vyberte SKU
+  selectSkuOption: Vyberte SKU…
+  weightOnRequest: hmotnost na vyžádání
+  quantity: Množství
+  removeRow: Odebrat řádek SKU
+  estimateTitle: Odhad plánování
+  selectedContainer: vybraný kontejner
+  totalWeight: Celková hmotnost balení
+  utilization: Využití užitečného zatížení
+  totalUnits: Celkové jednotky
+  cube: Využití kostky
+  pendingCarton: Nevyřízená data kartonu
+  disclaimer: Odhad na základě hmotnosti pouze za použití publikovaných hmotností zabalených. Nezahrnuje příslušenství, náhradní kartony, palety a proklady a nejedná se o plán nakládky. Kusy na kontejner a využití krychle vyžadují rozměry kartonu pro SKU z plánu plnění z výroby.
+  statusEmpty: Přidejte SKU pro plánování zásilky.
+  statusSelectAll: Vyberte SKU v každém řádku nebo odstraňte prázdný řádek.
+  errorRows: Každý řádek potřebuje vybranou SKU. SKU bez publikované hmotnosti balení jsou deaktivovány a potvrzeny při cenové nabídce.
+  statusExceeds: Odhadovaná hmotnost balení překračuje referenční hodnotu ≥{payload} t {code} užitečného zatížení. Zredukujte směs, rozdělte ji mezi kontejnery nebo požádejte o plán nakládání 40HQ / více kontejnerů.
+  statusWithin: V rámci referenčního užitečného zatížení {code} ≥{payload} t. Využití kostek a kusů na kontejner vyžadují plán nakládky na úrovni kartonu z vaší nabídky.
+weights:
+  title: Publikované hmotnosti balení podle SKU
+  introPrefix: standardní SKU ve čtyřech sériích.
+  introWithWeight: SKU mají zveřejněnou hmotnost balení; pro zbytek je potvrzeno v citaci. Váhové váhy s plochou tkaniny a tloušťkou stěny — proto Ø 6 × 1,6 m při 135 kg převažuje nad větším průměrem Ø 7 × 1,2 m při 130 kg.
+  item: Položka č.
+  size: Velikost (m)
+  wall: Stěna
+  packedWeight: Hmotnost balení
+  carton: Karton (D × Š × V)
+  onRequest: Na vyžádání
+pending:
+  title: Logistická data potvrzena vaší cenovou nabídkou
+  intro: Výše uvedená tabulka uvádí to, co publikuje cenový list výrobce. Následující pole jsou potvrzena pro SKU v nabídce a plánu nakládky na úrovni kartonu – na této stránce nejsou odhadnuta.
+  headers:
+    - Pole
+    - Stav
+    - Jak se to potvrzuje
+  status: On request
+  rows:
+    - field: Rozměry kartonu (D × Š × V)
+      note: Rozměry na karton SKU jsou potvrzeny s cenovou nabídkou a plánem nakládky.
+    - field: Čistá hmotnost (N.W.) / Hrubá hmotnost (G.W.)
+      note: Zveřejněná "hmotnost balení" není rozdělena na N.W. a G.W.; oba jsou potvrzeny podle SKU.
+    - field: MOQ na SKU
+      note: Potvrzeno pro SKU, množství objednávky a úroveň přizpůsobení v nabídce.
+    - field: Jednotky na 20GP / 40HQ
+      note: Skutečný počet nakládek na SKU závisí na rozměrech kartonu a potvrzeném nakládacím plánu.
+options:
+  title: Možnosti balení
+  intro: Balení je určeno pro váš kanál a je dimenzováno podle kontejneru, nikoli podle samotného produktu – barevná krabice, která přidá 2 cm na stranu, může stát celou řadu nakládky ve stovkách kartonů.
+  items:
+    - icon: tabler:package
+      title: Standardní exportní karton
+      body: Výchozí pro velkoobchodní a smíšené kontejnerové objednávky. Hmotnost balení a rozměry kartonu jsou potvrzeny podle SKU v nabídce.
+    - icon: tabler:palette
+      title: Maloobchodní barevný box
+      body: Tištěné barevné krabice s produktovou fotografií pro zahradní a maloobchodní regály; zkontrolovány podle projektu s vašimi uměleckými díly a aktivy značky.
+    - icon: tabler:box
+      title: Poštovní karton elektronického obchodu
+      body: Kompaktní poštovní kartony optimalizované pro balíkové sítě a navíc manuály a visačky pod vaší značkou; naladěno na vaši logistiku.
+planning:
+  title: Načítání plánovací sekvence
+  intro: Pořadí, které doporučujeme kupujícím, kteří plánují hromadnou zásilku z Qingdao.
+  steps:
+    - Opravte mix SKU a množství na SKU podle prognózy prodeje
+    - Vyžádejte si hmotnost balení, čistou/hrubou hmotnost a rozměry kartonu na SKU z továrny
+    - Vypočítejte hrubou hmotnost zásilky a celkovou kostku; porovnat s užitečným zatížením a kapacitou kontejneru
+    - Požádejte továrnu o plán plnění na úrovni kartonu (kusy na řadu, kartony na řadu, limity stohování)
+    - Potvrďte přepravní značky, štítky na kartonu a případnou paletizaci v cílovém skladu
+    - Zarezervujte si u svého dopravce za podmínek FOB Qingdao a srovnejte datum nakládky s odstávkou plavidla
+faq:
+  title: Časté dotazy týkající se balení a dopravy
+  items:
+    - q: Kolik bazénů se vejde do jednoho kontejneru?
+      a: Záleží zcela na mixu SKU. Kompaktní bazény Ø 2 m o hmotnosti 18,4 kg v balení umožňují stovky jednotek hmotnosti; Ø 10 m závodních bazénů při 250 kg umožňují desítky. Níže uvedená kalkulačka poskytuje odhad plánování na základě hmotnosti; závaznou odpovědí je plán nakládky na úrovni kartonu, který je součástí vaší nabídky.
+    - q: Je publikovaná hmotnost balení hrubá hmotnost?
+      a: Ne. Katalog publikuje jeden údaj „Hmotnost balení“ na jednotku SKU z výrobního listu. Neuvádí se samostatně jako čistá hmotnost (N.W.) nebo hrubá hmotnost (G.W.). Jak rozměry kartonu, tak plán palety/nakládky jsou potvrzeny podle SKU v nabídce.
+    - q: Jaké možnosti balení jsou k dispozici?
+      a: Standardní exportní kartony jsou výchozí. U programů pro maloobchod a e-commerce lze podle projektu zkontrolovat tištěné barevné krabice a poštovní kartony velikosti pro zahradní a maloobchodní regály nebo balíkové sítě, plus manuály a visačky pod vaší značkou. Hmotnost balení a rozměry kartonu jsou přizpůsobeny vaší logistice.
+    - q: 20GP nebo 40HQ – které si mám rezervovat?
+      a: Vzhledem k tomu, že vypuštěné bazény jsou husté, většina dovozců zasáhne užitečné zatížení dříve, než zaplní kostku. Použijte 20GP pro zkušební objednávku nebo úzký sortiment a přejděte na 40HQ pro úplný program více sérií. Konsolidace bazénů s příslušenstvím – žebříky, čerpadla, pískové filtry – ve stejném kontejneru amortizuje náklad s vyšší hodnotou nákladu.
+related:
+  title: Související stránky
+  items:
+    - title: Průvodce nakládáním kontejneru
+      description: Hloubkové plánování 20GP vs 40HQ, zabalená hmotnost a to, co ovlivňuje zatížení.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specifikace bazénu
+      description: Všech 48 standardních SKU s velikostmi, stěnami a orientačními cenami FOB Qingdao.
+      href: /products/specs
+    - title: Certifikační centrum
+      description: Publikované důkazy o zkouškách, konstrukční referenční normy a rozsah certifikace.
+      href: /certifications
+disclaimer:
+  title: Rozsah a vyloučení odpovědnosti
+  body: Tato stránka a její kalkulačka slouží jako pomůcka pro plánování. Hmotnosti balení jsou zveřejněné údaje z výrobního listu; kalkulátor je sečte bez kartonů, palet, prokládek nebo příslušenství a neověřuje předpisy pro kontejnery, hmotnostní limity na silnici nebo omezení stohování. Závazné údaje – čistá a hrubá hmotnost, rozměry kartonu, kusy na kontejner a pořadí nakládky – jsou potvrzeny pro SKU ve vaší nabídce a jejím plánu nakládky na úrovni kartonu.
+cta:
+  body: Vyžádejte si hmotnost balení, rozměry kartonu a plán nakládky na úrovni kartonu s položkovou cenovou nabídkou FOB.
+  primary: Požádejte o cenovou nabídku
+ai: 'Balení a kontejnerová doprava Inflatable Pool Factory: vypuštěné bazény Drop-Stitch se balí na 5–10 % objemu ekvivalentních pevných zásobníků, takže hmotnost balení je obvyklým omezením plánování. Reference kontejneru: 20GP asi 33 m³ a užitečné zatížení 21–22 t; 40HQ asi 76 m³ se srovnatelným užitečným zatížením. Zveřejněná hmotnost balení není rozdělena na čistou a hrubou hmotnost. Rozměry kartonu, N.W./G.W., MOQ a jednotky na 20GP/40HQ jsou potvrzeny pro SKU v nabídce a plánu plnění na úrovni kartonu; kalkulačka na místě je pouze plánovací rámec založený na váze. Možnosti balení zahrnují standardní exportní kartony, maloobchodní barevné krabice a poštovní kartony pro elektronický obchod. FOB Qingdao je standardní incoterm.'

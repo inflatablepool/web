@@ -1,0 +1,119 @@
+breadcrumb: Embalaža in pošiljanje zabojnikov
+meta:
+  title: 'Pakiranje in pošiljanje napihljivega bazena: teža pakiranih izdelkov, kalkulator posode'
+  description: 'Pakiranje napihljivih bazenov in pošiljanje zabojnikov: objavljene pakirane teže po SKU, referenca 20GP proti 40HQ, kalkulator nakladanja zabojnikov na podlagi teže in podatki o kartonih, potrjeni z vsako ponudbo.'
+hero:
+  eyebrow: Pakiranje in pošiljanje
+  title: Embalaža in pošiljanje zabojnikov za napihljive bazene
+  lead: Objavljene pakirane teže po SKU, referenca 20GP proti 40HQ in kalkulator nakladanja zabojnikov na podlagi teže za načrtovanje skupnih pošiljk — s podatki na ravni kartona, potrjenimi v vsaki ponudbi.
+containers:
+  title: 'Referenca vsebnika: 20GP proti 40HQ'
+  intro: Praznjen bazen Drop-Stitch obsega približno 5–10 % prostornine enakovrednega trdega akrilnega bazena ali bazena iz steklenih vlaken, zato je teža pakiranega bazena – ne prostornina – običajno pomembna omejitev pri načrtovanju. Spodnje slike so standardne reference za načrtovanje; vaš špediter potrdi končno specifikacijo kontejnerja.
+  capacity: Zmogljivost
+  payload: Tovor
+  caveatTitle: Teža embalaže ni bruto teža.
+  caveatBody: Objavljena "pakirana teža" je teža pakiranega izdelka iz tovarniškega predračunskega lista. Ni ločeno objavljena kot neto teža (N.W.) ali bruto teža (G.W.); potrdite oboje, dimenzije kartona in načrt palete/nakladanja v vaši ponudbi.
+calculator:
+  title: Kalkulator nakladanja zabojnikov
+  intro: 'Ogrodje za načrtovanje, ki temelji na teži: sestavite svojo mešanico SKU in primerjajte njeno skupno težo pakiranega blaga z referenčno tovorom vsebnika. Izkoriščenosti kocke in kosov na vsebnik ni mogoče izračunati, dokler niso potrjene dimenzije škatle za posamezno SKU – te so priložene načrtu nakladanja na ravni škatle v vaši ponudbi.'
+  containerLegend: 1. Posoda
+  mixLegend: 2. Mešanica SKU
+  addSku: Dodaj SKU
+  selectSku: Izberite SKU
+  selectSkuOption: Izberite SKU ...
+  weightOnRequest: teža po naročilu
+  quantity: Količina
+  removeRow: Odstrani vrstico SKU
+  estimateTitle: Planarski predračun
+  selectedContainer: izbrani vsebnik
+  totalWeight: Skupna pakirana teža
+  utilization: Uporaba tovora
+  totalUnits: Skupaj enot
+  cube: Uporaba kocke
+  pendingCarton: Podatki o kartonu v teku
+  disclaimer: Ocena na podlagi teže samo z uporabo objavljenih pakiranih tež. Izključuje dodatke, rezervne kartone, palete in nosilno površino in ni načrt nakladanja. Kosi na vsebnik in uporaba kocke zahtevajo dimenzije škatle na SKU iz tovarniškega načrta nakladanja.
+  statusEmpty: Dodajte SKU za načrtovanje pošiljke.
+  statusSelectAll: Izberite SKU v vsaki vrstici ali odstranite prazno vrstico.
+  errorRows: Vsaka vrstica potrebuje izbrano SKU. SKU-ji brez objavljene pakirane teže so onemogočeni in potrjeni pri ponudbi.
+  statusExceeds: Ocenjena pakirana teža presega ≥{tovor} t {koda} referenčnega tovora. Zmanjšajte mešanico, jo razdelite po zabojnikih ali zahtevajte načrt nakladanja 40HQ / več zabojnikov.
+  statusWithin: Znotraj sklicevanja na tovor {code} ≥{payload} t. Izkoriščenost kock in kosov na posodo zahtevata načrt nakladanja na ravni kartona iz vaše ponudbe.
+weights:
+  title: Objavljene pakirane teže po SKU
+  introPrefix: standardne SKU-je v štirih serijah.
+  introWithWeight: SKU-ji imajo objavljeno pakirano težo; za ostalo se potrdi pri predračunu. Tehtnice s površino tkanine in debelino stene — zato Ø 6 × 1,6 m pri 135 kg odtehta Ø 7 × 1,2 m večjega premera pri 130 kg.
+  item: Št.
+  size: Velikost (m)
+  wall: Zid
+  packedWeight: Teža embalaže
+  carton: Škatla (D × Š × V)
+  onRequest: Na zahtevo
+pending:
+  title: Logistični podatki potrjeni z vašo ponudbo
+  intro: Zgornja tabela objavlja tisto, kar objavlja tovarniški predračun. Naslednja polja so potrjena glede na SKU v ponudbi in nakladalnem načrtu na ravni kartona – na tej strani niso ocenjena.
+  headers:
+    - Polje
+    - Stanje
+    - Kako je potrjeno
+  status: On request
+  rows:
+    - field: Mere škatle (D × Š × V)
+      note: Meritve škatle na SKU so potrjene s ponudbo in načrtom nakladanja.
+    - field: Neto teža (N.W.) / Bruto teža (G.W.)
+      note: Objavljena "pakirana teža" ni razdeljena na N.W. in G.W.; oba sta potrjena na SKU.
+    - field: MOQ na SKU
+      note: Potrjeno glede na SKU, količino naročila in raven prilagajanja v ponudbi.
+    - field: Enote na 20GP / 40HQ
+      note: Resnično število nakladanja na SKU je odvisno od dimenzij kartona in potrjenega načrta nakladanja.
+options:
+  title: Možnosti pakiranja
+  intro: Embalaža je določena za vaš kanal in dimenzionirana glede na vsebnik, ne glede na izdelek sam – barvna škatla, ki doda 2 cm na stran, lahko stane celotno stopnjo nakladanja na stotine kartonov.
+  items:
+    - icon: tabler:package
+      title: Standardna izvozna škatla
+      body: Privzeto za veleprodajna in mešana naročila zabojnikov. Teža embalaže in dimenzije kartona so potrjene glede na SKU v ponudbi.
+    - icon: tabler:palette
+      title: Maloprodajna barvna škatla
+      body: Potiskane barvne škatle s fotografijo izdelkov za vrtne maloprodajne police; pregledano za vsak projekt z vašim umetniškim delom in sredstvi blagovne znamke.
+    - icon: tabler:box
+      title: Karton za e-trgovino
+      body: Kompaktne poštne škatle, optimizirane za paketne mreže, plus priročniki in obešalne oznake pod vašo blagovno znamko; prilagojeno vaši logistiki.
+planning:
+  title: Nalaganje zaporedja načrtovanja
+  intro: Zaporedje, ki ga priporočamo kupcem, ki načrtujejo skupno pošiljko iz mesta Qingdao.
+  steps:
+    - Popravite mešanico SKU in količino na SKU glede na svojo napoved prodaje
+    - Od tovarne zahtevajte pakirano težo, neto/bruto težo in dimenzije škatle na SKU
+    - Izračunajte bruto težo pošiljke in skupno kocko; primerjajte s tovorom in zmogljivostjo zabojnika
+    - Prosite tovarno za načrt nakladanja na ravni kartona (kosi na nivo, kartoni na vrsto, omejitve zlaganja)
+    - Potrdite odpremne oznake, označevanje kartona in kakršno koli paletizacijo pri svojem namembnem skladišču
+    - Rezervirajte pri špediterju pod pogoji FOB Qingdao in uskladite datum nakladanja z izklopom plovila
+faq:
+  title: Pogosta vprašanja o pakiranju in pošiljanju
+  items:
+    - q: Koliko bazenov gre v eno posodo?
+      a: Popolnoma je odvisno od mešanice SKU. Kompaktni bazeni Ø 2 m pri 18,4 kg pakiranih omogočajo več sto enot po teži; Prireditveni bazeni Ø 10 m pri 250 kg omogočajo na desetine. Spodnji kalkulator podaja oceno načrtovanja na podlagi teže; zavezujoč odgovor je načrt nakladanja na ravni kartona, ki je priložen vaši ponudbi.
+    - q: Ali je objavljena pakirana teža bruto teža?
+      a: Ne. Katalog objavlja eno številko "pakirana teža" za SKU iz tovarniške ponudbe. Ni ločeno objavljena kot neto teža (N.W.) ali bruto teža (G.W.). Oboje, dimenzije kartona in načrt palete/nakladanja, sta potrjena glede na SKU v ponudbi.
+    - q: Katere možnosti pakiranja so na voljo?
+      a: Standardni izvozni kartoni so privzeti. Za maloprodajne programe in programe e-trgovine je mogoče pregledati natisnjene barvne škatle in poštne škatle velikosti za maloprodajne police na vrtu ali mreže paketov, vključno s priročniki in obesnimi oznakami pod vašo blagovno znamko. Teža embalaže in dimenzije kartona so prilagojene vaši logistiki.
+    - q: 20GP ali 40HQ — katerega naj rezerviram?
+      a: Ker so izpraznjeni bazeni napolnjeni na gosto, večina uvoznikov doseže koristno obremenitev, preden napolni kocko. Uporabite 20GP za poskusno naročilo ali ozek izbor in stopite na 40HQ za celoten program več serij. Združevanje bazenov z dodatki – lestve, črpalke, peščeni filtri – v isti posodi amortizira tovor čez višjo vrednost tovora.
+related:
+  title: Sorodne strani
+  items:
+    - title: Vodnik za nakladanje zabojnikov
+      description: 20GP proti 40HQ načrtovanje v globino, pakirane teže in kaj vpliva na obremenitev.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specifikacije skupine
+      description: Vseh 48 standardnih SKU-jev z velikostmi, stenami in okvirnimi cenami FOB Qingdao.
+      href: /products/specs
+    - title: Certifikacijski center
+      description: Objavljeni testni dokazi, referenčni standardi oblikovanja in obseg certificiranja.
+      href: /certifications
+disclaimer:
+  title: Obseg in zavrnitev odgovornosti
+  body: Ta stran in njen kalkulator sta pomoč pri načrtovanju. Pakirane teže so objavljene številke iz tovarniškega predračunskega lista; kalkulator jih sešteje brez kartonov, palet, ogrodja ali dodatkov in ne preverja predpisov o kontejnerjih, omejitev teže na cesti ali omejitev zlaganja. Zavezujoče številke – neto in bruto teža, dimenzije kartona, kosov na vsebnik in zaporedje nakladanja – so potrjene glede na SKU v vaši ponudbi in načrtu nakladanja na ravni kartona.
+cta:
+  body: Zahtevajte teže pakiranega blaga, dimenzije kartona in načrt nakladanja na nivoju kartona z vašo razčlenjeno ponudbo FOB.
+  primary: Zahtevaj ponudbo
+ai: 'Pakiranje Inflatable Pool Factory in pošiljanje zabojnikov: izpraznjeni bazeni Drop-Stitch pakirajo 5–10 % prostornine enakovrednih togih bazenov, zato je teža pakiranega običajna omejitev pri načrtovanju. Referenca zabojnika: 20GP približno 33 m³ in 21–22 t nosilnosti; 40HQ približno 76 m³ s primerljivo nosilnostjo. Objavljena pakirana teža ni razdeljena na neto težo in bruto težo. Mere škatle, N.W./G.W., MOQ in enote na 20GP/40HQ so potrjene na SKU v ponudbi in nakladalnem načrtu na ravni škatle; kalkulator na mestu je samo okvir za načrtovanje na podlagi teže. Možnosti pakiranja vključujejo standardne škatle za izvoz, maloprodajne barvne škatle in škatle za e-trgovino. FOB Qingdao je standardni incoterm.'

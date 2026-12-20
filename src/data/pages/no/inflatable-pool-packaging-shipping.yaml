@@ -1,0 +1,119 @@
+breadcrumb: Emballasje og containerfrakt
+meta:
+  title: 'Oppblåsbart bassengemballasje og frakt: Pakkede vekter, beholderkalkulator'
+  description: 'Oppblåsbar bassengemballasje og containerfrakt: publiserte pakkede vekter etter SKU, 20GP vs 40HQ-referanse, en vektbasert kalkulator for containerlasting og kartongdata bekreftet med hvert tilbud.'
+hero:
+  eyebrow: Emballasje og frakt
+  title: Oppblåsbar bassengemballasje og containerfrakt
+  lead: Publiserte pakkede vekter etter SKU, 20GP vs 40HQ-referansen, og en vektbasert kalkulator for containerlasting for planlegging av bassengforsendelser – med kartongnivådata bekreftet i hvert tilbud.
+containers:
+  title: 'Beholderreferanse: 20GP vs 40HQ'
+  intro: Et tømt Drop-Stitch-basseng pakker seg på omtrent 5–10 % av volumet til et tilsvarende stivt akryl- eller glassfiberbasseng, så pakket vekt – ikke volum – er vanligvis planleggingsbegrensningen som betyr noe. Figurene nedenfor er standard planleggingsreferanser; din speditør bekrefter den endelige containerspesifikasjonen.
+  capacity: Kapasitet
+  payload: Nyttelast
+  caveatTitle: Pakket vekt er ikke bruttovekt.
+  caveatBody: Den publiserte "Pakket vekt" er vekten av det pakkede produktet fra fabrikktilbudsarket. Den publiseres ikke separat som nettovekt (N.W.) eller bruttovekt (G.W.); bekreft begge, kartongdimensjonene og pallen/lasteplanen i tilbudet ditt.
+calculator:
+  title: Beholderlastingskalkulator
+  intro: 'Et vektbasert planleggingsrammeverk: bygg din SKU-miks og sammenlign dens totale pakkevekt med containerens nyttelastreferanse. Kubebruk og stykker per beholder kan ikke beregnes før dimensjonene per SKU-kartong er bekreftet - de kommer med lasteplanen på kartongnivå i tilbudet ditt.'
+  containerLegend: 1. Beholder
+  mixLegend: 2. SKU-blanding
+  addSku: Legg til SKU
+  selectSku: Velg SKU
+  selectSkuOption: Velg en SKU...
+  weightOnRequest: vekt på forespørsel
+  quantity: Antall
+  removeRow: Fjern SKU-raden
+  estimateTitle: Planleggingsestimat
+  selectedContainer: valgt beholder
+  totalWeight: Total pakket vekt
+  utilization: Utnyttelse av nyttelast
+  totalUnits: Totale enheter
+  cube: Kubeutnyttelse
+  pendingCarton: Venter kartongdata
+  disclaimer: Vektbasert estimat med kun publiserte pakkede vekter. Det inkluderer ikke tilbehør, reservekartonger, paller og dunasje, og det er ikke en lasteplan. Stykker per beholder og kubebruk krever kartongdimensjonene per SKU fra fabrikkens lasteplan.
+  statusEmpty: Legg til SKUer for å planlegge forsendelsen.
+  statusSelectAll: Velg en SKU i hver rad, eller fjern den tomme raden.
+  errorRows: Hver rad trenger en valgt SKU. SKUer uten publisert pakket vekt er deaktivert og bekreftet ved tilbud.
+  statusExceeds: Den estimerte pakkevekten overskrider ≥{nyttelast} t {code} nyttelastreferanse. Reduser blandingen, del den på tvers av containere, eller be om en lasteplan på 40HQ / multicontainer.
+  statusWithin: Innenfor {code} nyttelastreferansen på ≥{nyttelast} t. Kubebruk og stykker per beholder krever lasteplanen på kartongnivå fra tilbudet ditt.
+weights:
+  title: Publiserte pakkede vekter etter SKU
+  introPrefix: standard SKU-er på tvers av fire serier.
+  introWithWeight: SKU-er har en publisert pakket vekt; for resten bekreftes det ved tilbud. Vektskalaer med stoffareal og veggtykkelse — det er derfor Ø 6 × 1,6 m ved 135 kg oppveier Ø 7 × 1,2 m med større diameter ved 130 kg.
+  item: Varenr.
+  size: Størrelse (m)
+  wall: Vegg
+  packedWeight: Pakket vekt
+  carton: Kartong (L × B × H)
+  onRequest: På forespørsel
+pending:
+  title: Logistikkdata bekreftet med tilbudet ditt
+  intro: Tabellen ovenfor publiserer det fabrikktilbudsarket publiserer. Følgende felt er bekreftet per SKU i tilbudet og lasteplanen på kartongnivå – de er ikke estimert på denne siden.
+  headers:
+    - Felt
+    - Status
+    - Hvordan det bekreftes
+  status: On request
+  rows:
+    - field: Kartongdimensjoner (L × B × H)
+      note: Per-SKU kartongmål bekreftes med tilbudet og lasteplanen.
+    - field: Nettovekt (N.W.) / Bruttovekt (G.W.)
+      note: Den publiserte "Packed weight" er ikke delt inn i N.W. og G.W.; begge er bekreftet per SKU.
+    - field: MOQ per SKU
+      note: Bekreftet per SKU, bestillingsantall og tilpasningsnivå i tilbudet.
+    - field: Enheter per 20GP / 40HQ
+      note: Reelle lastetellinger per SKU avhenger av kartongdimensjoner og den bekreftede lasteplanen.
+options:
+  title: Emballasjealternativer
+  intro: Emballasje er spesifisert for kanalen din og dimensjonert mot beholderen, ikke mot produktet alene – en fargeboks som legger til 2 cm per side kan koste hele lastingsnivået over hundrevis av kartonger.
+  items:
+    - icon: tabler:package
+      title: Standard eksportkartong
+      body: Standard for engros- og bestillinger med blandede beholdere. Pakket vekt og kartongdimensjoner bekreftes per SKU i tilbudet.
+    - icon: tabler:palette
+      title: Fargeboks for detaljhandel
+      body: Trykte fargebokser med produktfotografering for hage-butikkhyller; gjennomgått per prosjekt med kunstverk og merkevareelementer.
+    - icon: tabler:box
+      title: E-handelspostkartong
+      body: Kompakte forsendelseskartonger optimalisert for pakkenettverk, pluss manualer og hengemerker under merket ditt; innstilt på logistikken din.
+planning:
+  title: Laster planleggingssekvens
+  intro: Rekkefølgen vi anbefaler til kjøpere som planlegger en poolforsendelse fra Qingdao.
+  steps:
+    - Fiks SKU-miksen og kvantiteten per SKU mot salgsprognosen din
+    - Be om pakket vekt, netto/bruttovekt og kartongdimensjoner per SKU fra fabrikken
+    - Beregn forsendelsens bruttovekt og total kube; sammenligne med container nyttelast og kapasitet
+    - Be fabrikken om en lasteplan på kartongnivå (stykker per lag, kartonger per rad, stablingsgrenser)
+    - Bekreft fraktmerker, kartongmerking og eventuell palletering med destinasjonslageret ditt
+    - Bestill hos speditøren din på FOB Qingdao-vilkårene og juster lastedatoen med fartøyets frist
+faq:
+  title: Vanlige spørsmål om emballasje og frakt
+  items:
+    - q: Hvor mange bassenger passer i en beholder?
+      a: Det avhenger helt av SKU-miksen. Kompakte Ø 2 m bassenger med 18,4 kg pakket tillater hundrevis av enheter etter vekt; Ø 10 m arrangementsbasseng på 250 kg tillater dusinvis. Kalkulatoren nedenfor gir et vektbasert planleggingsestimat; det bindende svaret er lasteplanen på kartongnivå som følger med tilbudet ditt.
+    - q: Er den publiserte pakkevekten bruttovekten?
+      a: Nei. Katalogen publiserer et enkelt "Packed weight"-tall per SKU fra fabrikktilbudsarket. Den publiseres ikke separat som nettovekt (N.W.) eller bruttovekt (G.W.). Både kartongdimensjoner og palle/lasteplan bekreftes per SKU i tilbudet.
+    - q: Hvilke emballasjealternativer er tilgjengelige?
+      a: Standard eksportkartonger er standard. For detaljhandels- og e-handelsprogrammer kan trykte fargeesker og postkartonger tilpasset hagebutikkhyller eller pakkenettverk gjennomgås per prosjekt, pluss manualer og opphengsmerker under merket ditt. Pakket vekt og kartongdimensjoner er tilpasset logistikken din.
+    - q: 20GP eller 40HQ – hvilken bør jeg bestille?
+      a: Fordi tømte bassenger pakker seg tett, treffer de fleste importører nyttelasten før de fyller kuben. Bruk en 20GP for en prøvebestilling eller et smalt sortiment, og gå opp til en 40HQ for et fullstendig multiserieprogram. Konsolidering av bassenger med tilbehør – stiger, pumper, sandfiltre – i samme container amortiserer frakt over en høyere lastverdi.
+related:
+  title: Relaterte sider
+  items:
+    - title: Guide for containerlasting
+      description: 20GP vs 40HQ planlegging i dybden, pakkede vekter og hva som påvirker belastningen.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Sammenbassengspesifikasjoner
+      description: Alle 48 standard SKU-er med størrelser, vegger og veiledende FOB Qingdao-priser.
+      href: /products/specs
+    - title: Sertifiseringssenter
+      description: Publisert testbevis, designreferansestandarder og sertifiseringsomfang.
+      href: /certifications
+disclaimer:
+  title: Omfang og ansvarsfraskrivelse
+  body: Denne siden og kalkulatoren er planleggingshjelpemidler. Pakkede vekter er publiserte tall fra fabrikkens tilbudsark; kalkulatoren summerer dem uten kartonger, paller, dunnaasje eller tilbehør og verifiserer ikke containerforskrifter, veivektgrenser eller stablingsbegrensninger. De bindende tallene – netto og bruttovekt, kartongdimensjoner, stykker per beholder og lastesekvensen – bekreftes per SKU i tilbudet og lasteplanen på kartongnivå.
+cta:
+  body: Be om pakkede vekter, kartongdimensjoner og en lasteplan på kartongnivå med ditt spesifiserte FOB-tilbud.
+  primary: Be om et tilbud
+ai: 'Inflatable Pool Factory-emballasje og containerfrakt: tømte Drop-Stitch-bassenger pakker med 5–10 % av volumet av tilsvarende stive bassenger, så pakket vekt er den vanlige planleggingsbegrensningen. Containerreferanse: 20GP ca. 33 m³ og 21–22 t nyttelast; 40HQ ca 76 m³ med sammenlignbar nyttelast. Den publiserte pakkevekten er ikke delt opp i nettovekt og bruttovekt. Kartongdimensjoner, N.W./G.W., MOQ og enheter per 20GP/40HQ er bekreftet per SKU i tilbudet og lasteplanen på kartongnivå; kalkulatoren på stedet er kun et vektbasert planleggingsrammeverk. Emballasjealternativer inkluderer standard eksportkartonger, fargeesker for detaljhandel og e-handelspostkartonger. FOB Qingdao er standard incoterm.'

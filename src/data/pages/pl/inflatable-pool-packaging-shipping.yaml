@@ -1,0 +1,119 @@
+breadcrumb: Opakowania i wysyłka kontenerowa
+meta:
+  title: 'Pakowanie i wysyłka basenów nadmuchiwanych: ciężarki w opakowaniach, kalkulator kontenerów'
+  description: 'Opakowanie basenów nadmuchiwanych i wysyłka kontenerów: opublikowane wagi spakowanych według SKU, odniesienie 20GP w porównaniu do 40HQ, kalkulator załadunku kontenerów oparty na wadze oraz dane dotyczące kartonu potwierdzane przy każdej ofercie.'
+hero:
+  eyebrow: Pakowanie i wysyłka
+  title: Opakowania nadmuchiwanych basenów i wysyłka kontenerowa
+  lead: Opublikowano wagę opakowania według SKU, odniesienie 20GP do 40HQ oraz kalkulator załadunku kontenera na podstawie masy do planowania wysyłek zbiorczych — z danymi na poziomie kartonu potwierdzonymi w każdej ofercie.
+containers:
+  title: 'Odniesienie do kontenera: 20GP kontra 40HQ'
+  intro: Opróżniony basen Drop-Stitch zajmuje około 5–10% objętości równoważnego sztywnego basenu akrylowego lub z włókna szklanego, więc waga po spakowaniu – a nie objętość – jest zwykle ograniczeniem planistycznym, które ma znaczenie. Poniższe rysunki stanowią standardowe odniesienia do planowania; Twój spedytor potwierdza ostateczną specyfikację kontenera.
+  capacity: Pojemność
+  payload: Ładunek
+  caveatTitle: Waga opakowania nie jest wagą brutto.
+  caveatBody: Opublikowana „Waga opakowania” to waga zapakowanego produktu z arkusza wyceny producenta. Nie jest ona oddzielnie publikowana jako masa netto (N.W.) ani masa brutto (G.W.); potwierdź w swojej ofercie zarówno wymiary kartonu, jak i plan palety/załadunku.
+calculator:
+  title: Kalkulator załadunku kontenerów
+  intro: 'Struktura planowania oparta na wadze: zbuduj zestaw SKU i porównaj jego całkowitą wagę w opakowaniu z referencyjną ładownością kontenera. Nie można obliczyć wykorzystania kostek ani liczby sztuk w pojemniku, dopóki nie zostaną potwierdzone wymiary kartonu przypadające na jednostkę SKU — są one dołączone do planu załadunku na poziomie kartonu w ofercie.'
+  containerLegend: 1. Pojemnik
+  mixLegend: 2. Mieszanka SKU
+  addSku: Dodaj SKU
+  selectSku: Wybierz SKU
+  selectSkuOption: Wybierz SKU…
+  weightOnRequest: waga na zamówienie
+  quantity: Ilość
+  removeRow: Usuń wiersz SKU
+  estimateTitle: Szacunek planistyczny
+  selectedContainer: wybrany kontener
+  totalWeight: Całkowita waga po spakowaniu
+  utilization: Wykorzystanie ładunku
+  totalUnits: Jednostki ogółem
+  cube: Wykorzystanie kostki
+  pendingCarton: Oczekujące dane kartonu
+  disclaimer: Oszacowanie oparte na wadze, wykorzystujące wyłącznie opublikowane wagi opakowania. Nie obejmuje akcesoriów, zapasowych kartonów, palet i materiałów sztauerskich i nie stanowi planu załadunku. Liczba sztuk na pojemnik i wykorzystanie kostki wymagają wymiarów kartonu na jednostkę SKU z fabrycznego planu załadunku.
+  statusEmpty: Dodaj SKU, aby zaplanować wysyłkę.
+  statusSelectAll: Wybierz SKU w każdym wierszu lub usuń pusty wiersz.
+  errorRows: Każdy wiersz wymaga wybranego SKU. Jednostki SKU bez opublikowanej wagi opakowania są wyłączone i potwierdzane w ofercie.
+  statusExceeds: Szacowana waga opakowania przekracza wartość referencyjną ładunku ≥{payload} t {code}. Zredukuj mieszankę, podziel ją na kontenery lub poproś o plan załadunku 40HQ / wielu kontenerów.
+  statusWithin: W ramach {code} ładunku referencyjnego ≥{payload} t. Wykorzystanie kostek i liczba sztuk w pojemniku wymagają planu załadunku na poziomie kartonu z oferty.
+weights:
+  title: Opublikowane wagi opakowań według SKU
+  introPrefix: standardowe jednostki SKU w czterech seriach.
+  introWithWeight: Jednostki SKU mają opublikowaną wagę opakowania; w pozostałej części jest to potwierdzone w ofercie. Wagi z powierzchnią tkaniny i grubością ścianek — dlatego Ø 6 × 1,6 m przy 135 kg przewyższa większą średnicę Ø 7 × 1,2 m przy 130 kg.
+  item: Nr pozycji
+  size: Rozmiar (m)
+  wall: Ściana
+  packedWeight: Waga po spakowaniu
+  carton: Karton (dł. × szer. × wys.)
+  onRequest: Na żądanie
+pending:
+  title: Dane logistyczne potwierdzone Twoją wyceną
+  intro: Powyższa tabela publikuje to, co publikuje arkusz ofert fabrycznych. Poniższe pola są potwierdzane dla każdego SKU w ofercie i planie załadunku na poziomie kartonu — nie są one szacowane na tej stronie.
+  headers:
+    - Pole
+    - Stan
+    - Jak to zostało potwierdzone
+  status: On request
+  rows:
+    - field: Wymiary kartonu (dł. × szer. × wys.)
+      note: Wymiary kartonu przypadające na SKU są potwierdzane wyceną i planem załadunku.
+    - field: Masa netto (N.W.) / Masa brutto (G.W.)
+      note: Opublikowana „Waga opakowania” nie jest podzielona na N.W. i G.W.; oba są potwierdzone według SKU.
+    - field: MOQ na SKU
+      note: Potwierdzone według SKU, ilości zamówienia i poziomu dostosowania w ofercie.
+    - field: Jednostki na 20GP / 40HQ
+      note: Rzeczywista liczba załadunków przypadająca na SKU zależy od wymiarów kartonu i potwierdzonego planu załadunku.
+options:
+  title: Opcje pakowania
+  intro: Opakowanie jest określone dla Twojego kanału i wymiarowane w oparciu o pojemnik, a nie sam produkt — kolorowe pudełko, które dodaje 2 cm z każdej strony, może kosztować pełny poziom załadunku w setkach kartonów.
+  items:
+    - icon: tabler:package
+      title: Standardowy karton eksportowy
+      body: Domyślne ustawienie dla zamówień hurtowych i mieszanych. Waga opakowania i wymiary kartonu są potwierdzone dla każdego SKU w ofercie.
+    - icon: tabler:palette
+      title: Kolorowe pudełko do sprzedaży detalicznej
+      body: Kolorowe pudełka z nadrukiem ze zdjęciami produktów do półek ogrodniczych; sprawdzane według projektu z uwzględnieniem Twojej grafiki i zasobów marki.
+    - icon: tabler:box
+      title: Karton wysyłkowy dla handlu elektronicznego
+      body: Kompaktowe kartony wysyłkowe zoptymalizowane dla sieci paczkowych, a także instrukcje i zawieszki pod Twoją marką; dostosowany do Twojej logistyki.
+planning:
+  title: Wczytywanie sekwencji planowania
+  intro: Sekwencja, którą zalecamy kupującym planującym wysyłkę zbiorczą z Qingdao.
+  steps:
+    - Popraw asortyment i ilość SKU na SKU w stosunku do prognozy sprzedaży
+    - Zapytaj o wagę opakowania, wagę netto/brutto i wymiary kartonu na SKU z fabryki
+    - Oblicz wagę brutto i całkowitą kostkę przesyłki; porównać z ładownością i pojemnością kontenera
+    - Zapytaj fabrykę o plan załadunku na poziomie kartonu (sztuki na poziom, kartony na rząd, limity układania)
+    - Potwierdź znaki wysyłkowe, oznakowanie kartonu i wszelką paletyzację w magazynie docelowym
+    - Zarezerwuj u swojego spedytora na warunkach 1 kwartału i dostosuj datę załadunku do terminu zakończenia statku
+faq:
+  title: Najczęstsze pytania dotyczące pakowania i wysyłki
+  items:
+    - q: Ile basenów mieści się w jednym pojemniku?
+      a: To zależy całkowicie od miksu SKU. Kompaktowe baseny o średnicy 2 m i wadze 18,4 kg pozwalają na złożenie setek jednostek wagowych; Baseny eventowe o średnicy 10 m i wadze 250 kg pozwalają na dziesiątki. Poniższy kalkulator podaje szacunkowe szacunki planowania oparte na wadze; wiążącą odpowiedzią jest plan załadunku na poziomie kartonu dołączony do oferty.
+    - q: Czy podana waga opakowania jest wagą brutto?
+      a: Nie. W katalogu publikowana jest pojedyncza liczba „Waga opakowania” na jednostkę SKU z arkusza ofert fabrycznych. Nie jest ona oddzielnie publikowana jako masa netto (N.W.) ani masa brutto (G.W.). Zarówno wymiary kartonu, jak i plan palety/załadunku są potwierdzone dla każdego SKU w ofercie.
+    - q: Jakie opcje pakowania są dostępne?
+      a: Standardowe kartony eksportowe są domyślne. W przypadku programów handlu detalicznego i handlu elektronicznego można przeglądać drukowane kolorowe pudełka i kartony wysyłkowe o wymiarach dostosowanych do półek w sklepach ogrodowych lub sieci paczkowych dla każdego projektu, a także instrukcje i przywieszki pod Twoją marką. Waga opakowania i wymiary kartonu są dostosowane do Twojej logistyki.
+    - q: 20GP czy 40HQ — które miejsce zarezerwować?
+      a: Ponieważ opróżnione pule są gęste, większość importerów dociera do ładunku, zanim wypełnią kostkę. Użyj 20GP w przypadku zamówienia próbnego lub wąskiego asortymentu i przejdź do 40HQ, aby uzyskać pełny program obejmujący wiele serii. Konsolidacja basenów z akcesoriami — drabinami, pompami, filtrami piaskowymi — w tym samym kontenerze amortyzuje ładunek o wyższej wartości.
+related:
+  title: Powiązane strony
+  items:
+    - title: Przewodnik ładowania kontenera
+      description: 20GP vs 40HQ – szczegółowe planowanie, waga spakowanych towarów i czynniki wpływające na obciążenie.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Specyfikacje basenu
+      description: Wszystkie 48 standardowych jednostek SKU z rozmiarami, ściankami i orientacyjnymi cenami na kwartał 104Q.
+      href: /products/specs
+    - title: Centrum certyfikacji
+      description: Opublikowane dowody z testów, normy projektowe i zakres certyfikacji.
+      href: /certifications
+disclaimer:
+  title: Zakres i zastrzeżenie
+  body: Ta strona i jej kalkulator stanowią pomoc w planowaniu. Masy opakowania są opublikowanymi wartościami z arkusza ofert fabrycznych; kalkulator sumuje je bez kartonów, palet, materiałów sztauerskich i akcesoriów i nie weryfikuje przepisów dotyczących kontenerów, ograniczeń masy drogowej ani ograniczeń w zakresie układania. Obowiązujące dane — waga netto i brutto, wymiary kartonu, liczba sztuk w kontenerze i kolejność załadunku — są potwierdzone dla każdego SKU w Twojej ofercie i planie załadunku na poziomie kartonu.
+cta:
+  body: Poproś o wagę opakowania, wymiary kartonu i plan załadunku na poziomie kartonu wraz ze szczegółową wyceną FOB.
+  primary: Zapytaj o wycenę
+ai: 'Opakowanie i transport kontenerowy Inflatable Pool Factory: opróżnione baseny Drop-Stitch pakowane są w ilości 5–10% objętości równoważnych basenów sztywnych, dlatego waga opakowania jest typowym ograniczeniem planowania. Oznaczenie kontenera: 20GP o pojemności około 33 m³ i ładowności 21–22 t; 40HQ około 76 m3 przy porównywalnej ładowności. Podana waga opakowania nie jest podzielona na masę netto i brutto. Wymiary kartonu, N.W./G.W., MOQ i jednostki według 20GP/40HQ są potwierdzone dla każdego SKU w ofercie i planie załadunku na poziomie kartonu; Kalkulator lokalny stanowi jedynie ramy planowania oparte na wadze. Opcje pakowania obejmują standardowe kartony eksportowe, kolorowe pudełka do sprzedaży detalicznej i kartony wysyłkowe dla handlu elektronicznego. FOB Qingdao to standardowy incoterm.'

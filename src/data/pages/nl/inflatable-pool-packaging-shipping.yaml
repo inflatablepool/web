@@ -1,0 +1,119 @@
+breadcrumb: Verpakking en containerverzending
+meta:
+  title: 'Verpakking en verzending van opblaasbaar zwembad: verpakte gewichten, containercalculator'
+  description: 'Opblaasbare zwembadverpakkingen en containerverzending: gepubliceerde verpakte gewichten per SKU, 20GP versus 40HQ-referentie, een op gewicht gebaseerde containerbeladingscalculator en de doosgegevens bevestigd bij elke offerte.'
+hero:
+  eyebrow: Verpakking en verzending
+  title: Opblaasbare zwembadverpakking en verzending in containers
+  lead: Gepubliceerde verpakte gewichten per SKU, de 20GP versus 40HQ referentie, en een op gewicht gebaseerde containerbeladingscalculator voor het plannen van poolzendingen – waarbij de gegevens op doosniveau in elke offerte worden bevestigd.
+containers:
+  title: 'Containerreferentie: 20GP versus 40HQ'
+  intro: Een leeggelopen Drop-Stitch-zwembad heeft ongeveer 5-10% van het volume van een gelijkwaardig zwembad van stijf acryl of glasvezel, dus het verpakte gewicht (niet het volume) is meestal de planningsbeperking die er toe doet. Onderstaande figuren zijn standaard planningreferenties; uw expediteur bevestigt de definitieve containerspecificatie.
+  capacity: Capaciteit
+  payload: Laadvermogen
+  caveatTitle: Het verpakte gewicht is geen brutogewicht.
+  caveatBody: Het gepubliceerde "Verpakte gewicht" is het gewicht van het verpakte product uit de fabrieksofferte. Het wordt niet afzonderlijk gepubliceerd als nettogewicht (N.W.) of brutogewicht (G.W.); bevestig zowel de doosafmetingen als de pallet/laadplan in uw offerte.
+calculator:
+  title: Rekenmachine voor het laden van containers
+  intro: 'Een op gewicht gebaseerd planningsraamwerk: stel uw SKU-mix samen en vergelijk het totale verpakte gewicht met de referentie van de containerlading. Het gebruik van kubussen en het aantal stuks per container kunnen pas worden berekend nadat de afmetingen van de dozen per SKU zijn bevestigd. Deze worden meegeleverd met het laadplan op doosniveau in uw offerte.'
+  containerLegend: 1. Houder
+  mixLegend: 2. SKU-mix
+  addSku: SKU toevoegen
+  selectSku: Selecteer SKU
+  selectSkuOption: Selecteer een SKU...
+  weightOnRequest: gewicht op aanvraag
+  quantity: Aantal
+  removeRow: SKU-rij verwijderen
+  estimateTitle: Planningsschatting
+  selectedContainer: geselecteerde container
+  totalWeight: Totaal verpakt gewicht
+  utilization: Gebruik van payload
+  totalUnits: Totaal aantal eenheden
+  cube: Kubusgebruik
+  pendingCarton: In afwachting van doosgegevens
+  disclaimer: Gebaseerde schatting op basis van alleen gepubliceerde verpakte gewichten. Het is exclusief accessoires, reservekartons, pallets en stuwmateriaal, en het is geen laadplan. Voor stuks per container en kubusgebruik zijn de afmetingen per SKU-doos vereist uit het fabriekslaadplan.
+  statusEmpty: Voeg SKU's toe om de verzending te plannen.
+  statusSelectAll: Selecteer in elke rij een SKU of verwijder de lege rij.
+  errorRows: Elke rij heeft een geselecteerde SKU nodig. SKU's zonder gepubliceerd verpakt gewicht worden uitgeschakeld en bij offerte bevestigd.
+  statusExceeds: Het geschatte verpakte gewicht overschrijdt de ≥{payload} t {code} payloadreferentie. Reduceer de mix, verdeel deze over containers, of vraag om een ​​40HQ/multi-container laadplan.
+  statusWithin: Binnen de {code} payload-referentie van ≥{payload} t. Voor het kubusgebruik en het aantal stuks per container is het laadplan op doosniveau uit uw offerte vereist.
+weights:
+  title: Gepubliceerde verpakte gewichten per SKU
+  introPrefix: standaard SKU's in vier series.
+  introWithWeight: SKU's hebben een gepubliceerd verpakt gewicht; voor het overige wordt dit bij offerte bevestigd. Weegschalen met stofoppervlak en wanddikte – daarom weegt de Ø 6 × 1,6 m bij 135 kg zwaarder dan de grotere diameter Ø 7 × 1,2 m bij 130 kg.
+  item: Artikelnr.
+  size: Afmeting (m)
+  wall: Muur
+  packedWeight: Verpakt gewicht
+  carton: Doos (L × B × H)
+  onRequest: Op aanvraag
+pending:
+  title: Logistieke gegevens bevestigd met uw offerte
+  intro: In de bovenstaande tabel wordt gepubliceerd wat op het fabrieksofferteblad staat. De volgende velden worden per SKU bevestigd in de offerte en het laadplan op doosniveau; ze worden op deze pagina niet geschat.
+  headers:
+    - Veld
+    - Status
+    - Hoe het wordt bevestigd
+  status: On request
+  rows:
+    - field: Afmetingen doos (L × B × H)
+      note: De afmetingen van de kartonnen dozen per SKU worden bevestigd met de offerte en het laadplan.
+    - field: Nettogewicht (N.W.) / Brutogewicht (G.W.)
+      note: Het gepubliceerde "Verpakt gewicht" is niet opgesplitst in N.W. en GW; beide worden bevestigd per SKU.
+    - field: MOQ per SKU
+      note: Bevestigd per SKU, bestelhoeveelheid en aanpassingsniveau in de offerte.
+    - field: Eenheden per 20GP / 40HQ
+      note: Het werkelijke aantal ladingen per SKU is afhankelijk van de afmetingen van de doos en het bevestigde laadplan.
+options:
+  title: Verpakkingsopties
+  intro: De verpakking is gespecificeerd voor uw kanaal en gedimensioneerd ten opzichte van de container, niet alleen ten opzichte van het product. Een gekleurde doos die 2 cm extra per zijde toevoegt, kan een volledige laadlaag over honderden dozen kosten.
+  items:
+    - icon: tabler:package
+      title: Standaard exportdoos
+      body: De standaard voor bestellingen voor groothandel en gemengde containers. Het verpakte gewicht en de afmetingen van de doos worden per SKU in de offerte bevestigd.
+    - icon: tabler:palette
+      title: Retail-kleurdoos
+      body: Bedrukte kleurdozen met productfotografie voor schappen in de tuinwinkel; per project beoordeeld met uw artwork en merkmiddelen.
+    - icon: tabler:box
+      title: E-commerce-verzenddoos
+      body: Compacte verzenddozen geoptimaliseerd voor pakketnetwerken, plus handleidingen en hang-tags onder uw merk; afgestemd op uw logistiek.
+planning:
+  title: Planningsvolgorde laden
+  intro: De volgorde die we aanbevelen aan kopers die een poolzending vanuit Qingdao plannen.
+  steps:
+    - Vergelijk de SKU-mix en het aantal per SKU met uw verkoopprognose
+    - Vraag het verpakte gewicht, het netto-/brutogewicht en de afmetingen van de doos per SKU aan bij de fabriek
+    - Bereken het brutogewicht en de totale kubus van de zending; vergelijk dit met het laadvermogen en de capaciteit van de container
+    - Vraag de fabriek om een laadplan op doosniveau (stuks per laag, dozen per rij, stapellimieten)
+    - Bevestig verzendmarkeringen, etikettering van dozen en eventuele palletisering bij uw bestemmingsmagazijn
+    - Boek bij uw expediteur volgens FOB Qingdao-voorwaarden en stem de laaddatum af op de sluitingsdatum van het schip
+faq:
+  title: Veelgestelde vragen over verpakking en verzending
+  items:
+    - q: Hoeveel zwembaden passen er in één container?
+      a: Het hangt volledig af van de SKU-mix. Compacte zwembaden van Ø 2 m, verpakt met een gewicht van 18,4 kg, bieden ruimte voor honderden eenheden per gewicht; Ø 10 m evenementenzwembaden van 250 kg laten tientallen toe. De onderstaande calculator geeft een op gewicht gebaseerde planningsschatting; Het bindende antwoord is het laadplan op doosniveau dat bij uw offerte wordt geleverd.
+    - q: Is het gepubliceerde verpakte gewicht het brutogewicht?
+      a: Nee. De catalogus publiceert één "Verpakt gewicht"-cijfer per SKU uit het fabrieksofferteblad. Het wordt niet afzonderlijk gepubliceerd als nettogewicht (N.W.) of brutogewicht (G.W.). Zowel de doosafmetingen als het pallet/laadplan worden per SKU bevestigd in de offerte.
+    - q: Welke verpakkingsopties zijn beschikbaar?
+      a: Standaard exportdozen zijn de standaard. Voor retail- en e-commerceprogramma's kunnen bedrukte kleurdozen en verzenddozen met het formaat voor tuin-detailhandelplanken of pakketnetwerken per project worden beoordeeld, plus handleidingen en hang-tags onder uw merk. Verpakt gewicht en doosafmetingen zijn afgestemd op uw logistiek.
+    - q: 20GP of 40HQ — welke moet ik boeken?
+      a: Omdat leeggelopen pools dicht opeengepakt zitten, bereiken de meeste importeurs de lading voordat ze de kubus vullen. Gebruik een 20GP voor een proefbestelling of een beperkt assortiment, en stap op naar een 40HQ voor een volledig multiserieprogramma. Door pools met accessoires – ladders, pompen, zandfilters – in dezelfde container te consolideren, wordt de vracht afgeschreven over een hogere vrachtwaarde.
+related:
+  title: Gerelateerde pagina's
+  items:
+    - title: Handleiding voor het laden van containers
+      description: 20GP versus 40HQ planning in de diepte, verpakte gewichten en wat de lading beïnvloedt.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Zwembadspecificaties
+      description: Alle 48 standaard SKU's met maten, wanden en indicatieve FOB Qingdao-prijzen.
+      href: /products/specs
+    - title: Certificatiecentrum
+      description: Gepubliceerd testbewijs, ontwerpreferentienormen en certificeringsbereik.
+      href: /certifications
+disclaimer:
+  title: Reikwijdte en disclaimer
+  body: Deze pagina en de bijbehorende rekenmachine zijn planningshulpmiddelen. Verpakte gewichten zijn gepubliceerde cijfers uit het fabrieksofferteblad; de calculator telt ze op zonder dozen, pallets, stuwmateriaal of accessoires en verifieert geen containervoorschriften, weggewichtlimieten of stapelbeperkingen. De bindende cijfers – netto- en brutogewicht, afmetingen van de doos, aantal stuks per container en de laadvolgorde – worden per SKU bevestigd in uw offerte en het bijbehorende laadplan op doosniveau.
+cta:
+  body: Vraag verpakte gewichten, doosafmetingen en een laadplan op doosniveau aan met uw gespecificeerde FOB-offerte.
+  primary: Vraag een offerte aan
+ai: 'Inflatable Pool Factory-verpakking en containerverzending: leeggelopen Drop-Stitch-pools zijn verpakt op 5-10% van het volume van gelijkwaardige stijve pools, dus het verpakte gewicht is de gebruikelijke planningsbeperking. Containerreferentie: 20GP ongeveer 33 m³ en 21–22 t laadvermogen; 40HQ ca. 76 m³ met vergelijkbaar laadvermogen. Het gepubliceerde verpakte gewicht is niet opgesplitst in nettogewicht en brutogewicht. Afmetingen van de doos, N.W./G.W., MOQ en eenheden per 20GP/40HQ worden per SKU bevestigd in de offerte en het laadplan op doosniveau; de on-site calculator is uitsluitend een op gewichten gebaseerd planningsraamwerk. Verpakkingsopties omvatten standaard exportdozen, kleurdozen voor de detailhandel en e-commerce verzenddozen. FOB Qingdao is de standaard incoterm.'

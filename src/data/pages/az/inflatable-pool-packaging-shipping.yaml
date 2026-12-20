@@ -1,0 +1,119 @@
+breadcrumb: Qablaşdırma və Konteyner Göndərmə
+meta:
+  title: 'Şişmə Hovuz Qablaşdırma və Göndərmə: Paketli Çəkilər, Konteyner Kalkulyatoru'
+  description: 'Şişmə hovuz qablaşdırması və konteyner daşınması: SKU, 20GP vs 40HQ arayışı, çəkiyə əsaslanan konteyner yükləmə kalkulyatoru və hər bir kotirovka ilə təsdiqlənmiş karton datası ilə dərc edilmiş qablaşdırılmış çəkilər.'
+hero:
+  eyebrow: Qablaşdırma və Göndərmə
+  title: Şişmə Hovuz Qablaşdırma və Konteyner Göndərmə
+  lead: SKU tərəfindən qablaşdırılmış çəkilər, 20GP vs 40HQ arayışı və hovuz daşımalarını planlaşdırmaq üçün çəkiyə əsaslanan konteyner yükləmə kalkulyatoru - hər bir kotirovkada təsdiqlənmiş karton səviyyəli data ilə.
+containers:
+  title: 'Konteyner arayışı: 20GP vs 40HQ'
+  intro: Söndürülmüş Drop-Stitch hovuzu ekvivalent sərt akril və ya şüşə lifli hovuzun həcminin təxminən 5-10%-ni təşkil edir, buna görə də həcm deyil, qablaşdırılmış çəki adətən vacib olan planlaşdırma məhdudiyyətidir. Aşağıdakı rəqəmlər standart planlaşdırma istinadlarıdır; ekspeditorunuz son konteyner spesifikasiyasını təsdiqləyir.
+  capacity: Tutum
+  payload: Yükləmə
+  caveatTitle: Paketlənmiş çəki ümumi çəki deyil.
+  caveatBody: Dərc edilmiş "Qablaşdırılmış çəki" zavod kotirovka vərəqindən qablaşdırılan məhsulun çəkisidir. O, xalis çəki (N.W.) və ya ümumi çəki (G.W.) kimi ayrıca dərc edilmir; kotirovkanızda həm karton ölçülərini, həm də palet/yükləmə planını təsdiqləyin.
+calculator:
+  title: Konteyner yükləmə kalkulyatoru
+  intro: 'Çəkiyə əsaslanan planlaşdırma çərçivəsi: SKU miksinizi qurun və onun ümumi qablaşdırılmış çəkisini konteynerin faydalı yükü ilə müqayisə edin. Kubdan istifadə və konteyner başına ədədlər SKU başına karton ölçüləri təsdiqlənməyincə hesablana bilməz - bunlar kotirovkanızda karton səviyyəli yükləmə planı ilə birlikdə verilir.'
+  containerLegend: 1. Konteyner
+  mixLegend: 2. SKU qarışığı
+  addSku: SKU əlavə edin
+  selectSku: SKU seçin
+  selectSkuOption: SKU seçin...
+  weightOnRequest: çəki tələb üzrə
+  quantity: Kəmiyyət
+  removeRow: SKU sırasını silin
+  estimateTitle: Planlaşdırma təxmini
+  selectedContainer: seçilmiş konteyner
+  totalWeight: Ümumi qablaşdırılan çəki
+  utilization: Yükdən istifadə
+  totalUnits: Ümumi vahidlər
+  cube: Kubdan istifadə
+  pendingCarton: Gözləyən karton datası
+  disclaimer: Yalnız dərc edilmiş qablaşdırılan çəkilərdən istifadə etməklə çəkiyə əsaslanan təxmin. Bu, aksesuarlar, ehtiyat kartonlar, altlıqlar və zindanları istisna edir və bu, yükləmə planı deyil. Konteynerə düşən ədədlər və kubdan istifadə üçün zavod yükləmə planından hər SKU karton ölçüləri tələb olunur.
+  statusEmpty: Daşımanı planlaşdırmaq üçün SKU əlavə edin.
+  statusSelectAll: Hər cərgədə SKU seçin və ya boş cərgəni silin.
+  errorRows: Hər sıra seçilmiş SKU tələb edir. Dərc edilmiş çəkisi olmayan SKU-lar deaktiv edilir və kotirovka əsasında təsdiqlənir.
+  statusExceeds: Təxmini qablaşdırılmış çəki ≥{faydalı yük} t {code} faydalı yük istinadını keçir. Qarışığı azaldın, konteynerlərə bölün və ya 40HQ / çox konteynerli yükləmə planı istəyin.
+  statusWithin: ≥{faydalı yük} t {code} faydalı yük arayışı daxilində. Kubdan istifadə və konteyner başına ədədlər kotirovkanızdan karton səviyyəli yükləmə planını tələb edir.
+weights:
+  title: SKU tərəfindən qablaşdırılmış çəkilər dərc edilmişdir
+  introPrefix: dörd seriya üzrə standart SKU.
+  introWithWeight: SKU-ların dərc edilmiş qablaşdırılmış çəkisi var; qalanları üçün kotirovka ilə təsdiqlənir. Parça sahəsi və divar qalınlığı olan çəki tərəziləri - buna görə də 135 kq-da Ø 6 × 1,6 m, 130 kq-da daha böyük diametrli Ø 7 × 1,2 m-dən üstündür.
+  item: Maddə No.
+  size: Ölçü (m)
+  wall: Divar
+  packedWeight: Paketlənmiş çəki
+  carton: Karton (U × G × Y)
+  onRequest: İstəyə görə
+pending:
+  title: Logistika məlumatları kotirovkanızla təsdiq edilmişdir
+  intro: Yuxarıdakı cədvəl fabrik kotirovka vərəqinin dərc etdiklərini dərc edir. Aşağıdakı sahələr kotirovkada və karton səviyyəli yükləmə planında hər SKU üçün təsdiqlənir — onlar bu səhifədə təxmin edilmir.
+  headers:
+    - Sahə
+    - Status
+    - Necə təsdiqlənir
+  status: On request
+  rows:
+    - field: Karton ölçüləri (U × G × Y)
+      note: SKU başına karton ölçüləri kotirovka və yükləmə planı ilə təsdiqlənir.
+    - field: Xalis çəki (N.W.) / Ümumi çəki (G.W.)
+      note: Dərc edilmiş "Paketlənmiş çəki" N.W.-ə bölünmür. və G.W.; hər ikisi SKU üzrə təsdiqlənir.
+    - field: SKU üçün MOQ
+      note: SKU, sifariş miqdarı və kotirovkada fərdiləşdirmə səviyyəsinə görə təsdiq edilmişdir.
+    - field: 20GP / 40HQ üçün vahidlər
+      note: Hər SKU üzrə real yükləmə sayları karton ölçülərindən və təsdiqlənmiş yükləmə planından asılıdır.
+options:
+  title: Qablaşdırma seçimləri
+  intro: Qablaşdırma kanalınız üçün müəyyən edilib və təkcə məhsula qarşı deyil, konteynerə uyğun ölçülənib – hər tərəfə 2 sm əlavə edən rəng qutusu yüzlərlə kartonda tam yükləmə səviyyəsinə başa gələ bilər.
+  items:
+    - icon: tabler:package
+      title: Standart ixrac kartonu
+      body: Topdan və qarışıq konteyner sifarişləri üçün defolt. Qablaşdırılmış çəki və karton ölçüləri kotirovkada hər SKU üçün təsdiqlənir.
+    - icon: tabler:palette
+      title: Pərakəndə satış rəngli qutu
+      body: Bağ-pərakəndə satış rəfləri üçün məhsul fotoşəkilləri ilə çap olunmuş rəngli qutular; incəsənət əsərləriniz və brend aktivlərinizlə hər layihə üzrə nəzərdən keçirilir.
+    - icon: tabler:box
+      title: E-ticarət poçt qutusu
+      body: Bağlama şəbəkələri üçün optimallaşdırılmış yığcam poçt qutuları, üstəgəl brendiniz altında təlimatlar və asma teqləri; logistikanıza uyğunlaşdırılmışdır.
+planning:
+  title: Planlaşdırma ardıcıllığı yüklənir
+  intro: Qingdaodan hovuzda göndəriş planlaşdıran alıcılara tövsiyə etdiyimiz ardıcıllıq.
+  steps:
+    - SKU qarışığını və SKU başına miqdarını satış proqnozunuza qarşı düzəldin
+    - Fabrikdən hər SKU üçün qablaşdırılmış çəki, xalis/ümumi çəki və karton ölçüləri tələb edin
+    - Daşımanın ümumi çəkisini və ümumi kubunu hesablayın; konteynerin faydalı yükü və tutumu ilə müqayisə edin
+    - Fabrikdən karton səviyyəli yükləmə planını soruşun (qat başına ədəd, hər cərgə karton, yığma limitləri)
+    - Təyinat anbarınızla göndərmə markalarını, karton etiketlərini və istənilən paletləşdirməni təsdiq edin
+    - FOB Qingdao şərtləri ilə ekspeditorunuzla bron edin və yükləmə tarixini gəminin kəsilməsi ilə uyğunlaşdırın
+faq:
+  title: Qablaşdırma və göndərmə ilə bağlı tez-tez verilən suallar
+  items:
+    - q: Bir konteynerə neçə hovuz sığar?
+      a: Bu, tamamilə SKU qarışığından asılıdır. 18,4 kq qablaşdırılan Ø 2 m kompakt hovuzlar yüzlərlə çəki vahidinə imkan verir; Ø 10 m-lik 250 kq-da onlarla hovuza icazə verilir. Aşağıdakı kalkulyator çəkiyə əsaslanan planlaşdırma təxmini verir; məcburi cavab kotirovkanızla birlikdə gələn karton səviyyəli yükləmə planıdır.
+    - q: Dərc edilmiş qablaşdırılmış çəki ümumi çəkidirmi?
+      a: Xeyr. Kataloq fabrik kotirovka vərəqindən hər SKU üçün vahid "Qablaşdırılmış çəki" rəqəmini dərc edir. O, xalis çəki (N.W.) və ya ümumi çəki (G.W.) kimi ayrıca dərc edilmir. Həm karton ölçüləri, həm də palet/yükləmə planı kotirovkada hər SKU üçün təsdiqlənir.
+    - q: Hansı qablaşdırma seçimləri mövcuddur?
+      a: Standart ixrac kartonları defoltdur. Pərakəndə və e-ticarət proqramları üçün, bağça-pərakəndə satış rəfləri və ya bağlama şəbəkələri üçün ölçülü çap olunmuş rəngli qutular və poçt kartonları hər layihəyə görə nəzərdən keçirilə bilər, üstəgəl brendiniz altında təlimatlar və asma etiketləri. Qablaşdırılmış çəki və karton ölçüləri logistikanıza uyğunlaşdırılır.
+    - q: 20GP və ya 40HQ — hansını bron etməliyəm?
+      a: Söndürülmüş hovuzlar sıx olduğu üçün, əksər idxalçılar kubu doldurmazdan əvvəl faydalı yükü vururlar. Sınaq sifarişi və ya dar çeşid üçün 20GP istifadə edin və tam çox seriyalı proqram üçün 40HQ-a qədər artırın. Hovuzların aksesuarları ilə - nərdivanlar, nasoslar, qum filtrləri - eyni konteynerdə birləşdirilməsi daha yüksək yük dəyəri ilə yükləri amortizasiya edir.
+related:
+  title: Əlaqədar səhifələr
+  items:
+    - title: Konteyner Yükləmə Bələdçisi
+      description: 20GP vs 40HQ planlaması, dolu çəkilər və yükə nə təsir edir.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Hovuz spesifikasiyası
+      description: Ölçüləri, divarları və göstərici FOB Qingdao qiymətləri olan bütün 48 standart SKU.
+      href: /products/specs
+    - title: Sertifikatlaşdırma mərkəzi
+      description: Dərc edilmiş sınaq sübutları, dizayn-istinad standartları və sertifikatlaşdırma sahəsi.
+      href: /certifications
+disclaimer:
+  title: Əhatə dairəsi və imtina
+  body: Bu səhifə və onun kalkulyatoru planlaşdırma köməkçiləridir. Qablaşdırılmış çəkilər zavod kotirovka vərəqindən dərc edilmiş rəqəmlərdir; kalkulyator onları kartonlar, altlıqlar, zindanlar və ya aksesuarlar olmadan ümumiləşdirir və konteyner qaydalarını, yol çəkisi məhdudiyyətlərini və ya yığma məhdudiyyətlərini təsdiq etmir. Məcburi rəqəmlər – xalis və ümumi çəki, karton ölçüləri, hər konteynerə düşən ədədlər və yükləmə ardıcıllığı – kotirovkanızda və onun karton səviyyəli yükləmə planında hər SKU üzrə təsdiqlənir.
+cta:
+  body: Tədbirli FOB kotirovkası ilə qablaşdırılmış çəkilər, karton ölçüləri və karton səviyyəli yükləmə planı tələb edin.
+  primary: Sitat tələb edin
+ai: 'Inflatable Pool Factory qablaşdırma və konteyner daşınması: söndürülmüş Drop-Stitch hovuzları ekvivalent sərt hovuzların həcminin 5-10%-i həcmində paketlənir, ona görə də qablaşdırılmış çəki adi planlaşdırma məhdudiyyətidir. Konteyner arayışı: 20GP təxminən 33 m³ və 21–22 t faydalı yük; 40HQ müqayisə olunan faydalı yüklə təxminən 76 m³. Nəşr edilmiş qablaşdırılmış çəki xalis çəki və ümumi çəkiyə bölünmür. Karton ölçüləri, N.W./G.W., MOQ və 20GP/40HQ üzrə vahidlər kotirovkada və karton səviyyəli yükləmə planında hər SKU üzrə təsdiqlənir; yerində kalkulyator yalnız çəkiyə əsaslanan planlaşdırma çərçivəsidir. Qablaşdırma seçimlərinə standart ixrac kartonları, pərakəndə rəngli qutular və e-ticarət poçt qutuları daxildir. FOB Qingdao standart inkotermdir.'

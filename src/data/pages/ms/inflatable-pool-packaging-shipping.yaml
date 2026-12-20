@@ -1,0 +1,119 @@
+breadcrumb: Pembungkusan & Penghantaran Kontena
+meta:
+  title: 'Pembungkusan & Penghantaran Kolam Kembung: Berat Pembungkusan, Kalkulator Bekas'
+  description: 'Pembungkusan kolam kembung dan penghantaran kontena: berat pek yang diterbitkan oleh SKU, rujukan 20GP lwn 40HQ, kalkulator pemuatan kontena berasaskan berat dan data karton yang disahkan dengan setiap petikan.'
+hero:
+  eyebrow: Pembungkusan & Penghantaran
+  title: Pembungkusan Kolam Kembung & Penghantaran Kontena
+  lead: Berat pembungkusan yang diterbitkan oleh SKU, rujukan 20GP lwn 40HQ dan kalkulator pemuatan kontena berasaskan berat untuk merancang penghantaran kumpulan — dengan data peringkat karton disahkan dalam setiap petikan.
+containers:
+  title: 'Rujukan kontena: 20GP lwn 40HQ'
+  intro: Kolam Drop-Stitch yang kempis padat pada kira-kira 5–10% daripada isipadu kolam akrilik atau gentian kaca tegar yang setara, berat yang begitu padat — bukan isipadu — biasanya merupakan kekangan perancangan yang penting. Angka di bawah adalah rujukan perancangan standard; penghantar anda mengesahkan spesifikasi bekas akhir.
+  capacity: Kapasiti
+  payload: Muat bayar
+  caveatTitle: Berat pembungkusan bukan berat kasar.
+  caveatBody: '"Berat pembungkusan" yang diterbitkan ialah berat produk yang dibungkus daripada helaian sebut harga kilang. Ia tidak diterbitkan secara berasingan sebagai berat bersih (N.W.) atau berat kasar (G.W.); sahkan kedua-duanya, dimensi kadbod dan pelan palet/pemuatan dalam sebut harga anda.'
+calculator:
+  title: Kalkulator memuatkan bekas
+  intro: 'Rangka kerja perancangan berasaskan berat: bina campuran SKU anda dan bandingkan jumlah berat peknya dengan rujukan muatan kontena. Penggunaan kiub dan kepingan setiap bekas tidak boleh dikira sehingga dimensi karton setiap SKU disahkan — yang disertakan dengan pelan pemuatan peringkat karton dalam sebut harga anda.'
+  containerLegend: 1. bekas
+  mixLegend: 2. campuran SKU
+  addSku: Tambah SKU
+  selectSku: Pilih SKU
+  selectSkuOption: Pilih SKU…
+  weightOnRequest: berat atas permintaan
+  quantity: Kuantiti
+  removeRow: Alih keluar baris SKU
+  estimateTitle: Anggaran perancangan
+  selectedContainer: bekas yang dipilih
+  totalWeight: Jumlah berat pembungkusan
+  utilization: Penggunaan muatan
+  totalUnits: Jumlah unit
+  cube: Penggunaan kiub
+  pendingCarton: Data kadbod belum selesai
+  disclaimer: Anggaran berdasarkan berat menggunakan berat pek yang diterbitkan sahaja. Ia tidak termasuk aksesori, karton ganti, palet dan dunnage, dan ia bukan pelan pemuatan. Kepingan setiap bekas dan penggunaan kiub memerlukan dimensi karton per-SKU daripada pelan pemuatan kilang.
+  statusEmpty: Tambahkan SKU untuk merancang penghantaran.
+  statusSelectAll: Pilih SKU dalam setiap baris atau alih keluar baris kosong.
+  errorRows: Setiap baris memerlukan SKU yang dipilih. SKU tanpa berat pek yang diterbitkan dilumpuhkan dan disahkan pada sebut harga.
+  statusExceeds: Anggaran berat pembungkusan melebihi rujukan muatan ≥{payload} t {code}. Kurangkan adunan, belahkan pada bekas atau minta pelan pemuatan 40HQ / berbilang bekas.
+  statusWithin: Dalam rujukan muatan {code} ≥{payload} t. Penggunaan kiub dan kepingan setiap bekas memerlukan pelan pemuatan peringkat karton daripada sebut harga anda.
+weights:
+  title: Diterbitkan berat pembungkusan oleh SKU
+  introPrefix: SKU standard merentas empat siri.
+  introWithWeight: SKU mempunyai berat pek yang diterbitkan; untuk selebihnya ia disahkan pada sebut harga. Penimbang berat dengan luas fabrik dan ketebalan dinding — itulah sebabnya Ø 6 × 1.6 m pada 135 kg melebihi diameter lebih besar Ø 7 × 1.2 m pada 130 kg.
+  item: Item No.
+  size: Saiz (m)
+  wall: Dinding
+  packedWeight: Berat pembungkusan
+  carton: Kadbod (L × W × H)
+  onRequest: Atas permintaan
+pending:
+  title: Data logistik disahkan dengan sebut harga anda
+  intro: Jadual di atas menerbitkan perkara yang diterbitkan oleh helaian petikan kilang. Medan berikut disahkan mengikut SKU dalam petikan dan pelan pemuatan peringkat karton — medan tersebut tidak dianggarkan pada halaman ini.
+  headers:
+    - Bidang
+    - Status
+    - Bagaimana ia disahkan
+  status: On request
+  rows:
+    - field: Dimensi kadbod (L × W × H)
+      note: Ukuran karton per-SKU disahkan dengan pelan sebut harga dan pemuatan.
+    - field: Berat bersih (N.W.) / Berat kasar (G.W.)
+      note: '"Berat padat" yang diterbitkan tidak dibahagikan kepada N.W. dan G.W.; kedua-duanya disahkan mengikut SKU.'
+    - field: MOQ setiap SKU
+      note: Disahkan setiap SKU, kuantiti pesanan dan tahap penyesuaian dalam sebut harga.
+    - field: Unit setiap 20GP / 40HQ
+      note: Kiraan pemuatan per-SKU sebenar bergantung pada dimensi karton dan pelan pemuatan yang disahkan.
+options:
+  title: Pilihan pembungkusan
+  intro: Pembungkusan ditentukan untuk saluran anda dan berdimensi pada bekas, bukan pada produk sahaja — kotak warna yang menambah 2 cm setiap sisi boleh menelan belanja satu peringkat penuh untuk memuatkan merentasi ratusan karton.
+  items:
+    - icon: tabler:package
+      title: Kadbod eksport standard
+      body: Lalai untuk pesanan borong dan bekas campuran. Berat pek dan dimensi kadbod disahkan mengikut SKU dalam sebut harga.
+    - icon: tabler:palette
+      title: Kotak warna runcit
+      body: Kotak warna bercetak dengan fotografi produk untuk rak runcit taman; disemak setiap projek dengan karya seni dan aset jenama anda.
+    - icon: tabler:box
+      title: Kadbod mel e-dagang
+      body: Kadbod mel padat yang dioptimumkan untuk rangkaian bungkusan, serta manual dan tag gantung di bawah jenama anda; disesuaikan dengan logistik anda.
+planning:
+  title: Memuatkan urutan perancangan
+  intro: Jujukan yang kami cadangkan kepada pembeli yang merancang penghantaran kumpulan dari Qingdao.
+  steps:
+    - Betulkan campuran dan kuantiti SKU setiap SKU berbanding ramalan jualan anda
+    - Minta berat pembungkusan, berat bersih/berat kasar dan dimensi karton bagi setiap SKU daripada kilang
+    - Kira berat kasar penghantaran dan jumlah kiub; bandingkan dengan muatan kontena dan kapasiti
+    - Minta rancangan pemuatan peringkat karton dari kilang (kepingan setiap peringkat, karton setiap baris, had tindanan)
+    - Sahkan tanda penghantaran, pelabelan karton dan sebarang palet dengan gudang destinasi anda
+    - Tempah dengan penghantar anda pada syarat FOB Qingdao dan selaraskan tarikh pemuatan dengan potongan kapal
+faq:
+  title: Soalan Lazim Pembungkusan & penghantaran
+  items:
+    - q: Berapa banyak kolam yang muat dalam satu bekas?
+      a: Ia bergantung sepenuhnya pada campuran SKU. Kolam padat Ø 2 m pada 18.4 kg yang dibungkus membenarkan beratus-ratus unit mengikut berat; Ø 10 m kolam acara pada 250 kg membolehkan berdozen. Kalkulator di bawah memberikan anggaran perancangan berasaskan berat; jawapan yang mengikat ialah pelan pemuatan peringkat karton yang disertakan dengan petikan anda.
+    - q: Adakah berat pek yang diterbitkan adalah berat kasar?
+      a: Tidak. Katalog menerbitkan satu angka "Berat pembungkusan" bagi setiap SKU daripada helaian sebut harga kilang. Ia tidak diterbitkan secara berasingan sebagai berat bersih (N.W.) atau berat kasar (G.W.). Kedua-duanya, dimensi kadbod dan pelan palet/pemuatan, disahkan mengikut SKU dalam sebut harga.
+    - q: Apakah pilihan pembungkusan yang tersedia?
+      a: Kadbod eksport standard ialah kadbod lalai. Untuk program runcit dan e-dagang, kotak warna bercetak dan karton mel bersaiz untuk rak runcit taman atau rangkaian bungkusan boleh disemak setiap projek, serta manual dan tag gantung di bawah jenama anda. Berat yang dibungkus dan dimensi kadbod disesuaikan dengan logistik anda.
+    - q: 20GP atau 40HQ — yang manakah harus saya tempah?
+      a: Oleh kerana kolam kempis padat, kebanyakan pengimport mencapai muatan sebelum mereka mengisi kiub. Gunakan 20GP untuk pesanan percubaan atau pelbagai sempit, dan tingkatkan ke 40HQ untuk program berbilang siri penuh. Menggabungkan kolam dengan aksesori — tangga, pam, penapis pasir — dalam bekas yang sama melunaskan tambang merentasi nilai kargo yang lebih tinggi.
+related:
+  title: Halaman berkaitan
+  items:
+    - title: Panduan Memuatkan Bekas
+      description: Perancangan 20GP lwn 40HQ secara mendalam, berat pembungkusan dan perkara yang mempengaruhi beban.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Spesifikasi kolam
+      description: Semua 48 SKU standard dengan saiz, dinding dan harga FOB Qingdao indikatif.
+      href: /products/specs
+    - title: Pusat pensijilan
+      description: Bukti ujian yang diterbitkan, piawaian rujukan reka bentuk dan skop pensijilan.
+      href: /certifications
+disclaimer:
+  title: Skop dan penafian
+  body: Halaman ini dan kalkulatornya adalah alat bantu merancang. Berat yang dibungkus adalah angka yang diterbitkan daripada helaian sebut harga kilang; kalkulator menjumlahkannya tanpa karton, palet, dunnage atau aksesori dan tidak mengesahkan peraturan kontena, had berat jalan atau kekangan susun. Angka pengikat — berat bersih dan kasar, dimensi karton, kepingan setiap bekas dan jujukan pemuatan — disahkan setiap SKU dalam sebut harga anda dan pelan pemuatan peringkat kartonnya.
+cta:
+  body: Minta berat yang dibungkus, dimensi kadbod dan pelan pemuatan aras kadbod dengan petikan FOB terperinci anda.
+  primary: Minta Sebutharga
+ai: 'Pembungkusan dan penghantaran kontena Inflatable Pool Factory: kumpulan Drop-Stitch yang kempis dibungkus pada 5–10% daripada jumlah kumpulan tegar yang setara, jadi berat yang dibungkus adalah kekangan perancangan biasa. Rujukan kontena: 20GP kira-kira 33 m³ dan muatan 21–22 t; 40HQ kira-kira 76 m³ dengan muatan setanding. Berat pek yang diterbitkan tidak dibahagikan kepada berat bersih dan berat kasar. Dimensi kadbod, N.W./G.W., MOQ dan unit setiap 20GP/40HQ disahkan setiap SKU dalam sebut harga dan pelan pemuatan peringkat karton; kalkulator di tapak adalah rangka kerja perancangan berasaskan berat sahaja. Pilihan pembungkusan termasuk karton eksport standard, kotak warna runcit dan karton mel e-dagang. FOB Qingdao ialah inkoterm standard.'

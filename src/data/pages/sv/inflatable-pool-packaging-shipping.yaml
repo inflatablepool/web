@@ -1,0 +1,119 @@
+breadcrumb: Förpackningar och containerfrakt
+meta:
+  title: 'Uppblåsbar poolförpackning och frakt: packade vikter, containerkalkylator'
+  description: 'Uppblåsbar poolförpackning och containerfrakt: publicerade packade vikter enligt SKU, 20GP vs 40HQ-referens, en viktbaserad containerladdningskalkylator och kartongdata bekräftade med varje offert.'
+hero:
+  eyebrow: Förpackning och frakt
+  title: Uppblåsbar poolförpackning och containerfrakt
+  lead: Publicerade packade vikter av SKU, 20GP vs 40HQ-referensen och en viktbaserad containerlastkalkylator för planering av poolförsändelser – med kartongnivådata bekräftade i varje offert.
+containers:
+  title: 'Behållarreferens: 20GP vs 40HQ'
+  intro: En tömd Drop-Stitch-pool packar ungefär 5–10 % av volymen av en likvärdig styv akryl- eller glasfiberpool, så packad vikt – inte volym – är vanligtvis planeringsbegränsningen som spelar roll. Figurerna nedan är standardplaneringsreferenser; din speditör bekräftar den slutliga containerspecifikationen.
+  capacity: Kapacitet
+  payload: Nyttlast
+  caveatTitle: Förpackad vikt är inte bruttovikt.
+  caveatBody: Den publicerade "Förpackad vikt" är vikten av den förpackade produkten från fabrikens offertblad. Den publiceras inte separat som nettovikt (N.W.) eller bruttovikt (G.W.); bekräfta både kartongmått och pall/lastningsplan i din offert.
+calculator:
+  title: Kalkylator för laddning av behållare
+  intro: 'Ett viktbaserat planeringsramverk: bygg din SKU-mix och jämför dess totala packade vikt med referensen för containerns nyttolast. Kubanvändning och stycken per behållare kan inte beräknas förrän dimensionerna per SKU-kartong har bekräftats - de kommer med lastplanen på kartongnivå i din offert.'
+  containerLegend: 1. Behållare
+  mixLegend: 2. SKU mix
+  addSku: Lägg till SKU
+  selectSku: Välj SKU
+  selectSkuOption: Välj en SKU...
+  weightOnRequest: vikt på begäran
+  quantity: Mängd
+  removeRow: Ta bort SKU-raden
+  estimateTitle: Planeringsuppskattning
+  selectedContainer: vald behållare
+  totalWeight: Total packad vikt
+  utilization: Användning av nyttolast
+  totalUnits: Totalt antal enheter
+  cube: Kubanvändning
+  pendingCarton: Väntande kartongdata
+  disclaimer: Viktbaserad uppskattning med endast publicerade packade vikter. Det omfattar inte tillbehör, reservkartonger, pallar och stövling, och det är inte en lastningsplan. Bitar per behållare och kubanvändning kräver måtten per SKU-kartong från fabrikens lastningsplan.
+  statusEmpty: Lägg till SKU:er för att planera försändelsen.
+  statusSelectAll: Välj en SKU på varje rad, eller ta bort den tomma raden.
+  errorRows: Varje rad behöver en vald SKU. SKU:er utan en publicerad packad vikt inaktiveras och bekräftas vid offert.
+  statusExceeds: Den uppskattade packade vikten överstiger ≥{nyttolast} t {code} nyttolastreferensen. Minska blandningen, dela den över containrar eller be om en 40HQ / multicontainer lastningsplan.
+  statusWithin: Inom nyttolastreferensen {code} på ≥{nyttolast} t. Kubanvändning och bitar per behållare kräver lastningsplanen på kartongnivå från din offert.
+weights:
+  title: Publicerade packade vikter per SKU
+  introPrefix: standard-SKU:er i fyra serier.
+  introWithWeight: SKU:er har en publicerad packad vikt; i övrigt bekräftas det vid offert. Viktvåg med tygarea och väggtjocklek — varför Ø 6 × 1,6 m vid 135 kg uppväger den större diametern Ø 7 × 1,2 m vid 130 kg.
+  item: Artikelnr.
+  size: Storlek (m)
+  wall: Vägg
+  packedWeight: Förpackad vikt
+  carton: Kartong (L × B × H)
+  onRequest: På begäran
+pending:
+  title: Logistikdata bekräftas med din offert
+  intro: Tabellen ovan publicerar vad fabriksoffertbladet publicerar. Följande fält bekräftas per SKU i offerten och lastplanen på kartongnivå – de uppskattas inte på den här sidan.
+  headers:
+    - Fält
+    - Status
+    - Hur det bekräftas
+  status: On request
+  rows:
+    - field: Kartongens mått (L × B × H)
+      note: Mäten per SKU kartong bekräftas med offerten och lastplanen.
+    - field: Nettovikt (N.W.) / Bruttovikt (G.W.)
+      note: Den publicerade "Förpackad vikt" är inte uppdelad i N.W. och G.W.; båda är bekräftade per SKU.
+    - field: MOQ per SKU
+      note: Bekräftas per SKU, orderkvantitet och anpassningsnivå i offerten.
+    - field: Enheter per 20GP / 40HQ
+      note: Verkliga lastningar per SKU beror på kartongens dimensioner och den bekräftade lastningsplanen.
+options:
+  title: Förpackningsalternativ
+  intro: Förpackningen är specificerad för din kanal och dimensionerad mot behållaren, inte mot produkten ensam – en färglåda som lägger till 2 cm per sida kan kosta en full lastnivå över hundratals kartonger.
+  items:
+    - icon: tabler:package
+      title: Standard exportkartong
+      body: Standard för grossistbeställningar och beställningar med blandade behållare. Packad vikt och kartongmått bekräftas per SKU i offerten.
+    - icon: tabler:palette
+      title: Färglåda för detaljhandeln
+      body: Tryckta färglådor med produktfotografering för trädgårdsbutikshyllor; granskas per projekt med dina konstverk och varumärkestillgångar.
+    - icon: tabler:box
+      title: E-handelsförpackning
+      body: Kompakta försändelsekartonger optimerade för paketnätverk, plus manualer och hängetiketter under ditt varumärke; anpassad till din logistik.
+planning:
+  title: Laddar planeringssekvens
+  intro: Sekvensen vi rekommenderar till köpare som planerar en poolleverans från Qingdao.
+  steps:
+    - Fixa SKU-mixen och kvantiteten per SKU mot din försäljningsprognos
+    - Begär packad vikt, netto-/bruttovikt och kartongmått per SKU från fabriken
+    - Beräkna försändelsens bruttovikt och total kub; jämför mot containerns nyttolast och kapacitet
+    - Be fabriken om en lastningsplan på kartongnivå (bitar per lager, kartonger per rad, staplingsgränser)
+    - Bekräfta fraktmärken, kartongmärkning och eventuell palletering med ditt destinationslager
+    - Boka med din speditör på FOB Qingdao-villkor och anpassa lastningsdatumet med fartygets gräns
+faq:
+  title: Vanliga frågor om förpackning och frakt
+  items:
+    - q: Hur många pooler ryms i en container?
+      a: Det beror helt på SKU-mixen. Kompakta Ø 2 m pooler vid 18,4 kg packade tillåter hundratals enheter i vikt; Ø 10 m evenemangsbassänger på 250 kg tillåter dussintals. Kalkylatorn nedan ger en viktbaserad planeringsuppskattning; det bindande svaret är lastplanen på kartongnivå som följer med din offert.
+    - q: Är den publicerade packade vikten bruttovikten?
+      a: Nej. Katalogen publicerar en enda "Förpackad vikt"-siffra per SKU från fabriksoffertbladet. Den publiceras inte separat som nettovikt (N.W.) eller bruttovikt (G.W.). Både kartongmått och pall/lastplan bekräftas per SKU i offerten.
+    - q: Vilka förpackningsalternativ finns tillgängliga?
+      a: Standard exportkartonger är standard. För detaljhandels- och e-handelsprogram kan tryckta färglådor och postkartonger anpassade för trädgårdsbutikshyllor eller paketnätverk granskas per projekt, plus manualer och hängetiketter under ditt varumärke. Packad vikt och kartongmått anpassas till din logistik.
+    - q: 20GP eller 40HQ – vilket ska jag boka?
+      a: Eftersom tömda pooler packar tätt slår de flesta importörer nyttolasten innan de fyller kuben. Använd en 20GP för en provorder eller ett smalt sortiment, och ta steget upp till en 40HQ för ett komplett program i flera serier. Att konsolidera pooler med tillbehör – stegar, pumpar, sandfilter – i samma container amorterar frakt över ett högre lastvärde.
+related:
+  title: Relaterade sidor
+  items:
+    - title: Guide för laddning av behållare
+      description: 20GP vs 40HQ planering på djupet, packade vikter och vad som påverkar lasten.
+      href: /guides/inflatable-pool-container-loading-guide
+    - title: Poolspecifikationer
+      description: Alla 48 standard-SKU:er med storlekar, väggar och vägledande FOB Qingdao-priser.
+      href: /products/specs
+    - title: Certifieringscenter
+      description: Publicerade testbevis, designreferensstandarder och certifieringsomfång.
+      href: /certifications
+disclaimer:
+  title: Omfattning och ansvarsfriskrivning
+  body: Den här sidan och dess kalkylator är planeringshjälpmedel. Packade vikter är publicerade siffror från fabrikens offertblad; räknaren räknar ihop dem utan kartonger, pallar, stövling eller tillbehör och verifierar inte containerregler, vägviktsbegränsningar eller staplingsbegränsningar. De bindande siffrorna – netto- och bruttovikt, kartongmått, stycken per behållare och lastningssekvensen – bekräftas per SKU i din offert och dess lastningsplan på kartongnivå.
+cta:
+  body: Begär packade vikter, kartongmått och en lastningsplan på kartongnivå med din specificerade FOB-offert.
+  primary: Begär en offert
+ai: 'Inflatable Pool Factory-förpackningar och containerfrakt: tömda Drop-Stitch-pooler packar med 5–10 % av volymen av motsvarande stela pooler, så packad vikt är den vanliga planeringsbegränsningen. Containerreferens: 20GP ca 33 m³ och 21–22 t nyttolast; 40HQ ca 76 m³ med jämförbar nyttolast. Den publicerade packade vikten är inte uppdelad i nettovikt och bruttovikt. Kartongdimensioner, N.W./G.W., MOQ och enheter per 20GP/40HQ bekräftas per SKU i offerten och lastplanen på kartongnivå; Kalkylatorn på plats är endast en viktbaserad planeringsram. Förpackningsalternativen inkluderar standardexportkartonger, färglådor för detaljhandeln och e-handelsförpackningar. FOB Qingdao är standardincoterm.'

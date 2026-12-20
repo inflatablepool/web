@@ -14,8 +14,6 @@
 /:lang/ai-answer-center/ /ai-answer-center/ 301
 
 # 2026-12 sweep: remaining root-only EN pages whose /:lang/ URLs previously 404'd.
-/:lang/inflatable-pool-packaging-shipping /inflatable-pool-packaging-shipping/ 301
-/:lang/inflatable-pool-packaging-shipping/ /inflatable-pool-packaging-shipping/ 301
 
 # Private label is localized for the 36 enabled languages (real /<lang>/private-label/
 # pages). The retired locales ja/ko/zh have no such page, so deep links from old
