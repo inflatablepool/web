@@ -110,6 +110,7 @@ footer{border-top:1px solid #eee;padding:26px 0 40px;color:#8a8a8a;font-size:13p
 
 function pageShell(lang: string, body: string, title: string, canonical: string, description: string, extraHead = '') {
   const dir = lang === 'ar' ? ' dir="rtl"' : '';
+  const shellUi = NEWS_UI[lang] || NEWS_UI.en;
   return `<!DOCTYPE html>
 <html lang="${lang}"${dir}>
 <head>
@@ -129,16 +130,16 @@ ${extraHead}
 <body>
 <div class="wrap">
 <header class="top">
-  <a class="logo" href="${langRoot(lang)}">Inflatable Pool Factory <span class="dot">News</span></a>
+  <a class="logo" href="${langRoot(lang)}">Inflatable Pool Factory <span class="dot">${escapeHtml(shellUi.title)}</span></a>
   <nav>
     <a href="${langPrefix(lang)}/news/">${escapeHtml(NEWS_UI[lang]?.title || 'News')}</a>
-    <a href="${langRoot(lang)}contact/">Contact</a>
-    <a href="${langPrefix(lang)}/rss.xml">RSS</a>
+    <a href="${langRoot(lang)}contact/">${escapeHtml(shellUi.contact)}</a>
+    <a href="${langPrefix(lang)}/rss.xml">${escapeHtml(shellUi.rss)}</a>
   </nav>
 </header>
 ${body}
 <footer>
-  <p>Premium drop stitch inflatable pools manufacturer © 2026 Aquafarer Sports. <a href="${langRoot(lang)}">${escapeHtml('Visit inflatablepoolfactory.com')}</a></p>
+  <p>Premium drop stitch inflatable pools manufacturer © 2026 Aquafarer Sports. <a href="${langRoot(lang)}">${escapeHtml(shellUi.visit)}</a></p>
 </footer>
 </div>
 </body>
@@ -244,16 +245,17 @@ function listPage(lang: string, posts: News[], total: number, page: number, cano
 
   const prev =
     page > 1
-      ? `<a href="${langPrefix(lang)}/news/${page === 2 ? '' : `page/${page - 1}/`}">← ${escapeHtml(ui.title)}</a>`
+      ? `<a href="${langPrefix(lang)}/news/${page === 2 ? '' : `page/${page - 1}/`}">← ${escapeHtml(ui.previous)}</a>`
       : '<span></span>';
   const next =
     page < totalPages
-      ? `<a href="${langPrefix(lang)}/news/page/${page + 1}/">${escapeHtml('Next →')}</a>`
+      ? `<a href="${langPrefix(lang)}/news/page/${page + 1}/">${escapeHtml(ui.next)} →</a>`
       : '<span></span>';
 
   const body = `<section class="hero">
   <h1>${escapeHtml(ui.title)}</h1>
   <p>${escapeHtml(subtitle || ui.subtitle)}</p>
+  <p style="font-size:13px;color:#8a8a8a;margin-top:6px">${escapeHtml(ui.note)}</p>
 </section>
 <ul class="list">${items || '<li class="card"><h3>No posts yet</h3></li>'}</ul>
 <div class="pagination">${prev}${next}</div>`;
@@ -262,6 +264,7 @@ function listPage(lang: string, posts: News[], total: number, page: number, cano
 }
 
 function postPage(lang: string, post: News, related: News[], canonical: string) {
+  const ui = NEWS_UI[lang] || NEWS_UI.en;
   const { html } = renderMarkdown(post.body);
   const img = post.image ? `<img src="${escapeAttr(post.image)}" alt="${escapeAttr(post.title)}"/>` : '';
   const tags = parseTags(post.tags)
@@ -293,11 +296,11 @@ function postPage(lang: string, post: News, related: News[], canonical: string) 
 
   const body = `<article class="article" style="padding:36px 0 10px">
   <h1>${escapeHtml(post.title)}</h1>
-  <div class="post-meta">${fmtDate(post.publishDate, lang)}${post.author ? ' · ' + escapeHtml(post.author) : ''} · ${readingTime(post.body)} min read</div>
+  <div class="post-meta">${fmtDate(post.publishDate, lang)}${post.author ? ' · ' + escapeHtml(post.author) : ''} · ${readingTime(post.body)} ${escapeHtml(ui.minRead)}</div>
   ${img}
   <div class="body">${html}</div>
   ${tags ? `<div class="chips">${tags}</div>` : ''}
-  <div class="back"><a href="${langPrefix(lang)}/news/">← ${escapeHtml(NEWS_UI[lang]?.title || 'News')}</a></div>
+  <div class="back"><a href="${langPrefix(lang)}/news/">← ${escapeHtml(ui.previous)}</a></div>
 </article>
 ${relatedHtml}`;
 

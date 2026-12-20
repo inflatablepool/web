@@ -7,7 +7,6 @@ export const ROOT_ONLY_ROUTES = [
   '/404',
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.
-  '/news',
   '/admin',
 ];
 
