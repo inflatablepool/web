@@ -6,7 +6,7 @@ import { footerData } from '~/navigation';
 import { getHomePermalink } from '~/utils/permalinks';
 import { SITE } from 'site:config';
 import { getLangFromUrl } from '~/i18n/utils';
-import { defaultLang } from '~/i18n/config';
+import { defaultLang, languages } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 
 const lang = getLangFromUrl(Astro.url);
@@ -14,6 +14,26 @@ const lh = (h: string) => (h && lang && lang !== defaultLang ? '/' + lang + h : 
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 const title = t('404.title').replace('{name}', SITE.name);
 const description = t('404.description');
+
+const t404 = Object.fromEntries(
+  Object.keys(languages).map((code) => {
+    const dict = getUiForLang(code) || {};
+    return [
+      code,
+      {
+        title: (dict['404.title'] || '').replace('{name}', SITE.name),
+        label: dict['404.label'] || '',
+        heading: dict['404.heading'] || '',
+        description: dict['404.description'] || '',
+        home: dict['404.home'] || 'Home',
+        products: dict['404.products'] || 'Products',
+        explore: dict['404.explore'] || '',
+        productsChip: dict['nav.products'] || 'Products',
+        contactChip: dict['nav.contact'] || 'Contact',
+      },
+    ];
+  })
+);
 ---
 
 <Layout
@@ -30,25 +50,25 @@ const description = t('404.description');
           <span class="sr-only">{t('404.label')}</span>
           <span class="text-primary dark:text-blue-400">404</span>
         </h1>
-        <p class="mb-2 text-2xl font-semibold md:text-3xl">{t('404.heading')}</p>
-        <p class="mt-2 mb-8 text-lg text-muted dark:text-slate-400">{description}</p>
+        <p id="nf-heading" class="mb-2 text-2xl font-semibold md:text-3xl">{t('404.heading')}</p>
+        <p id="nf-description" class="mt-2 mb-8 text-lg text-muted dark:text-slate-400">{description}</p>
         <div class="flex flex-wrap justify-center gap-3">
-          <a class="btn btn-primary" href={getHomePermalink()}>{t('404.home')}</a>
-          <a class="btn" href={lh('/products')}>{t('404.products')}</a>
+          <a id="nf-home" class="btn btn-primary" href={getHomePermalink()}>{t('404.home')}</a>
+          <a id="nf-products-btn" class="btn" href={lh('/products')}>{t('404.products')}</a>
           <a class="btn" href={lh('/faq')}>FAQ</a>
         </div>
         <div class="mt-8 pt-6 border-t border-gray-200 dark:border-slate-700">
-          <p class="text-xs text-muted mb-3">{t('404.explore') || 'Explore our product categories:'}</p>
+          <p id="nf-explore" class="text-xs text-muted mb-3">{t('404.explore') || 'Explore our product categories:'}</p>
           <div class="flex flex-wrap justify-center gap-2">
             <a
               href={lh('/products')}
               class="inline-flex items-center px-3 py-1.5 text-xs font-medium rounded-full bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-slate-300 hover:bg-sky-100 hover:text-sky-700 dark:hover:bg-sky-900/30 dark:hover:text-sky-400 transition"
-              >Inflatable Swimming Pools</a
+              id="nf-products-chip">Inflatable Swimming Pools</a
             >
             <a
               href={lh('/contact')}
               class="inline-flex items-center px-3 py-1.5 text-xs font-medium rounded-full bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-slate-300 hover:bg-sky-100 hover:text-sky-700 dark:hover:bg-sky-900/30 dark:hover:text-sky-400 transition"
-              >Contact Us</a
+              id="nf-contact-chip">Contact Us</a
             >
           </div>
         </div>
@@ -57,4 +77,38 @@ const description = t('404.description');
   </main>
   <Footer {...footerData} />
   <ChatWidget />
+  <script type="application/json" id="nf-i18n" set:html={JSON.stringify(t404)} />
 </Layout>
+
+<script>
+  (() => {
+    const raw = document.getElementById('nf-i18n')?.textContent;
+    if (!raw) return;
+    const dict = JSON.parse(raw);
+    const seg = window.location.pathname.split('/')[1];
+    const t = dict[seg];
+    if (!t) return;
+    const set = (id: string, value: string) => {
+      const el = document.getElementById(id);
+      if (el && value) el.textContent = value;
+    };
+    document.title = t.title || document.title;
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta && t.description) meta.setAttribute('content', t.description);
+    set('nf-heading', t.heading);
+    set('nf-description', t.description);
+    set('nf-home', t.home);
+    set('nf-products-btn', t.products);
+    set('nf-explore', t.explore);
+    set('nf-products-chip', t.productsChip);
+    set('nf-contact-chip', t.contactChip);
+    const home = document.getElementById('nf-home');
+    const products = document.getElementById('nf-products-btn');
+    const chip = document.getElementById('nf-products-chip');
+    const contact = document.getElementById('nf-contact-chip');
+    if (home) home.setAttribute('href', `/${seg}/`);
+    if (products) products.setAttribute('href', `/${seg}/products/`);
+    if (chip) chip.setAttribute('href', `/${seg}/products/`);
+    if (contact) contact.setAttribute('href', `/${seg}/contact/`);
+  })();
+</script>
