@@ -1,0 +1,57 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { SITE } from 'site:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/ai-answer-center.ts';
+import { languages } from '~/i18n/config';
+import AnswerCenter from '~/components/ai/AnswerCenter.astro';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || 'en';
+
+setPageContentData(__pageData);
+const c = getPageContent(locale, 'ai-answer-center') || getPageContent('en', 'ai-answer-center');
+
+const metadata = {
+  title: `${c.meta?.title ?? 'AI Answer Center'} | ${SITE.name}`,
+  description: c.meta?.description ?? '',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <JsonLd
+    data={{
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: c.breadcrumb ?? 'AI Answer Center',
+      headline: c.hero?.title ?? 'AI Answer Center',
+      description: metadata.description,
+      author: { '@type': 'Organization', name: SITE.name },
+    }}
+  />
+
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <p
+      class="mb-6 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/80 dark:bg-amber-900/20 px-4 py-3 text-sm text-amber-900 dark:text-amber-200"
+    >
+      {c.note}
+    </p>
+    <AnswerCenter
+      lang={locale}
+      heroTitle={c.hero?.title}
+      heroSubtitle={c.hero?.subtitle}
+      placeholder={c.hero?.placeholder}
+      askButton={c.hero?.ask}
+      categories={c.categories}
+      ui={c.ui}
+    />
+  </div>
+</Layout>

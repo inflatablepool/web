@@ -7,11 +7,6 @@
 /get-a-quote/ /request-quotation/ 301
 
 # Legacy localized URLs for English-only pages.
-# These were previously emitted by the language switcher and hreflang tags even
-# though no localized page exists. Redirect them to the canonical English page
-# instead of returning 404.
-/:lang/ai-answer-center /ai-answer-center/ 301
-/:lang/ai-answer-center/ /ai-answer-center/ 301
 
 # 2026-12 sweep: remaining root-only EN pages whose /:lang/ URLs previously 404'd.
 

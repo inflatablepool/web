@@ -5,9 +5,6 @@ export const ROOT_ONLY_ROUTES = [
   '/factory/tour',
   '/register',
   '/404',
-  // EN-only utility pages with no localized variants — hreflang alternates and
-  // language-switcher links for them would be dead URLs.
-  '/ai-answer-center',
   // EN-only marketing, B2B and content routes — these have no [lang] variants,
   // so localized hreflang and language-switcher links would 404.
   '/news',

@@ -6,6 +6,25 @@ export interface Props {
   placeholder?: string;
   askButton?: string;
   categories?: Array<{ label: string; icon: string; questions: string[] }>;
+  ui?: {
+    badge?: string;
+    instant?: string;
+    suggested?: string;
+    explore?: string;
+    searching?: string;
+    sources?: string;
+    askAnother?: string;
+    exploreMore?: string;
+    related?: string;
+    faqTitle?: string;
+    faqDesc?: string;
+    catalogTitle?: string;
+    catalogDesc?: string;
+    compareTitle?: string;
+    compareDesc?: string;
+    contactTitle?: string;
+    contactDesc?: string;
+  };
 }
 
 const {
@@ -15,6 +34,7 @@ const {
   placeholder = 'Ask a question...',
   askButton = 'Ask',
   categories = [],
+  ui = {},
 } = Astro.props;
 ---
 
@@ -22,7 +42,7 @@ const {
   <!-- Hero -->
   <section class="ac-hero">
     <div class="ac-hero-inner">
-      <span class="ac-badge">AI-Powered</span>
+      <span class="ac-badge">{ui.badge ?? 'AI-Powered'}</span>
       <h1 class="ac-title">{heroTitle}</h1>
       <p class="ac-subtitle">{heroSubtitle}</p>
       <form class="ac-form" id="ac-form">
@@ -30,7 +50,7 @@ const {
         <button type="submit" id="ac-submit" class="ac-submit">{askButton}</button>
       </form>
       <div class="ac-powered">
-        <span>Instant answers from the Inflatable Pool Factory pool knowledge base</span>
+        <span>{ui.instant ?? 'Instant answers from the Inflatable Pool Factory pool knowledge base'}</span>
       </div>
     </div>
   </section>
@@ -38,8 +58,8 @@ const {
   <!-- Suggested Questions -->
   <section class="ac-categories" id="ac-categories">
     <div class="ac-categories-inner">
-      <span class="ac-section-label">Suggested Questions</span>
-      <h2 class="ac-section-title">Explore by topic</h2>
+      <span class="ac-section-label">{ui.suggested ?? 'Suggested Questions'}</span>
+      <h2 class="ac-section-title">{ui.explore ?? 'Explore by topic'}</h2>
       <div class="ac-category-grid">
         {
           categories.length > 0 ? (
@@ -208,15 +228,17 @@ const {
       <div class="ac-answer-content" id="ac-answer-content">
         <div class="ac-answer-loading hidden" id="ac-answer-loading">
           <div class="ac-spinner"></div>
-          <span>Searching knowledge base...</span>
+          <span>{ui.searching ?? 'Searching knowledge base...'}</span>
         </div>
       </div>
       <div class="ac-answer-sources hidden" id="ac-answer-sources">
-        <h3 class="ac-sources-title">Sources</h3>
+        <h3 class="ac-sources-title">{ui.sources ?? 'Sources'}</h3>
         <ul id="ac-sources-list"></ul>
       </div>
       <div class="ac-answer-actions hidden" id="ac-answer-actions">
-        <button type="button" class="ac-ask-another" id="ac-ask-another">Ask another question</button>
+        <button type="button" class="ac-ask-another" id="ac-ask-another"
+          >{ui.askAnother ?? 'Ask another question'}</button
+        >
       </div>
     </div>
   </section>
@@ -224,28 +246,28 @@ const {
   <!-- Related Resources -->
   <section class="ac-resources">
     <div class="ac-resources-inner">
-      <span class="ac-section-label">Explore More</span>
-      <h2 class="ac-section-title">Related resources</h2>
+      <span class="ac-section-label">{ui.exploreMore ?? 'Explore More'}</span>
+      <h2 class="ac-section-title">{ui.related ?? 'Related resources'}</h2>
       <div class="ac-resource-grid">
         <a href={lang === 'en' ? '/faq' : `/${lang}/faq`} class="ac-resource-card">
           <div class="ac-resource-icon">❓</div>
-          <h3>FAQ</h3>
-          <p>Answers to common pool setup, water care, and ordering questions</p>
+          <h3>{ui.faqTitle ?? 'FAQ'}</h3>
+          <p>{ui.faqDesc ?? 'Answers to common pool setup, water care, and ordering questions'}</p>
         </a>
         <a href={lang === 'en' ? '/products' : `/${lang}/products`} class="ac-resource-card">
           <div class="ac-resource-icon">📦</div>
-          <h3>Product Catalog</h3>
-          <p>Browse all inflatable pools with specifications and photos</p>
+          <h3>{ui.catalogTitle ?? 'Product Catalog'}</h3>
+          <p>{ui.catalogDesc ?? 'Browse all inflatable pools with specifications and photos'}</p>
         </a>
         <a href={lang === 'en' ? '/products/compare' : `/${lang}/products/compare`} class="ac-resource-card">
           <div class="ac-resource-icon">⚖️</div>
-          <h3>Comparisons</h3>
-          <p>Side-by-side pool size, capacity, and material comparisons</p>
+          <h3>{ui.compareTitle ?? 'Comparisons'}</h3>
+          <p>{ui.compareDesc ?? 'Side-by-side pool size, capacity, and material comparisons'}</p>
         </a>
         <a href={lang === 'en' ? '/contact' : `/${lang}/contact`} class="ac-resource-card">
           <div class="ac-resource-icon">📊</div>
-          <h3>Contact & Quotations</h3>
-          <p>Get pricing, specs, and OEM/private-label information</p>
+          <h3>{ui.contactTitle ?? 'Contact & Quotations'}</h3>
+          <p>{ui.contactDesc ?? 'Get pricing, specs, and OEM/private-label information'}</p>
         </a>
       </div>
     </div>
