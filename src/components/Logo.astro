@@ -3,10 +3,10 @@ import cfg from '~/config.yaml';
 const branding = (cfg as any)?.branding || {};
 
 const siteName = branding?.site_name?.trim() || 'Inflatable Pool Factory';
-const shortName = branding?.site_short_name?.trim() || siteName.split(/\s+/).slice(-2).join(' ') || siteName;
+const headerName = branding?.header_name?.trim() || siteName;
 const initial = (siteName || '').charAt(0).toUpperCase() || 'V';
 const logoImage = branding?.logo_image?.trim() || '';
-const logoAlt = branding?.logo_alt?.trim() || `${siteName} logo`;
+const logoAlt = branding?.logo_alt?.trim() || `${headerName} logo`;
 ---
 
 {
@@ -36,11 +36,11 @@ const logoAlt = branding?.logo_alt?.trim() || `${siteName} logo`;
     class="self-center text-sm sm:text-base md:text-base lg:text-lg xl:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white tracking-tight min-[375px]:hidden"
     aria-hidden="true"
   >
-    {shortName}
+    {headerName}
   </span>
   <span
     class="hidden self-center text-sm sm:text-base md:text-base lg:text-lg xl:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white tracking-tight min-[375px]:inline"
   >
-    {siteName}
+    {headerName}
   </span>
 </a>
