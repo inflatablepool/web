@@ -10,6 +10,7 @@ import FAQs from '~/components/widgets/FAQs.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import ProductCard from '~/components/widgets/ProductCard.astro';
 import { catalogTotals } from '~/data/catalog/catalog-index';
+import { solutions } from '~/data/solutions';
 import Icon from '~/components/ui/Icon.astro';
 import { getProducts } from '~/utils/products';
 import { getPageContent, setPageContentData } from '~/i18n/page-content';
@@ -151,6 +152,27 @@ const metadata = {
       </section>
     )
   }
+
+  <!-- Business solutions: the same catalog, routed by buyer type. -->
+  <section id="solutions-section" class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="mb-8 text-center">
+      <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400">Solutions</p>
+      <h2 class="text-3xl font-bold tracking-tight font-heading md:text-4xl">Built for your business model</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        solutions.map((solution) => (
+          <a
+            href={`/solutions/${solution.slug}/`}
+            class="rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:border-sky-300 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:hover:border-sky-600"
+          >
+            <span class="block text-sm font-semibold text-gray-900 dark:text-slate-100">{solution.shortTitle}</span>
+            <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400">{solution.tagline}</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
 
   <Features2
     tagline={capabilities.tagline}

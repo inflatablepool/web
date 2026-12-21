@@ -11,6 +11,7 @@ import { getCatalogSku, type CatalogSku } from './catalog/catalog-index';
 export interface Solution {
   slug: string;
   title: string;
+  shortTitle: string;
   tagline: string;
   intro: string[];
   needs: string[];
@@ -25,6 +26,7 @@ export interface Solution {
 export const solutions: Solution[] = [
   {
     slug: 'distributors',
+    shortTitle: 'Distributors & Importers',
     title: 'Inflatable Pool Solutions for Distributors & Importers',
     tagline: 'A standard 48-SKU catalog, FOB Qingdao pricing and mixed-container planning.',
     intro: [
@@ -53,6 +55,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'rental-business',
+    shortTitle: 'Rental & Events',
     title: 'Inflatable Pool Solutions for Rental & Event Businesses',
     tagline: 'Portable pools for vacation rentals, glamping and seasonal events.',
     intro: [
@@ -81,6 +84,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'hotels-and-resorts',
+    shortTitle: 'Hotels & Resorts',
     title: 'Inflatable Pool Solutions for Hotels, Resorts & Hospitality',
     tagline: 'Large drop-stitch pools and SPA tubs for terraces, villas and wellness areas.',
     intro: [
@@ -109,6 +113,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'private-label-brands',
+    shortTitle: 'Private Label Brands',
     title: 'Private-Label Inflatable Pool Manufacturing',
     tagline: 'Your brand on a standard 48-SKU platform, from logo printing to custom cartons.',
     intro: [
