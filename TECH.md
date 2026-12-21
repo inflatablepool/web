@@ -88,7 +88,7 @@ compliance/standards.ts ─► certifications page (EN applicability table)
 `_gen-pages` → icon/image steps → asset ledger + AI content gates →
 `astro build` → normalize links → product PDFs → mirror root EN → fold
 untranslated → sitemaps → merchant feed → `validate-dist` →
-`check-sku-locales` → `check-schema` → `clean-public-assets` → `generate-ai-corpus`.
+`check-sku-locales` → `check-schema` → `clean-public-assets` → `generate-ai-corpus` → `check-release`.
 
 `geo-build.mjs` runs the data gates before any HTML is generated:
 `check-pool-catalog.ts`, `check-product-claims.mjs`, `check-entity-consistency.mjs`.

@@ -49,7 +49,7 @@ Every change passes:
 
 1. `npm run check` — astro check (0 errors), ESLint, Prettier, translation alignment, asset ledger, AI content review
 2. Data gates — `test:pool-catalog` (48 SKUs), `test:product-claims`, `test:entity`, `test:product-copy`, `audit:spa-claims --strict`
-3. `npm run build` — `geo-build` data gates, 2,700+ pages, `validate-dist`, `check-sku-locales`, `check-schema`
+3. `npm run build` — `geo-build` data gates, 2,700+ pages, `validate-dist`, `check-sku-locales`, `check-schema`, `check-release`
 4. 7 test suites — `test:assets` / `test:content` / `test:ai` / `test:pdf` / `test:oem` / `test:prices` / `test:sample`
 5. `npm run check:links` — 0 broken internal links; `npm run check:routes` — route matrix 0 errors
 6. Zero mojibake (`\uFFFD`) anywhere in `src/` and `dist/`
