@@ -64,8 +64,17 @@ for (const locale of locales) {
     errors.push(`${locale}: missing products/specs page`);
     continue;
   }
+  // Prices are formatted with thousands separators; compare on a comma-free copy
+  // so a localized page cannot silently change a catalog number.
+  const normalizedSpecs = specs.replace(/,/g, '');
   for (const sku of catalogSkus) {
     if (!specs.includes(sku.sku)) errors.push(`${locale}: specs page missing SKU ${sku.sku}`);
+    if (!specs.includes(sku.sizeLabel)) {
+      errors.push(`${locale}: specs page missing size ${sku.sizeLabel} for ${sku.sku}`);
+    }
+    if (!normalizedSpecs.includes(sku.price.amountUsd.toFixed(2))) {
+      errors.push(`${locale}: specs page missing FOB reference ${sku.price.amountUsd.toFixed(2)} for ${sku.sku}`);
+    }
   }
 
   for (const { slug, familyId } of FAMILY_PAGES) {
