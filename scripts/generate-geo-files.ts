@@ -3,6 +3,7 @@ import path from 'node:path';
 import * as yaml from 'js-yaml';
 import { products } from '../src/data/products';
 import { productTexts } from '../src/data/product-texts';
+import { SKU_EVIDENCE_SCOPE, skuKnowledgeLines } from '../src/data/geo/sku-knowledge';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLIC = path.join(ROOT, 'public');
@@ -244,6 +245,13 @@ function main(): void {
     baseParts.push(productLines.join('\n'));
   }
 
+  // Standard SKU catalog with explicit evidence labels (GEO V3)
+  if (skuKnowledgeLines.length > 0) {
+    baseParts.push('\n\n## Standard SKU Catalog\n');
+    baseParts.push(SKU_EVIDENCE_SCOPE);
+    baseParts.push('\n' + skuKnowledgeLines.join('\n'));
+    console.log(`[geo]   ${skuKnowledgeLines.length} standard SKUs documented`);
+  }
   const productCount = products.length;
   const langCount = Object.keys(LANGUAGES).length;
   console.log(`[geo]   ${productCount} products x ${langCount} LANGUAGES`);

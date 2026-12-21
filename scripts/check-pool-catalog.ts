@@ -11,6 +11,7 @@
 import { catalogFamilies, catalogSkus, catalogTotals, type PoolCategory } from '../src/data/catalog/catalog-index.ts';
 import { TEST_REPORTS } from '../src/data/compliance/test-reports.ts';
 import { PRODUCT_COMPLIANCE_CLAIMS } from '../src/data/compliance/product-claims.ts';
+import { skuKnowledgeLines } from '../src/data/geo/sku-knowledge.ts';
 
 const EXPECTED_SKUS = 48;
 const VALID_CATEGORIES: PoolCategory[] = [
@@ -78,6 +79,15 @@ for (const report of TEST_REPORTS) {
   }
 }
 
+for (const line of skuKnowledgeLines) {
+  if (!/^- [A-Z0-9]+ \| /.test(line)) errors.push(`llms SKU line malformed: ${line.slice(0, 80)}`);
+  if (line.includes('RPT-FB-QC-20261113') && !line.startsWith('- SR341220 |')) {
+    errors.push(`test evidence extended beyond SR341220: ${line.slice(0, 80)}`);
+  }
+}
+if (skuKnowledgeLines.length !== catalogSkus.length) {
+  errors.push(`llms SKU lines: ${skuKnowledgeLines.length} != ${catalogSkus.length}`);
+}
 if (catalogTotals.skuCount !== EXPECTED_SKUS) {
   errors.push(`catalog has ${catalogTotals.skuCount} SKUs, expected ${EXPECTED_SKUS} standard SKUs`);
 }
