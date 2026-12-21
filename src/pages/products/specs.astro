@@ -15,6 +15,8 @@ import {
   PRICE_BASIS_NOTE,
 } from '~/data/pool-catalog';
 import { PRESSURE_DEFINITIONS } from '~/data/sku-engineering';
+import { catalogSkus, catalogTotals } from '~/data/catalog/catalog-index';
+import JsonLd from '~/components/common/JsonLd.astro';
 
 export const prerender = true;
 
@@ -68,6 +70,32 @@ const videoSchema = {
   ],
 };
 
+const catalogSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${SITE.site}/products/specs/#collection`,
+  name: 'Standard Drop Stitch Pool Catalog',
+  description: `${catalogTotals.skuCount} standard SKUs across round pools, rectangular and square pools and SPA tubs. Sizes, walls and FOB references are catalog data; no catalog-wide certification is claimed.`,
+  url: `${SITE.site}/products/specs/`,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: catalogTotals.skuCount,
+    itemListElement: catalogSkus.map((sku, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'Product',
+        '@id': `${SITE.site}/products/specs/#${sku.sku}`,
+        sku: sku.sku,
+        name: `${sku.productFamilyName} ${sku.sizeLabel} m`,
+        category: sku.category,
+        material: 'Double-layer PVC drop stitch fabric',
+        width: sku.wallLabel,
+      },
+    })),
+  },
+};
+
 const metadata = merge(
   {
     title: `Pool Specifications & FOB Price List | ${SITE.name}`,
@@ -84,6 +112,7 @@ const formatUsd = (n: number) =>
 ---
 
 <Layout metadata={metadata}>
+  <JsonLd data={catalogSchema} />
   <section class="px-4 md:px-6 py-12 sm:py-16 mx-auto max-w-6xl">
     <header class="mb-10 md:mb-12 text-center max-w-3xl mx-auto">
       <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">

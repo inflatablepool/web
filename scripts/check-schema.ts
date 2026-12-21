@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getCatalogFamily, getSkusByFamily } from '../src/data/catalog/catalog-index.ts';
+import { catalogSkus, getCatalogFamily, getSkusByFamily } from '../src/data/catalog/catalog-index.ts';
 import { FB_DSP_400_CAMPAIGN, FB_DSP_400_REPORT } from '../src/data/compliance/test-reports.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -58,6 +58,16 @@ for (const { slug, familyId } of FAMILY_PAGES) {
   }
 }
 
+const specsHtml = readPage('products/specs');
+if (specsHtml) {
+  if (!specsHtml.includes('"CollectionPage"')) errors.push('specs page: no CollectionPage node');
+  if (!specsHtml.includes('"numberOfItems":' + catalogSkus.length)) {
+    errors.push('specs page: ItemList numberOfItems does not match the catalog');
+  }
+  for (const sku of catalogSkus) {
+    if (!specsHtml.includes('"sku":"' + sku.sku + '"')) errors.push('specs page: ItemList missing SKU ' + sku.sku);
+  }
+}
 const resultsHtml = readPage('quality-control/destructive-testing/results');
 if (resultsHtml) {
   if (!resultsHtml.includes('"Dataset"')) errors.push('results page: no Dataset node');
