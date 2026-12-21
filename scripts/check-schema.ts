@@ -76,6 +76,64 @@ if (resultsHtml) {
   if (!resultsHtml.includes(FB_DSP_400_REPORT.lotNumber)) errors.push('results page: Dataset missing lot number');
 }
 
+function parseLdNodes(html: string): Array<Record<string, unknown>> {
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(
+    (match) => match[1]
+  );
+  const nodes: Array<Record<string, unknown>> = [];
+  for (const block of blocks) {
+    try {
+      const parsed = JSON.parse(block) as Record<string, unknown>;
+      const graph = parsed['@graph'];
+      if (Array.isArray(graph)) nodes.push(...(graph as Array<Record<string, unknown>>));
+      else nodes.push(parsed);
+    } catch {
+      errors.push(`unparsable JSON-LD block: ${String(block).slice(0, 60)}`);
+    }
+  }
+  return nodes;
+}
+
+function typesOf(node: Record<string, unknown>): string[] {
+  const value = node['@type'];
+  return Array.isArray(value) ? value.map(String) : [String(value)];
+}
+
+const AUDIT_PAGES: Array<{ route: string; label: string }> = [
+  { route: '', label: 'home' },
+  { route: 'products/compare', label: 'compare' },
+  { route: 'products/specs', label: 'specs' },
+  ...FAMILY_PAGES.map((page) => ({ route: page.slug, label: page.slug })),
+];
+
+for (const page of AUDIT_PAGES) {
+  const html = readPage(page.route);
+  if (!html) continue;
+  const nodes = parseLdNodes(html);
+  const namedOrgs = nodes.filter((node) => typesOf(node).includes('Organization') && Boolean(node.name));
+  if (namedOrgs.length !== 1) {
+    errors.push(`${page.label}: expected exactly one Organization node, found ${namedOrgs.length}`);
+  }
+  const fabricatedSocialProof = nodes.filter((node) =>
+    typesOf(node).some((type) => type === 'AggregateRating' || type === 'Review')
+  );
+  if (fabricatedSocialProof.length > 0) {
+    errors.push(`${page.label}: AggregateRating/Review nodes are not supported by published evidence`);
+  }
+}
+
+if (resultsHtml) {
+  const resultsNodes = parseLdNodes(resultsHtml);
+  const datasets = resultsNodes.filter((node) => typesOf(node).includes('Dataset'));
+  if (datasets.length !== 1) {
+    errors.push(`results page: expected exactly one Dataset node, found ${datasets.length}`);
+  } else if (
+    datasets[0]['@id'] !== 'https://inflatablepoolfactory.com/quality-control/destructive-testing/results/#dataset'
+  ) {
+    errors.push('results page: Dataset @id is not the published stable anchor');
+  }
+}
+
 if (errors.length > 0) {
   console.error(`[schema] FAIL (${errors.length} error(s))`);
   for (const error of errors) console.error('  - ' + error);
