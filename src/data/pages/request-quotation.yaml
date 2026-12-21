@@ -118,9 +118,32 @@ content_form:
       type: text
       required: false
       placeholder: e.g. SR341220, SR441250
+    - name: oemRequired
+      label: OEM / ODM Required
+      row: 7
+      type: select
+      required: false
+      placeholder: Select
+      options:
+        - "Yes - private label or custom development"
+        - "No - standard catalog models"
+        - Not Sure Yet
+    - name: requiredCertificates
+      label: Required Certificates (optional)
+      row: 7
+      type: select
+      required: false
+      placeholder: Select if applicable
+      options:
+        - Not Sure Yet
+        - No specific requirement
+        - "CE / UKCA"
+        - "ASTM F2666"
+        - "EN 16582"
+        - Other - explain in the brief
     - name: message
       label: Project Brief
-      row: 7
+      row: 8
       type: textarea
       required: false
       rows: 5

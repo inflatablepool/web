@@ -56,8 +56,12 @@ for (const file of SCAN_FILES) {
         errors.push(`${rel}:${index + 1} catalog-wide certification claim: ${line.trim().slice(0, 160)}`);
       }
     }
+    const isBareStandardOption =
+      /^\s*-\s*["']?(?:EN 16582(?:\/-?\d+)?|ASTM F2666(?:-\d+)?|ANSI\/PHTA(?:-?\d+)?|CE \/ UKCA)(?:\s*(?:,|&|and)\s*(?:EN 16582(?:\/-?\d+)?|ASTM F2666(?:-\d+)?|ANSI\/PHTA(?:-?\d+)?))*["']?$/.test(
+        line
+      );
     const isLabelOrListLine = /^\s*(?:-\s*)?(?:item|q|claim|value|title|label|standards?)\s*:/i.test(line);
-    if (STANDARD_MENTION.test(line) && !line.trim().endsWith(':') && !isLabelOrListLine) {
+    if (STANDARD_MENTION.test(line) && !line.trim().endsWith(':') && !isLabelOrListLine && !isBareStandardOption) {
       if (!SCOPE_MARKERS.test(line)) {
         errors.push(
           `${rel}:${index + 1} standard mentioned without model/scope qualifier: ${line.trim().slice(0, 160)}`
