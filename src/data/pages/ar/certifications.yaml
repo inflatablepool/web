@@ -1,6 +1,6 @@
 meta:
   title: مركز الشهادات وأدلة الاختبار
-  description: 'تجتاز جميع منتجات Inflatable Pool Factory EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4. ينشر هذا المركز أيضًا نتائج اختبار النوع المدمرة لمجموعة FB-DSP-400 Drop-Stitch ونطاق الاعتماد الصادق: ما يتم نشره، وما هو في انتظار التحقق منه.'
+  description: 'Model-specific compliance evidence: published FB-DSP-400 destructive type-test results and an honest certification scope - what is published, what is pending verification, and why standards apply per model.'
 breadcrumb: مركز الشهادات
 hero:
   eyebrow: مركز الشهادات
@@ -30,49 +30,11 @@ scope:
       status: published
       statusLabel: تم النشر — تمرير 8/8
       note: تم تمرير ثمانية عناصر مدمرة على ثلاث وحدات منتهية؛ أربعة تقارير موقعة قابلة للتنزيل من صفحة النتائج.
-    - item: EN 16582-1، EN 16582-3، ASTM F2666-26 وANSI/PHTA/ICC-4
-      reference: Product standards passed by all products
-      status: published
-      statusLabel: تم النجاح — جميع المنتجات
-      note: يمر كل منتج من منتجات Inflatable Pool Factory على EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4. يتم شحن معلومات السلامة مع وثائق المنتج. مطلوب دائمًا إشراف الكبار المستمر.
-    - item: CE / UKCA
-      reference: Product conformity marking
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
       status: pending
       statusLabel: في انتظار التحقق
-      note: لا يتم نشر أصل الشهادة أو رقمها أو حاملها أو مدة صلاحيتها. لا تعامل أي صفحة حالية كدليل على شهادة CE أو UKCA.
-    - item: الايزو 9001
-      reference: Quality management system
-      status: pending
-      statusLabel: في انتظار التحقق
-      note: لا يتم نشر أصل الشهادة أو رقمها أو حاملها أو مدة صلاحيتها. قم بتأكيد حالة الشهادة الحالية مباشرة مع المصنع.
-    - item: الوصول / بنفايات
-      reference: Chemical and material compliance
-      status: pending
-      statusLabel: في انتظار التحقق
-      note: تتم مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف لكل مشروع؛ لا يتم نشر شهادة REACH أو RoHS على هذا الموقع.
-    - item: BSCI
-      reference: Social compliance audit
-      status: pending
-      statusLabel: في انتظار التحقق
-      note: لا يتم نشر تقرير التدقيق أو الشهادة. تأكد من حالة الامتثال الاجتماعي الحالية مباشرة مع المصنع.
-requests:
-  title: ما يمكنك طلبه لمشروعك
-  intro: 'ترتبط مستندات التحقق بالنموذج ومجموعة الإنتاج الخاصة بك، وليس بصفحات التسويق. اطلب أيًا مما يلي مع استفسارك أو طلبك:'
-  items:
-    - تقارير PDF الأربعة الموقعة لحملة الاختبار المدمر FB-DSP-400
-    - سجل البيانات الأولية لمجموعة الإنتاج الخاصة بك، المطلوبة مع طلبك
-    - تمت مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف
-    - خطة فحص مراقبة الجودة (طريقة الاختبار، وقت الانتظار، معايير القبول) للنموذج الخاص بك
-    - فحص أي طلب بواسطة طرف ثالث قبل الشحن، وفقًا للترتيب الخاص بك
-faq:
-  title: الأسئلة الشائعة حول الشهادة
-  items:
-    - q: هل تغطي نتائج الاختبار المنشورة جميع وحدات SKU الـ 48 في الكتالوج؟
-      a: لا. تغطي الحملة المنشورة نموذجًا واحدًا - FB-DSP-400 (عنصر الكتالوج SR341220، 4 × 3 × 1.2 م، جدار Drop-Stitch مقاس 20 سم)، قطعة واحدة وثلاث وحدات جاهزة. يتم نشر دليل اختبار النوع لهذا النموذج، وليس شهادة للكتالوج بأكمله. تتم معالجة التحقق لكل SKU من خلال خطة الفحص المؤكدة مع طلبك.
-    - q: هل حمامات السباحة الخاصة بك حاصلة على شهادة CE؟
-      a: لا يتم نشر أي شهادة أصلية أو رقم الشهادة أو حاملها أو فترة صلاحيتها على هذا الموقع، لذلك لا نطالب بشهادة CE أو UKCA هنا. تتم مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف لكل مشروع؛ قم بتأكيد مسار المطابقة المطبق للسوق الخاص بك معنا قبل الطلب.
-    - q: ماذا تعني EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4 في هذا الموقع؟
-      a: تجتاز جميع منتجات Inflatable Pool Factory EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4. يتم شحن معلومات السلامة مع وثائق المنتج، ويلزم دائمًا الإشراف المستمر من قبل البالغين.
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: هل يمكنني التحقق من نتائج الاختبار بنفسي؟
       a: نعم. تسرد صفحة نتائج الاختبار المدمر جميع العناصر الثمانية ذات القيم المقاسة وتربط تقارير PDF الأربعة الموقعة، ويمكن للمشترين طلب سجل البيانات الأولية لمجموعة الإنتاج الخاصة بهم. نرحب بإجراء فحص ما قبل الشحن من قبل طرف ثالث لأي طلب وفقًا لترتيبك.
 related:
@@ -94,4 +56,4 @@ cta:
   body: هل تحتاج إلى تقارير الاختبار الموقعة، أو البيانات الأولية لمجموعتك أو مراجعة الامتثال الخاصة بالسوق؟ اسأل مع ملخص المشروع الخاص بك.
   primary: اطلب عرض أسعار
 ai:
-  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. Standard applicability (EN 16582-1, EN 16582-3, ASTM F2666-26, ANSI/PHTA-4) is assessed per model, water depth and destination market; no catalog-wide certification is claimed. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'

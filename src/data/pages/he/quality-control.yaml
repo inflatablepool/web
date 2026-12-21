@@ -74,11 +74,11 @@ claims:
       verification: מפרט חומר ותיעוד ספק נבדק לפי פרויקט
       result: אפשרויות חומר מאושרות מול דרישות שוק היעד
       limitations: כסו את הבריכה כאשר אינה בשימוש למשך חיי החומר הארוכים ביותר; לאחסן יבש ומחוץ לשמש מחוץ לעונה
-    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 ו-ANSI/PHTA/ICC-4
-      applies: כל המוצרים
-      verification: מידע בטיחות נשלח עם תיעוד המוצר
-      result: כל מוצרי Inflatable Pool Factory עוברים את EN 16582-1, EN 16582-3, ASTM F2666-26 ו-ANSI/PHTA/ICC-4
-      limitations: תמיד נדרשת השגחת מבוגרים מתמדת
+    - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      applies: Model-specific (SKU, water depth, market) - not catalog-wide
+      verification: Applicability reviewed per model against the published scope of each standard
+      result: No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope
+      limitations: Model-level documentation is confirmed in the project quotation
 videos:
   before: סרטוני הדגמה לאינפלציה ונוקשות מתפרסמים ב
   linkLabel: סרטוני מוצר
@@ -115,4 +115,4 @@ guides:
     - label: בחירת יצרן
       href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
 ai:
-  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; all products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation.'
+  summary: 'Inflatable Pool Factory inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed.'

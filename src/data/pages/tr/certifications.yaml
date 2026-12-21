@@ -1,6 +1,6 @@
 meta:
   title: Sertifika ve Test Kanıt Merkezi
-  description: "Tüm Inflatable Pool Factory ürünleri EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4'yu geçer. Bu merkez aynı zamanda FB-DSP-400 Drop-Stitch havuzu için yıkıcı tip testi sonuçlarını ve dürüst sertifikasyon kapsamını da yayınlar: yayınlananlar, doğrulama bekleyenler."
+  description: 'Model-specific compliance evidence: published FB-DSP-400 destructive type-test results and an honest certification scope - what is published, what is pending verification, and why standards apply per model.'
 breadcrumb: Sertifika Merkezi
 hero:
   eyebrow: Sertifika Merkezi
@@ -29,12 +29,7 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Yayınlandı — 8/8 PASS
-      note: Tamamlanan üç üniteye sekiz yıkıcı öğe aktarıldı; sonuç sayfasından dört imzalı rapor indirilebilir.
-    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4
-      reference: Product standards passed by all products
-      status: published
-      statusLabel: Geçildi — tüm ürünler
-      note: Her Inflatable Pool Factory ürünü EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4'yu geçer. Güvenlik bilgileri ürün belgeleriyle birlikte gönderilir. Sürekli yetişkin gözetimi her zaman gereklidir.
+      note: Tamamlanan üç üniteye sekiz yıkıcı öğe aktarıldı; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -70,9 +65,7 @@ faq:
     - q: Yayınlanan test sonuçları 48 katalog SKU'sunun tamamını kapsıyor mu?
       a: 'Hayır. Yayınlanan kampanya bir modeli kapsamaktadır: FB-DSP-400 (katalog öğesi SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch duvar), bir parti ve üç bitmiş ünite. Kataloğun tamamının sertifikasyonu değil, söz konusu model için yayınlanmış tip testi kanıtıdır. SKU başına doğrulama, siparişinizle onaylanan denetim planı aracılığıyla gerçekleştirilir.'
     - q: Havuzlarınız CE sertifikalı mı?
-      a: Bu sitede sertifikanın orijinali, sertifika numarası, sahibi veya geçerlilik süresi yayınlanmamaktadır, dolayısıyla burada CE veya UKCA sertifikası talep etmiyoruz. Malzeme ve uyumluluk belgeleri proje başına hedef pazarınıza göre incelenir; Sipariş vermeden önce pazarınız için geçerli uygunluk yolunu bizimle teyit edin.
-    - q: Bu sitede EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4 ne anlama geliyor?
-      a: Tüm Inflatable Pool Factory ürünleri EN 16582-1, EN 16582-3, ASTM F2666-26 ve ANSI/PHTA/ICC-4'yu geçer. Güvenlik bilgileri ürün belgeleriyle birlikte gönderilir ve sürekli yetişkin gözetimi her zaman gereklidir.
+      a: Bu sitede sertifikanın orijinali, sertifika numarası, sahibi veya geçerlilik süresi yayınlanmamaktadır, dolayısıyla burada CE veya UKCA sertifikası talep etmiyoruz. Malzeme ve uyumluluk belgeleri proje başına hedef pazarınıza göre incelenir; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Test sonuçlarını kendim doğrulayabilir miyim?
       a: Evet. Tahribatlı test sonuçları sayfası, ölçülen değerlerle birlikte sekiz öğenin tamamını listeler ve imzalı dört PDF raporunu birbirine bağlar ve alıcılar, kendi üretim partileri için ham veri kaydını talep edebilir. Herhangi bir siparişin üçüncü taraf sevkiyat öncesi denetimi, düzenlemeniz dahilinde memnuniyetle karşılanır.
 related:
@@ -94,4 +87,4 @@ cta:
   body: Partınız için imzalı test raporlarına, ham verilere veya pazara özel bir uyumluluk incelemesine mi ihtiyacınız var? Proje özetinizle birlikte sorun.
   primary: Teklif İste
 ai:
-  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. All Inflatable Pool Factory products pass EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4, and safety information ships with the product documentation. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'
+  summary: 'Inflatable Pool Factory certification and test evidence: the published destructive type-test campaign RPT-FB-QC-20261113 on the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall, lot LOT-202611-A08, three finished units, 2026-11-09 to 2026-11-13) passed all eight items — peel 136.5–149.4 N/5 cm, puncture 406.2–425.0 N, -18 °C low-temperature folding, 55 °C / 1.5× Pw 48-hour creep, burst at 25.4 PSI = 3.18× Pw, 72-hour 110% water overload, 500 pendulum impacts, valve torque 31.9–36.4 N·m and drain pull-out 1,185 N — with four signed PDF reports downloadable from the destructive-testing results page. These results cover the tested model and lot, not all 48 catalog SKUs. Standard applicability (EN 16582-1, EN 16582-3, ASTM F2666-26, ANSI/PHTA-4) is assessed per model, water depth and destination market; no catalog-wide certification is claimed. CE, UKCA, ISO 9001, REACH, RoHS and BSCI certificates are not published on this site and are listed as pending verification until original documents, certificate numbers, holders and validity periods are verified. Buyers can request the signed reports, the raw-data record for their production lot, target-market compliance documentation, the model inspection plan and third-party pre-shipment inspection.'
