@@ -44,7 +44,7 @@ export const products: ProductRecord[] = [
     problem:
       'Families want a real swimming pool for the summer, but permanent pools are expensive, need permits and construction, and cannot be moved or stored away in the off-season.',
     howItWorks:
-      'Thousands of internal drop stitch threads lock the two PVC wall layers together. When inflated to 4–5 PSI with the included electric pump, the walls become rigid like a hard-sided pool while the whole pool still folds into a storage bag after draining. Inflating takes about 10 minutes.',
+      'Thousands of internal drop stitch threads lock the two PVC wall layers together. When inflated to 4–5 PSI with the included electric pump, the walls form a self-supporting inflatable wall construction while the whole pool still folds into a storage bag after draining. Inflating takes about 10 minutes.',
     audience:
       'Families with children, homeowners without a permanent pool, holiday-home owners, and rental property operators who want a seasonal swimming pool.',
     best_for_business: ['resorts', 'entrepreneurs'],
@@ -60,7 +60,7 @@ export const products: ProductRecord[] = [
       included: '1000W electric air pump, full-coverage cover, repair kit, storage bag',
     },
     ai_comparison:
-      'Compared to ordinary ring-style inflatable pools, the drop stitch rectangular pool keeps flat, rigid walls under water pressure, offers a larger swim area for the same footprint, and survives full summer seasons; compared to a permanent pool it costs a fraction and stores away in winter.',
+      'Compared to ordinary ring-style inflatable pools, the drop stitch rectangular pool keeps flat, rigid walls under water pressure, offers a larger swim area for the same footprint, and is designed for repeated seasonal use with model-specific outdoor-use and care guidance; compared to a permanent pool it costs a fraction and stores away in winter.',
     ai_faq: [
       {
         q: 'How long does setup take?',
@@ -68,7 +68,7 @@ export const products: ProductRecord[] = [
       },
       {
         q: 'Can it be left out all summer?',
-        a: 'Yes. The UV-resistant PVC drop stitch walls are built for full-season outdoor use. A cover is recommended when not in use.',
+        a: 'Yes, when the model-specific outdoor-use and care guidance is followed. The double-layer PVC drop stitch walls use a UV-stabilised material option; confirm the grade and care guidance for your model. A cover is recommended when not in use.',
       },
       {
         q: 'How do I store it in winter?',

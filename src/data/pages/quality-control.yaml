@@ -26,7 +26,7 @@ checks:
       description: 'Finished height, diameter and squareness are checked against the approved engineering drawings or specification.'
     - icon: 'tabler:shield'
       title: Material Compliance
-      description: 'Material options, including UV-resistant double-layer drop-stitch PVC, are reviewed against the target-market requirements. Compliance documentation is confirmed per project.'
+      description: 'Material options, including UV-stabilised double-layer drop-stitch PVC, are reviewed against the target-market requirements. Compliance documentation is confirmed per project.'
     - icon: 'tabler:package-export'
       title: Packing & Loading Check
       description: 'Inclusions (pump, repair kit and covers where applicable) are verified against the approved packing list before carton sealing and container loading.'
@@ -69,7 +69,7 @@ claims:
       verification: Construction is specified in the approved bill of materials and shown in product videos where available
       result: Wall construction follows the approved product specification
       limitations: 'Walls are not designed for sitting, standing or jumping unless the model documentation explicitly permits it. Always follow the product manual and site-specific safety requirements.'
-    - claim: UV-resistant double-layer PVC
+    - claim: UV-stabilised double-layer PVC
       applies: Drop-stitch pool models
       verification: Material specification and supplier documentation reviewed per project
       result: Material options are confirmed against target-market requirements
