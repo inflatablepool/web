@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import { SITE } from 'site:config';
 import { getProducts } from '~/utils/products';
+import { catalogFamilies, catalogSkus, catalogTotals } from '~/data/catalog/catalog-index';
 
 const metadata = {
   title: `Product Comparison — ${SITE.name}`,
@@ -104,6 +105,270 @@ const comparisonRows = [
         </tbody>
       </table>
     </div>
+
+    <!-- Standard SKU comparison: catalog-level model data, not family marketing copy. -->
+    <section id="sku-comparison" class="mt-14">
+      <h2 class="text-2xl font-semibold text-gray-900">Compare standard SKUs</h2>
+      <p class="mt-2 max-w-3xl text-sm text-gray-500">
+        All {catalogTotals.skuCount} standard catalog models with published size, wall thickness and FOB reference. Packed
+        weights appear only where the factory publishes them. Only SR341220 has published type-test evidence; it does not
+        extend to other models.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-end gap-4">
+        <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
+          Product family
+          <select
+            id="sku-family"
+            class="min-w-[220px] rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+          >
+            <option value="">All families</option>
+            {catalogFamilies.map((family) => <option value={family.id}>{family.name}</option>)}
+          </select>
+        </label>
+        <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
+          Search SKU or size
+          <input
+            id="sku-search"
+            type="search"
+            placeholder="e.g. SR341220 or 4 x 3"
+            class="min-w-[220px] rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+          />
+        </label>
+        <p id="sku-count" class="text-xs text-gray-500">{catalogTotals.skuCount} of {catalogTotals.skuCount} models</p>
+      </div>
+
+      <div class="mt-6 overflow-x-auto rounded-xl border border-gray-200">
+        <table class="w-full min-w-[860px] text-sm border-collapse">
+          <thead>
+            <tr class="bg-gray-50 text-left">
+              <th class="w-10 px-3 py-3 font-semibold text-gray-700">Compare</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">SKU</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">Family</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">Size (m)</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">Wall</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">Packed weight</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">FOB reference</th>
+              <th class="px-3 py-3 font-semibold text-gray-700">Test evidence</th>
+            </tr>
+          </thead>
+          {
+            catalogFamilies.map((family) => (
+              <tbody data-family-group={family.id}>
+                <tr class="bg-sky-50/70">
+                  <td colspan="8" class="px-3 py-2 text-xs font-semibold uppercase tracking-wider text-sky-800">
+                    {family.name} — {family.skuIds.length} models · {family.wallOptions} walls · {family.sizeRange}
+                  </td>
+                </tr>
+                {catalogSkus
+                  .filter((sku) => sku.productFamilyId === family.id)
+                  .map((sku) => (
+                    <tr
+                      class="border-t border-gray-100 bg-white"
+                      data-sku-row
+                      data-family={family.id}
+                      data-wall={sku.wallThicknessMm ?? ''}
+                      data-search={`${sku.sku} ${sku.sizeLabel} ${family.name}`.toLowerCase()}
+                    >
+                      <td class="px-3 py-2">
+                        <input
+                          type="checkbox"
+                          class="sku-pick h-4 w-4 accent-sky-600"
+                          value={sku.sku}
+                          aria-label={`Select ${sku.sku} for comparison`}
+                        />
+                      </td>
+                      <td class="px-3 py-2 font-mono text-xs font-semibold text-gray-900">{sku.sku}</td>
+                      <td class="px-3 py-2 text-gray-600">{family.name}</td>
+                      <td class="px-3 py-2 text-gray-700">{sku.sizeLabel}</td>
+                      <td class="px-3 py-2 text-gray-700">{sku.wallLabel}</td>
+                      <td class="px-3 py-2 text-gray-700">
+                        {sku.packedWeightKg === null ? 'On request' : `${sku.packedWeightKg} kg`}
+                      </td>
+                      <td class="px-3 py-2 text-gray-700">
+                        ${sku.price.amountUsd.toFixed(2)} FOB Qingdao
+                        <span class="block text-[11px] text-gray-400">quotation basis</span>
+                      </td>
+                      <td class="px-3 py-2 text-xs text-gray-600">
+                        {sku.testReportIds.length > 0 ? (
+                          <span class="text-emerald-700">{sku.testReportIds.join(', ')} (this model only)</span>
+                        ) : (
+                          <span class="text-gray-400">None published</span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            ))
+          }
+        </table>
+      </div>
+
+      <div id="sku-selected" class="mt-6 hidden rounded-xl border border-sky-200 bg-sky-50/60 p-4">
+        <h3 class="text-sm font-semibold text-gray-900">Selected models</h3>
+        <div class="mt-3 overflow-x-auto">
+          <table class="w-full min-w-[640px] text-sm">
+            <thead id="sku-selected-head"></thead>
+            <tbody id="sku-selected-body"></tbody>
+          </table>
+        </div>
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <a
+            id="sku-quote-link"
+            href="/request-quotation"
+            class="inline-flex items-center gap-2 rounded-lg bg-sky-700 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-800"
+          >
+            Request a quote for these SKUs
+          </a>
+          <button
+            id="sku-clear"
+            type="button"
+            class="rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
+          >
+            Clear
+          </button>
+          <span class="text-xs text-gray-500">Up to 4 models. FOB references are confirmed in the quotation.</span>
+        </div>
+      </div>
+    </section>
+
+    <script is:inline>
+      (function () {
+        const MAX = 4;
+        const rows = Array.prototype.slice.call(document.querySelectorAll('[data-sku-row]'));
+        const family = document.getElementById('sku-family');
+        const search = document.getElementById('sku-search');
+        const count = document.getElementById('sku-count');
+        const selectedBox = document.getElementById('sku-selected');
+        const selectedHead = document.getElementById('sku-selected-head');
+        const selectedBody = document.getElementById('sku-selected-body');
+        const quoteLink = document.getElementById('sku-quote-link');
+        const clearBtn = document.getElementById('sku-clear');
+        if (!rows.length || !family || !search || !count) return;
+
+        function applyFilters() {
+          const familyValue = family.value;
+          const query = search.value.trim().toLowerCase();
+          let visible = 0;
+          rows.forEach(function (row) {
+            const matchesFamily = !familyValue || row.getAttribute('data-family') === familyValue;
+            const matchesSearch = !query || row.getAttribute('data-search').indexOf(query) !== -1;
+            const show = matchesFamily && matchesSearch;
+            row.style.display = show ? '' : 'none';
+            if (show) visible += 1;
+          });
+          document.querySelectorAll('[data-family-group]').forEach(function (group) {
+            const any = Array.prototype.some.call(group.querySelectorAll('[data-sku-row]'), function (row) {
+              return row.style.display !== 'none';
+            });
+            group.style.display = any ? '' : 'none';
+          });
+          count.textContent = visible + ' of ' + rows.length + ' models';
+        }
+
+        family.addEventListener('change', applyFilters);
+        search.addEventListener('input', applyFilters);
+
+        function selectedRows() {
+          return rows.filter(function (row) {
+            const box = row.querySelector('.sku-pick');
+            return box && box.checked;
+          });
+        }
+
+        function cells(row) {
+          const list = row.querySelectorAll('td');
+          return {
+            sku: list[1].textContent.trim(),
+            family: list[2].textContent.trim(),
+            size: list[3].textContent.trim(),
+            wall: list[4].textContent.trim(),
+            weight: list[5].textContent.trim(),
+            price: list[6].textContent.trim(),
+            evidence: list[7].textContent.trim(),
+          };
+        }
+
+        function renderSelected() {
+          const picked = selectedRows();
+          if (picked.length === 0) {
+            selectedBox.classList.add('hidden');
+            quoteLink.setAttribute('href', '/request-quotation');
+            return;
+          }
+          const labels = ['SKU', 'Family', 'Size (m)', 'Wall', 'Packed weight', 'FOB reference', 'Test evidence'];
+          selectedHead.innerHTML =
+            '<tr>' +
+            labels
+              .map(function (label) {
+                return '<th class="px-3 py-2 text-left font-semibold text-gray-700">' + label + '</th>';
+              })
+              .join('') +
+            '</tr>';
+          selectedBody.innerHTML = picked
+            .map(function (row) {
+              const data = cells(row);
+              return (
+                '<tr class="border-t border-sky-100">' +
+                '<td class="px-3 py-2 font-mono text-xs font-semibold text-gray-900">' +
+                data.sku +
+                '</td>' +
+                '<td class="px-3 py-2 text-gray-700">' +
+                data.family +
+                '</td>' +
+                '<td class="px-3 py-2 text-gray-700">' +
+                data.size +
+                '</td>' +
+                '<td class="px-3 py-2 text-gray-700">' +
+                data.wall +
+                '</td>' +
+                '<td class="px-3 py-2 text-gray-700">' +
+                data.weight +
+                '</td>' +
+                '<td class="px-3 py-2 text-gray-700">' +
+                data.price +
+                '</td>' +
+                '<td class="px-3 py-2 text-xs text-gray-600">' +
+                data.evidence +
+                '</td>' +
+                '</tr>'
+              );
+            })
+            .join('');
+          const skus = picked.map(function (row) {
+            return cells(row).sku;
+          });
+          const brief =
+            'SKU comparison request: ' +
+            skus.join(', ') +
+            '. Please confirm size, wall, packing and FOB for each model.';
+          quoteLink.setAttribute(
+            'href',
+            '/request-quotation?product=' + encodeURIComponent('Standard SKUs') + '&brief=' + encodeURIComponent(brief)
+          );
+          selectedBox.classList.remove('hidden');
+        }
+
+        document.querySelectorAll('.sku-pick').forEach(function (box) {
+          box.addEventListener('change', function () {
+            if (selectedRows().length > MAX) {
+              box.checked = false;
+              return;
+            }
+            renderSelected();
+          });
+        });
+
+        clearBtn.addEventListener('click', function () {
+          document.querySelectorAll('.sku-pick').forEach(function (box) {
+            box.checked = false;
+          });
+          renderSelected();
+        });
+
+        applyFilters();
+      })();
+    </script>
 
     <section class="mt-12">
       <h2 class="text-2xl font-semibold text-gray-900">Download specification sheets</h2>
