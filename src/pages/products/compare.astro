@@ -178,7 +178,11 @@ const comparisonRows = [
                           aria-label={`Select ${sku.sku} for comparison`}
                         />
                       </td>
-                      <td class="px-3 py-2 font-mono text-xs font-semibold text-gray-900">{sku.sku}</td>
+                      <td class="px-3 py-2 font-mono text-xs font-semibold text-gray-900">
+                        <a href={`/products/specs#sku-${sku.sku}`} class="hover:underline">
+                          {sku.sku}
+                        </a>
+                      </td>
                       <td class="px-3 py-2 text-gray-600">{family.name}</td>
                       <td class="px-3 py-2 text-gray-700">{sku.sizeLabel}</td>
                       <td class="px-3 py-2 text-gray-700">{sku.wallLabel}</td>
