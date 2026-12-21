@@ -6,6 +6,7 @@ import { localizeHref } from '~/i18n/routing';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 import { SITE } from 'site:config';
 import { TYPE_TEST_CAMPAIGN } from '~/data/sku-engineering';
+import { COMPLIANCE_STANDARDS } from '~/data/compliance/standards';
 
 export interface Props {
   content: any;
@@ -29,6 +30,20 @@ const ai = content.ai ?? {};
 const statusStyles: Record<string, string> = {
   published: 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-300',
   pending: 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300',
+};
+
+const standardStatusStyles: Record<string, string> = {
+  ...statusStyles,
+  verified: statusStyles.published,
+  not_assessed: 'bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-slate-300',
+  not_applicable: 'bg-gray-100 dark:bg-slate-800 text-gray-500 dark:text-slate-400',
+};
+
+const standardStatusLabels: Record<string, string> = {
+  verified: 'Verified for the named model',
+  pending: 'Pending verification',
+  not_assessed: 'Not assessed for a model yet',
+  not_applicable: 'Not applicable',
 };
 
 const metadata = {
@@ -170,6 +185,66 @@ const crumbs = [
         </table>
       </div>
     </section>
+
+    {
+      locale === 'en' && (
+        <section id="standard-applicability" class="scroll-mt-24 mb-14">
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
+            Standard applicability by model
+          </h2>
+          <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl">
+            Every standard we reference is listed with its published scope. Being listed is not a certification:
+            applicability is assessed per SKU, water depth and destination market, and SPA tubs are outside the EN
+            16582-3 scope.
+          </p>
+          <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+            <table class="w-full min-w-[900px] text-sm">
+              <thead>
+                <tr class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
+                  <th class="px-4 py-3">Standard</th>
+                  <th class="px-4 py-3">Published scope &amp; exclusions</th>
+                  <th class="px-4 py-3">Catalog status</th>
+                  <th class="px-4 py-3">Evidence required before a claim</th>
+                </tr>
+              </thead>
+              <tbody>
+                {COMPLIANCE_STANDARDS.map((standard, i) => (
+                  <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+                    <td class="px-4 py-3 align-top border-b border-gray-100 dark:border-slate-800">
+                      <span class="block font-medium text-gray-800 dark:text-slate-200">{standard.code}</span>
+                      <span class="block text-xs text-gray-500 dark:text-slate-400">{standard.edition}</span>
+                    </td>
+                    <td class="px-4 py-3 align-top text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 leading-relaxed">
+                      {standard.scope}
+                      {standard.exclusions.length > 0 && (
+                        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-500">
+                          Excludes: {standard.exclusions.join('; ')}
+                        </span>
+                      )}
+                      {standard.waterDepth?.maxMm && (
+                        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-500">
+                          Water depth limit: {standard.waterDepth.maxMm} mm
+                        </span>
+                      )}
+                    </td>
+                    <td class="px-4 py-3 align-top border-b border-gray-100 dark:border-slate-800">
+                      <span
+                        class={`px-2.5 py-1 text-xs font-medium rounded-full whitespace-nowrap ${standardStatusStyles[standard.status]}`}
+                      >
+                        {standardStatusLabels[standard.status]}
+                      </span>
+                    </td>
+                    <td class="px-4 py-3 align-top text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 leading-relaxed">
+                      {standard.evidenceRequired}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )
+    }
 
     <section id="buyer-requests" class="scroll-mt-24 mb-14">
       <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">
