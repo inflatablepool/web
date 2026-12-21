@@ -9,6 +9,7 @@ import Steps2 from '~/components/widgets/Steps2.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 import ProductCard from '~/components/widgets/ProductCard.astro';
+import { catalogTotals } from '~/data/catalog/catalog-index';
 import Icon from '~/components/ui/Icon.astro';
 import { getProducts } from '~/utils/products';
 import { getPageContent, setPageContentData } from '~/i18n/page-content';
@@ -79,6 +80,42 @@ const metadata = {
       />
     ) : null
   }
+
+  <section class="mx-auto max-w-6xl px-4 sm:px-6 pt-2">
+    <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+      <li class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-4">
+        <span class="block font-semibold text-gray-900 dark:text-slate-100"
+          >{catalogTotals.skuCount} standard models</span
+        >
+        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400">
+          Round, rectangular, square and SPA tubs
+        </span>
+      </li>
+      <li class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-4">
+        <span class="block font-semibold text-gray-900 dark:text-slate-100">Drop stitch construction</span>
+        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400">
+          Double-layer PVC walls with reinforced rails
+        </span>
+      </li>
+      <li class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-4">
+        <span class="block font-semibold text-gray-900 dark:text-slate-100">OEM / ODM support</span>
+        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400">
+          Private label, custom sizes and packaging
+        </span>
+      </li>
+      <li class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-4">
+        <a
+          href="/quality-control/destructive-testing/results"
+          class="block font-semibold text-gray-900 dark:text-slate-100 hover:text-sky-700"
+        >
+          Model-specific testing documentation
+        </a>
+        <span class="mt-1 block text-xs text-gray-500 dark:text-slate-400">
+          Published for FB-DSP-400 (SR341220) only
+        </span>
+      </li>
+    </ul>
+  </section>
 
   <Stats title={stats.title} stats={stats.stats} />
 
