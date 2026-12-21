@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/geo-build.mjs && node scripts/generate-data-json.mjs && npx tsx scripts/generate-geo-files.ts && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && node scripts/check-asset-ledger.mjs && node scripts/check-ai-content.mjs && astro build && node scripts/normalize-internal-links.mjs && node scripts/generate-product-pdfs.mjs && node scripts/mirror-root-en.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/generate-sitemaps.mjs && node scripts/generate-merchant-feed.mjs && node scripts/validate-dist.mjs && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
+    "build": "node scripts/geo-build.mjs && node scripts/generate-data-json.mjs && npx tsx scripts/generate-geo-files.ts && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && node scripts/check-asset-ledger.mjs && node scripts/check-ai-content.mjs && astro build && node scripts/normalize-internal-links.mjs && node scripts/generate-product-pdfs.mjs && node scripts/mirror-root-en.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/generate-sitemaps.mjs && node scripts/generate-merchant-feed.mjs && node scripts/validate-dist.mjs && npx tsx scripts/check-sku-locales.ts && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
     "build:all": "npm run build",
     "build:geo": "npx tsx scripts/generate-geo-files.ts",
     "build:r2": "node scripts/fast-upload-r2.mjs",
@@ -48,6 +48,7 @@
     "test:prices": "node --test src/data/price-consistency.test.mjs",
     "test:pool-catalog": "npx tsx scripts/check-pool-catalog.ts",
     "check:schema": "npx tsx scripts/check-schema.ts",
+    "check:sku-locales": "npx tsx scripts/check-sku-locales.ts",
     "test:product-claims": "node scripts/check-product-claims.mjs",
     "test:entity": "node scripts/check-entity-consistency.mjs",
     "test:sample": "node --test src/lib/sample-request.test.mjs",

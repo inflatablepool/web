@@ -6,7 +6,7 @@ const __dirname = import.meta.dirname ?? path.dirname(fileURLToPath(import.meta.
 const root = path.resolve(__dirname, '..');
 const tsxBin = path.resolve(root, 'node_modules', '.bin', 'tsx');
 
-const scripts = [];
+const scripts = ['check-pool-catalog.ts', 'check-product-claims.mjs', 'check-entity-consistency.mjs'];
 
 if (scripts.length === 0) {
   console.log('=== GEO v4 Build Pipeline ===');
