@@ -31,7 +31,7 @@
     "ai:seed": "node scripts/seed-vectorize.mjs",
     "preview": "astro preview",
     "astro": "astro",
-    "check": "npm run check:astro && npm run check:eslint && npm run check:prettier && npm run check:i18n && npm run check:assets && npm run check:content && npm run test:pool-catalog && npm run test:product-claims && npm run test:entity && npm run test:product-copy && npm run audit:spa-claims",
+    "check": "npm run check:astro && npm run check:eslint && npm run check:prettier && npm run check:i18n && npm run check:assets && npm run check:content && npm run test:pool-catalog && npm run test:product-claims && npm run test:entity && npm run test:product-copy && npm run audit:spa-claims -- --strict",
     "check:astro": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && astro check",
     "check:eslint": "eslint .",
     "check:prettier": "prettier --check .",
