@@ -88,6 +88,11 @@ const ROOT_ONLY_PAGES: Array<{ path: string; title: string }> = [
   { path: '/find-your-pool/', title: 'Find Your Pool' },
   { path: '/ai-answer-center/', title: 'AI Answer Center' },
   { path: '/request-quotation/', title: 'Request a Quotation' },
+  { path: '/solutions/', title: 'Business Solutions' },
+  { path: '/solutions/distributors/', title: 'Solutions: Distributors & Importers' },
+  { path: '/solutions/rental-business/', title: 'Solutions: Rental & Event Businesses' },
+  { path: '/solutions/hotels-and-resorts/', title: 'Solutions: Hotels & Resorts' },
+  { path: '/solutions/private-label-brands/', title: 'Solutions: Private Label Brands' },
 ];
 
 function getRootOnlyPageLines(existing: string[]): string[] {

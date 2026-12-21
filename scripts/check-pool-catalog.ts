@@ -12,6 +12,7 @@ import { catalogFamilies, catalogSkus, catalogTotals, type PoolCategory } from '
 import { TEST_REPORTS } from '../src/data/compliance/test-reports.ts';
 import { PRODUCT_COMPLIANCE_CLAIMS } from '../src/data/compliance/product-claims.ts';
 import { skuKnowledgeLines } from '../src/data/geo/sku-knowledge.ts';
+import { solutions } from '../src/data/solutions.ts';
 
 const EXPECTED_SKUS = 48;
 const VALID_CATEGORIES: PoolCategory[] = [
@@ -88,6 +89,13 @@ for (const line of skuKnowledgeLines) {
 if (skuKnowledgeLines.length !== catalogSkus.length) {
   errors.push(`llms SKU lines: ${skuKnowledgeLines.length} != ${catalogSkus.length}`);
 }
+for (const solution of solutions) {
+  if (solution.recommendedSkus.length === 0) errors.push(`solution ${solution.slug}: no recommended SKUs`);
+  for (const sku of solution.recommendedSkus) {
+    if (!seen.has(sku)) errors.push(`solution ${solution.slug}: unknown SKU ${sku}`);
+  }
+}
+
 if (catalogTotals.skuCount !== EXPECTED_SKUS) {
   errors.push(`catalog has ${catalogTotals.skuCount} SKUs, expected ${EXPECTED_SKUS} standard SKUs`);
 }

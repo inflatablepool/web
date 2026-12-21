@@ -1,0 +1,68 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'site:config';
+import { getCanonical } from '~/utils/permalinks';
+import type { MetaData } from '~/types';
+import Icon from '~/components/ui/Icon.astro';
+import { solutions } from '~/data/solutions';
+
+export const prerender = true;
+
+const metadata = {
+  title: `Inflatable Pool Solutions for Distributors, Rentals, Hotels & Private Label | ${SITE.name}`,
+  description:
+    'Business solutions built on a standard 48-SKU drop stitch catalog: distributor and importer programs, rental and event pools, hotel and resort projects, and private-label manufacturing.',
+  canonical: getCanonical('/solutions'),
+  openGraph: { type: 'website' },
+} as MetaData;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Solutions' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20">
+    <p class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-400">Solutions</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 md:text-4xl">
+      Inflatable pool solutions by business model
+    </h1>
+    <p class="mt-4 max-w-3xl text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+      The same 48-SKU drop stitch catalog serves very different buyers. Pick the track closest to your business to see
+      the models, operational constraints and documentation that matter — all built on published catalog data.
+    </p>
+
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      {
+        solutions.map((solution) => (
+          <a
+            href={`/solutions/${solution.slug}/`}
+            class="group flex flex-col rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 hover:border-sky-300 dark:hover:border-sky-600 hover:shadow-sm transition-colors"
+          >
+            <h2 class="text-lg font-semibold text-gray-900 dark:text-slate-100 group-hover:text-sky-700 dark:group-hover:text-sky-400">
+              {solution.title}
+            </h2>
+            <p class="mt-2 text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{solution.tagline}</p>
+            <ul class="mt-4 space-y-1.5 text-xs text-gray-500 dark:text-slate-500">
+              {solution.needs.slice(0, 3).map((need) => (
+                <li class="flex gap-2">
+                  <span class="mt-1.5 h-1 w-1 flex-shrink-0 rounded-full bg-sky-500" />
+                  <span>{need}</span>
+                </li>
+              ))}
+            </ul>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-sky-700 dark:text-sky-400">
+              View solution <Icon name="tabler:arrow-right" class="h-4 w-4" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+
+    <div class="mt-10 rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-800/50 p-5">
+      <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+        <strong class="text-gray-900 dark:text-slate-200">Evidence scope:</strong> published type-test results cover FB-DSP-400
+        (catalog item SR341220) only. Certifications, standard applicability and water capacity are confirmed per model and
+        destination market.
+      </p>
+    </div>
+  </section>
+</Layout>
