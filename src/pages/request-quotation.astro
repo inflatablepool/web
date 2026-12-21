@@ -83,6 +83,7 @@ const consent = {
       const country = params.get('country');
       const delivery = params.get('delivery');
       const brief = params.get('brief');
+      const selectedSkus = params.get('skus');
       const root = document.getElementById('rfq-form') || document;
 
       const setSelect = (name, value) => {
@@ -109,6 +110,7 @@ const consent = {
       setSelect('customizationLevel', customization);
       setText('country', country);
       setText('targetDelivery', delivery);
+      setText('selectedSkus', selectedSkus);
 
       const message = document.getElementById('rfq-message');
       if (message instanceof HTMLTextAreaElement && !message.value.trim()) {

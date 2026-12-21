@@ -344,7 +344,12 @@ const comparisonRows = [
             '. Please confirm size, wall, packing and FOB for each model.';
           quoteLink.setAttribute(
             'href',
-            '/request-quotation?product=' + encodeURIComponent('Standard SKUs') + '&brief=' + encodeURIComponent(brief)
+            '/request-quotation?product=' +
+              encodeURIComponent('Standard SKUs') +
+              '&skus=' +
+              encodeURIComponent(skus.join(',')) +
+              '&brief=' +
+              encodeURIComponent(brief)
           );
           selectedBox.classList.remove('hidden');
         }
