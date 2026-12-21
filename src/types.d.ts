@@ -250,10 +250,21 @@ export interface Form {
 }
 
 // WIDGETS
+export interface HeroVideo {
+  src: string;
+  poster?: string;
+  ariaLabel?: string;
+  autoplay?: boolean;
+  loop?: boolean;
+  muted?: boolean;
+  controls?: boolean;
+}
+
 export interface Hero extends Omit<Headline, 'classes'>, Omit<Widget, 'isDark' | 'classes'> {
   content?: string;
   actions?: string | CallToAction[];
   image?: string | unknown;
+  video?: HeroVideo;
 }
 
 export interface Team extends Omit<Headline, 'classes'>, Widget {

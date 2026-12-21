@@ -68,13 +68,14 @@ const metadata = {
 
 <Layout metadata={metadata}>
   {
-    hero.image || hero.title ? (
+    hero.image || hero.video || hero.title ? (
       <Hero
         tagline={hero.tagline}
         title={hero.title}
         subtitle={hero.subtitle}
         actions={hero.actions}
         image={hero.image}
+        video={hero.video}
       />
     ) : null
   }

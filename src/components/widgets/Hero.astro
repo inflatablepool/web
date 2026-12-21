@@ -12,6 +12,7 @@ const {
   content = await Astro.slots.render('content'),
   actions = await Astro.slots.render('actions'),
   image = await Astro.slots.render('image'),
+  video,
 
   id,
   bg = await Astro.slots.render('bg'),
@@ -75,7 +76,23 @@ const {
         class="intersect-once intersect-no-queue intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
       >
         {
-          image && (
+          video && video.src ? (
+            <div class="relative m-auto max-w-5xl">
+              <video
+                class="mx-auto rounded-md w-full aspect-video object-cover bg-black"
+                poster={video.poster}
+                autoplay={video.autoplay ?? true}
+                loop={video.loop ?? true}
+                muted={video.muted ?? true}
+                controls={video.controls ?? false}
+                playsinline
+                preload="metadata"
+                aria-label={video.ariaLabel}
+              >
+                <source src={video.src} type="video/mp4" />
+              </video>
+            </div>
+          ) : image && (
             <div class="relative m-auto max-w-5xl">
               {typeof image === 'string' ? (
                 <Fragment set:html={image} />
