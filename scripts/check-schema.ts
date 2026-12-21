@@ -1,0 +1,77 @@
+#!/usr/bin/env tsx
+/**
+ * Structured-data gate (GEO V3, phase 3).
+ *
+ * Runs against the built `dist/` output:
+ *  - product family pages must publish a ProductGroup whose variants match the
+ *    catalog SKUs for that family;
+ *  - the destructive-testing results page must publish a Dataset scoped to the
+ *    tested model, lot and campaign.
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { getCatalogFamily, getSkusByFamily } from '../src/data/catalog/catalog-index.ts';
+import { FB_DSP_400_CAMPAIGN, FB_DSP_400_REPORT } from '../src/data/compliance/test-reports.ts';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+const errors: string[] = [];
+
+const FAMILY_PAGES: Array<{ slug: string; familyId: string }> = [
+  { slug: 'products/round-blue-drop-stitch-pool', familyId: 'round' },
+  { slug: 'products/rectangular-drop-stitch-pool', familyId: 'rect-square' },
+  { slug: 'products/hot-tub-round', familyId: 'hot-tub-round' },
+  { slug: 'products/hot-tub-square-rect', familyId: 'hot-tub-square-rect' },
+];
+
+function readPage(route: string): string | null {
+  const file = path.join(DIST, route, 'index.html');
+  if (!fs.existsSync(file)) {
+    errors.push(`missing built page: ${route}`);
+    return null;
+  }
+  return fs.readFileSync(file, 'utf8');
+}
+
+if (!fs.existsSync(DIST)) {
+  console.error('[schema] FAIL: dist/ not found - run npm run build first');
+  process.exit(1);
+}
+
+for (const { slug, familyId } of FAMILY_PAGES) {
+  const html = readPage(slug);
+  if (!html) continue;
+  if (!html.includes('"ProductGroup"')) {
+    errors.push(`${slug}: no ProductGroup node in JSON-LD`);
+  }
+  const family = getCatalogFamily(familyId);
+  if (!family) {
+    errors.push(`${slug}: unknown catalog family ${familyId}`);
+    continue;
+  }
+  for (const sku of getSkusByFamily(familyId)) {
+    if (!html.includes(`"sku":"${sku.sku}"`)) {
+      errors.push(`${slug}: catalog SKU ${sku.sku} missing from ProductGroup variants`);
+    }
+  }
+}
+
+const resultsHtml = readPage('quality-control/destructive-testing/results');
+if (resultsHtml) {
+  if (!resultsHtml.includes('"Dataset"')) errors.push('results page: no Dataset node');
+  if (!resultsHtml.includes(FB_DSP_400_CAMPAIGN.id)) errors.push('results page: Dataset missing campaign id');
+  if (!resultsHtml.includes(FB_DSP_400_CAMPAIGN.skuId)) errors.push('results page: Dataset missing tested SKU');
+  if (!resultsHtml.includes(FB_DSP_400_REPORT.lotNumber)) errors.push('results page: Dataset missing lot number');
+}
+
+if (errors.length > 0) {
+  console.error(`[schema] FAIL (${errors.length} error(s))`);
+  for (const error of errors) console.error('  - ' + error);
+  process.exit(1);
+}
+
+console.log(
+  `[schema] PASS (${FAMILY_PAGES.length} ProductGroups with catalog variants, Dataset for ${FB_DSP_400_CAMPAIGN.skuId}/${FB_DSP_400_CAMPAIGN.lotNumber})`
+);

@@ -21,6 +21,7 @@
  */
 
 import facts from '../config/facts.json';
+import { FB_DSP_400_CAMPAIGN, FB_DSP_400_REPORT } from '../data/compliance/test-reports';
 
 const SITE = 'https://inflatablepoolfactory.com';
 
@@ -327,5 +328,37 @@ export function buildGraph(extra: object[] = []) {
       },
       ...extra,
     ],
+  };
+}
+
+/**
+ * Dataset node for the published destructive type-test campaign (GEO V3).
+ * Scope is model-, lot- and specimen-level: it is not a catalog certification.
+ */
+export function datasetNode() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': `${SITE}/quality-control/destructive-testing/results/#dataset`,
+    name: 'FB-DSP-400 Drop Stitch Pool Type-Test Results',
+    description: `Published model-specific destructive test results for ${FB_DSP_400_CAMPAIGN.productCode} (catalog item ${FB_DSP_400_CAMPAIGN.skuId}), lot ${FB_DSP_400_CAMPAIGN.lotNumber}, ${FB_DSP_400_CAMPAIGN.sampleCount} finished units. Results apply to the tested units only.`,
+    creator: { '@id': ID.org },
+    publisher: { '@id': ID.org },
+    datePublished: FB_DSP_400_REPORT.endDate,
+    temporalCoverage: `${FB_DSP_400_REPORT.startDate}/${FB_DSP_400_REPORT.endDate}`,
+    measurementTechnique: `Factory destructive type-test SOP ${FB_DSP_400_CAMPAIGN.sopReference}`,
+    about: {
+      '@type': 'Product',
+      '@id': `${SITE}/products/rectangular-drop-stitch-pool/#item-${FB_DSP_400_CAMPAIGN.skuId}`,
+      sku: FB_DSP_400_CAMPAIGN.skuId,
+      name: 'Rectangular Drop Stitch Inflatable Pool',
+    },
+    variableMeasured: FB_DSP_400_REPORT.results.map((result) => result.testName),
+    distribution: FB_DSP_400_REPORT.reportDocuments.map((document) => ({
+      '@type': 'DataDownload',
+      name: document.title,
+      contentUrl: `${SITE}${document.url}`,
+      encodingFormat: 'application/pdf',
+    })),
   };
 }

@@ -47,6 +47,7 @@
     "test:oem": "node --test src/lib/oem-brief.test.mjs",
     "test:prices": "node --test src/data/price-consistency.test.mjs",
     "test:pool-catalog": "npx tsx scripts/check-pool-catalog.ts",
+    "check:schema": "npx tsx scripts/check-schema.ts",
     "test:product-claims": "node scripts/check-product-claims.mjs",
     "test:entity": "node scripts/check-entity-consistency.mjs",
     "test:sample": "node --test src/lib/sample-request.test.mjs",

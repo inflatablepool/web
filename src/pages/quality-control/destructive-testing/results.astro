@@ -6,6 +6,8 @@ import { SITE } from 'site:config';
 import { getCanonical } from '~/utils/permalinks';
 import { assetUrl } from '~/lib/assets';
 import type { MetaData } from '~/types';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { datasetNode } from '~/utils/schema-graph';
 
 export const prerender = true;
 
@@ -188,6 +190,7 @@ const pdfSizes: Record<string, string> = {
 ---
 
 <Layout metadata={metadata} breadcrumbs={crumbs}>
+  <JsonLd data={datasetNode()} />
   <section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
     <header class="mb-10 md:mb-12 max-w-3xl">
       <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
