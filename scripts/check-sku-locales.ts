@@ -82,6 +82,26 @@ for (const locale of locales) {
   }
 }
 
+const llmsFullPath = path.join(DIST, 'llms-full.txt');
+if (!fs.existsSync(llmsFullPath)) {
+  errors.push('dist/llms-full.txt is missing');
+} else {
+  const llms = fs.readFileSync(llmsFullPath, 'utf8');
+  if (!llms.includes('## Standard SKU Catalog')) errors.push('llms-full.txt: Standard SKU Catalog section missing');
+  if (!llms.includes('no catalog-wide certification is claimed')) {
+    errors.push('llms-full.txt: evidence-scope statement missing');
+  }
+  for (const sku of catalogSkus) {
+    if (!llms.includes('- ' + sku.sku + ' | ')) errors.push('llms-full.txt: missing SKU line ' + sku.sku);
+  }
+  const catalogSection = llms.slice(llms.indexOf('## Standard SKU Catalog'));
+  const skuEvidenceLines = catalogSection
+    .split(/\r?\n/)
+    .filter((line) => line.startsWith('- ') && line.includes('RPT-FB-QC-20261113'));
+  if (skuEvidenceLines.some((line) => !line.startsWith('- SR341220 |'))) {
+    errors.push('llms-full.txt: test evidence extended beyond SR341220');
+  }
+}
 if (locales.length === 0) {
   errors.push('no localized specs pages found in dist/');
 }
