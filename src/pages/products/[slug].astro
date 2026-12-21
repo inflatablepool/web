@@ -958,6 +958,44 @@ const hasVariant = catalogSeries
   {/* Accessory recommendations (P1-6) */}
   <AccessoryRecommendations slug={product.slug} lang="en" />
 
+  {/* Packaging & Shipping */}
+  {
+    catalogModels.length > 0 && (
+      <section
+        class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800"
+        data-ai-block="packaging-shipping"
+      >
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">
+            Packaging &amp; Shipping
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed max-w-3xl">
+            Packed weights are published for
+            <strong>
+              {catalogModels.filter((model) => model.packedWeightKg !== null).length} of {catalogModels.length}
+            </strong>
+            models in this collection. Carton dimensions, gross weight, MOQ and the 20GP / 40HQ loading plan are
+            confirmed per model in the quotation — they are not estimated on this page.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+            <a
+              href="/inflatable-pool-packaging-shipping"
+              class="font-medium text-sky-700 dark:text-sky-400 hover:underline"
+            >
+              Packed weights &amp; container guide &rarr;
+            </a>
+            <a
+              href={`/request-quotation?product=${encodeURIComponent(product.title)}`}
+              class="font-medium text-sky-700 dark:text-sky-400 hover:underline"
+            >
+              Request packing data for this model &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   {/* Related Products */}
   {
     related.length > 0 && (
