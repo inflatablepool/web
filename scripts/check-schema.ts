@@ -134,6 +134,40 @@ if (resultsHtml) {
   }
 }
 
+// SKU graph relations: every catalog product must link to its family group and
+// the organization, and only the tested model may link to the published Dataset.
+if (specsHtml) {
+  const specsNodes = parseLdNodes(specsHtml);
+  const collection = specsNodes.find((node) => typesOf(node).includes('CollectionPage'));
+  const mainEntity = collection?.mainEntity as Record<string, unknown> | undefined;
+  const listItems = Array.isArray(mainEntity?.itemListElement)
+    ? (mainEntity?.itemListElement as Array<Record<string, unknown>>)
+    : [];
+  if (listItems.length !== catalogSkus.length) {
+    errors.push(`specs page: ItemList has ${listItems.length} entries, expected ${catalogSkus.length}`);
+  }
+  for (const entry of listItems) {
+    const product = entry.item as Record<string, unknown> | undefined;
+    if (!product) continue;
+    const sku = String(product.sku ?? '');
+    const variantOf = product.isVariantOf as Record<string, unknown> | undefined;
+    const manufacturer = product.manufacturer as Record<string, unknown> | undefined;
+    if (!String(variantOf?.['@id'] ?? '').includes('#product-group')) {
+      errors.push(`specs page: SKU ${sku} is not linked to a product group`);
+    }
+    if (!String(manufacturer?.['@id'] ?? '').endsWith('#organization')) {
+      errors.push(`specs page: SKU ${sku} is not linked to the organization`);
+    }
+    const hasEvidenceLink = Array.isArray(product.subjectOf);
+    if (sku === 'SR341220' && !hasEvidenceLink) {
+      errors.push('specs page: SR341220 is missing its Dataset evidence link');
+    }
+    if (sku !== 'SR341220' && hasEvidenceLink) {
+      errors.push(`specs page: SKU ${sku} links to type-test evidence it does not have`);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(`[schema] FAIL (${errors.length} error(s))`);
   for (const error of errors) console.error('  - ' + error);

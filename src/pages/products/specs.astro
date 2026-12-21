@@ -15,7 +15,8 @@ import {
   PRICE_BASIS_NOTE,
 } from '~/data/pool-catalog';
 import { PRESSURE_DEFINITIONS } from '~/data/sku-engineering';
-import { catalogSkus, catalogTotals } from '~/data/catalog/catalog-index';
+import { catalogTotals } from '~/data/catalog/catalog-index';
+import { skuGraphNodes } from '~/data/geo/sku-graph';
 import JsonLd from '~/components/common/JsonLd.astro';
 
 export const prerender = true;
@@ -80,18 +81,10 @@ const catalogSchema = {
   mainEntity: {
     '@type': 'ItemList',
     numberOfItems: catalogTotals.skuCount,
-    itemListElement: catalogSkus.map((sku, index) => ({
+    itemListElement: skuGraphNodes.map((node, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      item: {
-        '@type': 'Product',
-        '@id': `${SITE.site}/products/specs/#${sku.sku}`,
-        sku: sku.sku,
-        name: `${sku.productFamilyName} ${sku.sizeLabel} m`,
-        category: sku.category,
-        material: 'Double-layer PVC drop stitch fabric',
-        width: sku.wallLabel,
-      },
+      item: node,
     })),
   },
 };
