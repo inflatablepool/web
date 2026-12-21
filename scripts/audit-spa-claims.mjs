@@ -20,11 +20,11 @@ const CONTENT = path.join(ROOT, 'src', 'content');
 
 const PATTERNS = [
   /constant[- ]temperature/i,
-  /Konstanttemperatur|konstante(?:n)? Temperatur/i,
+  /Konstanttemperatur|konstant\p{L}*\s+Temperatur/iu,
   /constante temperatuur/i,
   /temp[eé]rature constante|constante de temp[eé]rature/i,
   /temperatura (?:constante|costante)/i,
-  /sta(?:ł|lej)ej? temperatur/i,
+  /sta(?:ł|le)\p{L}*\s+temperatur\p{L}*/iu,
   /konstant temperatur/i,
   /sabit s[ıi]cakl[ıi]k/i,
   /(?:постоянн|константн|стабилн)\p{L}*\s+температур/iu,
