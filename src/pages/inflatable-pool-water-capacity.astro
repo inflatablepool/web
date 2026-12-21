@@ -285,11 +285,16 @@ const conversionRows = [
               <dt class="text-slate-400">Water weight (US tons)</dt>
               <dd id="result-ton" class="font-semibold text-right">-</dd>
             </div>
+            <div class="flex items-baseline justify-between gap-3 border-t border-slate-700 pt-3">
+              <dt class="text-slate-400">Estimated ground load (water column)</dt>
+              <dd id="result-load" class="font-semibold text-right">-</dd>
+            </div>
           </dl>
         </div>
         <p class="mt-5 text-[11px] leading-relaxed text-slate-400">
-          Theoretical estimate for fresh water at approximately 1,000 kg/m3. It does not include displacement from
-          people or equipment, and it is not a bather-load, structural or compliance rating.
+          Planning estimate only. Confirm the approved fill line and model-specific dimensions before installation.
+          Theoretical figure for fresh water at approximately 1,000 kg/m3. It does not include displacement from people
+          or equipment, and it is not a bather-load, structural or compliance rating.
         </p>
       </div>
     </div>
@@ -522,6 +527,7 @@ const conversionRows = [
       igal: document.getElementById('result-igal'),
       kg: document.getElementById('result-kg'),
       ton: document.getElementById('result-ton'),
+      load: document.getElementById('result-load'),
     };
 
     const errorEl = document.getElementById('capacity-error');
@@ -634,6 +640,8 @@ const conversionRows = [
       setText(out.igal, fmt(litres * L_TO_IMP_GAL, 0) + ' imp gal');
       setText(out.kg, fmt(kg, 0) + ' kg');
       setText(out.ton, fmt(kg * KG_TO_US_TON, 1) + ' tons');
+      const loadKgPerM2 = (depth ?? 0) * 1000;
+      setText(out.load, fmt(loadKgPerM2, 0) + ' kg/m2 (' + fmt((loadKgPerM2 * 9.80665) / 1000, 1) + ' kN/m2)');
     };
 
     form.addEventListener('input', calculate);
