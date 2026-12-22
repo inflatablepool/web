@@ -125,6 +125,7 @@ const TOP_K = 8;
 const SEARCH_K = 20;
 const REL_SCORE_MIN = 0.3;
 const MAX_QUESTION = 500;
+const MAX_HISTORY_MESSAGE_CHARS = 1000;
 const EMBED_BATCH = 48;
 const UPSERT_BATCH = 100;
 const EMBED_ATTEMPTS = 4;
@@ -592,7 +593,24 @@ function sanitizeHistory(value: unknown): ChatMessage[] {
         typeof (m as ChatMessage).content === 'string'
     )
     .slice(-6)
-    .map((m) => ({ role: m.role, content: m.content }));
+    .map((m) => ({
+      role: m.role,
+      content: m.content.trim().slice(0, MAX_HISTORY_MESSAGE_CHARS),
+    }))
+    .filter((m) => m.content.length > 0);
+}
+
+/**
+ * Ask/chat abuse control: an over-long question is rejected instead of being
+ * silently truncated, so the answer never responds to a different question
+ * than the one the visitor asked. The 500-character cap keeps prompt tokens,
+ * retrieval and cache keys bounded per request.
+ */
+function parseQuestion(value: unknown): string | null {
+  if (typeof value !== 'string') return null;
+  const question = value.trim();
+  if (question.length === 0 || question.length > MAX_QUESTION) return null;
+  return question;
 }
 
 async function generateAnswer(
@@ -721,8 +739,8 @@ async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Pro
   if (limited) return limited;
 
   const body = await readBody(request);
-  const question = typeof body.question === 'string' ? body.question.trim().slice(0, MAX_QUESTION) : '';
-  if (!question) return json({ error: 'Question required' }, 400);
+  const question = parseQuestion(body.question);
+  if (!question) return json({ error: 'Question required and must be 500 characters or fewer' }, 400);
   const locale = normalizeLocale(body.locale);
   const history = sanitizeHistory(body.history);
 
@@ -772,8 +790,8 @@ async function handleChat(request: Request, env: Env, ctx: ExecutionContext): Pr
   if (limited) return limited;
 
   const body = await readBody(request);
-  const question = typeof body.question === 'string' ? body.question.trim().slice(0, MAX_QUESTION) : '';
-  if (!question) return json({ error: 'Question required' }, 400);
+  const question = parseQuestion(body.question);
+  if (!question) return json({ error: 'Question required and must be 500 characters or fewer' }, 400);
   const locale = normalizeLocale(body.locale);
   const history = sanitizeHistory(body.history);
 

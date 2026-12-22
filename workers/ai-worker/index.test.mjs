@@ -166,6 +166,12 @@ test('ask falls back to the keyword answer when the Workers AI quota is exhauste
   assert.deepEqual(body.sources, [{ title: 'Rectangular Pools', url: 'https://test.example/products/' }]);
 });
 
+test('ask rejects an over-long question instead of truncating it', async () => {
+  const { status, body } = await post('/api/ask', { question: 'x'.repeat(501) });
+  assert.equal(status, 400);
+  assert.match(body.error, /500 characters/);
+});
+
 test('ask answers from retrieved sources when the LLM fails after embedding succeeded', async () => {
   const env = makeEnv({
     aiRun: async (model) => {

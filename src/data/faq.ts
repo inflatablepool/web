@@ -128,7 +128,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-shipping',
     question: 'How long does shipping take?',
     answer:
-      'In-stock retail orders ship from our US warehouse or directly from the factory in Qingdao, depending on stock and destination. Typical delivery is 3–7 business days from the US warehouse, 7–12 business days by air express from Qingdao, and 25–35 days by sea (DDP) for larger orders. Wholesale and project shipments are confirmed per order — contact info@inflatablepoolfactory.com with your destination and quantity for an accurate estimate.',
+      'In-stock retail orders ship from our US warehouse or directly from the factory in Qingdao, depending on stock and destination. The delivery estimate for your destination and service level is shown at checkout and confirmed in the order documents. Wholesale and project shipment schedules are confirmed per order — contact info@inflatablepoolfactory.com with your destination and quantity for an accurate estimate.',
     category: 'shipping',
     relatedProducts: [],
     relatedGuides: [],
@@ -155,7 +155,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-warranty',
     question: 'What is the Aquafarer Inflatable Pool warranty?',
     answer:
-      'Aquafarer Inflatable Pool pools carry a 2-year limited manufacturer warranty covering defects in materials and workmanship under normal use. The warranty covers drop stitch fabric, seams, and valves; it excludes improper use, unauthorized modifications, and normal wear. To start a claim, email info@inflatablepoolfactory.com with your order number and photos or a video of the issue — for leaks, include a soapy-water test showing the leak location. Our team responds within 1 business day.',
+      'Warranty terms are confirmed per SKU and destination market in the quotation and order documents. For a warranty question, email info@inflatablepoolfactory.com with your order number and a description of the issue.',
     category: 'warranty',
     relatedProducts: [],
     relatedGuides: [],
@@ -164,7 +164,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-returns',
     question: 'What is the return policy?',
     answer:
-      'Retail orders can be returned within 30 days of delivery. The pool must be unused, unfilled, and in its original packaging with all accessories included. Returns that are not due to a manufacturing defect are shipped back at the buyer cost; confirmed defects are returned or replaced at our cost. Email info@inflatablepoolfactory.com with your order number to start a return.',
+      'Return eligibility depends on the product, its condition and the terms in your order documents. Contact info@inflatablepoolfactory.com with your order number before returning anything, and the team will confirm the applicable process and costs for your order.',
     category: 'ordering',
     relatedProducts: [],
     relatedGuides: [],
