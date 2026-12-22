@@ -110,7 +110,7 @@ export const BRAND: BrandIdentity = {
       year: 2012,
       event: 'Founded',
       description:
-        'Aquafarer Sports Factory founded; the Inflatable Pool Factory brand later specialized in premium drop-stitch pools.',
+        'Inflatable Pool Factory founded; the Inflatable Pool Factory brand later specialized in premium drop-stitch pools.',
     },
     {
       year: 2018,
