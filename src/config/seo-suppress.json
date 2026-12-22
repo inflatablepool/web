@@ -15,5 +15,12 @@
   "compareAllowlist": [],
   "compareRegex": "^\\/(?:[a-z]{2}\\/)?compare\\/([^/]+)\\/?$",
   "minWordsToIndex": 100,
-  "paths": ["/terms"]
+  "paths": [
+    "/terms",
+    "/th/case-studies",
+    "/th/guides/how-to-choose-inflatable-pool",
+    "/th/guides/inflatable-pool-maintenance",
+    "/th/guides/inflatable-pool-setup",
+    "/th/guides/placing-an-inflatable-pool-on-a-patio"
+  ]
 }
