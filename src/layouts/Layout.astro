@@ -141,7 +141,7 @@ const localizedHref = (locale: string) => {
             data={{
               name: facts.brand.name,
               ...(facts.brand.legalName ? { legalName: facts.brand.legalName } : {}),
-              alternateName: 'Aquafarer Inflatable Pool',
+              alternateName: facts.brand.alternateName,
               url: seo.siteUrl,
               logo: facts.logo.url,
               image: facts.logo.url,
