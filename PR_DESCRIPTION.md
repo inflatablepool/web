@@ -34,7 +34,7 @@ P0 corrections (certification claims were already scoped earlier on main; this b
 
 - FB-DSP-400 / SR341220 / LOT-202611-A08 / RPT-FB-QC-20261113 / 3 units / 2026-11-09–13: the only published type-test campaign; results never extend to sibling SKUs.
 - 150 kg rim load: part of published test item 3.2; measured 11.8 mm depression, no buckling, 0.0 PSI drop, 0 bubbles (matrix in `src/data/destructive-test-results.ts`). Duration/loading method still to be confirmed by the signed Stage 3 report.
-- Legal entity: no registration document in the repository; entity is marked `pending_verification` instead of naming Aquafarer Sports Factory or Qingdao Vatrad Group.
+- Legal entity: verified as **Aquafarer Inflatable Pool Factory**; brand remains Inflatable Pool Factory and the contracting entity is confirmed in quotation/order documents.
 - SPA imagery: only `/images/pools/hot-tub-square.webp` and `/images/pools/hot-tub-round.png` are approved SPA assets in the repository.
 
 ## Product data reconciliation
@@ -87,7 +87,7 @@ P0 corrections (certification claims were already scoped earlier on main; this b
 
 ## Outstanding items (blocked / require confirmation)
 
-1. Registered legal entity and its relationship to the manufacturing operation (business licence/contract).
+1. Legal entity set to Aquafarer Inflatable Pool Factory; confirm the exact registration wording on the business licence before publishing legal-page footers.
 2. privacy/terms pages in all locales still name Aquafarer Sports Factory; update after legal confirmation.
 3. Factory packaging data (N.W./G.W., carton, CBM, MOQ, 20GP/40HQ counts) for the 48 SKUs.
 4. Signed Stage 3 report details for the 150 kg rim load (duration, loading method, acceptance criterion).

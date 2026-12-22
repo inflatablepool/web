@@ -20,17 +20,14 @@ const errors = [];
 if (entity.name !== facts.brand.name) {
   errors.push(`entity.json name "${entity.name}" != facts.json brand.name "${facts.brand.name}"`);
 }
-if (facts.brand.legalName) {
+if (facts.brand.legalEntityStatus === 'verified') {
+  if (!facts.brand.legalName) errors.push('facts.json: verified legal entity has no legalName');
   if (entity.legalName !== facts.brand.legalName) {
     errors.push(`entity.json legalName "${entity.legalName}" != facts.json brand.legalName "${facts.brand.legalName}"`);
   }
 } else {
-  if (facts.brand.legalEntityStatus !== 'pending_verification') {
-    errors.push('facts.json: legal entity is unset but not marked pending_verification');
-  }
-  if (entity.legalName) {
-    errors.push('entity.json publishes a legalName while the legal entity is pending verification');
-  }
+  if (facts.brand.legalName) errors.push('facts.json: unverified legal entity should not publish legalName');
+  if (entity.legalName) errors.push('entity.json publishes a legalName while the legal entity is unverified');
 }
 if (
   entity.url &&
