@@ -109,11 +109,17 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 | Claims                    | `npm run test:product-claims`          | No catalog-wide certification, no unqualified standard mentions, no wildcard SKU scope, no `verified` product standard                                                                       |
 | Entity                    | `npm run test:entity`                  | `facts.json` ↔ `geo/entity.json` agreement, no unverified registration details                                                                                                               |
 | Copy                      | `npm run test:product-copy`            | Blocks `no permits`, `no bulging/sagging`, `rigid like a hard-sided pool`, `survives summer seasons`, self-heating; reviews `UV-resistant`                                                   |
+| SPA assets                | `npm run test:spa-assets`              | Insulated SPA naming, external-heating wording, approved SPA gallery images only                                                                                                             |
 | SPA wording (all locales) | `npm run audit:spa-claims -- --strict` | No constant-temperature/self-heating SPA claims, including inflected forms                                                                                                                   |
 | Locales + llms            | `npm run check:sku-locales`            | Every locale exposes all 48 SKUs, size labels and FOB references; llms-full has the SKU section and keeps test evidence on SR341220                                                          |
 | Setup time (all locales)  | `npm run audit:setup-time`             | Blocks conflicting "under 10/30 minutes", "5 to 10 minutes" and "minutes-to-an-hour" claims in 35 languages; the standard is 5–15 min inflation + 15–30 min setup, filling stated separately |
 | Schema                    | `npm run check:schema`                 | ProductGroup variants match the catalog, one Organization node per page, no AggregateRating/Review, one Dataset with stable `@id`, SKU → family/manufacturer/evidence relations              |
 | Release artifacts         | `npm run check:release`                | Sitemaps (2000+ URLs), merchant feed prices/images, AI corpus locales, llms SKU section, CMS/admin/auth routes, robots policy                                                                |
+
+### Reports (internal, not published)
+
+- `npm run report:sku-packaging` → `dist/reports/sku-packaging.md`: 48-SKU packaging completeness; missing values stay MISSING.
+- `npm run report:sitemap` → `dist/reports/sitemap-diagnostics.md`: canonical, folded duplicates, sitemap inclusion, noindex, hreflang.
 
 ## 5. Claim rules (non-negotiable)
 

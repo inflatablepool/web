@@ -117,7 +117,7 @@ Read `TECH.md` for the full data flow. Summary:
 - `src/data/compliance/` owns standards scope, test reports and model-scoped claims. FB-DSP-400 (SR341220 / LOT-202611-A08 / RPT-FB-QC-20261113) is the only published type-test campaign; results never extend to sibling SKUs.
 - `src/data/geo/sku-knowledge.ts` feeds `public/llms-full.txt`; `src/data/geo/sku-graph.ts` feeds the specs ItemList JSON-LD with `isVariantOf`, `manufacturer` and `subjectOf` (Dataset link only for SR341220).
 - Claim rules: no catalog-wide certification, no estimate presented as verified, FOB references are quotation basis (never `Offer`/retail), SPA tubs are externally heated (no constant-temperature wording), `null` renders "on request".
-- Gates: `test:pool-catalog`, `test:product-claims`, `test:entity`, `test:product-copy`, `audit:spa-claims --strict`, `audit:setup-time`, `check:sku-locales`, `check:schema`, `check:release`. The first three run in `geo-build.mjs` before HTML; the others run in the build chain after `validate-dist`, with `check:release` last.
+- Gates: `test:pool-catalog`, `test:product-claims`, `test:entity`, `test:product-copy`, `test:spa-assets`, `audit:spa-claims --strict`, `audit:setup-time`, `check:sku-locales`, `check:schema`, `check:release`. The first three run in `geo-build.mjs` before HTML; the others run in the build chain after `validate-dist`, with `check:release` last.
 
 ## JSON-LD Entity Hub (P1-C)
 
