@@ -64,7 +64,7 @@ There are four layers. Lower layers never import upper layers.
   (family ProductGroup), `manufacturer` (organization) and `subjectOf` → the
   Dataset **only** for SR341220.
 - `utils/schema-graph.ts` owns the organization/brand hub and `datasetNode()`.
-- `scripts/generate-ai-corpus.mjs` chunks built HTML into `dist/ai-corpus/*`.
+- `scripts/generate-ai-corpus.mjs` chunks built HTML into `dist/ai-corpus/*` under this inclusion policy: the page must be self-canonical on an allowed host (inflatablepoolfactory.com / www), indexable, above the thin-content threshold and outside excluded prefixes. Missing, malformed, foreign-origin or cross-page canonical metadata is rejected and counted in the skip report.
 
 ### 2.4 Solutions content
 

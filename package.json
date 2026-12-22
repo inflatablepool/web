@@ -65,7 +65,8 @@
     "indexnow": "node scripts/indexnow.mjs",
     "fix": "npm run fix:eslint && npm run fix:prettier",
     "fix:eslint": "eslint --fix .",
-    "fix:prettier": "prettier -w ."
+    "fix:prettier": "prettier -w .",
+    "test:corpus": "node --test scripts/ai-corpus-canonical.test.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.1",

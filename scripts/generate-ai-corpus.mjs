@@ -4,6 +4,7 @@
 // (re)embed the Cloudflare Vectorize index and to serve keyword fallbacks.
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { canonicalStatus } from './lib/canonical-policy.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = process.argv[2] ? path.resolve(process.argv[2]) : path.join(ROOT, 'dist');
@@ -150,19 +151,6 @@ function makeChunks(lines) {
   return out;
 }
 
-function isSelfCanonical(html, pathKey) {
-  const canonical = (html.match(/<link\s+rel="canonical"\s+href="([^"]*)"/i) || [])[1] || '';
-  if (!canonical) return true;
-  let canonicalPath;
-  try {
-    canonicalPath = new URL(canonical).pathname;
-  } catch {
-    return true;
-  }
-  const norm = (s) => s.replace(/\/+$/, '').replace(/^\//, '');
-  return norm(canonicalPath) === norm(pathKey);
-}
-
 function localeOf(pathKey) {
   const seg = pathKey.replace(/^\//, '').split('/')[0];
   return seg && LANGS.includes(seg) && seg !== 'en' ? seg : 'en';
@@ -187,7 +175,17 @@ function main() {
 
   const byLocale = new Map(LANGS.map((l) => [l, []]));
   const pagesIndexed = Object.fromEntries(LANGS.map((l) => [l, 0]));
-  const skipped = { enMirror: 0, prefix: 0, redirect: 0, noindex: 0, folded: 0, thin: 0 };
+  const skipped = {
+    enMirror: 0,
+    prefix: 0,
+    redirect: 0,
+    noindex: 0,
+    folded: 0,
+    thin: 0,
+    canonicalMissing: 0,
+    canonicalInvalid: 0,
+    canonicalForeign: 0,
+  };
 
   for (const file of files) {
     const rel = path.relative(DIST, file).replaceAll('\\', '/');
@@ -212,7 +210,20 @@ function main() {
       continue;
     }
     const locale = localeOf(url);
-    if (locale !== 'en' && !isSelfCanonical(html, url)) {
+    const canonical = canonicalStatus(html, url);
+    if (canonical === 'missing') {
+      skipped.canonicalMissing++;
+      continue;
+    }
+    if (canonical === 'invalid') {
+      skipped.canonicalInvalid++;
+      continue;
+    }
+    if (canonical === 'foreign') {
+      skipped.canonicalForeign++;
+      continue;
+    }
+    if (canonical === 'folded') {
       skipped.folded++;
       continue;
     }
@@ -284,7 +295,7 @@ function main() {
     );
   }
   console.log(
-    `[ai-corpus] skipped: ${skipped.enMirror} /en/ mirrors, ${skipped.prefix} excluded paths, ${skipped.redirect} redirects, ${skipped.noindex} noindex, ${skipped.folded} folded duplicates, ${skipped.thin} thin pages`
+    `[ai-corpus] skipped: ${skipped.enMirror} /en/ mirrors, ${skipped.prefix} excluded paths, ${skipped.redirect} redirects, ${skipped.noindex} noindex, ${skipped.folded} folded duplicates, ${skipped.thin} thin pages, ${skipped.canonicalMissing} missing canonical, ${skipped.canonicalInvalid} invalid canonical, ${skipped.canonicalForeign} foreign canonical`
   );
 }
 
