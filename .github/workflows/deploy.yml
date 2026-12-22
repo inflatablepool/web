@@ -197,7 +197,8 @@ jobs:
             CONTACT_RESEND_API_KEY: env.CONTACT_RESEND_API_KEY,
             CONTACT_EMAIL_TO: env.CONTACT_EMAIL_TO,
             CONTACT_FROM_EMAIL: env.CONTACT_FROM_EMAIL,
-            CONTACT_FROM_NAME: env.CONTACT_FROM_NAME
+            CONTACT_FROM_NAME: env.CONTACT_FROM_NAME,
+            AUTOMATION_TOKEN: env.AUTOMATION_TOKEN
           } | with_entries(select(.value != null and .value != ""))' > /tmp/automation-secrets.json
           if [ -s /tmp/automation-secrets.json ] && ! grep -q '^{}$' /tmp/automation-secrets.json; then
             npx wrangler secret bulk /tmp/automation-secrets.json -c workers/automation-worker/wrangler.toml
@@ -211,6 +212,7 @@ jobs:
           CONTACT_EMAIL_TO: ${{ secrets.CONTACT_EMAIL_TO }}
           CONTACT_FROM_EMAIL: ${{ secrets.CONTACT_FROM_EMAIL }}
           CONTACT_FROM_NAME: ${{ secrets.CONTACT_FROM_NAME }}
+          AUTOMATION_TOKEN: ${{ secrets.AUTOMATION_TOKEN }}
 
       - name: Sync AI worker secrets
         if: steps.guard.outputs.enabled == 'true'

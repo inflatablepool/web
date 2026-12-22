@@ -7,6 +7,7 @@ import { taskExport } from './task-export';
 import { geoScore } from './geo-score';
 import { indexnowHandler } from './indexnow';
 import { retryFailedInquiryEmails } from './email-retry';
+import { isAutomationAuthorized } from './auth';
 
 interface Env {
   DATA_BUCKET: R2Bucket;
@@ -19,6 +20,7 @@ interface Env {
   INDEXNOW_HOST?: string;
   INDEXNOW_KEY_LOCATION?: string;
   CLEANUP_TOKEN?: string;
+  AUTOMATION_TOKEN?: string;
   CONTACT_RESEND_API_KEY?: string;
   CONTACT_EMAIL_TO?: string;
   CONTACT_FROM_EMAIL?: string;
@@ -40,6 +42,14 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname.replace(/^\/api\/automation/, '') || '/';
 
+    // Fail closed: without a configured secret every HTTP route is rejected.
+    if (!env.AUTOMATION_TOKEN || env.AUTOMATION_TOKEN.length < 32) {
+      return json({ error: 'Automation authentication is not configured' }, 503);
+    }
+    if (!isAutomationAuthorized(request, env.AUTOMATION_TOKEN)) {
+      return json({ error: 'Unauthorized' }, 401);
+    }
+
     try {
       switch (path) {
         case '/run':
@@ -58,11 +68,8 @@ export default {
           return await indexnowHandler(env, request);
         case '/email-retry':
           return json(await retryFailedInquiryEmails(env));
-        case '/cleanup-db': {
-          if (env.CLEANUP_TOKEN && url.searchParams.get('token') !== env.CLEANUP_TOKEN)
-            return json({ error: 'Unauthorized' }, 401);
+        case '/cleanup-db':
           return json(await dbCleanup(env));
-        }
         default:
           return json(
             {

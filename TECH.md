@@ -134,14 +134,24 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 5. `null` means "not published". Render `on request`, never an estimate.
 6. Setup time is 5–15 minutes of inflation plus 15–30 minutes of positioning/setup; filling time is always separate and varies with water supply.
 
-## 6. Pending factory data
+## 6. Automation worker security
+
+All automation-worker HTTP routes require a shared secret (`AUTOMATION_TOKEN`,
+minimum 32 characters) supplied as `Authorization: Bearer <token>` or
+`x-automation-token`. If the secret is missing the worker fails closed with
+503; wrong or missing credentials return 401. Cron/scheduled execution bypasses
+HTTP authorization and calls the internal functions directly. Rotate the secret
+by updating the `AUTOMATION_TOKEN` GitHub secret; the deploy workflow syncs it
+to the worker.
+
+## 7. Pending factory data
 
 The catalog intentionally carries `null` for carton dimensions, net/gross
 weight, MOQ and 20GP/40HQ counts. Product, spec and packaging pages state that
 these are confirmed in the quotation. When the factory publishes them, update
 `pool-catalog.ts` / `sku-engineering.ts` only — pages and gates pick them up.
 
-## 7. Extending the system
+## 8. Extending the system
 
 - New SKU: add to the correct series in `pool-catalog.ts`; `test:pool-catalog`
   will fail until the 48-count expectation is deliberately reviewed.
