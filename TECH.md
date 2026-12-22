@@ -134,14 +134,22 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 5. `null` means "not published". Render `on request`, never an estimate.
 6. Setup time is 5–15 minutes of inflation plus 15–30 minutes of positioning/setup; filling time is always separate and varies with water supply.
 
-## 6. Pending factory data
+## 6. CMS credential handling
+
+The GitHub PAT is stored in a secure HttpOnly/SameSite cookie, verified against
+GitHub before being set, and can be cleared from the admin UI (rotation = save a
+new token). API keys and PAT fields are removed from Git-backed Keystatic content;
+contact email and maps credentials live in Cloudflare Worker secrets. `check:secrets`
+blocks live credential patterns and secret fields from returning to CMS content.
+
+## 7. Pending factory data
 
 The catalog intentionally carries `null` for carton dimensions, net/gross
 weight, MOQ and 20GP/40HQ counts. Product, spec and packaging pages state that
 these are confirmed in the quotation. When the factory publishes them, update
 `pool-catalog.ts` / `sku-engineering.ts` only — pages and gates pick them up.
 
-## 7. Extending the system
+## 8. Extending the system
 
 - New SKU: add to the correct series in `pool-catalog.ts`; `test:pool-catalog`
   will fail until the 48-count expectation is deliberately reviewed.

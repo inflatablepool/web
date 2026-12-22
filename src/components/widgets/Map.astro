@@ -28,7 +28,7 @@ const apiKey = br?.gmap_api_key || '';
 
 const mapSrc =
   embedUrl ||
-  (latitude && longitude
+  (apiKey && latitude && longitude
     ? `https://www.google.com/maps/embed/v1/view?key=${apiKey}&center=${latitude},${longitude}&zoom=${zoom}`
     : '');
 ---

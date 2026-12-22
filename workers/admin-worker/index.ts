@@ -2,6 +2,7 @@ import * as yaml from 'js-yaml';
 import { desc, asc, eq, count, and, or, sql, gt, like, type SQL } from 'drizzle-orm';
 import { createDb, type DB } from '../shared/client';
 import { createAuth, type AuthEnv } from '../shared/auth';
+import { buildTokenCookie, clearTokenCookie } from './token-cookie';
 import { assertAdmin, type AdminUser } from '../shared/assert-admin';
 import {
   user,
@@ -680,7 +681,7 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
     const body = (await request.json()) as any;
     if (body?.action === 'clear') {
       const headers = new Headers({ 'Content-Type': 'application/json', ...CORS });
-      headers.append('Set-Cookie', 'ks-gh-token=; Path=/; Secure; SameSite=Lax; Max-Age=0');
+      headers.append('Set-Cookie', clearTokenCookie());
       return new Response(JSON.stringify({ success: true }), { status: 200, headers });
     }
     const newToken = body?.token;
@@ -689,10 +690,14 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
     if (!verified)
       return json({ success: false, error: 'Invalid token format. Must start with ghp_ or github_pat_' }, 400);
     const headers = new Headers({ 'Content-Type': 'application/json', ...CORS });
-    headers.append(
-      'Set-Cookie',
-      `ks-gh-token=${encodeURIComponent(newToken)}; Path=/; Secure; SameSite=Lax; Max-Age=${30 * 24 * 60 * 60}`
-    );
+    // Verify with GitHub before storing; reject revoked or mistyped tokens.
+    const verify = await fetch('https://api.github.com/user', {
+      headers: { Authorization: `Bearer ${newToken}`, 'User-Agent': 'inflatable-pool-factory-admin' },
+    });
+    if (!verify.ok) {
+      return json({ success: false, error: 'GitHub rejected this token' }, 400);
+    }
+    headers.append('Set-Cookie', buildTokenCookie(newToken));
     return new Response(JSON.stringify({ success: true, verified: true }), { status: 200, headers });
   }
 
