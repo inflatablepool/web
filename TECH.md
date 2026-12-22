@@ -134,14 +134,24 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 5. `null` means "not published". Render `on request`, never an estimate.
 6. Setup time is 5–15 minutes of inflation plus 15–30 minutes of positioning/setup; filling time is always separate and varies with water supply.
 
-## 6. Pending factory data
+## 6. R2 prune safety
+
+Stale-object pruning is a dry-run by default: stale keys are listed but not
+deleted. Deletion requires `--prune`, `R2_PRUNE_CONFIRM=delete-stale-r2-assets`
+and, on production (`DEPLOY_ENV=production` or `CF_PAGES_BRANCH=main`),
+`R2_PRUNE_ALLOW_PRODUCTION=true`. Listing must be complete (a truncated page
+without a cursor aborts the run), empty local prefixes are never pruned, and the
+existing 200-object cap still applies. Deletion failures are counted and
+reported; the deploy continues.
+
+## 7. Pending factory data
 
 The catalog intentionally carries `null` for carton dimensions, net/gross
 weight, MOQ and 20GP/40HQ counts. Product, spec and packaging pages state that
 these are confirmed in the quotation. When the factory publishes them, update
 `pool-catalog.ts` / `sku-engineering.ts` only — pages and gates pick them up.
 
-## 7. Extending the system
+## 8. Extending the system
 
 - New SKU: add to the correct series in `pool-catalog.ts`; `test:pool-catalog`
   will fail until the 48-count expectation is deliberately reviewed.
