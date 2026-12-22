@@ -85,8 +85,15 @@ for (const locale of locales) {
     }
     const family = catalogFamilies.find((entry) => entry.id === familyId);
     if (!family) continue;
+    const normalizedHtml = html.replace(/,/g, '');
     for (const sku of getSkusByFamily(familyId)) {
       if (!html.includes(sku.sku)) errors.push(`${locale}: ${slug} missing SKU ${sku.sku}`);
+      if (!html.includes(sku.sizeLabel)) {
+        errors.push(`${locale}: ${slug} missing size ${sku.sizeLabel} for ${sku.sku}`);
+      }
+      if (!normalizedHtml.includes(sku.price.amountUsd.toFixed(2))) {
+        errors.push(`${locale}: ${slug} missing FOB reference ${sku.price.amountUsd.toFixed(2)} for ${sku.sku}`);
+      }
     }
   }
 }
