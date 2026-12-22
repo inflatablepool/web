@@ -521,7 +521,7 @@ export async function buildSpecSheetPdf(product, company) {
   state.y -= 18;
 
   const contactItems = [
-    `${company.legalName} (${company.brandName})`,
+    company.legalName ? `${company.legalName} (${company.brandName})` : company.brandName,
     company.email ? `Email: ${company.email}` : '',
     company.phone ? `Phone / WhatsApp: ${company.phone}` : '',
     `Product page: ${company.website}/products/${product.slug}/`,

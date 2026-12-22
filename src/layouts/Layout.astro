@@ -140,7 +140,7 @@ const localizedHref = (locale: string) => {
             type="Organization"
             data={{
               name: facts.brand.name,
-              legalName: facts.brand.legalName,
+              ...(facts.brand.legalName ? { legalName: facts.brand.legalName } : {}),
               alternateName: 'Inflatable Pool Factory',
               url: seo.siteUrl,
               logo: facts.logo.url,
@@ -166,10 +166,14 @@ const localizedHref = (locale: string) => {
                   addressCountry: facts.office.country,
                 },
               },
-              parentOrganization: {
-                '@type': 'Organization',
-                name: facts.brand.legalName,
-              },
+              ...(facts.brand.legalName
+                ? {
+                    parentOrganization: {
+                      '@type': 'Organization',
+                      name: facts.brand.legalName,
+                    },
+                  }
+                : {}),
               brand: {
                 '@type': 'Brand',
                 name: facts.brand.name,

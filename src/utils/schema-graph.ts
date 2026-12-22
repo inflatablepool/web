@@ -45,7 +45,7 @@ export function organizationNode() {
     '@type': ['Organization', 'ManufacturingBusiness'],
     '@id': ID.org,
     name: facts.brand.name,
-    legalName: facts.brand.legalName,
+    ...(facts.brand.legalName ? { legalName: facts.brand.legalName } : {}),
     alternateName: facts.brand.alternateName,
     url: `${SITE}/`,
     slogan: facts.brand.slogan, // 单一事实源，两处不再打架

@@ -20,8 +20,17 @@ const errors = [];
 if (entity.name !== facts.brand.name) {
   errors.push(`entity.json name "${entity.name}" != facts.json brand.name "${facts.brand.name}"`);
 }
-if (entity.legalName !== facts.brand.legalName) {
-  errors.push(`entity.json legalName "${entity.legalName}" != facts.json brand.legalName "${facts.brand.legalName}"`);
+if (facts.brand.legalName) {
+  if (entity.legalName !== facts.brand.legalName) {
+    errors.push(`entity.json legalName "${entity.legalName}" != facts.json brand.legalName "${facts.brand.legalName}"`);
+  }
+} else {
+  if (facts.brand.legalEntityStatus !== 'pending_verification') {
+    errors.push('facts.json: legal entity is unset but not marked pending_verification');
+  }
+  if (entity.legalName) {
+    errors.push('entity.json publishes a legalName while the legal entity is pending verification');
+  }
 }
 if (
   entity.url &&
@@ -65,5 +74,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[entity-consistency] PASS (brand="${facts.brand.name}", legalName="${facts.brand.legalName}", entity.json in sync)`
+  `[entity-consistency] PASS (brand="${facts.brand.name}", legal entity=${facts.brand.legalName ?? 'pending verification'}, entity.json in sync)`
 );
