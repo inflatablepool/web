@@ -13,6 +13,20 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const OUT_DIR = path.join(DIST, 'reports');
+const SEO_CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'config', 'seo-suppress.json'), 'utf8'));
+const MIN_WORDS = SEO_CFG.minWordsToIndex ?? 400;
+const wordCount = (html) => {
+  const body = html.split('</head>')[1] || '';
+  const text = body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || body;
+  return text
+    .replace(/<(script|style|nav|header|footer|template|noscript|svg)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+};
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 function walk(dir, out) {
@@ -58,6 +72,7 @@ for (const name of fs.readdirSync(DIST)) {
 }
 
 const missingSitemap = [];
+const belowThreshold = [];
 const foldedDuplicates = [];
 const noindexInSitemap = [];
 for (const [route, can] of canonical) {
@@ -70,7 +85,11 @@ for (const [route, can] of canonical) {
     foldedDuplicates.push(route);
     continue;
   }
-  if (!sitemapUrls.has(route)) missingSitemap.push(route);
+  if (!sitemapUrls.has(route)) {
+    const html = fs.readFileSync(path.join(DIST, route.replace(/^\//, ''), 'index.html'), 'utf8');
+    if (wordCount(html) < MIN_WORDS) belowThreshold.push(route);
+    else missingSitemap.push(route);
+  }
 }
 
 const staleSitemap = [...sitemapUrls].filter((url) => !canonical.has(url) && !/\.[a-z0-9]{2,5}$/i.test(url));
@@ -96,6 +115,7 @@ const report = [
   `- Sitemap URLs: ${sitemapUrls.size}`,
   `- Indexable self-canonical pages missing from sitemap: ${missingSitemap.length}`,
   `- Folded duplicate pages (canonical points elsewhere): ${foldedDuplicates.length}`,
+  `- Below ${MIN_WORDS}-word sitemap threshold (intentionally excluded): ${belowThreshold.length}`,
   `- Sitemap URLs without a built page: ${staleSitemap.length}`,
   `- Noindex pages present in sitemap: ${noindexInSitemap.length}`,
   `- Broken hreflang alternates: ${hreflangBroken.length}`,
@@ -116,5 +136,5 @@ const report = [
 
 fs.writeFileSync(path.join(OUT_DIR, 'sitemap-diagnostics.md'), report, 'utf8');
 console.log(
-  `[report:sitemap] pages ${pages.length}, canonical ${canonical.size}, folded ${foldedDuplicates.length}, sitemap ${sitemapUrls.size}, missing ${missingSitemap.length}, stale ${staleSitemap.length}, noindex-in-sitemap ${noindexInSitemap.length}, hreflang-broken ${hreflangBroken.length}`
+  `[report:sitemap] pages ${pages.length}, canonical ${canonical.size}, folded ${foldedDuplicates.length}, sitemap ${sitemapUrls.size}, missing ${missingSitemap.length}, below-threshold ${belowThreshold.length}, stale ${staleSitemap.length}, noindex-in-sitemap ${noindexInSitemap.length}, hreflang-broken ${hreflangBroken.length}`
 );
