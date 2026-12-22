@@ -252,7 +252,7 @@ function drawBrandBand(page, fonts, { width, height, label, website, margin = PO
     color: COLORS.white,
     characterSpacing: 1.1,
   });
-  page.drawText('by Aquafarer Sports Factory', {
+  page.drawText('by the Inflatable Pool Team', {
     x: margin,
     y: height - 45,
     size: 7.5,
@@ -362,9 +362,16 @@ export async function buildSpecSheetPdf(product, company) {
   let state = newPage();
 
   let y = state.y;
-  for (const line of wrapText(product.title, fonts.bold, 19, contentWidth)) {
-    state.page.drawText(line, { x: PORTRAIT_MARGIN, y, size: 19, font: fonts.bold, color: COLORS.ink });
-    y -= 23;
+  let titleSize = 19;
+  const displayTitle = product.title.replace(/\s*\([^)]*\)\s*$/, '');
+  let titleLines = wrapText(displayTitle, fonts.bold, titleSize, contentWidth);
+  if (titleLines.length > 2) {
+    titleSize = 16;
+    titleLines = wrapText(displayTitle, fonts.bold, titleSize, contentWidth);
+  }
+  for (const line of titleLines) {
+    state.page.drawText(line, { x: PORTRAIT_MARGIN, y, size: titleSize, font: fonts.bold, color: COLORS.ink });
+    y -= titleSize + 4;
   }
   y += 6;
 
