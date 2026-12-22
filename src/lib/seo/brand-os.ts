@@ -145,7 +145,8 @@ export const BRAND: BrandIdentity = {
     {
       icon: 'M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z',
       title: 'Fast, Tool-Free Setup',
-      description: 'Inflate, fill, and swim — most pools are ready for water in under 30 minutes.',
+      description:
+        'Inflate in 5–15 minutes, finish positioning in about 15–30 minutes, then fill (filling time depends on water supply).',
     },
     {
       icon: 'M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z',

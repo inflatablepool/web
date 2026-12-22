@@ -41,6 +41,10 @@ const BLOCKING = [
   { pattern: /4[–-]5 PSI for all models|all models[^.\n]{0,30}4[–-]5 PSI/i, hint: 'use model-specific pressure' },
   { pattern: /self[- ]heating|heats? itself/i, hint: 'SPA tubs are heated by external equipment only' },
   {
+    pattern: /under\s+(?:10|30)\s+minutes|5\s*to\s*10\s+minutes|minutes-to-an-hour/i,
+    hint: 'use 5–15 minutes inflation + 15–30 minutes setup and state filling separately',
+  },
+  {
     pattern: /all (?:inflatable pool factory )?products (?:are )?certified/i,
     hint: 'remove catalog-wide certification claims',
   },
