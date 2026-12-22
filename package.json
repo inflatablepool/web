@@ -49,6 +49,8 @@
     "test:pool-catalog": "npx tsx scripts/check-pool-catalog.ts",
     "check:schema": "npx tsx scripts/check-schema.ts",
     "check:release": "npx tsx scripts/check-release.ts",
+    "report:sku-packaging": "npx tsx scripts/report-sku-packaging.ts",
+    "report:sitemap": "node scripts/report-sitemap-diagnostics.mjs",
     "check:sku-locales": "npx tsx scripts/check-sku-locales.ts",
     "test:product-claims": "node scripts/check-product-claims.mjs",
     "test:entity": "node scripts/check-entity-consistency.mjs",
