@@ -77,6 +77,14 @@ for (const locale of locales) {
     }
   }
 
+  const qc = readPage(locale, 'quality-control');
+  if (!qc) {
+    errors.push(`${locale}: missing quality-control page`);
+  } else {
+    if (!qc.includes('LOT-202611-A08')) errors.push(`${locale}: quality-control missing published campaign lot`);
+    if (!qc.includes('SR341220')) errors.push(`${locale}: quality-control missing tested SKU`);
+  }
+
   for (const { slug, familyId } of FAMILY_PAGES) {
     const html = readPage(locale, slug);
     if (!html) {
