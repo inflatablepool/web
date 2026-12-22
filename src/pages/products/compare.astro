@@ -4,6 +4,18 @@ import { SITE } from 'site:config';
 import { getProducts } from '~/utils/products';
 import { catalogFamilies, catalogSkus, catalogTotals } from '~/data/catalog/catalog-index';
 
+const shapeOptions = [
+  { value: 'round', label: 'Round' },
+  { value: 'square', label: 'Square' },
+  { value: 'rectangular', label: 'Rectangular' },
+];
+const wallOptions = [...new Set(catalogSkus.map((sku) => sku.wallThicknessMm))].filter(
+  (mm): mm is number => typeof mm === 'number'
+);
+wallOptions.sort((a, b) => a - b);
+const shapeOf = (category: string): string =>
+  category.includes('round') ? 'round' : category.includes('square') ? 'square' : 'rectangular';
+
 const metadata = {
   title: `Product Comparison — ${SITE.name}`,
   description:
@@ -127,6 +139,37 @@ const comparisonRows = [
           </select>
         </label>
         <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
+          Shape
+          <select
+            id="sku-shape"
+            class="min-w-[160px] rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+          >
+            <option value="">All shapes</option>
+            {shapeOptions.map((shape) => <option value={shape.value}>{shape.label}</option>)}
+          </select>
+        </label>
+        <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
+          Wall thickness
+          <select
+            id="sku-wall"
+            class="min-w-[150px] rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+          >
+            <option value="">Any wall</option>
+            {wallOptions.map((mm) => <option value={String(mm)}>{mm / 10} cm</option>)}
+          </select>
+        </label>
+        <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
+          Min. outer length (m)
+          <input
+            id="sku-min-length"
+            type="number"
+            min="0"
+            step="0.1"
+            placeholder="e.g. 3"
+            class="w-[150px] rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900"
+          />
+        </label>
+        <label class="flex flex-col gap-1 text-xs font-medium text-gray-600">
           Search SKU or size
           <input
             id="sku-search"
@@ -168,6 +211,8 @@ const comparisonRows = [
                       data-sku-row
                       data-family={family.id}
                       data-wall={sku.wallThicknessMm ?? ''}
+                      data-shape={shapeOf(sku.category)}
+                      data-length={sku.outerDimensionsM?.length ?? ''}
                       data-search={`${sku.sku} ${sku.sizeLabel} ${family.name}`.toLowerCase()}
                     >
                       <td class="px-3 py-2">
@@ -242,6 +287,9 @@ const comparisonRows = [
         const rows = Array.prototype.slice.call(document.querySelectorAll('[data-sku-row]'));
         const family = document.getElementById('sku-family');
         const search = document.getElementById('sku-search');
+        const shape = document.getElementById('sku-shape');
+        const wall = document.getElementById('sku-wall');
+        const minLength = document.getElementById('sku-min-length');
         const count = document.getElementById('sku-count');
         const selectedBox = document.getElementById('sku-selected');
         const selectedHead = document.getElementById('sku-selected-head');
@@ -253,11 +301,19 @@ const comparisonRows = [
         function applyFilters() {
           const familyValue = family.value;
           const query = search.value.trim().toLowerCase();
+          const shapeValue = shape.value;
+          const wallValue = wall.value;
+          const minLengthValue = parseFloat(minLength.value);
           let visible = 0;
           rows.forEach(function (row) {
             const matchesFamily = !familyValue || row.getAttribute('data-family') === familyValue;
             const matchesSearch = !query || row.getAttribute('data-search').indexOf(query) !== -1;
-            const show = matchesFamily && matchesSearch;
+            const matchesShape = !shapeValue || row.getAttribute('data-shape') === shapeValue;
+            const matchesWall = !wallValue || row.getAttribute('data-wall') === wallValue;
+            const rowLength = parseFloat(row.getAttribute('data-length'));
+            const matchesLength =
+              isNaN(minLengthValue) || minLengthValue <= 0 || (!isNaN(rowLength) && rowLength >= minLengthValue);
+            const show = matchesFamily && matchesSearch && matchesShape && matchesWall && matchesLength;
             row.style.display = show ? '' : 'none';
             if (show) visible += 1;
           });
@@ -272,6 +328,9 @@ const comparisonRows = [
 
         family.addEventListener('change', applyFilters);
         search.addEventListener('input', applyFilters);
+        shape.addEventListener('change', applyFilters);
+        wall.addEventListener('change', applyFilters);
+        minLength.addEventListener('input', applyFilters);
 
         function selectedRows() {
           return rows.filter(function (row) {
