@@ -55,7 +55,8 @@ export interface CatalogSku {
 export interface CatalogFamily {
   id: string;
   name: string;
-  category: PoolCategory;
+  /** Categories actually present among the family SKUs (families can mix shapes). */
+  categories: PoolCategory[];
   skuIds: string[];
   wallOptions: string;
   sizeRange: string;
@@ -92,13 +93,6 @@ function categoryFor(series: PoolCatalogSeries, dimensions: { length: number; wi
   const isSquare = dimensions !== null && Math.abs(dimensions.length - dimensions.width) < 0.05;
   if (series.id === 'hot-tub-square-rect') return isSquare ? 'square-spa' : 'rectangular-spa';
   return isSquare ? 'square-pool' : 'rectangular-pool';
-}
-
-function familyCategory(series: PoolCatalogSeries): PoolCategory {
-  if (series.id === 'round') return 'round-pool';
-  if (series.id === 'hot-tub-round') return 'round-spa';
-  if (series.id === 'hot-tub-square-rect') return 'square-spa';
-  return 'rectangular-pool';
 }
 
 function evidenceStatusFor(sku: string): EvidenceStatus {
@@ -156,15 +150,23 @@ export const catalogSkus: CatalogSku[] = poolSeries.flatMap((series) =>
   })
 );
 
-export const catalogFamilies: CatalogFamily[] = poolSeries.map((series) => ({
-  id: series.id,
-  name: series.name,
-  category: familyCategory(series),
-  skuIds: series.items.map((item) => item.item),
-  wallOptions: series.wallOptions,
-  sizeRange: series.sizeRange,
-  includedItems: series.included,
-}));
+function categoriesForFamily(skus: CatalogSku[]): PoolCategory[] {
+  return [...new Set(skus.map((sku) => sku.category))];
+}
+
+export const catalogFamilies: CatalogFamily[] = poolSeries.map((series) => {
+  const skuIds = series.items.map((item) => item.item);
+  const familySkus = catalogSkus.filter((sku) => skuIds.includes(sku.sku));
+  return {
+    id: series.id,
+    name: series.name,
+    categories: categoriesForFamily(familySkus),
+      skuIds,
+    wallOptions: series.wallOptions,
+    sizeRange: series.sizeRange,
+    includedItems: series.included,
+  };
+});
 
 export function getCatalogSku(sku: string): CatalogSku | undefined {
   return catalogSkus.find((record) => record.sku === sku);

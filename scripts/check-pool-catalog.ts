@@ -8,7 +8,13 @@
  * standard 48-SKU catalog size.
  */
 
-import { catalogFamilies, catalogSkus, catalogTotals, type PoolCategory } from '../src/data/catalog/catalog-index.ts';
+import {
+  catalogFamilies,
+  catalogSkus,
+  catalogTotals,
+  getSkusByFamily,
+  type PoolCategory,
+} from '../src/data/catalog/catalog-index.ts';
 import { TEST_REPORTS } from '../src/data/compliance/test-reports.ts';
 import { PRODUCT_COMPLIANCE_CLAIMS } from '../src/data/compliance/product-claims.ts';
 import { skuKnowledgeLines } from '../src/data/geo/sku-knowledge.ts';
@@ -72,6 +78,21 @@ if (familySkus.length !== catalogSkus.length) {
 }
 for (const family of catalogFamilies) {
   if (family.skuIds.length === 0) errors.push(`family ${family.id}: no SKUs`);
+  const expected = [...new Set(getSkusByFamily(family.id).map((sku) => sku.category))].sort();
+  const actual = [...family.categories].sort();
+  if (JSON.stringify(expected) !== JSON.stringify(actual)) {
+    errors.push(`family ${family.id}: categories ${actual.join(',')} != SKU categories ${expected.join(',')}`);
+  }
+}
+
+for (const report of TEST_REPORTS) {
+  for (const result of report.results) {
+    if (!result.specimen) errors.push(`${report.id}: result ${result.testId} has no specimen`);
+    if (!result.acceptanceCriteria) errors.push(`${report.id}: result ${result.testId} has no acceptance criteria`);
+    if (result.method && result.method === result.acceptanceCriteria) {
+      errors.push(`${report.id}: result ${result.testId} infers method from the acceptance criteria`);
+    }
+  }
 }
 
 for (const report of TEST_REPORTS) {
