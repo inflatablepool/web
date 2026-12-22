@@ -32,6 +32,7 @@ Daily deploy: push to `main` — CI builds, runs all gates, uploads `public/` as
 | Catalog SSOT (48 SKUs)        | `src/data/pool-catalog.ts` + `src/data/sku-engineering.ts` → `src/data/catalog/catalog-index.ts`         |
 | Compliance / claims           | `src/data/compliance/{standards,test-reports,product-claims}.ts`, `src/data/destructive-test-results.ts` |
 | GEO / AI data                 | `src/data/geo/{sku-knowledge,sku-graph}.ts`, `src/data/knowledge-graph.ts`, `src/utils/schema-graph.ts`  |
+| Business solutions            | `src/data/solutions.ts` → `src/pages/solutions/` (root-only, 4 tracks)                                   |
 | Architecture doc              | `TECH.md` (data flow, gates, claim rules)                                                                |
 | Content collections           | `src/content.config.ts` (posts, products, technology, case-use, guides, pool ideas)                      |
 | JSON-LD entity hub            | `src/utils/schema-graph.ts` + `src/config/facts.json`                                                    |
@@ -48,7 +49,7 @@ Daily deploy: push to `main` — CI builds, runs all gates, uploads `public/` as
 Every change passes:
 
 1. `npm run check` — astro check (0 errors), ESLint, Prettier, translation alignment, asset ledger, AI content review
-2. Data gates — `test:pool-catalog` (48 SKUs), `test:product-claims`, `test:entity`, `test:product-copy`, `audit:spa-claims --strict`
+2. Data gates — `test:pool-catalog` (48 SKUs), `test:product-claims`, `test:entity`, `test:product-copy`, `audit:spa-claims --strict`, `audit:setup-time`
 3. `npm run build` — `geo-build` data gates, 2,700+ pages, `validate-dist`, `check-sku-locales`, `check-schema`, `check-release`
 4. 7 test suites — `test:assets` / `test:content` / `test:ai` / `test:pdf` / `test:oem` / `test:prices` / `test:sample`
 5. `npm run check:links` — 0 broken internal links; `npm run check:routes` — route matrix 0 errors
@@ -68,6 +69,7 @@ Every change passes:
 - FOB references are quotation basis, not retail prices, and are never emitted as `Offer` on wholesale pages.
 - SPA tubs are heated by external equipment — no "constant temperature" or self-heating wording.
 - `null` catalog fields mean "not published": render `on request` / quotation-confirmed, never an estimate.
+- Setup time: 5–15 minutes inflation + 15–30 minutes setup; filling time is separate (enforced by `audit:setup-time`).
 
 See `AGENTS.md` for agent operating rules and the full verification checklist, and `TECH.md` for the data-flow architecture.
 

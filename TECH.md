@@ -66,6 +66,16 @@ There are four layers. Lower layers never import upper layers.
 - `utils/schema-graph.ts` owns the organization/brand hub and `datasetNode()`.
 - `scripts/generate-ai-corpus.mjs` chunks built HTML into `dist/ai-corpus/*`.
 
+### 2.4 Solutions content
+
+`src/data/solutions.ts` defines four business tracks (distributors, rental and
+events, hotels and resorts, private-label brands). Each track names its buyer
+needs, hand-picked catalog SKU references, operations guidance, packaging and
+OEM notes, and an evidence-scope statement. Pages under `src/pages/solutions/`
+render that data; they are root-only routes, listed in `src/i18n/root-only.ts`
+and in the GEO root-page list, and `test:pool-catalog` verifies every
+recommended SKU exists. The homepage and footer link to all four tracks.
+
 ## 3. Data flow
 
 ```
@@ -93,15 +103,17 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 `geo-build.mjs` runs the data gates before any HTML is generated:
 `check-pool-catalog.ts`, `check-product-claims.mjs`, `check-entity-consistency.mjs`.
 
-| Gate                      | Script / command                       | Enforces                                                                                                                                                                        |
-| ------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| SKU catalog               | `npm run test:pool-catalog`            | 48 unique SKUs, valid families/categories, parseable dimensions, positive walls, price present, report/claim references exist                                                   |
-| Claims                    | `npm run test:product-claims`          | No catalog-wide certification, no unqualified standard mentions, no wildcard SKU scope, no `verified` product standard                                                          |
-| Entity                    | `npm run test:entity`                  | `facts.json` ↔ `geo/entity.json` agreement, no unverified registration details                                                                                                  |
-| Copy                      | `npm run test:product-copy`            | Blocks `no permits`, `no bulging/sagging`, `rigid like a hard-sided pool`, `survives summer seasons`, self-heating; reviews `UV-resistant`                                      |
-| SPA wording (all locales) | `npm run audit:spa-claims -- --strict` | No constant-temperature/self-heating SPA claims, including inflected forms                                                                                                      |
-| Locales + llms            | `npm run check:sku-locales`            | Every locale exposes all 48 SKUs, size labels and FOB references; llms-full has the SKU section and keeps test evidence on SR341220                                             |
-| Schema                    | `npm run check:schema`                 | ProductGroup variants match the catalog, one Organization node per page, no AggregateRating/Review, one Dataset with stable `@id`, SKU → family/manufacturer/evidence relations |
+| Gate                      | Script / command                       | Enforces                                                                                                                                                                                     |
+| ------------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| SKU catalog               | `npm run test:pool-catalog`            | 48 unique SKUs, valid families/categories, parseable dimensions, positive walls, price present, report/claim references exist                                                                |
+| Claims                    | `npm run test:product-claims`          | No catalog-wide certification, no unqualified standard mentions, no wildcard SKU scope, no `verified` product standard                                                                       |
+| Entity                    | `npm run test:entity`                  | `facts.json` ↔ `geo/entity.json` agreement, no unverified registration details                                                                                                               |
+| Copy                      | `npm run test:product-copy`            | Blocks `no permits`, `no bulging/sagging`, `rigid like a hard-sided pool`, `survives summer seasons`, self-heating; reviews `UV-resistant`                                                   |
+| SPA wording (all locales) | `npm run audit:spa-claims -- --strict` | No constant-temperature/self-heating SPA claims, including inflected forms                                                                                                                   |
+| Locales + llms            | `npm run check:sku-locales`            | Every locale exposes all 48 SKUs, size labels and FOB references; llms-full has the SKU section and keeps test evidence on SR341220                                                          |
+| Setup time (all locales)  | `npm run audit:setup-time`             | Blocks conflicting "under 10/30 minutes", "5 to 10 minutes" and "minutes-to-an-hour" claims in 35 languages; the standard is 5–15 min inflation + 15–30 min setup, filling stated separately |
+| Schema                    | `npm run check:schema`                 | ProductGroup variants match the catalog, one Organization node per page, no AggregateRating/Review, one Dataset with stable `@id`, SKU → family/manufacturer/evidence relations              |
+| Release artifacts         | `npm run check:release`                | Sitemaps (2000+ URLs), merchant feed prices/images, AI corpus locales, llms SKU section, CMS/admin/auth routes, robots policy                                                                |
 
 ## 5. Claim rules (non-negotiable)
 
@@ -114,6 +126,7 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 4. SPA tubs are heated by external equipment; do not call them
    constant-temperature or self-heating.
 5. `null` means "not published". Render `on request`, never an estimate.
+6. Setup time is 5–15 minutes of inflation plus 15–30 minutes of positioning/setup; filling time is always separate and varies with water supply.
 
 ## 6. Pending factory data
 
