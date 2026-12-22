@@ -16,7 +16,7 @@ export const GET: APIRoute = async ({ params }) => {
 
   lines.push(`# ${entry.title}`);
   lines.push('');
-  const siteName = SITE?.name || 'Inflatable Pool Factory';
+  const siteName = SITE?.name || 'Aquafarer Inflatable Pool';
   lines.push(`*${siteName} Knowledge Center*`);
   lines.push('');
   lines.push(entry.description);

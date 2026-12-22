@@ -72,7 +72,7 @@ const navTextMap: Record<string, string> = {
   'Find Your Pool': 'nav.findYourPool',
   'Pool Ideas': 'nav.poolIdeas',
   'Guides & Care': 'nav.guidesCare',
-  'About Inflatable Pool Factory': 'nav.aboutFactory',
+  'About Aquafarer Inflatable Pool': 'nav.aboutFactory',
   'For Businesses': 'nav.forBusinesses',
   'All Inflatable Swimming Pools': 'nav.allPools',
   'Pool Specs & FOB Price List': 'nav.poolSpecs',
@@ -105,7 +105,7 @@ function t(text: string | undefined, locale: string): string {
   return text ?? '';
 }
 
-const siteName = branding?.site_name?.trim() || 'Inflatable Pool Factory';
+const siteName = branding?.site_name?.trim() || 'Aquafarer Inflatable Pool';
 const year = new Date().getFullYear();
 const rawCopyright = footNote ?? branding?.copyright ?? `© ${year} ${siteName} · All rights reserved.`;
 const copyrightHtml = String(rawCopyright)

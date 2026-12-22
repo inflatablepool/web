@@ -42,7 +42,7 @@ const design = about.design || {};
 
 const metadata = {
   title: `About ${SITE.name} — Drop Stitch Inflatable Pool Brand`,
-  description: `Drop stitch inflatable pool brand operated by the Inflatable Pool Team in Qingdao, China. Learn who we are, what we build and how we work with B2B buyers.`,
+  description: `Drop stitch inflatable pool brand operated by the Aquafarer Inflatable Pool Factory in Qingdao, China. Learn who we are, what we build and how we work with B2B buyers.`,
   openGraph: {
     type: 'website',
     ...(hero?.image?.src ? { images: [{ url: hero.image.src, width: 1200, height: 630 }] } : {}),
@@ -63,11 +63,11 @@ const crumbs = [{ name: t('nav.home') || 'Home', href: '/' }, { name: 'About' }]
       <div>
         <span class="text-sm font-medium text-sky-700 tracking-wide uppercase">Company &amp; Manufacturing Entity</span>
         <h2 class="mt-4 text-3xl md:text-4xl font-semibold text-gray-900 dark:text-slate-100">
-          Who is behind Inflatable Pool Factory?
+          Who is behind Aquafarer Inflatable Pool?
         </h2>
         <p class="mt-5 text-gray-600 dark:text-slate-400 leading-relaxed">
-          Inflatable Pool Factory is a drop stitch inflatable pool brand operated by the Inflatable Pool Team in
-          Qingdao, Shandong, China. The team supports product development, sales, partner inquiries and order
+          Aquafarer Inflatable Pool is a drop stitch inflatable pool brand operated by the Aquafarer Inflatable Pool
+          Factory in Qingdao, Shandong, China. The team supports product development, sales, partner inquiries and order
           coordination for drop-stitch inflatable pools.
         </p>
         <p class="mt-4 text-gray-600 dark:text-slate-400 leading-relaxed">
@@ -102,7 +102,8 @@ const crumbs = [{ name: t('nav.home') || 'Home', href: '/' }, { name: 'About' }]
             { term: 'Contracting entity', detail: 'Stated in your quotation and order documents' },
             {
               term: 'Quality & after-sales',
-              detail: 'Coordinated by the Inflatable Pool Team; claim and warranty terms are set out in our Terms',
+              detail:
+                'Coordinated by the Aquafarer Inflatable Pool Factory; claim and warranty terms are set out in our Terms',
             },
             { term: 'Business focus', detail: 'Drop-stitch pool manufacturing, OEM/ODM and private label' },
             { term: 'Website', detail: 'inflatablepoolfactory.com' },
@@ -137,7 +138,7 @@ const crumbs = [{ name: t('nav.home') || 'Home', href: '/' }, { name: 'About' }]
       <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 aspect-[4/3]">
         <img
           src={toAssetUrl(origin.image || '/images/pools/rectangular-pool-1.jpg')}
-          alt={origin.image_alt || 'Inflatable Pool Factory drop stitch pool'}
+          alt={origin.image_alt || 'Aquafarer Inflatable Pool drop stitch pool'}
           class="w-full h-full object-cover"
           loading="lazy"
         />
@@ -179,7 +180,7 @@ const crumbs = [{ name: t('nav.home') || 'Home', href: '/' }, { name: 'About' }]
       <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 aspect-[4/3] order-last md:order-first">
         <img
           src={toAssetUrl(design.image || '/images/pools/round-grey-pool-1.webp')}
-          alt={design.image_alt || 'Inflatable Pool Factory pool design'}
+          alt={design.image_alt || 'Aquafarer Inflatable Pool pool design'}
           class="w-full h-full object-cover"
           loading="lazy"
         />

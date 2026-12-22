@@ -2,7 +2,7 @@
  * Drop-Stitch Pool catalog data — series, sizes, FOB Qingdao prices,
  * standard inclusions and optional accessories.
  *
- * Source of truth: Inflatable Pool Factory quotation sheet (indicative reference pricing,
+ * Source of truth: Aquafarer Inflatable Pool quotation sheet (indicative reference pricing,
  * FOB Qingdao, USD) and core product series & specifications sheet.
  */
 

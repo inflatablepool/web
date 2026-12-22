@@ -72,7 +72,7 @@ export const FB_DSP_400_REPORT: TestReport = {
   sampleCount: FB_DSP_400_CAMPAIGN.sampleCount,
   startDate: FB_DSP_400_CAMPAIGN.startDate,
   endDate: FB_DSP_400_CAMPAIGN.endDate,
-  testOrganization: 'Inflatable Pool Factory QC',
+  testOrganization: 'Aquafarer Inflatable Pool QC',
   testLocation: 'Qingdao factory QC laboratory',
   scopeStatement: `Covers catalog item ${FB_DSP_400_CAMPAIGN.skuId} (${FB_DSP_400_CAMPAIGN.productCode}, ${FB_DSP_400_CAMPAIGN.size}, ${FB_DSP_400_CAMPAIGN.wall}), lot ${FB_DSP_400_CAMPAIGN.lotNumber} and ${FB_DSP_400_CAMPAIGN.sampleCount} finished units only. It is not a certification of other models or of the catalog.`,
   reportDocuments: reports.map((report) => ({

@@ -1,8 +1,8 @@
-# Inflatable Pool Factory — Agent Instructions
+# Aquafarer Inflatable Pool — Agent Instructions
 
 ## Project Overview
 
-The site is **Inflatable Pool Factory** — a 37-language drop stitch inflatable pool platform (~663 pages), built with **Astro v7** and **Tailwind CSS v4** on **Vite 8 / Rolldown**, generating a fully static site deployed to **Cloudflare Pages + 5 Workers**.
+The site is **Aquafarer Inflatable Pool** — a 37-language drop stitch inflatable pool platform (~663 pages), built with **Astro v7** and **Tailwind CSS v4** on **Vite 8 / Rolldown**, generating a fully static site deployed to **Cloudflare Pages + 5 Workers**.
 
 **Stack:** Astro 7.2 | Tailwind CSS 4.3 (`@tailwindcss/vite`) | TypeScript 5.9 | MDX | Sharp | Vite 8
 
@@ -269,7 +269,7 @@ Admin reads submissions at `/keystatic/inquiries` — the page fetches `/api/adm
 | `scripts/fill-missing-page-yamls.mjs` | Create missing page YAMLs from EN copy                                   | —                      |
 | `scripts/check-translations.mjs`      | Verify i18n key alignment across all 37 languages                        | —                      |
 
-**Do NOT translate:** Technical terms (Drop-Stitch/Hypalon/PVC/RIB/SUP/OEM/ISO/FAQ/WhatsApp/Inflatable Pool Factory) stay as-is in all languages. Cognates matching EN are also preserved.
+**Do NOT translate:** Technical terms (Drop-Stitch/Hypalon/PVC/RIB/SUP/OEM/ISO/FAQ/WhatsApp/Aquafarer Inflatable Pool) stay as-is in all languages. Cognates matching EN are also preserved.
 
 ## Iron Rule — Encoding / Garbled Text
 

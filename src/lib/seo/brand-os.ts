@@ -66,11 +66,11 @@ export interface EngineStatus {
 const POOL_PRODUCT_IDS = ['rectangular-drop-stitch-pool', 'round-blue-drop-stitch-pool'];
 
 export const BRAND: BrandIdentity = {
-  name: 'Inflatable Pool Factory',
+  name: 'Aquafarer Inflatable Pool',
   tagline: 'Inflatable Swimming Pools — Backyard Fun for the Whole Family',
   taglineShort: 'Inflatable Swimming Pools',
   description:
-    'Inflatable Pool Factory designs drop-stitch inflatable swimming pools that set up in minutes, store flat in the off-season, and stand up to summers of family use.',
+    'Aquafarer Inflatable Pool designs drop-stitch inflatable swimming pools that set up in minutes, store flat in the off-season, and stand up to summers of family use.',
   foundingYear: 2012,
   categories: ['Rectangular Pools', 'Round Pools', 'Round SPA', 'Square/Rectangular SPA'],
   ethos: [
@@ -104,13 +104,13 @@ export const BRAND: BrandIdentity = {
     },
   ],
   brandStory:
-    'Inflatable Pool Factory began with a simple goal: make a backyard swimming pool that families could actually manage — no steel frames, no all-day setup, no permanent installation. Our drop-stitch inflatable pools combine the rigidity of a hard-sided pool with the convenience of an inflatable, so anyone can be swimming within minutes of unboxing. Pools are built from reinforced, puncture-resistant material and backed by responsive customer support.',
+    'Aquafarer Inflatable Pool began with a simple goal: make a backyard swimming pool that families could actually manage — no steel frames, no all-day setup, no permanent installation. Our drop-stitch inflatable pools combine the rigidity of a hard-sided pool with the convenience of an inflatable, so anyone can be swimming within minutes of unboxing. Pools are built from reinforced, puncture-resistant material and backed by responsive customer support.',
   milestones: [
     {
       year: 2012,
       event: 'Founded',
       description:
-        'Inflatable Pool Factory founded; the Inflatable Pool Factory brand later specialized in premium drop-stitch pools.',
+        'Aquafarer Inflatable Pool founded; the Aquafarer Inflatable Pool brand later specialized in premium drop-stitch pools.',
     },
     {
       year: 2018,
@@ -127,7 +127,7 @@ export const BRAND: BrandIdentity = {
       year: 2024,
       event: 'Growing Community',
       description:
-        'Thousands of families across multiple markets cooling off in an Inflatable Pool Factory pool each summer.',
+        'Thousands of families across multiple markets cooling off in an Aquafarer Inflatable Pool pool each summer.',
     },
   ],
   trustSignals: [
@@ -173,7 +173,7 @@ export const BRAND: BrandIdentity = {
     },
     {
       category: 'Pool Accessories',
-      description: 'Covers, ground sheets, repair kits, and replacement parts for Inflatable Pool Factory pools.',
+      description: 'Covers, ground sheets, repair kits, and replacement parts for Aquafarer Inflatable Pool pools.',
       items: ['Pool Covers', 'Ground Sheets', 'Repair Kits', 'Air Valves'],
     },
   ],

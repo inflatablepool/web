@@ -1,4 +1,4 @@
-# Technical Architecture — Inflatable Pool Factory
+# Technical Architecture — Aquafarer Inflatable Pool
 
 This document describes how the site is built and, in particular, how product
 and compliance data flows from a single source into pages, structured data and

@@ -3,7 +3,7 @@
  * content for wholesale buyers, importers and brand owners.
  *
  * All prices are FOB Qingdao, USD, indicative reference pricing; quantity terms confirmed in quotation
- * (source: Inflatable Pool Factory quotation sheet, October 2026).
+ * (source: Aquafarer Inflatable Pool quotation sheet, October 2026).
  */
 
 export type GuideCluster = 'factory-oem' | 'materials-quality' | 'price-logistics';
@@ -67,7 +67,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'Criterion 2: Drop-Stitch Engineering Depth',
         paragraphs: [
-          'Drop stitch is a specialized construction: two layers of PVC joined by thousands of internal polyester threads, inflated to pressures an ordinary vinyl pool could never survive. A manufacturer with real drop-stitch capability can tell you its standard wall thickness options (Inflatable Pool Factory offers 10, 15, 20 and 50 cm), its rated operating pressure, its maximum inflation pressure and its over-pressure protection strategy without checking with "the engineer."',
+          'Drop stitch is a specialized construction: two layers of PVC joined by thousands of internal polyester threads, inflated to pressures an ordinary vinyl pool could never survive. A manufacturer with real drop-stitch capability can tell you its standard wall thickness options (Aquafarer Inflatable Pool offers 10, 15, 20 and 50 cm), its rated operating pressure, its maximum inflation pressure and its over-pressure protection strategy without checking with "the engineer."',
           'If a supplier cannot immediately state the operating pressure, the pressure-relief valve threshold and the test pressure used in QC, they do not engineer the product they sell.',
         ],
       },
@@ -81,7 +81,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'Criterion 4: MOQ and Sampling Policy',
         paragraphs: [
-          'A confident manufacturer lets you prove quality before you commit volume. Inflatable Pool Factory reviews sample requirements for each project and confirms sample terms, MOQ and quantity pricing before an order — so importers can evaluate a market before committing to a full container.',
+          'A confident manufacturer lets you prove quality before you commit volume. Aquafarer Inflatable Pool reviews sample requirements for each project and confirms sample terms, MOQ and quantity pricing before an order — so importers can evaluate a market before committing to a full container.',
           'Be wary of suppliers who demand large first orders with no sample stage, or who quote one MOQ in the first email and a different one after you engage. Written, itemized MOQ and pricing terms are a basic test of supplier professionalism.',
         ],
       },
@@ -89,13 +89,13 @@ export const procurementGuides: ProcurementGuide[] = [
         heading: 'Criterion 5: Material Compliance',
         paragraphs: [
           'Pool fabric must survive UV exposure, chlorine chemistry and years of flexing. Ask for the material specification sheet: fabric weight, lamination layers, UV stabilizers and chemical compliance. For markets in the EU, REACH compliance is a legal requirement — request the declaration and keep it on file.',
-          'Inflatable Pool Factory pools use UV-resistant, double-layer drop-stitch PVC — the same material family used in high-pressure inflatable structures. Material specifications and available compliance documents are reviewed against the target market and confirmed for each project.',
+          'Aquafarer Inflatable Pool pools use UV-resistant, double-layer drop-stitch PVC — the same material family used in high-pressure inflatable structures. Material specifications and available compliance documents are reviewed against the target market and confirmed for each project.',
         ],
       },
       {
         heading: 'Criterion 6: Export and Logistics Experience',
         paragraphs: [
-          'A pool that survives the factory must also survive the ocean. Experienced exporters pack to container specifications, quote in standard Incoterms (Inflatable Pool Factory quotes FOB Qingdao), know the packed weight and carton dimensions of every SKU, and can advise on 20GP versus 40HQ loading.',
+          'A pool that survives the factory must also survive the ocean. Experienced exporters pack to container specifications, quote in standard Incoterms (Aquafarer Inflatable Pool quotes FOB Qingdao), know the packed weight and carton dimensions of every SKU, and can advise on 20GP versus 40HQ loading.',
           'Deflated drop-stitch pools pack at just 5–10% of the volume of an equivalent rigid pool — but only if the supplier actually optimizes cartons for container loading. Ask for a loading plan with your quote.',
         ],
       },
@@ -122,7 +122,7 @@ export const procurementGuides: ProcurementGuide[] = [
         heading: 'The Bottom Line',
         paragraphs: [
           'Choose the manufacturer who welcomes your inspection, quotes precise engineering numbers, tests against the approved specification and lets you start small. That combination — verifiable quality plus low entry risk — is worth more than any unit-price discount.',
-          'Inflatable Pool Factory manufactures drop stitch pools at its own Qingdao facility, pressure and leak tests production units against the approved specification, confirms sample terms and quantity pricing for each project, FOB Qingdao. Send an RFQ and hold us to every criterion on this list.',
+          'Aquafarer Inflatable Pool manufactures drop stitch pools at its own Qingdao facility, pressure and leak tests production units against the approved specification, confirms sample terms and quantity pricing for each project, FOB Qingdao. Send an RFQ and hold us to every criterion on this list.',
         ],
       },
     ],
@@ -182,7 +182,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'What OEM Looks Like in Practice',
         paragraphs: [
-          'A typical Inflatable Pool Factory OEM project runs in five steps: you send drawings or target specs; we confirm dimensions, wall thickness (10/15/20/50 cm), materials and branding, then quote FOB Qingdao with MOQ and lead time; sample requirements and approval criteria are confirmed against the agreed specification; mass production runs at our Qingdao factory with inline seam and valve inspection; and production units pass the pressure and leak test defined in the approved specification before container loading.',
+          'A typical Aquafarer Inflatable Pool OEM project runs in five steps: you send drawings or target specs; we confirm dimensions, wall thickness (10/15/20/50 cm), materials and branding, then quote FOB Qingdao with MOQ and lead time; sample requirements and approval criteria are confirmed against the agreed specification; mass production runs at our Qingdao factory with inline seam and valve inspection; and production units pass the pressure and leak test defined in the approved specification before container loading.',
           'Customization can cover everything from pool dimensions and fabric colorways to logo printing, fitted covers, built-in seats, 5 mm insulated bottoms, valve placement and retail packaging.',
         ],
       },
@@ -202,16 +202,16 @@ export const procurementGuides: ProcurementGuide[] = [
         ],
       },
       {
-        heading: 'Inflatable Pool Factory Supports Both',
+        heading: 'Aquafarer Inflatable Pool Supports Both',
         paragraphs: [
-          'As a factory-direct manufacturer, Inflatable Pool Factory runs ODM and OEM projects on the same production lines with the same QC gates — production units, catalog or custom, pass the pressure and leak test defined in the approved specification before shipment. Design ownership, confidentiality and any exclusivity terms are defined in writing for each project; NDA terms are available on request.',
+          'As a factory-direct manufacturer, Aquafarer Inflatable Pool runs ODM and OEM projects on the same production lines with the same QC gates — production units, catalog or custom, pass the pressure and leak test defined in the approved specification before shipment. Design ownership, confidentiality and any exclusivity terms are defined in writing for each project; NDA terms are available on request.',
         ],
       },
     ],
     faq: [
       {
         q: 'Is ODM just "white label"?',
-        a: 'Close, but more flexible. White label usually means identical stock products with a printed logo. ODM at Inflatable Pool Factory also covers configuration choices — size selection, colorways, covers, packaging and valve options — before branding is applied.',
+        a: 'Close, but more flexible. White label usually means identical stock products with a printed logo. ODM at Aquafarer Inflatable Pool also covers configuration choices — size selection, colorways, covers, packaging and valve options — before branding is applied.',
       },
       {
         q: 'Can I get exclusivity on an ODM design?',
@@ -240,7 +240,7 @@ export const procurementGuides: ProcurementGuide[] = [
     updateDate: '2026-10-16',
     readMinutes: 8,
     audience: 'Retailers, e-commerce sellers and entrepreneurs launching a private pool brand.',
-    tldr: 'Private label means selling proven drop-stitch pool designs under your own brand: logo printing, custom colors, branded covers and retail packaging, produced by an established factory. With Inflatable Pool Factory, sample requirements, quantity pricing and sample terms are confirmed in the quotation, and packaging can be planned for your channel. Success depends on picking the right 2–3 SKUs, completing the applicable approval stage, and budgeting the full landed cost — not just the FOB price.',
+    tldr: 'Private label means selling proven drop-stitch pool designs under your own brand: logo printing, custom colors, branded covers and retail packaging, produced by an established factory. With Aquafarer Inflatable Pool, sample requirements, quantity pricing and sample terms are confirmed in the quotation, and packaging can be planned for your channel. Success depends on picking the right 2–3 SKUs, completing the applicable approval stage, and budgeting the full landed cost — not just the FOB price.',
     sections: [
       {
         heading: 'What Private Label Means for Pools',
@@ -264,7 +264,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'MOQ, Pricing and the Sample Stage',
         paragraphs: [
-          'Inflatable Pool Factory\'s reference price list is quoted FOB Qingdao in USD; quantity basis and final pricing are confirmed in the quotation. Standard catalog reference prices run from $137.96 for a compact Ø 2 × 0.5 m pool to $1,600.58 for the Ø 10 × 1.2 m event-scale model, with SPA tubs from $381.36.',
+          'Aquafarer Inflatable Pool\'s reference price list is quoted FOB Qingdao in USD; quantity basis and final pricing are confirmed in the quotation. Standard catalog reference prices run from $137.96 for a compact Ø 2 × 0.5 m pool to $1,600.58 for the Ø 10 × 1.2 m event-scale model, with SPA tubs from $381.36.',
           'Before any volume order, sample requirements and approval criteria are confirmed against the agreed specification. Where a sample stage applies, it is where print quality, color accuracy and packaging fit get verified against the approved reference. Complete the applicable approval stage, and mass production has an unambiguous reference standard.',
         ],
       },
@@ -347,7 +347,7 @@ export const procurementGuides: ProcurementGuide[] = [
       },
       {
         heading: 'The Pressure Specification',
-        paragraphs: ['Inflatable Pool Factory\'s engineering baseline, applied across the catalog:'],
+        paragraphs: ['Aquafarer Inflatable Pool\'s engineering baseline, applied across the catalog:'],
         bullets: [
           'Recommended operating pressure: 4–5 PSI — walls are rigid at this range',
           'Maximum inflation pressure: 6 PSI for the standard models — the relief valve auto-releases above this threshold; never force inflation past it. Per-model nameplate ratings are confirmed in the approved specification',
@@ -397,7 +397,7 @@ export const procurementGuides: ProcurementGuide[] = [
         a: 'The test pressure, hold time and acceptance criteria are defined in the approved production specification for each model. The operating pressure remains 4–5 PSI, and the pressure-relief valve auto-releases above 6 PSI.',
       },
       {
-        q: 'Does every Inflatable Pool Factory pool get this test?',
+        q: 'Does every Aquafarer Inflatable Pool pool get this test?',
         a: 'Yes — catalog SKUs, private label runs and OEM projects with an agreed scope all pass through the same final QC gate: inflation to the test pressure defined in the approved specification, the specified hold, inspection, then deflating, cleaning and packaging. Third-party inspection of the process is welcome on any order.',
       },
     ],
@@ -426,8 +426,8 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'How Pool Wholesale Pricing Is Structured',
         paragraphs: [
-          'Manufacturer pricing for drop stitch pools is quoted FOB (Free On Board) in USD. Inflatable Pool Factory quotes FOB Qingdao: the price covers the pool, standard inclusions, export packing and delivery of the goods onto your freight forwarder\'s vessel at Qingdao port. Ocean freight, insurance, import duty and destination charges are the buyer\'s side of the Incoterm.',
-          'The second key term is the price basis. Inflatable Pool Factory\'s reference list is indicative; the applicable quantity basis, sample terms and final price are confirmed per item in the quotation. Mixed orders and trial quantities can be quoted itemized.',
+          'Manufacturer pricing for drop stitch pools is quoted FOB (Free On Board) in USD. Aquafarer Inflatable Pool quotes FOB Qingdao: the price covers the pool, standard inclusions, export packing and delivery of the goods onto your freight forwarder\'s vessel at Qingdao port. Ocean freight, insurance, import duty and destination charges are the buyer\'s side of the Incoterm.',
+          'The second key term is the price basis. Aquafarer Inflatable Pool\'s reference list is indicative; the applicable quantity basis, sample terms and final price are confirmed per item in the quotation. Mixed orders and trial quantities can be quoted itemized.',
         ],
       },
       {
@@ -520,7 +520,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'Packed Weights by SKU',
         paragraphs: [
-          'Published packed weights from the Inflatable Pool Factory quotation sheet, round pools: Ø 2 × 0.5 m — 18.4 kg; Ø 3 × 1.2 m — 45 kg; Ø 3.7 × 1.2 m — 58 kg; Ø 4 × 1.2 m — 65 kg; Ø 4.6 × 1.2 m — 78 kg; Ø 5 × 1.2 m — 88 kg; Ø 5.5 × 1.2 m — 102 kg; Ø 6 × 1.2 m — 115 kg; Ø 6 × 1.6 m — 135 kg; Ø 7 × 1.2 m — 130 kg; Ø 7 × 1.5 m — 140 kg; Ø 7.3 × 1.3 m — 160 kg; Ø 10 × 1.2 m — 250 kg.',
+          'Published packed weights from the Aquafarer Inflatable Pool quotation sheet, round pools: Ø 2 × 0.5 m — 18.4 kg; Ø 3 × 1.2 m — 45 kg; Ø 3.7 × 1.2 m — 58 kg; Ø 4 × 1.2 m — 65 kg; Ø 4.6 × 1.2 m — 78 kg; Ø 5 × 1.2 m — 88 kg; Ø 5.5 × 1.2 m — 102 kg; Ø 6 × 1.2 m — 115 kg; Ø 6 × 1.6 m — 135 kg; Ø 7 × 1.2 m — 130 kg; Ø 7 × 1.5 m — 140 kg; Ø 7.3 × 1.3 m — 160 kg; Ø 10 × 1.2 m — 250 kg.',
           'Weight scales with fabric area and wall thickness, which is why the Ø 6 × 1.6 m at 135 kg outweighs the physically larger-diameter Ø 7 × 1.2 m at 130 kg. For rectangular, SPA and custom models, packed weights are confirmed per SKU at quotation.',
         ],
       },
@@ -553,7 +553,7 @@ export const procurementGuides: ProcurementGuide[] = [
       {
         heading: 'Get the Loading Plan With Your Quote',
         paragraphs: [
-          'A factory that exports pools every week can hand you a loading plan in the same document as your FOB quote. Ask for it: packed weights, carton dimensions, pieces per container by SKU, and a 20GP versus 40HQ comparison for your mix. Inflatable Pool Factory provides this on request with every wholesale quotation.',
+          'A factory that exports pools every week can hand you a loading plan in the same document as your FOB quote. Ask for it: packed weights, carton dimensions, pieces per container by SKU, and a 20GP versus 40HQ comparison for your mix. Aquafarer Inflatable Pool provides this on request with every wholesale quotation.',
         ],
       },
     ],
@@ -564,7 +564,7 @@ export const procurementGuides: ProcurementGuide[] = [
       },
       {
         q: 'Should I ship FOB or CIF?',
-        a: 'FOB Qingdao is the standard and the basis of Inflatable Pool Factory\'s pricing. It lets you control freight forwarder selection and often beats factory-arranged CIF on cost and visibility. If you have no forwarder relationship yet, ask for a CIF comparison and benchmark it against your own forwarder\'s quote.',
+        a: 'FOB Qingdao is the standard and the basis of Aquafarer Inflatable Pool\'s pricing. It lets you control freight forwarder selection and often beats factory-arranged CIF on cost and visibility. If you have no forwarder relationship yet, ask for a CIF comparison and benchmark it against your own forwarder\'s quote.',
       },
       {
         q: 'Do cartons need pallets?',

@@ -56,7 +56,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-filtration',
     question: 'Do I need a filter pump?',
     answer:
-      'A cartridge filter pump keeps water clean and greatly extends the time between water changes. Inflatable Pool Factory pools have standard hose fittings that accept common 32mm or 38mm filter pumps, available separately or bundled with your order.',
+      'A cartridge filter pump keeps water clean and greatly extends the time between water changes. Aquafarer Inflatable Pool pools have standard hose fittings that accept common 32mm or 38mm filter pumps, available separately or bundled with your order.',
     category: 'maintenance',
     relatedProducts: [],
     relatedGuides: [],
@@ -119,7 +119,7 @@ export const faqs: FaqRecord[] = [
     id: 'pool-lifespan',
     question: 'How long does an inflatable pool last?',
     answer:
-      'With proper care, an Inflatable Pool Factory drop stitch pool can provide seasons of reliable use — the exact lifespan depends on climate, UV exposure, water chemistry, and storage conditions. The UV-resistant, puncture-resistant PVC is built for repeated setup, takedown, and storage. Key factors are clean water chemistry, careful ground prep, and dry storage.',
+      'With proper care, an Aquafarer Inflatable Pool drop stitch pool can provide seasons of reliable use — the exact lifespan depends on climate, UV exposure, water chemistry, and storage conditions. The UV-resistant, puncture-resistant PVC is built for repeated setup, takedown, and storage. Key factors are clean water chemistry, careful ground prep, and dry storage.',
     category: 'product',
     relatedProducts: [],
     relatedGuides: [],
@@ -135,7 +135,7 @@ export const faqs: FaqRecord[] = [
   },
   {
     id: 'pool-pricing',
-    question: 'How much do Inflatable Pool Factory pools cost?',
+    question: 'How much do Aquafarer Inflatable Pool pools cost?',
     answer:
       'Each product page shows the current price with a Buy Now button, so you can order directly online with secure Stripe checkout. Wholesale pricing is available for bulk orders — contact info@inflatablepoolfactory.com for details.',
     category: 'ordering',
@@ -153,9 +153,9 @@ export const faqs: FaqRecord[] = [
   },
   {
     id: 'pool-warranty',
-    question: 'What is the Inflatable Pool Factory warranty?',
+    question: 'What is the Aquafarer Inflatable Pool warranty?',
     answer:
-      'Inflatable Pool Factory pools carry a 2-year limited manufacturer warranty covering defects in materials and workmanship under normal use. The warranty covers drop stitch fabric, seams, and valves; it excludes improper use, unauthorized modifications, and normal wear. To start a claim, email info@inflatablepoolfactory.com with your order number and photos or a video of the issue — for leaks, include a soapy-water test showing the leak location. Our team responds within 1 business day.',
+      'Aquafarer Inflatable Pool pools carry a 2-year limited manufacturer warranty covering defects in materials and workmanship under normal use. The warranty covers drop stitch fabric, seams, and valves; it excludes improper use, unauthorized modifications, and normal wear. To start a claim, email info@inflatablepoolfactory.com with your order number and photos or a video of the issue — for leaks, include a soapy-water test showing the leak location. Our team responds within 1 business day.',
     category: 'warranty',
     relatedProducts: [],
     relatedGuides: [],
@@ -180,9 +180,9 @@ export const faqs: FaqRecord[] = [
   },
   {
     id: 'company-model',
-    question: 'Is Inflatable Pool Factory a trading company or a manufacturer?',
+    question: 'Is Aquafarer Inflatable Pool a trading company or a manufacturer?',
     answer:
-      'Inflatable Pool Factory is a brand company with its own manufacturing base in Qingdao. We manufacture pools at our facility and quote factory-direct, FOB Qingdao. Export logistics are managed from our factory to your warehouse or port.',
+      'Aquafarer Inflatable Pool is a brand company with its own manufacturing base in Qingdao. We manufacture pools at our facility and quote factory-direct, FOB Qingdao. Export logistics are managed from our factory to your warehouse or port.',
     category: 'ordering',
     relatedProducts: [],
     relatedGuides: [],
@@ -216,7 +216,7 @@ export const faqs: FaqRecord[] = [
   },
   {
     id: 'sourcing-factory-location',
-    question: 'Where is the Inflatable Pool Factory production facility located?',
+    question: 'Where is the Aquafarer Inflatable Pool production facility located?',
     answer:
       'Our production facility is in Qingdao, China — one of the world\u2019s largest hubs for inflatable and water-sports manufacturing. Buyers are welcome to audit the factory in person or join a live video walkthrough of the production and inspection areas.',
     category: 'sourcing',

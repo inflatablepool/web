@@ -1,8 +1,8 @@
 meta:
   loginTitle: Sign In
-  loginDescription: Sign in to your Inflatable Pool Factory account for order tracking, warranty registration, and support.
+  loginDescription: Sign in to your Aquafarer Inflatable Pool account for order tracking, warranty registration, and support.
   registerTitle: Create Account
-  registerDescription: Create your Inflatable Pool Factory account for order tracking, warranty registration, and support.
+  registerDescription: Create your Aquafarer Inflatable Pool account for order tracking, warranty registration, and support.
 login:
   title: Welcome back
   subtitle: Sign in to your account
@@ -21,7 +21,7 @@ login:
   googleFail: Could not start Google sign-in
 register:
   title: Create account
-  subtitle: Register with Inflatable Pool Factory
+  subtitle: Register with Aquafarer Inflatable Pool
   google: Continue with Google
   or: or
   name: Name

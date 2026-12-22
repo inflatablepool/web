@@ -13,10 +13,10 @@ const file = siteFileForLocale('src/config.yaml', locale);
 getRepoInfo();
 
 let data: Record<string, any> = {
-  site_name: 'Inflatable Pool Factory',
+  site_name: 'Aquafarer Inflatable Pool',
   logo_image: '',
-  logo_alt: 'Inflatable Pool Factory logo',
-  copyright: '© {year} Inflatable Pool Factory · All rights reserved.',
+  logo_alt: 'Aquafarer Inflatable Pool logo',
+  copyright: '© {year} Aquafarer Inflatable Pool · All rights reserved.',
   phone: '+86 13305324192',
   address: 'No.40 Yantai Road, Laixi, Qingdao, China, 266600',
   email: 'info@inflatablepoolfactory.com',
@@ -130,7 +130,7 @@ const year = new Date().getFullYear();
           type="text"
           name="site_name"
           value={data.site_name ?? ''}
-          placeholder="Inflatable Pool Factory"
+          placeholder="Aquafarer Inflatable Pool"
           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
         />
         <p class="mt-1 text-xs text-gray-500">
@@ -158,7 +158,7 @@ const year = new Date().getFullYear();
           type="text"
           name="logo_alt"
           value={data.logo_alt ?? ''}
-          placeholder="Inflatable Pool Factory logo"
+          placeholder="Aquafarer Inflatable Pool logo"
           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
         />
       </div>
@@ -311,7 +311,7 @@ const year = new Date().getFullYear();
             type="text"
             name="contact_from_name"
             value={data.contact_from_name ?? ''}
-            placeholder="Inflatable Pool Factory Contact"
+            placeholder="Aquafarer Inflatable Pool Contact"
             class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
           />
         </div>
@@ -491,8 +491,8 @@ const year = new Date().getFullYear();
           if (copyrightEl instanceof HTMLTextAreaElement && previewEl) {
             const name =
               siteNameEl instanceof HTMLInputElement
-                ? (siteNameEl.value || 'Inflatable Pool Factory').trim() || 'Inflatable Pool Factory'
-                : 'Inflatable Pool Factory';
+                ? (siteNameEl.value || 'Aquafarer Inflatable Pool').trim() || 'Aquafarer Inflatable Pool'
+                : 'Aquafarer Inflatable Pool';
             previewEl.textContent = (copyrightEl.value || '')
               .replace(/\\{year\\}/gi, String(year))
               .replace(/\\{site_name\\}/gi, name);

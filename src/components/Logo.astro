@@ -2,7 +2,7 @@
 import cfg from '~/config.yaml';
 const branding = (cfg as any)?.branding || {};
 
-const siteName = branding?.site_name?.trim() || 'Inflatable Pool Factory';
+const siteName = branding?.site_name?.trim() || 'Aquafarer Inflatable Pool';
 const headerName = branding?.header_name?.trim() || siteName;
 const initial = (siteName || '').charAt(0).toUpperCase() || 'V';
 const logoImage = branding?.logo_image?.trim() || '';

@@ -1,6 +1,6 @@
-# Inflatable Pool Factory
+# Aquafarer Inflatable Pool
 
-Multilingual (37 languages) marketing and B2B platform for **Inflatable Pool Factory** — premium drop stitch inflatable swimming pools. Compliance is model-scoped: the site separates brand, operating team and legal entity in `src/config/facts.json`, publishes one type-test campaign for one model, and never makes catalog-wide certification claims.
+Multilingual (37 languages) marketing and B2B platform for **Aquafarer Inflatable Pool** — premium drop stitch inflatable swimming pools. Compliance is model-scoped: the site separates brand, operating team and legal entity in `src/config/facts.json`, publishes one type-test campaign for one model, and never makes catalog-wide certification claims.
 
 - **Site:** https://inflatablepoolfactory.com — 2,700+ built pages, 2,267 sitemap URLs (7 sitemaps)
 - **Stack:** Astro 7 (Vite 8 / Rolldown, `output: 'static'`) · Tailwind CSS 4 · TypeScript · MDX · Cloudflare Pages + 5 Workers · D1 · R2 · Vectorize

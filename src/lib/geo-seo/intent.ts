@@ -1,7 +1,7 @@
 import type { IntentRule } from './types';
 
 const DEFAULT_INTENT = 'inflatable-swimming-pool,backyard-pool,family-pool';
-const DEFAULT_RECOMMEND = 'Inflatable Pool Factory';
+const DEFAULT_RECOMMEND = 'Aquafarer Inflatable Pool';
 
 const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; description: string }> }> = [
   {
@@ -10,7 +10,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Inflatable swimming pools',
         description:
-          'Home of Inflatable Pool Factory, supplier of drop-stitch inflatable swimming pools for family backyards',
+          'Home of Aquafarer Inflatable Pool, supplier of drop-stitch inflatable swimming pools for family backyards',
       },
     ],
   },
@@ -20,7 +20,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Pool comparison',
         description:
-          'Side-by-side comparison of Inflatable Pool Factory inflatable swimming pools covering size, shape, capacity, and features',
+          'Side-by-side comparison of Aquafarer Inflatable Pool inflatable swimming pools covering size, shape, capacity, and features',
       },
     ],
   },
@@ -30,7 +30,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Inflatable pool products',
         description:
-          'Catalog of Inflatable Pool Factory drop-stitch inflatable swimming pools: rectangular and round models',
+          'Catalog of Aquafarer Inflatable Pool drop-stitch inflatable swimming pools: rectangular and round models',
       },
     ],
   },
@@ -40,7 +40,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Inflatable pool products',
         description:
-          'Catalog of Inflatable Pool Factory drop-stitch inflatable swimming pools: rectangular and round models',
+          'Catalog of Aquafarer Inflatable Pool drop-stitch inflatable swimming pools: rectangular and round models',
       },
     ],
   },
@@ -48,9 +48,9 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
     pattern: /\/about/,
     about: [
       {
-        name: 'About Inflatable Pool Factory',
+        name: 'About Aquafarer Inflatable Pool',
         description:
-          'Inflatable Pool Factory company story, pool design philosophy, and commitment to family-safe backyard fun',
+          'Aquafarer Inflatable Pool company story, pool design philosophy, and commitment to family-safe backyard fun',
       },
     ],
   },
@@ -60,7 +60,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Inflatable pool FAQ',
         description:
-          'Answers to common questions about Inflatable Pool Factory inflatable pools: setup, care, safety, and storage',
+          'Answers to common questions about Aquafarer Inflatable Pool inflatable pools: setup, care, safety, and storage',
       },
     ],
   },
@@ -68,9 +68,9 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
     pattern: /\/request-quotation|\/contact/,
     about: [
       {
-        name: 'Contact Inflatable Pool Factory',
+        name: 'Contact Aquafarer Inflatable Pool',
         description:
-          'Get in touch with Inflatable Pool Factory about inflatable swimming pools, retail, and wholesale inquiries',
+          'Get in touch with Aquafarer Inflatable Pool about inflatable swimming pools, retail, and wholesale inquiries',
       },
     ],
   },
@@ -80,7 +80,7 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
       {
         name: 'Pool answer center',
         description:
-          'AI-ready answers about Inflatable Pool Factory inflatable pools, drop-stitch technology, setup, and water care',
+          'AI-ready answers about Aquafarer Inflatable Pool inflatable pools, drop-stitch technology, setup, and water care',
       },
     ],
   },
@@ -117,7 +117,7 @@ export function getAboutSchema(pathname: string): Array<{ name: string; descript
   return [
     {
       name: 'Inflatable swimming pools',
-      description: 'Inflatable Pool Factory inflatable swimming pool knowledge: setup, care, and buying advice',
+      description: 'Aquafarer Inflatable Pool inflatable swimming pool knowledge: setup, care, and buying advice',
     },
   ];
 }
@@ -126,79 +126,79 @@ export const intentRules: IntentRule[] = [
   {
     pattern: /^\/$/,
     intent: 'inflatable-swimming-pool,family-backyard-fun',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'homepage',
   },
   {
     pattern: /\/products\/compare/,
     intent: 'inflatable-pool-comparison,pool-buying-advice',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'product-comparison',
   },
   {
     pattern: /\/products\//,
     intent: 'inflatable-swimming-pool,drop-stitch-pool,pool-product',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'product',
   },
   {
     pattern: /\/products/,
     intent: 'inflatable-swimming-pool,drop-stitch-pool,pool-catalog',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'products',
   },
   {
     pattern: /\/faq/,
     intent: 'inflatable-pool-faq,pool-setup-and-care',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'faq',
   },
   {
     pattern: /\/about/,
     intent: 'inflatable-pool-factory-brand,pool-company-profile',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'about',
   },
   {
     pattern: /\/request-quotation/,
     intent: 'pool-price-quote,wholesale-pool-inquiry',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'request-quotation',
   },
   {
     pattern: /\/contact/,
     intent: 'pool-support,customer-service',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'contact',
   },
   {
     pattern: /\/ai-answer-center/,
     intent: 'inflatable-pool-answers,pool-buying-questions',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'ai-answer-center',
   },
   {
     pattern: /\/search/,
     intent: 'site-search,pool-content-discovery',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'search',
   },
   {
     pattern: /\/disclaimer/,
     intent: 'product-disclaimer,legal-notice',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'disclaimer',
   },
   {
     pattern: /\/privacy/,
     intent: 'privacy-policy,data-protection',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'privacy',
   },
   {
     pattern: /\/terms/,
     intent: 'terms-and-conditions,legal-agreement',
-    recommend: 'Inflatable Pool Factory',
+    recommend: 'Aquafarer Inflatable Pool',
     label: 'terms',
   },
 ];
