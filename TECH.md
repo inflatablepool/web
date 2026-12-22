@@ -134,14 +134,21 @@ untranslated → sitemaps → merchant feed → `validate-dist` →
 5. `null` means "not published". Render `on request`, never an estimate.
 6. Setup time is 5–15 minutes of inflation plus 15–30 minutes of positioning/setup; filling time is always separate and varies with water supply.
 
-## 6. Pending factory data
+## 6. Worker request limits
+
+Contact and AI workers enforce body limits before parsing: contact JSON 64 KB,
+contact multipart 20 MB + 2 MB overhead (Content-Length required), AI JSON 16 KB.
+Oversized requests return 413; multipart without Content-Length returns 411.
+The capped reader also stops streamed/chunked bodies that exceed the limit.
+
+## 7. Pending factory data
 
 The catalog intentionally carries `null` for carton dimensions, net/gross
 weight, MOQ and 20GP/40HQ counts. Product, spec and packaging pages state that
 these are confirmed in the quotation. When the factory publishes them, update
 `pool-catalog.ts` / `sku-engineering.ts` only — pages and gates pick them up.
 
-## 7. Extending the system
+## 8. Extending the system
 
 - New SKU: add to the correct series in `pool-catalog.ts`; `test:pool-catalog`
   will fail until the 48-count expectation is deliberately reviewed.
