@@ -79,14 +79,17 @@ const {
           video && video.src ? (
             <div class="relative m-auto max-w-5xl">
               <video
-                class="mx-auto rounded-md w-full aspect-video object-cover bg-black"
+                class="hero-video mx-auto rounded-md w-full aspect-video object-cover bg-black"
+                data-hero-video
                 poster={video.poster}
                 autoplay={video.autoplay ?? true}
                 loop={video.loop ?? true}
                 muted={video.muted ?? true}
                 controls={video.controls ?? false}
                 playsinline
-                preload="metadata"
+                webkit-playsinline
+                disablepictureinpicture
+                preload="auto"
                 aria-label={video.ariaLabel}
               >
                 <source src={video.src} type="video/mp4" />
@@ -118,3 +121,23 @@ const {
     </div>
   </div>
 </section>
+
+<script is:inline>
+  (() => {
+    const videos = document.querySelectorAll('video[data-hero-video]');
+    for (const video of videos) {
+      const start = () => {
+        const result = video.play();
+        if (result && typeof result.catch === 'function') result.catch(() => {});
+      };
+      start();
+      video.addEventListener('canplay', start, { once: true });
+      const resume = () => {
+        if (video.paused && document.visibilityState === 'visible') start();
+      };
+      document.addEventListener('pointerdown', resume, { once: true, passive: true });
+      document.addEventListener('touchstart', resume, { once: true, passive: true });
+      document.addEventListener('visibilitychange', resume);
+    }
+  })();
+</script>
