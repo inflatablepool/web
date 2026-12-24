@@ -68,11 +68,11 @@ scripts/               # Build pipeline + gates (see Build Pipeline below)
 
 ### Build Pipeline
 
-`npm run build` runs (see `package.json`): `geo-build.mjs` (pre-build data gates: `check-pool-catalog.ts`, `check-product-claims.mjs`, `check-entity-consistency.mjs`) → `generate-data-json.mjs` → `generate-geo-files.ts` → `_gen-uiall.cjs` → `_gen-pages.cjs` → `gen-icon-svgs.cjs` → `generate-image-dimensions.mjs` → `astro build` (2,700+ pages) → `generate-product-pdfs.mjs` (spec sheets → `dist/spec-sheets/`) → `mirror-root-en.mjs` (mirrors root pages to `/en/`) → `fold-untranslated-canonical.mjs` (degraded langs fold to EN canonical) → `generate-sitemaps.mjs` → `generate-merchant-feed.mjs` (GMC feed, gates on MDX price×100==checkout unitAmount + image exists in public/) → `validate-dist.mjs` (dist gate) → `check-sku-locales.ts` (36 locales × 48 SKUs + llms-full) → `check-schema.ts` (ProductGroup/Dataset/SKU graph) → `clean-public-assets.mjs` → `generate-ai-corpus.mjs` (AI knowledge corpus → `dist/ai-corpus/*.json` + manifest, consumed by ai-worker's `/api/reindex`) → `check-release.ts` (release artifacts).
+`npm run build` runs (see `package.json`): `geo-build.mjs` (pre-build data gates: `check-pool-catalog.ts`, `check-product-claims.mjs`, `check-entity-consistency.mjs`, `check-ask-faq-claims.ts`) → `generate-data-json.mjs` → `generate-geo-files.ts` → `_gen-uiall.cjs` → `_gen-pages.cjs` → `gen-icon-svgs.cjs` → `generate-image-dimensions.mjs` → `astro build` (2,700+ pages) → `generate-product-pdfs.mjs` (spec sheets → `dist/spec-sheets/`) → `mirror-root-en.mjs` (mirrors root pages to `/en/`) → `fold-untranslated-canonical.mjs` (degraded langs fold to EN canonical) → `generate-sitemaps.mjs` → `generate-merchant-feed.mjs` (GMC feed, gates on MDX price×100==checkout unitAmount + image exists in public/) → `validate-dist.mjs` (dist gate) → `check-sku-locales.ts` (36 locales × 48 SKUs + llms-full) → `check-schema.ts` (ProductGroup/Dataset/SKU graph) → `clean-public-assets.mjs` → `generate-ai-corpus.mjs` (AI knowledge corpus → `dist/ai-corpus/*.json` + manifest, consumed by ai-worker's `/api/reindex`) → `check-release.ts` (release artifacts).
 
 ### Deploy Extras (deploy.yml)
 
-`fast-upload-r2.mjs` uploads public/ assets to R2 **and auto-prunes** stale objects on every deploy: R2 keys under `data/`, `images/`, `files/` prefixes with no local source are deleted. Guards: empty local prefix skipped, >200 stale objects aborts prune with warning, prune failure never fails the deploy. `www.inflatablepoolfactory.com/*` → apex via Cloudflare dashboard Redirect Rule (301, single-hop, path-preserving — not configurable in `_redirects`).
+`fast-upload-r2.mjs` uploads public/ assets to R2 and evaluates stale objects on every deploy: R2 keys under `data/`, `images/`, `files/` prefixes with no local source are **listed as a dry-run by default**. Deletion requires `--prune`, `R2_PRUNE_CONFIRM=delete-stale-r2-assets` and, on production, `R2_PRUNE_ALLOW_PRODUCTION=true`. Guards: truncated listings abort, empty local prefix skipped, >200 stale objects aborts prune with warning, per-key failures are counted, and a prune failure never fails the deploy. `www.inflatablepoolfactory.com/*` → apex via Cloudflare dashboard Redirect Rule (301, single-hop, path-preserving — not configurable in `_redirects`).
 
 ### Redirects
 
@@ -286,11 +286,29 @@ All `/api/automation/*` HTTP routes require `AUTOMATION_TOKEN` (>=32 chars) via
 closed (503); unauthenticated calls return 401. Only the scheduled handler bypasses
 HTTP auth.
 
+## Security and dependency maintenance
+
+- Contact and social SSOT: phone/email/structured-data social URLs live in
+  `src/config/facts.json`; `branding.whatsapp_number` in `src/config.yaml`; the
+  footer icon links live in `src/data/site/navigation.yaml`. Never hard-code a
+  phone, WhatsApp number or social URL in pages, scripts or tests.
+- Before changing dependencies: `npm audit` → `npm audit fix` (never `--force`
+  without review) → `npm ci --dry-run` → `npm run build`. Commit
+  `package-lock.json` with the change.
+- Current baseline (2026-12-24): 0 critical, 3 high, 18 moderate; the remaining
+  high advisories are build/dev-only transitives (`svgo` → `css-select` /
+  `domutils`, and `brace-expansion` via Keystatic/ESLint). Re-check before
+  claiming a clean audit.
+- `scripts/gen-icon-svgs.cjs` supports both `@iconify/utils` v2 (CJS) and v3
+  (ESM-only); keep that fallback when upgrading icon tooling.
+- `npm run check:secrets` must pass; credentials belong in GitHub/Worker
+  secrets, never in CMS YAML or page frontmatter.
+
 ## Verification Checklist
 
 After changes, always verify:
 
-1. `npm run check` passes (astro check + ESLint + Prettier + i18n + assets + content + data gates + strict SPA audit)
+1. `npm run check` passes (astro check + ESLint + Prettier + i18n + assets + content + `check:ask-faq` + `check:secrets` + data gates + strict SPA audit)
 2. `npm run build` succeeds (geo-build data gates, 2,700+ pages, validate-dist, check-sku-locales, check-schema)
 3. Quality gates on `dist/`: no broken internal links (one known false positive: JS template string in `ar/search`), hreflang alternates 0 broken, canonical 0 broken, translation-gap scan `transGap(X): 0` (3 accepted word-form warnings), zero `noindex` leaks in sitemaps
 4. Visual check in browser: homepage, blog, dark mode, mobile menu, contact form (verify captcha + submission roundtrip end-to-end)
