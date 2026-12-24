@@ -28,17 +28,17 @@ specs:
   intro: Katta formatli modellarda tashqi ramkalarsiz lateral suv bosimini qo'llab-quvvatlaydigan 50 sm mustahkamlangan juda qalin yon devorlardan foydalaniladi. Jant va devordan foydalanish muayyan modelga va uning tasdiqlangan foydalanuvchi hujjatlariga bog'liq. Hovuz devorlariga o'tirmang, turmang yoki sakrab tushmang, agar ushbu model uchun hujjatlar bunga aniq ruxsat bermasa.
   items:
     - label: Eng katta dumaloq basseyn
-      value: Ø 10 × 1.2 m (S10012)
+      value: Ø 10 × 1,2 m (S10012)
     - label: Eng katta toʻrtburchakli hovuz
-      value: 6 × 5 × 1.5 m (SR561550)
+      value: 6 × 5 × 1,5 m (SR561550)
     - label: Devorning mustahkamlangan variantlari
-      value: 15 / 20 / 50 cm
+      value: 15 / 20 / 50 sm
     - label: Ish bosimi
-      value: Per model specification (4–5 PSI where stated)
+      value: Har bir model spetsifikatsiyasi (ko'rsatilgan hollarda 4–5 PSI)
     - label: Inflyatsiya vaqti
-      value: 5–15 minutes, one person; filling time depends on water supply
+      value: 5–15 daqiqa, bir kishi; to'ldirish vaqti suv ta'minotiga bog'liq
     - label: QC bosimi sinovi
-      value: Approved test specification
+      value: Tasdiqlangan test spetsifikatsiyasi
 package:
   title: Tijorat paketini toʻldiring
   body1: "Oʻrnatishni tijorat aksessuarlari bilan yakunlang: shamollatiladigan zinapoyalar (1,2 m / 1,5 m), 4 pogʻonali xavfsizlik zinapoyasi, suv aylanishi uchun FS-12C qum filtrli nasosi (370 Vt) va xizmat koʻrsatish uchun qayta zaryadlanuvchi nasoslar. Har bir tijorat taklifi - basseyn, aksessuarlar, qopqoqlar va zaxira ta'mirlash to'plamlari - batafsil tavsiflangan, shuning uchun sizning operatsion guruhingiz saytga nima tushishini aniq biladi."
@@ -93,4 +93,4 @@ faq:
     - q: Tijoriy kotirovkaga nimalar kiradi?
       a: Iqtibosda hovuz, aksessuarlar, qopqoqlar, zaxira taʼmirlash toʻplamlari va yetkazib berish shartlari alohida koʻrsatilgan. O'rnatish, ishga tushirish, joyida o'qitish va ruxsatnomalar, agar kotirovkada boshqacha ko'rsatilmagan bo'lsa, kiritilmaydi. Har bir loyiha uchun MOQ, yetkazib berish muddati, namuna ko'lami va uchinchi tomon tekshiruvi tasdiqlangan.
 ai:
-  summary: 'Aquafarer Inflatable Pool commercial inflatable pools for hotels, resorts, glamping sites, vacation rentals, wellness spas and events. Large-format drop-stitch pools: round up to Ø 10 × 1.2 m (S10012), rectangular up to 6 × 5 × 1.5 m (SR561550) with 50 cm reinforced walls that support lateral water pressure without metal frames. Rim and wall use depends on the model and its approved user documentation. Portable hot tubs with built-in seats and 5 mm insulated thermal bottoms compatible with external heating units. Model-specific rigid operating pressure, single-person inflation in 5–15 minutes with the specified pump, filling time depending on water supply, and pressure/leak testing to the approved production specification. Site readiness covers level load-bearing ground, drainage, water and power access, and written structural confirmation for rooftops, terraces or balconies. Occupancy, supervision, barriers, water treatment and permits must meet local rules. Commercial quotations itemize pool, accessories, covers, spare kits and shipping terms; installation, commissioning, training and permits are excluded unless stated. Commercial accessories: inflatable boarding stairs 1.2/1.5 m, 4-step safety ladder, FS-12C 370 W sand filter pump, rechargeable pumps. Deflated storage at 5–10% of rigid pool volume — no winterizing or permanent footprint.'
+  summary: "Aquafarer Inflatable Pool mehmonxonalar, dam olish maskanlari, glamping saytlari, dam olish maskanlari, sog'lomlashtirish kurortlari va tadbirlar uchun tijorat uchun puflanadigan basseynlar. Katta formatli Drop-Stitch hovuzlari: Ø 10 × 1,2 m (S10012) gacha yumaloq, 6 × 5 × 1,5 m (SR561550) gacha bo'lgan to'rtburchaklar, metall ramkalarsiz lateral suv bosimini qo'llab-quvvatlaydigan 50 sm mustahkamlangan devorlarga ega. Jant va devordan foydalanish modelga va uning tasdiqlangan foydalanuvchi hujjatlariga bog'liq. O'rnatilgan o'rindiqli portativ issiq vannalar va tashqi isitish moslamalari bilan mos keladigan 5 mm izolyatsiyalangan termal tagliklar. Modelga xos qattiq ish bosimi, ko'rsatilgan nasos bilan 5-15 daqiqada bir kishilik inflyatsiya, suv ta'minotiga qarab to'ldirish vaqti va tasdiqlangan ishlab chiqarish spetsifikatsiyasiga bosim / oqish sinovi. Saytning tayyorligi yuk ko'taruvchi erni, drenajni, suv va quvvatga kirishni, shuningdek, tomlar, teraslar yoki balkonlar uchun yozma tizimli tasdiqni o'z ichiga oladi. Yashash, nazorat, to'siqlar, suvni tozalash va ruxsatnomalar mahalliy qoidalarga javob berishi kerak. Tijorat kotirovkalari hovuz, aksessuarlar, qopqoqlar, zaxira to'plamlar va etkazib berish shartlarini belgilaydi; o'rnatish, ishga tushirish, o'qitish va ruxsatnomalar, agar ko'rsatilmagan bo'lsa, bundan mustasno. Tijorat aksessuarlari: 1,2/1,5 m bo'lgan shishiriladigan zinapoyalar, 4 pog'onali xavfsizlik narvonlari, FS-12C 370 Vt qum filtrli nasosi, qayta zaryadlanuvchi nasoslar. Qattiq hovuz hajmining 5-10% gacha bo'lgan deflyatsiya qilingan saqlash - qishlash yoki doimiy iz yo'q."

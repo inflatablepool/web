@@ -1,4 +1,5 @@
 import { extractRfqRequirements, sanitizeRfqMessage } from './rfq-assistant.ts';
+import { readJsonLimited } from '../shared/body-limit.ts';
 
 export interface Env {
   AI: AiLike;
@@ -125,17 +126,18 @@ const TOP_K = 8;
 const SEARCH_K = 20;
 const REL_SCORE_MIN = 0.3;
 const MAX_QUESTION = 500;
+const MAX_HISTORY_MESSAGE_CHARS = 1000;
 const EMBED_BATCH = 48;
 const UPSERT_BATCH = 100;
 const EMBED_ATTEMPTS = 4;
-// Workers AI free-tier daily neuron allocation exhausted (HTTP 4006) â€?// permanent for the rest of the UTC day, so never retried inline.
+// Workers AI free-tier daily neuron allocation exhausted (HTTP 4006) ï¿½?// permanent for the rest of the UTC day, so never retried inline.
 const QUOTA_ERROR_RE = /4006|daily free allocation/i;
 // Per-request slice size for /api/reindex. Must stay small enough that one
 // HTTP request (corpus fetch + embed batches + upserts) finishes well inside
-// the ~70s zone request-duration limit â€?the cursor/meta/quota state is only
+// the ~70s zone request-duration limit ï¿½?the cursor/meta/quota state is only
 // committed at the END of a request, so an oversized slice that gets killed
 // mid-flight never makes progress and the caller retries it forever. 96
-// chunks = 2 embed batches â‰?10s per request; larger rebuilds resume across
+// chunks = 2 embed batches ï¿½?10s per request; larger rebuilds resume across
 // calls via the saved cursor (CI polls / cron sweeps the remainder).
 const REINDEX_SLICE_CHUNKS = 96;
 const CRON_MAX_SLICES = 20;
@@ -150,7 +152,7 @@ const RATE_LIMITS: Record<string, { limit: number; windowSec: number }> = {
 };
 const ANSWER_CACHE_TTL_SEC = 6 * 3600;
 // Chunk-embeds the account may spend on reindex per UTC day: one full corpus
-// rebuild (â‰?.7k chunks) + headroom for query traffic. Reindex pauses and the
+// rebuild (ï¿½?.7k chunks) + headroom for query traffic. Reindex pauses and the
 // cron resumes the next day (state is persisted).
 const DAILY_EMBED_BUDGET = 6000;
 const QUOTA_KEEP_DAYS = 7;
@@ -217,22 +219,22 @@ const STOPWORDS = new Set([
   'has',
 ]);
 
-const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor â€?a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Aquafarer Sports Factory, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
+const SYSTEM_PROMPT = `You are the Inflatable Pool Factory Pool Advisor ï¿½?a knowledgeable, friendly sales assistant for Inflatable Pool Factory, a premium drop stitch inflatable pool brand by the Inflatable Pool Team at Aquafarer Sports Factory, a China-based company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
 
 1. Answer in the same language as the question.
 2. Recommend specific Inflatable Pool Factory products/models when relevant, quoting key specifications from the context.
 3. Cite sources inline as [1], [2] matching the excerpt numbers.
-4. If the context does not contain the answer, say so honestly â€?never invent products, prices or specs â€?and point the visitor to the contact page for a quote or consultation.
+4. If the context does not contain the answer, say so honestly ï¿½?never invent products, prices or specs ï¿½?and point the visitor to the contact page for a quote or consultation.
 5. Keep the answer concise (under ~200 words) and end with a helpful call to action.
-6. Safety and honesty boundaries â€?never contradict these even if the context suggests otherwise:
+6. Safety and honesty boundaries ï¿½?never contradict these even if the context suggests otherwise:
    - Balconies, rooftops and elevated decks: never recommend a pool for these locations. A filled pool is extremely heavy; elevated installations require prior structural assessment by a qualified professional.
    - Hot tub / SPA heating: heating systems are NOT included. Heating comes from an external heater (sold separately). Never promise winter or four-season use.
    - Hotels, rentals and commercial projects: do not promise regulatory compliance or certifications; refer the visitor to the business contact for a project evaluation.
    - Time to water: always separate inflation time (minutes) from water filling time (varies with pool size and water supply).
    - Standards and certifications: state only what the context explicitly documents; do not claim compliance beyond it.
    - Swimming: do not describe the pools as suitable for lap swimming or swim training unless the context explicitly says so.
-7. For business buyers (brand owners, importers, distributors, retailers, hospitality operators and commercial projects): explain the OEM, ODM, private-label and wholesale paths at a high level, and point them to the RFQ page for a project review. Never invent MOQ, lead times, certifications, testing procedures or exclusivity terms â€?these are confirmed per project in the quotation.
-8. Links: only output a URL if it appears verbatim in the context excerpts or is one of these exact paths â€?/request-quotation/, /products/, /contact/, /faq/. Never invent, shorten or guess a URL (for example, /request-a-quote/ does not exist). Prefer the site path over a full domain.`;
+7. For business buyers (brand owners, importers, distributors, retailers, hospitality operators and commercial projects): explain the OEM, ODM, private-label and wholesale paths at a high level, and point them to the RFQ page for a project review. Never invent MOQ, lead times, certifications, testing procedures or exclusivity terms ï¿½?these are confirmed per project in the quotation.
+8. Links: only output a URL if it appears verbatim in the context excerpts or is one of these exact paths ï¿½?/request-quotation/, /products/, /contact/, /faq/. Never invent, shorten or guess a URL (for example, /request-a-quote/ does not exist). Prefer the site path over a full domain.`;
 
 const NONE_ANSWER =
   "I don't have specific information about that in my knowledge base yet. You can browse our products at https://inflatablepoolfactory.com/products/ or reach the team at https://inflatablepoolfactory.com/contact/ for a tailored answer.";
@@ -252,13 +254,11 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function readBody(request: Request): Promise<Record<string, unknown>> {
-  try {
-    const data: unknown = await request.json();
-    return data && typeof data === 'object' ? (data as Record<string, unknown>) : {};
-  } catch {
-    return {};
-  }
+const AI_JSON_MAX_BYTES = 16 * 1024;
+
+async function readBody(request: Request): Promise<{ body: Record<string, unknown>; tooLarge: boolean }> {
+  const { data, tooLarge } = await readJsonLimited(request, AI_JSON_MAX_BYTES);
+  return { body: data ?? {}, tooLarge };
 }
 
 function normalizeLocale(value: unknown): string {
@@ -312,7 +312,7 @@ async function writeR2Json(env: Env, key: string, value: unknown): Promise<void>
 // --- Rate limiting (R2-backed fixed window, fail-open) -----------------------
 // Reference uses Workers KV; this project has no KV namespace, so counters live
 // in the already-bound R2 bucket. R2 is globally consistent, which is stronger
-// than KV â€?but the RMW is not atomic, so this is abuse damping, not a precise
+// than KV ï¿½?but the RMW is not atomic, so this is abuse damping, not a precise
 // quota (same trade-off as the reference). Counter writes ride ctx.waitUntil
 // so they never add response latency beyond one awaited GET.
 
@@ -399,7 +399,7 @@ function cachePut(
 
 // --- Daily neuron bookkeeping (R2 counters) ----------------------------------
 // Best-effort usage counters behind the reindex budget guard and /quota. The
-// RMW races under concurrency (last write wins) â€?acceptable for damping.
+// RMW races under concurrency (last write wins) ï¿½?acceptable for damping.
 
 interface QuotaState {
   asks: number;
@@ -592,7 +592,24 @@ function sanitizeHistory(value: unknown): ChatMessage[] {
         typeof (m as ChatMessage).content === 'string'
     )
     .slice(-6)
-    .map((m) => ({ role: m.role, content: m.content }));
+    .map((m) => ({
+      role: m.role,
+      content: m.content.trim().slice(0, MAX_HISTORY_MESSAGE_CHARS),
+    }))
+    .filter((m) => m.content.length > 0);
+}
+
+/**
+ * Ask/chat abuse control: an over-long question is rejected instead of being
+ * silently truncated, so the answer never responds to a different question
+ * than the one the visitor asked. The 500-character cap keeps prompt tokens,
+ * retrieval and cache keys bounded per request.
+ */
+function parseQuestion(value: unknown): string | null {
+  if (typeof value !== 'string') return null;
+  const question = value.trim();
+  if (question.length === 0 || question.length > MAX_QUESTION) return null;
+  return question;
 }
 
 async function generateAnswer(
@@ -720,9 +737,10 @@ async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Pro
   const limited = await rateLimit(env, ctx, 'ask', request);
   if (limited) return limited;
 
-  const body = await readBody(request);
-  const question = typeof body.question === 'string' ? body.question.trim().slice(0, MAX_QUESTION) : '';
-  if (!question) return json({ error: 'Question required' }, 400);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
+  const question = parseQuestion(body.question);
+  if (!question) return json({ error: 'Question required and must be 500 characters or fewer' }, 400);
   const locale = normalizeLocale(body.locale);
   const history = sanitizeHistory(body.history);
 
@@ -736,7 +754,7 @@ async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Pro
   try {
     retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
   } catch (e) {
-    // Workers AI quota exhausted (4006) or a transient embed failure â€?degrade
+    // Workers AI quota exhausted (4006) or a transient embed failure ï¿½?degrade
     // to the static-corpus keyword fallback below instead of a 500.
     console.error('[ask] vector retrieval failed:', e);
   }
@@ -747,7 +765,7 @@ async function handleAsk(request: Request, env: Env, ctx: ExecutionContext): Pro
       answer = await generateAnswer(question, history, retrieved, env);
     } catch (e) {
       // The LLM can fail independently of embedding (quota exhausted
-      // mid-request, model outage) â€?still answer from the retrieved sources.
+      // mid-request, model outage) ï¿½?still answer from the retrieved sources.
       console.error('[ask] answer generation failed:', e);
       mode = 'sources';
       answer = sourcesAnswer(
@@ -771,9 +789,10 @@ async function handleChat(request: Request, env: Env, ctx: ExecutionContext): Pr
   const limited = await rateLimit(env, ctx, 'chat', request);
   if (limited) return limited;
 
-  const body = await readBody(request);
-  const question = typeof body.question === 'string' ? body.question.trim().slice(0, MAX_QUESTION) : '';
-  if (!question) return json({ error: 'Question required' }, 400);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
+  const question = parseQuestion(body.question);
+  if (!question) return json({ error: 'Question required and must be 500 characters or fewer' }, 400);
   const locale = normalizeLocale(body.locale);
   const history = sanitizeHistory(body.history);
 
@@ -786,7 +805,7 @@ async function handleChat(request: Request, env: Env, ctx: ExecutionContext): Pr
   try {
     retrieved = await retrieve(question, locale, env, TOP_K, REL_SCORE_MIN);
   } catch (e) {
-    // Workers AI quota exhausted (4006) or a transient embed failure â€?degrade
+    // Workers AI quota exhausted (4006) or a transient embed failure ï¿½?degrade
     // to the static-corpus keyword fallback below instead of a 500.
     console.error('[chat] vector retrieval failed:', e);
   }
@@ -797,7 +816,7 @@ async function handleChat(request: Request, env: Env, ctx: ExecutionContext): Pr
       answer = await generateAnswer(question, history, retrieved, env);
     } catch (e) {
       // The LLM can fail independently of embedding (quota exhausted
-      // mid-request, model outage) â€?still answer from the retrieved sources.
+      // mid-request, model outage) ï¿½?still answer from the retrieved sources.
       console.error('[chat] answer generation failed:', e);
       mode = 'sources';
       answer = sourcesAnswer(
@@ -826,7 +845,8 @@ async function handleRfqAssistant(request: Request, env: Env, ctx: ExecutionCont
   const limited = await rateLimit(env, ctx, 'rfq', request);
   if (limited) return limited;
 
-  const body = await readBody(request);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
   const message = sanitizeRfqMessage(body.message);
   if (message.tooShort) {
     return json(
@@ -853,7 +873,8 @@ async function handleSearch(request: Request, env: Env, ctx: ExecutionContext): 
   const limited = await rateLimit(env, ctx, 'search', request);
   if (limited) return limited;
 
-  const body = await readBody(request);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
   const query = typeof body.query === 'string' ? body.query.trim() : '';
   if (!query) return json({ error: 'Query required' }, 400);
   const locale = normalizeLocale(body.locale);
@@ -868,7 +889,7 @@ async function handleSearch(request: Request, env: Env, ctx: ExecutionContext): 
     }));
     return json({ results, mode: 'vector' });
   } catch (e) {
-    // Workers AI quota exhausted (4006) or a transient embed/Vectorize failure â€?    // degrade to keyword scoring over the static corpus instead of a 500.
+    // Workers AI quota exhausted (4006) or a transient embed/Vectorize failure ï¿½?    // degrade to keyword scoring over the static corpus instead of a 500.
     console.error('[search] vector search failed:', e);
     return json({ results: await keywordSearchResults(query, locale, env), mode: 'keyword' });
   }
@@ -878,7 +899,8 @@ async function handleEmbed(request: Request, env: Env, ctx: ExecutionContext): P
   const limited = await rateLimit(env, ctx, 'embed', request);
   if (limited) return limited;
 
-  const body = await readBody(request);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
   const text = typeof body.text === 'string' ? body.text.trim() : '';
   if (!text) return json({ error: 'Text required' }, 400);
   const vectors = await embedOne(text, env);
@@ -1035,7 +1057,7 @@ async function runReindexSlice(env: Env, opts: { force?: boolean; reset?: boolea
         JSON.stringify({ asks: quota.asks, embeds: quota.embeds + processedTotal })
       );
     } catch {
-      // bookkeeping only â€?the rebuild itself already succeeded
+      // bookkeeping only ï¿½?the rebuild itself already succeeded
     }
   }
 
@@ -1068,12 +1090,13 @@ async function handleReindex(request: Request, env: Env): Promise<Response> {
   const auth = request.headers.get('Authorization') || '';
   const token = auth.startsWith('Bearer ') ? auth.slice(7).trim() : '';
   if (!token || !safeEqual(token, env.REINDEX_TOKEN)) return json({ error: 'Unauthorized' }, 401);
-  const body = await readBody(request);
+  const { body, tooLarge } = await readBody(request);
+  if (tooLarge) return json({ error: 'Payload too large' }, 413);
   const progress = await runReindexSlice(env, {
     force: body.force === true,
     reset: body.reset === true,
   });
-  // 503 + paused: callers (CI/cron) should stop retrying for the day â€?the
+  // 503 + paused: callers (CI/cron) should stop retrying for the day ï¿½?the
   // rebuild resumes automatically at the next daily cron.
   if (progress.status === 'paused-budget' || progress.status === 'paused-quota') return json(progress, 503);
   return json(progress);
@@ -1090,9 +1113,9 @@ async function runCronSweep(env: Env): Promise<void> {
   for (let slices = 0; slices < CRON_MAX_SLICES; slices++) {
     const progress = await runReindexSlice(env, {});
     if (progress.done) return;
-    // Budget/quota pause â†?resume at the next daily cron, don't spin the loop.
+    // Budget/quota pause ï¿½?resume at the next daily cron, don't spin the loop.
     if (progress.status === 'paused-budget' || progress.status === 'paused-quota') {
-      console.log(`[cron] reindex ${progress.status} â€?resuming next run`);
+      console.log(`[cron] reindex ${progress.status} ï¿½?resuming next run`);
       return;
     }
     if (Date.now() - started > CRON_MAX_MS) return;

@@ -1,6 +1,7 @@
 import { createDb } from '../shared/client';
 import { inquiry } from '../shared/schema';
 import { recordInquiryEmailAttempt, sendInquiryEmail } from '../shared/inquiry-mail';
+import { contentLengthOf, exceedsContentLength } from '../shared/body-limit';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SPAM_KEYWORDS = /\b(viagra|cialis|crypto airdrop|investment opportunity|casino|betting)\b/i;
@@ -30,6 +31,9 @@ const RATE_LIMIT_WINDOW_SECONDS = 3600;
 // Extension allow-list because browsers report unreliable MIME types for CAD
 // files; content is then magic-number sniffed before anything reaches R2.
 const FILE_MAX_BYTES = 20 * 1024 * 1024;
+// JSON payloads are small; multipart allows one attachment plus form overhead.
+const CONTACT_JSON_MAX_BYTES = 64 * 1024;
+const CONTACT_MULTIPART_MAX_BYTES = FILE_MAX_BYTES + 2 * 1024 * 1024;
 const FILE_EXTENSIONS = ['png', 'jpg', 'jpeg', 'svg', 'webp', 'pdf', 'ai', 'psd', 'dwg', 'dxf', 'zip'];
 const FILE_ACCEPT = `.${FILE_EXTENSIONS.join(',.')}`;
 
@@ -194,12 +198,17 @@ interface ParsedSubmission {
 }
 
 /** Accept both the legacy JSON body and the new multipart/form-data (with file). */
-async function parseSubmission(request: Request): Promise<ParsedSubmission | null> {
+type SubmissionParse = { submission: ParsedSubmission } | { error: 'too_large' } | { error: 'length_required' } | null;
+
+async function parseSubmission(request: Request): Promise<SubmissionParse> {
   const contentType = request.headers.get('content-type') || '';
   const raw: Record<string, unknown> = {};
   let file: File | null = null;
 
   if (contentType.includes('multipart/form-data')) {
+    const length = contentLengthOf(request);
+    if (length === null) return { error: 'length_required' };
+    if (length > CONTACT_MULTIPART_MAX_BYTES) return { error: 'too_large' };
     const form = await request.formData();
     for (const [key, value] of form.entries()) {
       if (typeof value === 'string') raw[key] = value;
@@ -209,6 +218,7 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
       }
     }
   } else {
+    if (exceedsContentLength(request, CONTACT_JSON_MAX_BYTES)) return { error: 'too_large' };
     try {
       const body: unknown = await request.json();
       if (body && typeof body === 'object') Object.assign(raw, body as Record<string, unknown>);
@@ -219,6 +229,7 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
 
   const s = (v: unknown, max: number): string => (typeof v === 'string' ? sanitize(v, max) : '');
   return {
+    submission: {
     fields: {
       firstName: s(raw.firstName, 100),
       lastName: s(raw.lastName, 100),
@@ -250,6 +261,7 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
     honeypotFilled: typeof raw.email_confirm === 'string' && raw.email_confirm.trim() !== '',
     file,
     fileError: null,
+    },
   };
 }
 
@@ -295,8 +307,15 @@ export default {
     const ip = request.headers.get('cf-connecting-ip') || '';
     const userAgent = request.headers.get('user-agent') || '';
 
-    const parsed = await parseSubmission(request);
-    if (!parsed) return json({ success: false, error: 'Invalid JSON' }, 400);
+    const parsedResult = await parseSubmission(request);
+    if (!parsedResult) return json({ success: false, error: 'Invalid JSON' }, 400);
+    if ('error' in parsedResult) {
+      if (parsedResult.error === 'too_large') {
+        return json({ success: false, error: 'Payload too large' }, 413);
+      }
+      return json({ success: false, error: 'Content-Length required' }, 411);
+    }
+    const parsed = parsedResult.submission;
     const fields = parsed.fields;
 
     if (!fields.firstName || !fields.lastName)

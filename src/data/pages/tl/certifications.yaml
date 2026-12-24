@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Na-publish — 8/8 PASS
-      note: Walong mapanirang bagay ang ipinasa sa tatlong natapos na yunit; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Walong mapanirang bagay ang ipinasa sa tatlong natapos na yunit; apat na nilagdaang ulat ang mada-download mula sa pahina ng mga resulta.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Nakabinbing pag-verify
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Sakop ba ng na-publish na mga resulta ng pagsubok ang lahat ng 48 catalog SKU?
       a: Hindi. Ang na-publish na kampanya ay sumasaklaw sa isang modelo — ang FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm Drop-Stitch wall), isang lote at tatlong natapos na unit. Ito ay nai-publish na uri-test na ebidensya para sa modelong iyon, hindi isang sertipikasyon ng buong catalog. Ang per-SKU na pag-verify ay pinangangasiwaan sa pamamagitan ng inspeksyon na plano na nakumpirma sa iyong order.
     - q: Certified CE ba ang iyong mga pool?
-      a: Walang orihinal na sertipiko, numero ng sertipiko, may hawak o panahon ng bisa ang na-publish sa site na ito, kaya hindi namin inaangkin ang certification ng CE o UKCA dito. Sinusuri ang materyal at dokumentasyon ng pagsunod laban sa iyong target na merkado sa bawat proyekto; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Walang orihinal na sertipiko, numero ng sertipiko, may hawak o panahon ng bisa ang na-publish sa site na ito, kaya hindi namin inaangkin ang certification ng CE o UKCA dito. Sinusuri ang materyal at dokumentasyon ng pagsunod laban sa iyong target na merkado sa bawat proyekto; kumpirmahin ang naaangkop na ruta ng pagsunod para sa iyong merkado sa amin bago mag-order.
+    - q: Ano ang ibig sabihin ng EN 16582-1, EN 16582-3, ASTM F2666-26 at ANSI/PHTA/ICC-4 sa site na ito?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Maaari ko bang i-verify ang mga resulta ng pagsubok sa aking sarili?
       a: Oo. Inililista ng page ng mga resulta ng mapanirang pagsubok ang lahat ng walong item na may mga nasusukat na halaga at inili-link ang apat na nilagdaang PDF na ulat, at maaaring humiling ang mga mamimili ng raw-data record para sa kanilang sariling production lot. Ang inspeksyon ng third-party na pre-shipment ng anumang order ay malugod na tinatanggap sa iyong pagsasaayos.
 related:

@@ -13,11 +13,14 @@ export interface TestReportResult {
   testId: string;
   testName: string;
   stage: string;
-  method: string;
+  /** Method is only recorded when the signed report states it explicitly. */
+  method?: string;
+  /** Specimen identifier from the report matrix, e.g. "Unit #1". */
+  specimen: string;
   measuredValue: string;
-  unit: string;
   result: 'pass' | 'fail' | 'informational';
-  conditions: string;
+  /** Test conditions only when explicitly published; never inferred from another column. */
+  conditions?: string;
   acceptanceCriteria: string;
 }
 
@@ -84,11 +87,10 @@ export const FB_DSP_400_REPORT: TestReport = {
     testId: `${FB_DSP_400_CAMPAIGN.id}-${index + 1}`,
     testName: row.test,
     stage: row.stage,
-    method: row.spec,
+    specimen: row.unit,
     measuredValue: row.measured,
-    unit: row.unit,
     result: toTestResultResult(row.result),
-    conditions: row.unit,
+    // row.spec is the acceptance criterion; it is not a method or a condition.
     acceptanceCriteria: row.spec,
   })),
 };

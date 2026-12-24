@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Diterbitkan — LULUS 8/8
-      note: Lapan barang pemusnah diserahkan kepada tiga unit siap; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Lapan barang pemusnah diserahkan kepada tiga unit siap; empat laporan yang ditandatangani boleh dimuat turun dari halaman hasil.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Pengesahan belum selesai
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Adakah keputusan ujian yang diterbitkan meliputi kesemua 48 SKU katalog?
       a: Tidak. Kempen yang diterbitkan meliputi satu model — FB-DSP-400 (item katalog SR341220, 4 × 3 × 1.2 m, dinding Drop-Stitch 20 sm), satu lot dan tiga unit siap. Ia diterbitkan bukti ujian jenis untuk model itu, bukan pensijilan keseluruhan katalog. Pengesahan per-SKU dikendalikan melalui pelan pemeriksaan yang disahkan dengan pesanan anda.
     - q: Adakah kolam anda diperakui CE?
-      a: Tiada sijil asal, nombor sijil, pemegang atau tempoh sah diterbitkan di tapak ini, jadi kami tidak menuntut pensijilan CE atau UKCA di sini. Dokumentasi bahan dan pematuhan disemak terhadap pasaran sasaran anda bagi setiap projek; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Tiada sijil asal, nombor sijil, pemegang atau tempoh sah diterbitkan di tapak ini, jadi kami tidak menuntut pensijilan CE atau UKCA di sini. Dokumentasi bahan dan pematuhan disemak terhadap pasaran sasaran anda bagi setiap projek; sahkan laluan pematuhan yang berkenaan untuk pasaran anda dengan kami sebelum membuat pesanan.
+    - q: Apakah maksud EN 16582-1, EN 16582-3, ASTM F2666-26 dan ANSI/PHTA/ICC-4 di tapak ini?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Bolehkah saya mengesahkan keputusan ujian sendiri?
       a: Ya. Halaman hasil ujian yang merosakkan menyenaraikan kesemua lapan item dengan nilai yang diukur dan memautkan empat laporan PDF yang ditandatangani, dan pembeli boleh meminta rekod data mentah untuk lot pengeluaran mereka sendiri. Pemeriksaan pra-penghantaran pihak ketiga bagi sebarang pesanan adalah dialu-alukan mengikut pengaturan anda.
 related:

@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Közzétéve – 8/8 PASS
-      note: Nyolc romboló tárgy került át három kész egységre; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Nyolc romboló tárgy került át három kész egységre; négy aláírt jelentés letölthető az eredményoldalról.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Ellenőrzésre vár
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: A közzétett teszteredmények lefedik mind a 48 katalógus cikkszámát?
       a: Nem. A közzétett kampány egy modellt – az FB-DSP-400-at (SR341220 katalóguscikk, 4 × 3 × 1,2 m, 20 cm Drop-Stitch fal), egy tételt és három kész egységet fed le. Ez az adott modell típusvizsgálati bizonyítéka, nem pedig a teljes katalógus tanúsítása. A cikkszámonkénti ellenőrzést a megrendelésével visszaigazolt ellenőrzési terv végzi.
     - q: Az Ön medencéi CE-tanúsítvánnyal rendelkeznek?
-      a: A tanúsítvány eredeti példánya, száma, tulajdonosa vagy érvényességi ideje nincs közzétéve ezen az oldalon, ezért itt nem tartunk igényt CE vagy UKCA tanúsításra. Az anyagokat és a megfelelőségi dokumentációt projektenként megvizsgálják a célpiachoz képest; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: A tanúsítvány eredeti példánya, száma, tulajdonosa vagy érvényességi ideje nincs közzétéve ezen az oldalon, ezért itt nem tartunk igényt CE vagy UKCA tanúsításra. Az anyagokat és a megfelelőségi dokumentációt projektenként megvizsgálják a célpiachoz képest; rendelés előtt erősítse meg velünk az Ön piacára vonatkozó megfelelőségi útvonalat.
+    - q: Mit jelent a EN 16582-1, EN 16582-3, ASTM F2666-26 és ANSI/PHTA/ICC-4 ezen az oldalon?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Ellenőrizhetem magam a vizsgálati eredményeket?
       a: Igen. A roncsolásos tesztelés eredményoldala felsorolja mind a nyolc tételt mért értékekkel, és összekapcsolja a négy aláírt PDF-jelentést, és a vevők saját gyártási tételükhöz kérhetik a nyersadat-rekordot. Bármely rendelés kiszállítás előtti ellenőrzését szívesen látjuk harmadik fél részéről.
 related:

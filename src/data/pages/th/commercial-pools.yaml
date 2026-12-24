@@ -28,17 +28,17 @@ specs:
   intro: รุ่นขนาดใหญ่ใช้ผนังด้านข้างหนาพิเศษเสริม 50 ซม. ซึ่งรองรับแรงดันน้ำด้านข้างโดยไม่มีกรอบภายนอก การใช้ขอบและผนังขึ้นอยู่กับรุ่นเฉพาะและเอกสารสำหรับผู้ใช้ที่ได้รับอนุมัติ ห้ามนั่ง ยืน หรือกระโดดบนผนังสระน้ำ เว้นแต่เอกสารประกอบสำหรับรุ่นนั้นจะอนุญาตอย่างชัดเจน
   items:
     - label: สระน้ำทรงกลมที่ใหญ่ที่สุด
-      value: Ø 10 × 1.2 m (S10012)
+      value: Ø 10 × 1.2 ม. (S10012)
     - label: สระสี่เหลี่ยมที่ใหญ่ที่สุด
-      value: 6 × 5 × 1.5 m (SR561550)
+      value: 6 × 5 × 1.5 ม. (SR561550)
     - label: ตัวเลือกผนังเสริมแรง
-      value: 15 / 20 / 50 cm
+      value: 15 / 20 / 50 ซม
     - label: แรงดันใช้งาน
-      value: Per model specification (4–5 PSI where stated)
+      value: ข้อมูลจำเพาะต่อรุ่น (4–5 PSI ตามที่ระบุไว้)
     - label: เวลาเงินเฟ้อ
-      value: 5–15 minutes, one person; filling time depends on water supply
+      value: 5–15 นาที หนึ่งคน; เวลาในการเติมขึ้นอยู่กับน้ำประปา
     - label: การทดสอบแรงดัน QC
-      value: Approved test specification
+      value: ข้อกำหนดการทดสอบที่ได้รับอนุมัติ
 package:
   title: ทำแพ็คเกจเชิงพาณิชย์ให้เสร็จสมบูรณ์
   body1: 'ปิดท้ายการติดตั้งด้วยอุปกรณ์เสริมเชิงพาณิชย์: บันไดเป่าลม (1.2 ม. / 1.5 ม.), บันไดนิรภัย 4 ขั้น, ปั๊มกรองทราย FS-12C (370 วัตต์) สำหรับการหมุนเวียนน้ำ และปั๊มแบบชาร์จไฟได้สำหรับการบริการ ใบเสนอราคาเชิงพาณิชย์ทุกรายการจะมีการแยกรายการ เช่น สระว่ายน้ำ อุปกรณ์เสริม ฝาครอบ และชุดซ่อมอะไหล่ เพื่อให้ทีมปฏิบัติการของคุณทราบได้อย่างแน่ชัดว่าสิ่งใดมาถึงไซต์งาน'
@@ -93,4 +93,4 @@ faq:
     - q: ใบเสนอราคาเชิงพาณิชย์รวมอะไรบ้าง?
       a: ใบเสนอราคาจะแยกรายการสระว่ายน้ำ อุปกรณ์เสริม ฝาครอบ ชุดซ่อมอะไหล่ และเงื่อนไขการจัดส่งแยกกัน การติดตั้ง การว่าจ้าง การฝึกอบรมนอกสถานที่ และใบอนุญาตจะไม่รวมอยู่ด้วย เว้นแต่ใบเสนอราคาจะระบุไว้เป็นอย่างอื่น ขั้นต่ำ เวลานำ ขอบเขตตัวอย่าง และการตรวจสอบบุคคลที่สามได้รับการยืนยันสำหรับแต่ละโครงการ
 ai:
-  summary: 'Aquafarer Inflatable Pool commercial inflatable pools for hotels, resorts, glamping sites, vacation rentals, wellness spas and events. Large-format drop-stitch pools: round up to Ø 10 × 1.2 m (S10012), rectangular up to 6 × 5 × 1.5 m (SR561550) with 50 cm reinforced walls that support lateral water pressure without metal frames. Rim and wall use depends on the model and its approved user documentation. Portable hot tubs with built-in seats and 5 mm insulated thermal bottoms compatible with external heating units. Model-specific rigid operating pressure, single-person inflation in 5–15 minutes with the specified pump, filling time depending on water supply, and pressure/leak testing to the approved production specification. Site readiness covers level load-bearing ground, drainage, water and power access, and written structural confirmation for rooftops, terraces or balconies. Occupancy, supervision, barriers, water treatment and permits must meet local rules. Commercial quotations itemize pool, accessories, covers, spare kits and shipping terms; installation, commissioning, training and permits are excluded unless stated. Commercial accessories: inflatable boarding stairs 1.2/1.5 m, 4-step safety ladder, FS-12C 370 W sand filter pump, rechargeable pumps. Deflated storage at 5–10% of rigid pool volume — no winterizing or permanent footprint.'
+  summary: 'สระว่ายน้ำทำให้พองเชิงพาณิชย์ Aquafarer Inflatable Pool สำหรับโรงแรม รีสอร์ท สถานที่ตั้งแคมป์ ที่พักให้เช่า สปาเพื่อสุขภาพ และกิจกรรมต่างๆ สระ Drop-Stitch รูปแบบขนาดใหญ่: ทรงกลมได้ถึง Ø 10 × 1.2 ม. (S10012), ทรงสี่เหลี่ยมได้ถึง 6 × 5 × 1.5 ม. (SR561550) พร้อมผนังเสริมความแข็งแรง 50 ซม. ที่รองรับแรงดันน้ำด้านข้างโดยไม่มีโครงโลหะ การใช้ขอบและผนังขึ้นอยู่กับรุ่นและเอกสารสำหรับผู้ใช้ที่ได้รับอนุมัติ อ่างน้ำร้อนแบบพกพาพร้อมที่นั่งในตัวและพื้นกันความร้อนหนา 5 มม. เข้ากันได้กับชุดทำความร้อนภายนอก แรงดันใช้งานที่เข้มงวดเฉพาะรุ่น การสูบลมคนเดียวใน 5-15 นาทีด้วยปั๊มที่ระบุ เวลาในการเติมน้ำขึ้นอยู่กับการจ่ายน้ำ และการทดสอบแรงดัน/การรั่วตามข้อกำหนดการผลิตที่ได้รับอนุมัติ ความพร้อมของไซต์งานครอบคลุมพื้นที่รับน้ำหนักระดับ การระบายน้ำ การเข้าถึงน้ำและไฟฟ้า และการยืนยันโครงสร้างเป็นลายลักษณ์อักษรสำหรับหลังคา ระเบียง หรือระเบียง อัตราการเข้าพัก การควบคุมดูแล สิ่งกีดขวาง การบำบัดน้ำ และใบอนุญาตต้องเป็นไปตามกฎท้องถิ่น ใบเสนอราคาเชิงพาณิชย์จะแยกรายการสระว่ายน้ำ อุปกรณ์เสริม ฝาครอบ ชุดอะไหล่ และเงื่อนไขการจัดส่ง ไม่รวมการติดตั้ง การทดสอบการใช้งาน การฝึกอบรม และใบอนุญาต เว้นแต่จะระบุไว้ อุปกรณ์เสริมเชิงพาณิชย์: บันไดเป่าลมขึ้นเครื่อง 1.2/1.5 ม., บันไดนิรภัย 4 ขั้น, ปั๊มกรองทราย FS-12C 370 W, ปั๊มแบบชาร์จไฟได้ พื้นที่จัดเก็บปล่อยลมออกที่ 5–10% ของปริมาตรสระที่เข้มงวด — ไม่มีพื้นที่ในฤดูหนาวหรือพื้นที่ถาวร'

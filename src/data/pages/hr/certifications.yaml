@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Objavljeno — PROLAZAK 8/8
-      note: Osam destruktivnih predmeta prošlo je na tri gotove jedinice; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Osam destruktivnih predmeta prošlo je na tri gotove jedinice; četiri potpisana izvješća mogu se preuzeti sa stranice s rezultatima.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Provjera na čekanju
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Pokrivaju li objavljeni rezultati testiranja svih 48 kataloških SKU-ova?
       a: Ne. Objavljena kampanja pokriva jedan model — FB-DSP-400 (kataloška stavka SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch zid), jedan lot i tri gotove jedinice. To je objavljeni dokaz o ispitivanju tipa za taj model, a ne potvrda cijelog kataloga. Provjera po SKU-u obavlja se kroz plan inspekcije koji je potvrđen vašom narudžbom.
     - q: Imaju li vaši bazeni CE certifikat?
-      a: Na ovoj stranici nije objavljen izvornik certifikata, broj certifikata, nositelj ili razdoblje valjanosti, tako da ovdje ne zahtijevamo CE ili UKCA certifikat. Dokumentacija o materijalu i usklađenosti pregledava se prema vašem ciljnom tržištu po projektu; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Na ovoj stranici nije objavljen izvornik certifikata, broj certifikata, nositelj ili razdoblje valjanosti, tako da ovdje ne zahtijevamo CE ili UKCA certifikat. Dokumentacija o materijalu i usklađenosti pregledava se prema vašem ciljnom tržištu po projektu; potvrdite s nama primjenjivu rutu sukladnosti za vaše tržište prije naručivanja.
+    - q: Što znače EN 16582-1, EN 16582-3, ASTM F2666-26 i ANSI/PHTA/ICC-4 na ovoj stranici?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Mogu li sam provjeriti rezultate testa?
       a: Da. Stranica s rezultatima razornog ispitivanja navodi svih osam stavki s izmjerenim vrijednostima i povezuje četiri potpisana PDF izvješća, a kupci mogu zatražiti zapis neobrađenih podataka za vlastitu proizvodnu seriju. Pregled svake narudžbe prije otpreme treće strane je dobrodošao u vašem dogovoru.
 related:

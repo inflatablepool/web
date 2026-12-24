@@ -34,7 +34,45 @@ scope:
       reference: Per-model applicability (SKU, water depth, market)
       status: pending
       statusLabel: در انتظار تأیید
-      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گونه اصل، شماره، دارنده یا دوره اعتبار گواهی منتشر نشده است. هیچ صفحه فعلی را به عنوان مدرک گواهینامه CE یا UKCA تلقی نکنید.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گونه اصل، شماره، دارنده یا دوره اعتبار گواهی منتشر نشده است. وضعیت فعلی گواهی را مستقیماً با کارخانه تأیید کنید.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: اسناد مواد و انطباق در برابر بازار هدف در هر پروژه بررسی می‌شود. هیچ گواهی REACH یا RoHS در این سایت منتشر نشده است.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: در انتظار تأیید
+      note: هیچ گزارش حسابرسی یا گواهی منتشر نشده است. وضعیت فعلی مطابقت اجتماعی را مستقیماً با کارخانه تأیید کنید.
+requests:
+  title: آنچه می توانید برای پروژه خود درخواست کنید
+  intro: 'اسناد راستی‌آزمایی به مدل و قسمت تولید شما مرتبط است، نه به صفحات بازاریابی. با درخواست یا سفارش خود هر یک از موارد زیر را بخواهید:'
+  items:
+    - چهار گزارش PDF امضا شده از کمپین آزمایش مخرب FB-DSP-400
+    - سوابق داده‌های خام برای لات تولید شما، که با سفارش شما درخواست شده است
+    - مواد و اسناد انطباق با بازار هدف شما بررسی شد
+    - طرح بازرسی QC (روش آزمون، زمان نگهداری، معیارهای پذیرش) برای مدل شما
+    - بازرسی قبل از ارسال شخص ثالث از هر گونه سفارش، با هماهنگی شما
+faq:
+  title: سوالات متداول صدور گواهینامه
+  items:
+    - q: آیا نتایج آزمایش منتشر شده همه 48 SKU کاتالوگ را پوشش می‌دهد؟
+      a: خیر. کمپین منتشر شده شامل یک مدل - FB-DSP-400 (مورد کاتالوگ SR341220، 4 × 3 × 1.2 متر، دیوار Drop-Stitch 20 سانتی متر)، یک قطعه و سه واحد تمام شده است. این شواهد آزمایش نوع منتشر شده برای آن مدل است، نه یک گواهی از کل کاتالوگ. تأیید هر SKU از طریق طرح بازرسی تأیید شده با سفارش شما انجام می شود.
+    - q: آیا استخرهای شما دارای گواهینامه CE هستند؟
+      a: هیچ اصل گواهی، شماره گواهی، دارنده یا دوره اعتبار در این سایت منتشر نشده است، بنابراین ما در اینجا ادعای گواهینامه CE یا UKCA را نداریم. اسناد مواد و انطباق در برابر بازار هدف شما در هر پروژه بررسی می شود. قبل از سفارش مسیر انطباق قابل اجرا برای بازار خود را با ما تأیید کنید.
+    - q: EN 16582-1، EN 16582-3، ASTM F2666-26 و ANSI/PHTA/ICC-4 در این سایت به چه معنا هستند؟
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: آیا می توانم خودم نتایج آزمایش را تأیید کنم؟
       a: بله. صفحه نتایج آزمایش مخرب تمام هشت مورد را با مقادیر اندازه‌گیری شده فهرست می‌کند و چهار گزارش PDF امضا شده را به هم پیوند می‌دهد و خریداران می‌توانند رکورد داده‌های خام را برای تعداد تولید خود درخواست کنند. بازرسی شخص ثالث قبل از حمل و نقل هر گونه سفارش با هماهنگی شما مورد استقبال قرار می گیرد.
 related:

@@ -77,42 +77,11 @@ claims:
     - claim: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
       applies: Model-specific (SKU, water depth, market) - not catalog-wide
       verification: Applicability reviewed per model against the published scope of each standard
-      result: No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope
-      limitations: Model-level documentation is confirmed in the project quotation
-videos:
-  before: تم نشر مقاطع فيديو تجريبية للتضخم والصلابة في
-  linkLabel: فيديوهات المنتج
-  after: يتم توفير وثائق السلامة والاستخدام على مستوى النموذج مع كل منتج.
+      result: No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed.'
+
 destructive:
-  title: 'الاختبار المدمر: كيف يتم إثبات التصميم'
-  body: 'إلى جانب عمليات الفحص غير المدمرة المذكورة أعلاه، فإن إجراء التشغيل المعياري (SOP) للاختبار المدمر الخاضع للرقابة (وثيقة نظام إدارة الجودة WI-QC-DS-2026-001) يؤهل التصميم نفسه على وحدات العينات: اختبارات تقشير النسيج الأساسي، والثقب، واختبارات الطي −18°C؛ اختبار 55°C / 1.5× للضغط المقدر لمدة 48 ساعة واختبار الاندفاع التصاعدي (الضغط المقنن ≥1.5×)؛ والاختبارات الهيكلية للمياه الكاملة - الحمل الهيدروستاتيكي الزائد لمدة 72 ساعة، وحمل حافة 150 kg، و500 تأثير بندول واختبارات سحب الصمامات المدمرة. يتم توجيه حالات الفشل إلى مالك محدد مع إصدار إجراء تصحيحي خلال 48 ساعة. طريقة اختبار محددة ليست نتيجة ناجحة. في حملة FB-DSP-400 المنشورة (SR341220، الدفعة LOT-202611-A08، 3 وحدات)، سجل اختبار حمل الحافة 150 كجم / 500 صدمة انخفاضًا للحافة 11.8 مم، دون انبعاج ودون انخفاض في الضغط بعد الصدمة.'
-  cta1: اقرأ الإجراء التشغيلي الموحد للاختبار المدمر
-  cta2: نتائج الاختبار المنشورة (PDF)
-  cta3: 'اختبارات معمل المصنع: التقشير، الانفجار، الشد (حملة فيليزباي)'
-afterSales:
-  title: التزام ما بعد البيع
-  body: تتضمن الطلبات القياسية مجموعة أدوات إصلاح للإصلاحات الميدانية. تتوفر قطع الغيار والمكونات البديلة من خلال فريق الدعم لدينا على info@inflatablepoolfactory.com؛ يتم تأكيد التوفر والشروط مع طلبك. يمكن لشركاء البيع بالجملة وتصنيع المعدات الأصلية مناقشة تخطيط قطع الغيار مع طلباتهم.
-related:
-  title: صفحات B2B ذات الصلة
-  items:
-    - label: عملية التصنيع
-      href: /manufacturing
-    - label: برنامج الجملة
-      href: /wholesale
-    - label: OEM / ODM
-      href: /oem-odm
-    - label: الاختبارات المعملية للمصنع (فيديو وتقارير)
-      href: /quality-control/factory-lab-tests
-    - label: المواصفات الكاملة
-      href: /products/specs#pressure
-guides:
-  title: أدلة للمشترين
-  items:
-    - label: شرح اختبار الضغط
-      href: /guides/inflatable-pool-pressure-testing-explained
-    - label: مركز الشهادات
-      href: /certifications
-    - label: اختيار الشركة المصنعة
-      href: /guides/how-to-choose-a-drop-stitch-pool-manufacturer
-ai:
-  summary: 'Aquafarer Inflatable Pool inflatable pool quality control: a project-specific inspection plan covering pressure and leak testing, valve and seal verification (filter-pump ports, shut-off valves, drain valves, over-inflation safety valves), seam and reinforced rail inspection, dimensional control against approved drawings, material documentation and packing checks against the agreed inclusion list. Test method, hold time and acceptance criteria are confirmed in the approved production specification. Model pressure targets, relief-valve settings and tolerances are confirmed in the product specification. Beyond per-unit non-destructive QC, the factory publishes destructive type-test evidence: SOP WI-QC-DS-2026-001 governs the sampling procedure, and campaign RPT-FB-QC-20261113 on the 4 x 3 x 1.2 m / 20 cm-wall drop-stitch pool passed all eight destructive items (peel 136.5–149.4 N/5 cm, puncture 406–425 N, burst 25.4 PSI = 3.18x rated pressure, 72-hour 110% overload at 5.6 deg tilt, 500 impacts with zero leaks, valve torque 31.9–36.4 N·m, drain pull-out 1,185 N); the four signed reports are downloadable on the destructive-testing results page, and buyers can request the raw-data record for their lot. After-sales: repair kit included; spare parts (valves, patches, pumps, covers) available via info@inflatablepoolfactory.com, with availability and terms confirmed per order. Material and compliance documentation is reviewed against the target market; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed.'
+  title: 'الاختبار التدميري: كيف يتم إثبات التصميم'
+  body: 'يتجاوز الفحص غير التدميري المذكور أعلاه إجراء اختبار تدميري مضبوط (وثيقة QMS WI-QC-DS-2026-001) يحدد طرق الاختبار: تقشير القماش الأساسي، والثقب، والطي عند -18°م؛ واختبار الزحف 48 ساعة عند 55°م / 1.5× الضغط المقنن واختبار الانفجار المتدرج (≥1.5× الضغط المقنن)؛ واختبارات هيكلية بالماء الكامل — تحميل هيدروستاتيكي 72 ساعة، وحمل حافة 150 كجم، و500 صدمة بندول، واختبارات شد الصمام التدميرية. الطريقة المحددة ليست نتيجة ناجحة: تُنشر النتائج بشكل منفصل لكل حملة وطراز ودفعة وعدد عينات. في حملة FB-DSP-400 المنشورة (SR341220، الدفعة LOT-202611-A08، 3 وحدات)، سجل اختبار حمل الحافة 150 كجم / 500 صدمة انخفاضًا للحافة 11.8 مم، دون انبعاج ودون انخفاض في الضغط بعد الصدمة. يتم توجيه حالات الفشل إلى مسؤول محدد مع إجراء تصحيحي خلال 48 ساعة.'
+  cta1: 'قراءة إجراء الاختبار التدميري'
+  cta2: 'نتائج الاختبار المنشورة (PDF)'
+  cta3: 'اختبارات مختبر المصنع: التقشير والانفجار والشد'

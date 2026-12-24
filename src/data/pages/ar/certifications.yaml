@@ -34,7 +34,45 @@ scope:
       reference: Per-model applicability (SKU, water depth, market)
       status: pending
       statusLabel: في انتظار التحقق
-      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: في انتظار التحقق
+      note: لا يتم نشر أصل الشهادة أو رقمها أو حاملها أو مدة صلاحيتها. لا تعامل أي صفحة حالية كدليل على شهادة CE أو UKCA.
+    - item: الايزو 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: في انتظار التحقق
+      note: لا يتم نشر أصل الشهادة أو رقمها أو حاملها أو مدة صلاحيتها. قم بتأكيد حالة الشهادة الحالية مباشرة مع المصنع.
+    - item: الوصول / بنفايات
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: في انتظار التحقق
+      note: تتم مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف لكل مشروع؛ لا يتم نشر شهادة REACH أو RoHS على هذا الموقع.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: في انتظار التحقق
+      note: لا يتم نشر تقرير التدقيق أو الشهادة. تأكد من حالة الامتثال الاجتماعي الحالية مباشرة مع المصنع.
+requests:
+  title: ما يمكنك طلبه لمشروعك
+  intro: 'ترتبط مستندات التحقق بالنموذج ومجموعة الإنتاج الخاصة بك، وليس بصفحات التسويق. اطلب أيًا مما يلي مع استفسارك أو طلبك:'
+  items:
+    - تقارير PDF الأربعة الموقعة لحملة الاختبار المدمر FB-DSP-400
+    - سجل البيانات الأولية لمجموعة الإنتاج الخاصة بك، المطلوبة مع طلبك
+    - تمت مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف
+    - خطة فحص مراقبة الجودة (طريقة الاختبار، وقت الانتظار، معايير القبول) للنموذج الخاص بك
+    - فحص أي طلب بواسطة طرف ثالث قبل الشحن، وفقًا للترتيب الخاص بك
+faq:
+  title: الأسئلة الشائعة حول الشهادة
+  items:
+    - q: هل تغطي نتائج الاختبار المنشورة جميع وحدات SKU الـ 48 في الكتالوج؟
+      a: لا. تغطي الحملة المنشورة نموذجًا واحدًا - FB-DSP-400 (عنصر الكتالوج SR341220، 4 × 3 × 1.2 م، جدار Drop-Stitch مقاس 20 سم)، قطعة واحدة وثلاث وحدات جاهزة. يتم نشر دليل اختبار النوع لهذا النموذج، وليس شهادة للكتالوج بأكمله. تتم معالجة التحقق لكل SKU من خلال خطة الفحص المؤكدة مع طلبك.
+    - q: هل حمامات السباحة الخاصة بك حاصلة على شهادة CE؟
+      a: لا يتم نشر أي شهادة أصلية أو رقم الشهادة أو حاملها أو فترة صلاحيتها على هذا الموقع، لذلك لا نطالب بشهادة CE أو UKCA هنا. تتم مراجعة وثائق المواد والامتثال وفقًا للسوق المستهدف لكل مشروع؛ قم بتأكيد مسار المطابقة المطبق للسوق الخاص بك معنا قبل الطلب.
+    - q: ماذا تعني EN 16582-1 وEN 16582-3 وASTM F2666-26 وANSI/PHTA/ICC-4 في هذا الموقع؟
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: هل يمكنني التحقق من نتائج الاختبار بنفسي؟
       a: نعم. تسرد صفحة نتائج الاختبار المدمر جميع العناصر الثمانية ذات القيم المقاسة وتربط تقارير PDF الأربعة الموقعة، ويمكن للمشترين طلب سجل البيانات الأولية لمجموعة الإنتاج الخاصة بهم. نرحب بإجراء فحص ما قبل الشحن من قبل طرف ثالث لأي طلب وفقًا لترتيبك.
 related:

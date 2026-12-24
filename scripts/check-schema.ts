@@ -68,6 +68,62 @@ if (specsHtml) {
     if (!specsHtml.includes('"sku":"' + sku.sku + '"')) errors.push('specs page: ItemList missing SKU ' + sku.sku);
   }
 }
+// LOCALIZED_SCHEMA: every eligible localized product-family page must publish
+// a ProductGroup with the same variants and a self-referential canonical.
+const NON_LOCALE_DIRS = new Set([
+  'en',
+  'llms',
+  'internal',
+  'keystatic',
+  'admin',
+  'login',
+  'register',
+  'data',
+  'images',
+  'videos',
+  'files',
+  'spec-sheets',
+  '_astro',
+  '.well-known',
+  'ai-corpus',
+  'reports',
+]);
+const localeDirs = fs
+  .readdirSync(DIST, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && !NON_LOCALE_DIRS.has(entry.name) && !entry.name.startsWith('.'))
+  .map((entry) => entry.name)
+  .filter((name) => fs.existsSync(path.join(DIST, name, 'products', 'specs', 'index.html')));
+
+let foldedLocalized = 0;
+for (const locale of localeDirs) {
+  for (const { slug, familyId } of FAMILY_PAGES) {
+    const file = path.join(DIST, locale, slug, 'index.html');
+    if (!fs.existsSync(file)) {
+      errors.push(`${locale}: missing localized ${slug}`);
+      continue;
+    }
+    const html = fs.readFileSync(file, 'utf8');
+    const canonical = /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1] ?? '';
+    // Pages folded to the EN canonical are not eligible localized routes.
+    if (!canonical.includes(`/${locale}/`)) {
+      foldedLocalized += 1;
+      continue;
+    }
+    if (!html.includes('"ProductGroup"')) errors.push(`${locale}/${slug}: no ProductGroup node`);
+    const family = getCatalogFamily(familyId);
+    if (!family) continue;
+    for (const sku of getSkusByFamily(familyId)) {
+      if (!html.includes(`"sku":"${sku.sku}"`)) {
+        errors.push(`${locale}/${slug}: missing variant ${sku.sku}`);
+      }
+    }
+    const lang = /<html[^>]* lang="([^"]+)"/.exec(html)?.[1] ?? '';
+    if (!lang.toLowerCase().startsWith(locale)) {
+      errors.push(`${locale}/${slug}: html lang "${lang}" does not match locale`);
+    }
+  }
+}
+
 const resultsHtml = readPage('quality-control/destructive-testing/results');
 if (resultsHtml) {
   if (!resultsHtml.includes('"Dataset"')) errors.push('results page: no Dataset node');
@@ -175,5 +231,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[schema] PASS (${FAMILY_PAGES.length} ProductGroups with catalog variants, Dataset for ${FB_DSP_400_CAMPAIGN.skuId}/${FB_DSP_400_CAMPAIGN.lotNumber})`
+  `[schema] PASS (${FAMILY_PAGES.length} EN ProductGroups, ${localeDirs.length} locales audited, ${foldedLocalized} folded pages skipped, Dataset for ${FB_DSP_400_CAMPAIGN.skuId}/${FB_DSP_400_CAMPAIGN.lotNumber})`
 );

@@ -279,6 +279,13 @@ Every page modification **must** be checked for garbled text (mojibake) across *
 - Visually spot-check the modified page in at least one non-Latin language (ar, el, ru) and one Latin language (de, fr, es, ...) in browser
 - Verify that translation YAML files (`src/data/pages/{lang}/`) are saved as **UTF-8 without BOM** (PowerShell: `-Encoding UTF8` — NOT `-Encoding utf8` which writes BOM)
 
+## Automation worker authentication
+
+All `/api/automation/*` HTTP routes require `AUTOMATION_TOKEN` (>=32 chars) via
+`Authorization: Bearer` or `x-automation-token`. Missing configuration fails
+closed (503); unauthenticated calls return 401. Only the scheduled handler bypasses
+HTTP auth.
+
 ## Verification Checklist
 
 After changes, always verify:

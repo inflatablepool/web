@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Avaldatud – 8/8 PASS
-      note: Kaheksa hävitavat eset edastati kolmel valmisüksusel; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Kaheksa hävitavat eset edastati kolmel valmisüksusel; neli allkirjastatud aruannet on allalaaditavad tulemuste lehelt.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Kinnitamise ootel
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Kas avaldatud testitulemused hõlmavad kõiki 48 kataloogi SKU-d?
       a: Ei. Avaldatud kampaania hõlmab ühte mudelit — FB-DSP-400 (kataloogiartikkel SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch sein), ühte partiid ja kolme valmisüksust. See on avaldatud selle mudeli tüübitesti tõendusmaterjal, mitte kogu kataloogi sertifikaat. SKU-põhine kontrollimine toimub teie tellimusega kinnitatud kontrolliplaani kaudu.
     - q: Kas teie basseinidel on CE-sertifikaat?
-      a: Sellel saidil ei ole avaldatud ühtegi sertifikaadi originaali, sertifikaadi numbrit, omanikku ega kehtivusaega, seega ei nõua me siin CE või UKCA sertifikaati. Materjale ja vastavust käsitlevaid dokumente vaadatakse iga projekti kohta teie sihtturu suhtes üle; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Sellel saidil ei ole avaldatud ühtegi sertifikaadi originaali, sertifikaadi numbrit, omanikku ega kehtivusaega, seega ei nõua me siin CE või UKCA sertifikaati. Materjale ja vastavust käsitlevaid dokumente vaadatakse iga projekti kohta teie sihtturu suhtes üle; kinnitage meiega enne tellimist oma turule sobiv vastavustee.
+    - q: Mida EN 16582-1, EN 16582-3, ASTM F2666-26 ja ANSI/PHTA/ICC-4 sellel saidil tähendavad?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Kas ma saan testi tulemusi ise kontrollida?
       a: Jah. Destruktiivse testimise tulemuste lehel loetletakse kõik kaheksa üksust koos mõõdetud väärtustega ja lingitakse neli allkirjastatud PDF-aruannet ning ostjad saavad taotleda oma tootmispartii algandmete kirjet. Teie kokkuleppel on teretulnud mis tahes tellimuse saatmiseelne kontroll kolmanda osapoole poolt.
 related:

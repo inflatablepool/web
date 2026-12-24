@@ -1,5 +1,6 @@
 import { readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
+import { pruneDecision, findStaleKeys, assertCompleteListing } from './lib/r2-prune-policy.mjs';
 import { fileURLToPath } from 'node:url';
 import { globSync } from 'glob';
 
@@ -73,38 +74,62 @@ async function deleteObject(r2Key) {
 const MAX_PRUNE = 200;
 
 async function pruneStale(existing) {
-  const localKeys = new Set();
+  const localKeys = [];
   const prefixHasLocal = new Map();
   for (const { dir } of ASSET_DIRS) {
     const files = globSync(`${path.join(PUBLIC_DIR, dir)}/**/*`, { nodir: true });
     prefixHasLocal.set(dir, files.length > 0);
     for (const file of files) {
-      localKeys.add(path.relative(PUBLIC_DIR, file).replace(/\\/g, '/'));
+      localKeys.push(path.relative(PUBLIC_DIR, file).replace(/\\/g, '/'));
     }
   }
-  const stale = [];
-  for (const key of existing.keys()) {
-    const dir = ASSET_DIRS.map((d) => d.dir).find((d) => key.startsWith(d + '/'));
-    if (!dir) continue; // outside synced prefixes — never touch
-    if (!prefixHasLocal.get(dir)) continue; // local dir empty — skip prefix
-    if (!localKeys.has(key)) stale.push(key);
-  }
+
+  const prefixes = ASSET_DIRS.map((d) => d.dir);
+  const stale = findStaleKeys({ existingKeys: existing.keys(), localKeys, prefixes, prefixHasLocal });
+
   if (stale.length === 0) {
     console.log('[prune] No stale R2 objects');
-    return;
+    return { deleted: 0, failed: 0 };
   }
+
+  const decision = pruneDecision({ argv: process.argv.slice(2), env: process.env });
+  console.log(`[prune] ${stale.length} stale object(s); mode=${decision.mode} (${decision.reason})`);
+
+  if (decision.mode === 'dry-run') {
+    for (const key of stale.slice(0, 200)) console.log(`  dry-run: ${key}`);
+    if (stale.length > 200) console.log(`  dry-run: ... ${stale.length - 200} more`);
+    console.log(
+      '[prune] Nothing deleted. To delete: add --prune, set R2_PRUNE_CONFIRM=delete-stale-r2-assets' +
+        (process.env.DEPLOY_ENV === 'production' || process.env.CF_PAGES_BRANCH === 'main'
+          ? ' and R2_PRUNE_ALLOW_PRODUCTION=true'
+          : '') +
+        '.'
+    );
+    return { deleted: 0, failed: 0 };
+  }
+
   if (stale.length > MAX_PRUNE) {
     console.warn(
-      `[prune] ${stale.length} stale objects exceed the ${MAX_PRUNE} safety cap — skipping prune. ` +
+      `[prune] ${stale.length} stale objects exceed the ${MAX_PRUNE} safety cap - skipping prune. ` +
         `First 10: ${stale.slice(0, 10).join(', ')}`
     );
-    return;
+    return { deleted: 0, failed: 0, skipped: stale.length };
   }
-  console.log(`[prune] Deleting ${stale.length} stale R2 objects:`);
+
+  let deleted = 0;
+  let failed = 0;
   for (const key of stale) {
-    process.stdout.write(`  - ${key}\n`);
-    await deleteObject(key);
+    try {
+      await deleteObject(key);
+      deleted += 1;
+      process.stdout.write(`  deleted ${key}\n`);
+    } catch (error) {
+      failed += 1;
+      console.warn(`[prune] failed to delete ${key}: ${error instanceof Error ? error.message : String(error)}`);
+    }
   }
+  console.log(`[prune] Deleted ${deleted}/${stale.length}; failures: ${failed}`);
+  return { deleted, failed };
 }
 
 // Returns a Map<key, size> of objects already in the bucket. The List API is a
@@ -124,6 +149,7 @@ async function listExisting() {
     for (const obj of data.result) {
       existing.set(obj.key, obj.size);
     }
+    assertCompleteListing(data.result_info);
     cursor = data.result_info?.cursor;
   } while (cursor);
   return existing;
@@ -204,7 +230,10 @@ async function main() {
   // stale objects are harmless, a broken upload pipeline is not.
   if (API_TOKEN) {
     try {
-      await pruneStale(existing);
+      const outcome = await pruneStale(existing);
+      if (outcome && outcome.failed > 0) {
+        console.warn(`[prune] ${outcome.failed} deletion(s) failed; stale objects remain in R2`);
+      }
     } catch (e) {
       console.warn('[prune] failed (stale objects left in place):', e.message || e);
     }

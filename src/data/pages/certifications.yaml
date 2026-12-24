@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Published — 8/8 PASS
-      note: Eight destructive items passed on three finished units; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Eight destructive items passed on three finished units; four signed reports are downloadable from the results page.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Pending verification
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Do the published test results cover all 48 catalog SKUs?
       a: No. The published campaign covers one model — the FB-DSP-400 (catalog item SR341220, 4 × 3 × 1.2 m, 20 cm drop-stitch wall), one lot and three finished units. It is published type-test evidence for that model, not a certification of the whole catalog. Per-SKU verification is handled through the inspection plan confirmed with your order.
     - q: Are your pools CE certified?
-      a: No certificate original, certificate number, holder or validity period is published on this site, so we do not claim CE or UKCA certification here. Material and compliance documentation is reviewed against your target market per project; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: No certificate original, certificate number, holder or validity period is published on this site, so we do not claim CE or UKCA certification here. Material and compliance documentation is reviewed against your target market per project; confirm the applicable conformity route for your market with us before ordering.
+    - q: What do EN 16582-1, EN 16582-3, ASTM F2666-26 and ANSI/PHTA/ICC-4 mean on this site?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Can I verify the test results myself?
       a: Yes. The destructive-testing results page lists all eight items with measured values and links the four signed PDF reports, and buyers can request the raw-data record for their own production lot. Third-party pre-shipment inspection of any order is welcome at your arrangement.
 related:

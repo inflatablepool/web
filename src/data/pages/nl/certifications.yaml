@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Gepubliceerd — 8/8 PASS
-      note: Acht destructieve items doorgegeven aan drie voltooide eenheden; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Acht destructieve items doorgegeven aan drie voltooide eenheden; Vier ondertekende rapporten kunnen worden gedownload van de resultatenpagina.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: In afwachting van verificatie
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Dekken de gepubliceerde testresultaten alle 48 catalogus-SKU's?
       a: 'Nee. De gepubliceerde campagne heeft betrekking op één model: de FB-DSP-400 (catalogusitem SR341220, 4 x 3 x 1,2 m, Drop-Stitch-muur van 20 cm), één lot en drie voltooide eenheden. Het is gepubliceerd typetestbewijs voor dat model, geen certificering van de hele catalogus. Verificatie per SKU wordt afgehandeld via het inspectieplan dat bij uw bestelling is bevestigd.'
     - q: Zijn uw zwembaden CE-gecertificeerd?
-      a: Er wordt geen origineel certificaat, certificaatnummer, houder of geldigheidsperiode op deze site gepubliceerd, dus we claimen hier geen CE- of UKCA-certificering. Materiaal- en nalevingsdocumentatie wordt per project beoordeeld aan de hand van uw doelmarkt; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Er wordt geen origineel certificaat, certificaatnummer, houder of geldigheidsperiode op deze site gepubliceerd, dus we claimen hier geen CE- of UKCA-certificering. Materiaal- en nalevingsdocumentatie wordt per project beoordeeld aan de hand van uw doelmarkt; bevestig bij ons de toepasselijke conformiteitsroute voor uw markt voordat u bestelt.
+    - q: Wat betekenen EN 16582-1, EN 16582-3, ASTM F2666-26 en ANSI/PHTA/ICC-4 op deze site?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Kan ik de testresultaten zelf verifiëren?
       a: Ja. De pagina met de resultaten van de destructieve tests bevat alle acht items met gemeten waarden en koppelt de vier ondertekende PDF-rapporten, en kopers kunnen het ruwe gegevensrecord voor hun eigen productielot opvragen. Inspectie vóór verzending door derden van elke bestelling is welkom bij uw afspraak.
 related:

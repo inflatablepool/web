@@ -34,7 +34,45 @@ scope:
       reference: Per-model applicability (SKU, water depth, market)
       status: pending
       statusLabel: รอการตรวจสอบ
-      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: รอการตรวจสอบ
+      note: ไม่มีการเผยแพร่ใบรับรองต้นฉบับ หมายเลข ผู้ถือ หรือระยะเวลาที่มีผลบังคับใช้ อย่าถือว่าหน้าปัจจุบันใดๆ เป็นหลักฐานการรับรอง CE หรือ UKCA
+    - item: มาตรฐาน ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: รอการตรวจสอบ
+      note: ไม่มีการเผยแพร่ใบรับรองต้นฉบับ หมายเลข ผู้ถือ หรือระยะเวลาที่มีผลบังคับใช้ ยืนยันสถานะการรับรองปัจจุบันกับโรงงานโดยตรง
+    - item: การเข้าถึง / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: รอการตรวจสอบ
+      note: เอกสารด้านวัสดุและการปฏิบัติตามข้อกำหนดได้รับการตรวจสอบโดยเทียบกับตลาดเป้าหมายต่อโครงการ ไม่มีการเผยแพร่ใบรับรอง REACH หรือ RoHS บนไซต์นี้
+    - item: บีเอสซีไอ
+      reference: Social compliance audit
+      status: pending
+      statusLabel: รอการตรวจสอบ
+      note: ไม่มีการเผยแพร่รายงานการตรวจสอบหรือใบรับรอง ยืนยันสถานะการปฏิบัติตามข้อกำหนดทางสังคมในปัจจุบันโดยตรงกับโรงงาน
+requests:
+  title: สิ่งที่คุณสามารถขอสำหรับโครงการของคุณ
+  intro: 'เอกสารการตรวจสอบจะเชื่อมโยงกับโมเดลและล็อตการผลิตของคุณ ไม่ใช่กับเพจการตลาด สอบถามสิ่งต่อไปนี้พร้อมกับคำถามหรือคำสั่งซื้อของคุณ:'
+  items:
+    - รายงาน PDF ที่ลงนามแล้วสี่ฉบับของแคมเปญทดสอบการทำลายล้าง FB-DSP-400
+    - บันทึกข้อมูลดิบสำหรับล็อตการผลิตของคุณที่ร้องขอพร้อมกับคำสั่งซื้อของคุณ
+    - เอกสารประกอบและการปฏิบัติตามข้อกำหนดได้รับการตรวจสอบโดยเทียบกับตลาดเป้าหมายของคุณ
+    - แผนการตรวจสอบ QC (วิธีทดสอบ เวลารอ เกณฑ์การยอมรับ) สำหรับโมเดลของคุณ
+    - การตรวจสอบก่อนการจัดส่งโดยบุคคลที่สามสำหรับคำสั่งซื้อใดๆ ตามข้อตกลงของคุณ
+faq:
+  title: คำถามที่พบบ่อยเกี่ยวกับการรับรอง
+  items:
+    - q: ผลการทดสอบที่เผยแพร่ครอบคลุม SKU แค็ตตาล็อกทั้งหมด 48 รายการหรือไม่
+      a: ไม่ แคมเปญที่เผยแพร่ครอบคลุมโมเดลหนึ่งรุ่น — FB-DSP-400 (รายการแค็ตตาล็อก SR341220, 4 × 3 × 1.2 ม., ผนัง Drop-Stitch 20 ซม.) หนึ่งล็อตและยูนิตสำเร็จรูปสามยูนิต มีการเผยแพร่หลักฐานการทดสอบประเภทสำหรับรุ่นนั้น ไม่ใช่การรับรองแค็ตตาล็อกทั้งหมด การตรวจสอบต่อ SKU จะดำเนินการผ่านแผนการตรวจสอบที่ยืนยันกับคำสั่งซื้อของคุณ
+    - q: สระว่ายน้ำของคุณได้รับการรับรอง CE หรือไม่
+      a: ไม่มีการเผยแพร่ต้นฉบับใบรับรอง หมายเลขใบรับรอง ผู้ถือ หรือระยะเวลาที่มีผลบังคับใช้บนเว็บไซต์นี้ ดังนั้นเราจึงไม่อ้างสิทธิ์การรับรอง CE หรือ UKCA ที่นี่ เอกสารวัสดุและการปฏิบัติตามข้อกำหนดจะได้รับการตรวจสอบโดยเทียบกับตลาดเป้าหมายของคุณต่อโครงการ ยืนยันเส้นทางการปฏิบัติตามข้อกำหนดสำหรับตลาดของคุณกับเราก่อนสั่งซื้อ
+    - q: EN 16582-1, EN 16582-3, ASTM F2666-26 และ ANSI/PHTA/ICC-4 หมายถึงอะไรบนเว็บไซต์นี้
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: ฉันสามารถตรวจสอบผลการทดสอบด้วยตนเองได้หรือไม่?
       a: ใช่ หน้าผลลัพธ์การทดสอบแบบทำลายล้างแสดงรายการทั้งหมดแปดรายการพร้อมค่าที่วัดได้ และลิงก์รายงาน PDF ที่ลงนามทั้งสี่ฉบับ และผู้ซื้อสามารถขอบันทึกข้อมูลดิบสำหรับล็อตการผลิตของตนเองได้ เรายินดีรับการตรวจสอบคำสั่งซื้อใดๆ ก่อนการจัดส่งโดยบุคคลที่สามตามข้อตกลงของคุณ
 related:

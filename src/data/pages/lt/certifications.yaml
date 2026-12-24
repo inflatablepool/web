@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Paskelbta – 8/8 PASS
-      note: Aštuoni destruktyvūs daiktai perduoti trims baigtiems vienetams; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Aštuoni destruktyvūs daiktai perduoti trims baigtiems vienetams; keturias pasirašytas ataskaitas galima atsisiųsti iš rezultatų puslapio.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Laukiama patvirtinimo
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Ar paskelbti bandymų rezultatai apima visus 48 katalogo SKU?
       a: Ne. Paskelbta kampanija apima vieną modelį – FB-DSP-400 (katalogo prekė SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch siena), vieną partiją ir tris gatavus blokus. Tai yra paskelbti to modelio tipo bandymo įrodymai, o ne viso katalogo sertifikatas. SKU tikrinimas atliekamas pagal patikrinimo planą, patvirtintą jūsų užsakyme.
     - q: Ar jūsų baseinai turi CE sertifikatą?
-      a: Šioje svetainėje neskelbiamas joks sertifikato originalas, sertifikato numeris, turėtojas ar galiojimo laikotarpis, todėl čia nepretenduojame į CE arba UKCA sertifikatą. Kiekvieno projekto medžiaga ir atitikties dokumentai peržiūrimi pagal jūsų tikslinę rinką; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Šioje svetainėje neskelbiamas joks sertifikato originalas, sertifikato numeris, turėtojas ar galiojimo laikotarpis, todėl čia nepretenduojame į CE arba UKCA sertifikatą. Kiekvieno projekto medžiaga ir atitikties dokumentai peržiūrimi pagal jūsų tikslinę rinką; prieš užsakydami patvirtinkite savo rinkai taikomą atitikties būdą su mumis.
+    - q: Ką reiškia EN 16582-1, EN 16582-3, ASTM F2666-26 ir ANSI/PHTA/ICC-4 šioje svetainėje?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Ar galiu pats patikrinti testo rezultatus?
       a: Taip. Ardomojo bandymo rezultatų puslapyje pateikiami visi aštuoni elementai su išmatuotomis vertėmis ir susietos keturios pasirašytos PDF ataskaitos, o pirkėjai gali paprašyti neapdorotų duomenų įrašo savo gamybos partijai. Trečiosios šalies bet kurio užsakymo patikrinimas prieš išsiuntimą laukiamas jūsų susitarimu.
 related:

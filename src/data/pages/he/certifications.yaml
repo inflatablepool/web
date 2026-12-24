@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: פורסם - 8/8 PASS
-      note: שמונה פריטים הרסניים עברו על שלוש יחידות מוגמרות; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: שמונה פריטים הרסניים עברו על שלוש יחידות מוגמרות; ארבעה דוחות חתומים ניתנים להורדה מדף התוצאות.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: ממתין לאימות
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: האם תוצאות הבדיקה שפורסמו מכסות את כל 48 מק"ט הקטלוג?
       a: לא. הקמפיין שפורסם מכסה דגם אחד - FB-DSP-400 (פריט קטלוג SR341220, 4 × 3 × 1.2 מ', קיר Drop-Stitch 20 ס"מ), מגרש אחד ושלוש יחידות מוגמרות. זה מתפרסם עדות בדיקת סוג עבור הדגם הזה, לא אישור של כל הקטלוג. אימות לפי מק"ט מטופל באמצעות תוכנית הבדיקה שאושרה עם ההזמנה שלך.
     - q: האם הבריכות שלך מאושרות CE?
-      a: לא מתפרסמים באתר זה מקור תעודה, מספר תעודה, מחזיק או תקופת תוקף, לכן איננו טוענים כאן לאישור CE או UKCA. תיעוד החומר והתאימות נבדק מול שוק היעד שלך לכל פרויקט; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: לא מתפרסמים באתר זה מקור תעודה, מספר תעודה, מחזיק או תקופת תוקף, לכן איננו טוענים כאן לאישור CE או UKCA. תיעוד החומר והתאימות נבדק מול שוק היעד שלך לכל פרויקט; אשר את מסלול ההתאמה הרלוונטי עבור השוק שלך איתנו לפני ההזמנה.
+    - q: מה המשמעות של EN 16582-1, EN 16582-3, ASTM F2666-26 ו-ANSI/PHTA/ICC-4 באתר זה?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: האם אני יכול לאמת את תוצאות הבדיקה בעצמי?
       a: כן. דף תוצאות הבדיקות ההרסניות מפרט את כל שמונת הפריטים עם ערכים נמדדים ומקשר בין ארבעת דוחות ה-PDF החתומים, והקונים יכולים לבקש את רשומת הנתונים הגולמיים עבור מגרש הייצור שלהם. בדיקה של צד שלישי לפני משלוח של כל הזמנה תתקבל בברכה בסידור שלך.
 related:

@@ -28,17 +28,17 @@ specs:
   intro: Suureissa malleissa on 50 cm vahvistetut erittäin paksut sivuseinät, jotka tukevat sivuttaista vedenpainetta ilman ulkoisia kehyksiä. Vanteen ja seinän käyttö riippuu tietystä mallista ja sen hyväksytystä käyttöohjeesta. Älä istu, seiso tai hyppää altaan seinillä, ellei kyseisen mallin dokumentaatio sitä nimenomaisesti salli.
   items:
     - label: Suurin pyöreä allas
-      value: Ø 10 × 1.2 m (S10012)
+      value: Ø 10 × 1,2 m (S10012)
     - label: Suurin suorakaiteen muotoinen allas
-      value: 6 × 5 × 1.5 m (SR561550)
+      value: 6 × 5 × 1,5 m (SR561550)
     - label: Vahvistetut seinävaihtoehdot
-      value: 15 / 20 / 50 cm
+      value: 15/20/50 cm
     - label: Käyttöpaine
-      value: Per model specification (4–5 PSI where stated)
+      value: Mallikohtainen erittely (4–5 PSI, jos mainittu)
     - label: Inflaatioaika
-      value: 5–15 minutes, one person; filling time depends on water supply
+      value: 5–15 minuuttia, yksi henkilö; täyttöaika riippuu vesimäärästä
     - label: QC-painetesti
-      value: Approved test specification
+      value: Hyväksytty testispesifikaatio
 package:
   title: Suorita kaupallinen paketti
   body1: 'Viimeistele asennus kaupallisilla lisävarusteilla: puhallettavat portaat (1,2 m / 1,5 m), 4-portaiset turvatikkaat, FS-12C hiekkasuodatinpumppu (370 W) veden kiertoon ja ladattavat pumput huoltoa varten. Jokainen kaupallinen tarjous on eritelty – allas, lisävarusteet, kannet ja varakorjaussarjat – joten operaatiotiimisi tietää tarkalleen, mitä paikan päällä tapahtuu.'
@@ -93,4 +93,4 @@ faq:
     - q: Mitä kaupallinen tarjous sisältää?
       a: Tarjouksessa on eritelty allas, tarvikkeet, kannet, varakorjaussarjat ja toimitusehdot erikseen. Asennus, käyttöönotto, paikan päällä tapahtuva koulutus ja luvat eivät sisälly hintaan, ellei tarjouksessa toisin mainita. MOQ, läpimenoaika, näytteen laajuus ja kolmannen osapuolen tarkastus vahvistetaan jokaiselle projektille.
 ai:
-  summary: 'Aquafarer Inflatable Pool commercial inflatable pools for hotels, resorts, glamping sites, vacation rentals, wellness spas and events. Large-format drop-stitch pools: round up to Ø 10 × 1.2 m (S10012), rectangular up to 6 × 5 × 1.5 m (SR561550) with 50 cm reinforced walls that support lateral water pressure without metal frames. Rim and wall use depends on the model and its approved user documentation. Portable hot tubs with built-in seats and 5 mm insulated thermal bottoms compatible with external heating units. Model-specific rigid operating pressure, single-person inflation in 5–15 minutes with the specified pump, filling time depending on water supply, and pressure/leak testing to the approved production specification. Site readiness covers level load-bearing ground, drainage, water and power access, and written structural confirmation for rooftops, terraces or balconies. Occupancy, supervision, barriers, water treatment and permits must meet local rules. Commercial quotations itemize pool, accessories, covers, spare kits and shipping terms; installation, commissioning, training and permits are excluded unless stated. Commercial accessories: inflatable boarding stairs 1.2/1.5 m, 4-step safety ladder, FS-12C 370 W sand filter pump, rechargeable pumps. Deflated storage at 5–10% of rigid pool volume — no winterizing or permanent footprint.'
+  summary: 'Aquafarer Inflatable Pool kaupalliset puhallettavat uima-altaat hotelleihin, lomakeskuksiin, loistoalueisiin, loma-asuntoihin, wellness-kylpylöihin ja tapahtumiin. Suurikokoiset Drop-Stitch-altaat: pyöreät Ø 10 × 1,2 metriin (S10012), suorakaiteen muotoiset 6 × 5 × 1,5 metriin (SR561550) 50 cm vahvistetuilla seinillä, jotka tukevat sivuttaista vedenpainetta ilman metallikehyksiä. Vanteen ja seinän käyttö riippuu mallista ja sen hyväksytystä käyttöohjeesta. Kannettavat kylpytynnyrit, joissa on sisäänrakennetut istuimet ja 5 mm eristetyt lämpöpohjat, jotka ovat yhteensopivat ulkoisten lämmitysyksiköiden kanssa. Mallikohtainen jäykkä käyttöpaine, yhden henkilön täyttö 5–15 minuutissa määritellyllä pumpulla, täyttöaika vedensaannista riippuen ja paine-/vuototestaus hyväksyttyjen tuotantomäärien mukaan. Työmaavalmius kattaa tasaisen kantavan maanpinnan, viemäri-, vesi- ja sähköyhteydet sekä kirjallisen rakennevahvistuksen katolle, terassille tai parvekkeelle. Asunnon, valvonnan, esteiden, vedenkäsittelyn ja lupien on täytettävä paikalliset säännöt. Kaupalliset tarjoukset erittelevät allas, tarvikkeet, kannet, varasarjat ja toimitusehdot; asennus, käyttöönotto, koulutus ja luvat ovat poissuljettuja, ellei toisin mainita. Kaupalliset lisävarusteet: puhallettavat laudoitusportaat 1,2/1,5 m, 4-portaiset turvatikkaat, FS-12C 370 W hiekkasuodatinpumppu, ladattavat pumput. Tyhjennetty varastointi 5–10 % jäykästä altaan tilavuudesta – ei talvehtimista tai pysyvää jalanjälkeä.'

@@ -29,7 +29,12 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Nəşr olundu — 8/8 PASS
-      note: Səkkiz dağıdıcı maddə üç bitmiş vahidə keçdi; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+      note: Səkkiz dağıdıcı maddə üç bitmiş vahidə keçdi; dörd imzalanmış hesabatı nəticələr səhifəsindən yükləmək olar.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Doğrulama gözlənilir
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
     - item: CE / UKCA
       reference: Product conformity marking
       status: pending
@@ -65,7 +70,9 @@ faq:
     - q: Dərc edilmiş test nəticələri bütün 48 kataloq SKU-larını əhatə edirmi?
       a: Xeyr. Nəşr edilmiş kampaniya bir modeli əhatə edir - FB-DSP-400 (kataloq elementi SR341220, 4 × 3 × 1,2 m, 20 sm Drop-Stitch divarı), bir lot və üç hazır vahid. Bu, bütün kataloqun sertifikatı deyil, həmin model üçün çap edilmiş tip test sübutudur. Hər SKU yoxlaması sifarişinizlə təsdiq edilmiş yoxlama planı vasitəsilə həyata keçirilir.
     - q: Hovuzlarınız CE sertifikatına malikdirmi?
-      a: Bu saytda heç bir sertifikatın əsli, sertifikat nömrəsi, sahibi və ya etibarlılıq müddəti dərc olunmur, ona görə də biz burada CE və ya UKCA sertifikatı tələb etmirik. Material və uyğunluq sənədləri hər bir layihə üzrə hədəf bazarınıza uyğun olaraq nəzərdən keçirilir; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      a: Bu saytda heç bir sertifikatın əsli, sertifikat nömrəsi, sahibi və ya etibarlılıq müddəti dərc olunmur, ona görə də biz burada CE və ya UKCA sertifikatı tələb etmirik. Material və uyğunluq sənədləri hər bir layihə üzrə hədəf bazarınıza uyğun olaraq nəzərdən keçirilir; sifariş verməzdən əvvəl bizimlə bazarınız üçün müvafiq uyğunluq marşrutunu təsdiqləyin.
+    - q: EN 16582-1, EN 16582-3, ASTM F2666-26 və ANSI/PHTA/ICC-4 bu saytda nə deməkdir?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Test nəticələrini özüm yoxlaya bilərəmmi?
       a: Bəli. Dağıdıcı sınaq nəticələri səhifəsində ölçülmüş dəyərləri olan səkkiz elementin hamısını sadalayır və imzalanmış dörd PDF hesabatını əlaqələndirir və alıcılar öz istehsal lotları üçün xam məlumat qeydini tələb edə bilərlər. İstənilən sifarişin üçüncü tərəf tərəfindən göndərilmədən əvvəl yoxlanılması razılaşdırılır.
 related:

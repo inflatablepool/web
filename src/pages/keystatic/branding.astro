@@ -17,7 +17,7 @@ let data: Record<string, any> = {
   logo_image: '',
   logo_alt: 'Aquafarer Inflatable Pool logo',
   copyright: '© {year} Aquafarer Inflatable Pool · All rights reserved.',
-  phone: '+86 13305324192',
+  phone: '+86 19153242452',
   address: 'No.40 Yantai Road, Laixi, Qingdao, China, 266600',
   email: 'info@inflatablepoolfactory.com',
   whatsapp_number: '',
@@ -26,8 +26,6 @@ let data: Record<string, any> = {
   contact_email_provider: 'none',
   contact_from_email: '',
   contact_from_name: '',
-  contact_resend_api_key: '',
-  gmap_api_key: '',
   map_latitude: '36.8861',
   map_longitude: '120.5261',
 };
@@ -197,7 +195,7 @@ const year = new Date().getFullYear();
             type="text"
             name="phone"
             value={data.phone ?? ''}
-            placeholder="+86 13305324192"
+            placeholder="+86 19153242452"
             class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
           />
           <p class="mt-1 text-xs text-gray-500">显示在 footer 和 contact 页面。不会影响 JSON-LD schema。</p>
@@ -336,30 +334,6 @@ const year = new Date().getFullYear();
             > in <code class="font-mono">src/pages/api/contact.ts</code>.
           </p>
         </div>
-
-        <div>
-          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1"
-            >Resend API Key <span class="text-xs text-gray-400 font-normal">(Resend 密钥)</span></label
-          >
-          <input
-            type="password"
-            name="contact_resend_api_key"
-            value={data.contact_resend_api_key ?? ''}
-            placeholder="re_xxx"
-            autocomplete="off"
-            class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
-          />
-          <p class="mt-1 text-xs text-gray-500">
-            用于发送联系表单邮件。创建地址 <a
-              class="underline"
-              href="https://resend.com/api-keys"
-              target="_blank"
-              rel="noopener">resend.com/api-keys</a
-            >，Full access 权限即可。 <strong class="text-amber-600"
-              >注意：此密钥明文存储于 git 仓库中，请使用专用密钥。</strong
-            >
-          </p>
-        </div>
       </div>
 
       <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 space-y-5">
@@ -372,16 +346,6 @@ const year = new Date().getFullYear();
             rel="noopener">Google Cloud Console</a
           > (enable "Maps Embed API").
         </p>
-        <div>
-          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">API Key</label>
-          <input
-            type="text"
-            name="gmap_api_key"
-            value={data.gmap_api_key ?? ''}
-            placeholder="AIza..."
-            class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
-          />
-        </div>
         <div class="grid grid-cols-2 gap-4">
           <div>
             <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Latitude</label>
@@ -560,8 +524,6 @@ const year = new Date().getFullYear();
             contact_email_provider: String(fd.get('contact_email_provider') || 'none'),
             contact_from_email: String(fd.get('contact_from_email') || '').trim(),
             contact_from_name: String(fd.get('contact_from_name') || '').trim(),
-            contact_resend_api_key: String(fd.get('contact_resend_api_key') || '').trim(),
-            gmap_api_key: String(fd.get('gmap_api_key') || '').trim(),
             map_latitude: String(fd.get('map_latitude') || '36.8861').trim(),
             map_longitude: String(fd.get('map_longitude') || '120.5261').trim(),
           };

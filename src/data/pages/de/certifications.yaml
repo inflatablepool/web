@@ -29,7 +29,50 @@ scope:
       reference: Campaign RPT-FB-QC-20261113, SOP WI-QC-DS-2026-001
       status: published
       statusLabel: Veröffentlicht – 8/8 PASS
-      note: Acht zerstörerische Gegenstände wurden auf drei fertige Einheiten übertragen; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. No catalog-wide certification is claimed; standard applicability is assessed per model, water depth and destination market; no catalog-wide certification is claimed. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
+      note: Acht zerstörerische Gegenstände wurden auf drei fertige Einheiten übertragen; Vier unterzeichnete Berichte können von der Ergebnisseite heruntergeladen werden.
+    - item: EN 16582-1, EN 16582-3, ASTM F2666-26 & ANSI/PHTA-4
+      reference: Per-model applicability (SKU, water depth, market)
+      status: pending
+      statusLabel: Überprüfung ausstehend
+      note: Applicability is assessed per model, water depth and destination market. No catalog-wide certification is claimed; SPA tubs are outside the EN 16582-3 scope.
+    - item: CE / UKCA
+      reference: Product conformity marking
+      status: pending
+      statusLabel: Überprüfung ausstehend
+      note: Es wird kein Zertifikatsoriginal, keine Zertifikatsnummer, kein Inhaber oder keine Gültigkeitsdauer veröffentlicht. Betrachten Sie keine aktuelle Seite als Beweis für die CE- oder UKCA-Zertifizierung.
+    - item: ISO 9001
+      reference: Quality management system
+      status: pending
+      statusLabel: Überprüfung ausstehend
+      note: Es werden weder das Original noch die Nummer, der Inhaber oder die Gültigkeitsdauer des Zertifikats veröffentlicht. Bestätigen Sie den aktuellen Zertifizierungsstatus direkt beim Werk.
+    - item: REACH / RoHS
+      reference: Chemical and material compliance
+      status: pending
+      statusLabel: Überprüfung ausstehend
+      note: Die Material- und Compliance-Dokumentation wird pro Projekt anhand des Zielmarkts überprüft. Auf dieser Website wird kein REACH- oder RoHS-Zertifikat veröffentlicht.
+    - item: BSCI
+      reference: Social compliance audit
+      status: pending
+      statusLabel: Überprüfung ausstehend
+      note: Es wird kein Auditbericht oder Zertifikat veröffentlicht. Bestätigen Sie den aktuellen Social-Compliance-Status direkt beim Werk.
+requests:
+  title: Was Sie für Ihr Projekt anfordern können
+  intro: 'Verifizierungsdokumente sind an Ihr Modell und Produktionslos gebunden, nicht an Marketingseiten. Fragen Sie bei Ihrer Anfrage oder Bestellung nach einem der folgenden Punkte:'
+  items:
+    - Die vier signierten PDF-Berichte der FB-DSP-400-Zerstörungstestkampagne
+    - Der bei Ihrer Bestellung angeforderte Rohdatensatz für Ihr Produktionslos
+    - Material- und Compliance-Dokumentation anhand Ihrer Zielgruppe überprüft
+    - Der QC-Inspektionsplan (Testmethode, Haltezeit, Akzeptanzkriterien) für Ihr Modell
+    - Prüfung jeder Bestellung vor dem Versand durch Dritte, nach Ihrer Vereinbarung
+faq:
+  title: FAQ zur Zertifizierung
+  items:
+    - q: Decken die veröffentlichten Testergebnisse alle 48 Katalog-SKUs ab?
+      a: Nein. Die veröffentlichte Kampagne umfasst ein Modell – den FB-DSP-400 (Katalogartikel SR341220, 4 × 3 × 1,2 m, 20 cm Drop-Stitch-Wand), ein Los und drei fertige Einheiten. Es handelt sich um einen veröffentlichten Typtestnachweis für dieses Modell, nicht um eine Zertifizierung des gesamten Katalogs. Die Überprüfung pro SKU erfolgt über den mit Ihrer Bestellung bestätigten Prüfplan.
+    - q: Sind Ihre Pools CE-zertifiziert?
+      a: Auf dieser Website werden weder das Original des Zertifikats noch die Zertifikatsnummer, der Inhaber oder die Gültigkeitsdauer veröffentlicht, sodass wir hier keinen Anspruch auf eine CE- oder UKCA-Zertifizierung erheben. Die Material- und Compliance-Dokumentation wird pro Projekt anhand Ihres Zielmarkts überprüft. Bestätigen Sie vor der Bestellung mit uns den für Ihren Markt geltenden Konformitätsweg.
+    - q: Was bedeuten EN 16582-1, EN 16582-3, ASTM F2666-26 und ANSI/PHTA/ICC-4 auf dieser Website?
+      a: These are product standards, not blanket certifications of our catalog. Applicability is assessed per model, water depth and destination market; SPA tubs are outside the EN 16582-3 scope. Ask for the model-specific documentation with your project.
     - q: Kann ich die Testergebnisse selbst überprüfen?
       a: Ja. Die Seite mit den Ergebnissen der zerstörenden Prüfung listet alle acht Artikel mit Messwerten auf und verlinkt die vier signierten PDF-Berichte. Käufer können den Rohdatensatz für ihr eigenes Produktionslos anfordern. Nach Absprache ist eine Inspektion jeder Bestellung durch Dritte vor dem Versand willkommen.
 related:
