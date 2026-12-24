@@ -56,7 +56,7 @@ FORBIDDEN_TERMS = {
 
 CONTACT_CHECKS = {
     "email": "info@inflatablepoolfactory.com",
-    "phone": "+8613305324192",
+    "phone": "+8619153242452",
 }
 
 TAG_STRIP = re.compile(r"<(script|style|svg|noscript|template)\b[^>]*>.*?</\1>", re.S | re.I)
